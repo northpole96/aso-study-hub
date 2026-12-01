@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indian Polity Timeline · 1773–today</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#141418; --sub:#55555e; --mute:#9898a2; --line:#ebebef; --soft:#f6f6f8; --bg:#ffffff;
+  --acc:#4338ca; --acc-soft:rgba(67,56,202,.12);
+  --c-a:#4f46e5; --c-r:#0e9384; --c-c:#c27a0a; --c-w:#d6453d; --c-e:#6b7280; --c-o:#c03a7d; --c-m:#0e9384; --c-j:#d6453d;
+  --gut:150px; --gap:44px; --lab:86px; --pad:28px; --miniH:60px;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  font-feature-settings:"tnum" 1,"cv11" 1;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+::selection{background:var(--acc-soft)}
+
+/* ---------- hero ---------- */
+.hero{max-width:1080px;margin:0 auto;padding:88px var(--pad) 36px}
+.eyebrow{font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.hero h1{font-size:clamp(34px,5.6vw,60px);line-height:1.04;letter-spacing:-.035em;font-weight:600;margin:14px 0 18px;max-width:16ch}
+.hero h1 span{color:var(--mute);font-weight:300}
+.lede{font-size:18px;line-height:1.6;color:var(--sub);max-width:60ch;margin:0}
+.stats{display:flex;flex-wrap:wrap;gap:12px 40px;margin:34px 0 0;padding:0;list-style:none}
+.stats b{display:block;font-size:28px;font-weight:500;letter-spacing:-.02em}
+.stats span{font-size:13px;color:var(--mute)}
+.how{margin:30px 0 0;font-size:14px;color:var(--mute);max-width:70ch}
+.how em{font-style:normal;color:var(--ink);background:linear-gradient(transparent 58%,var(--acc-soft) 58%)}
+
+/* ---------- overview chart ---------- */
+.ov{max-width:1080px;margin:0 auto;padding:28px var(--pad) 10px}
+.ov-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:14px}
+.ov-head h2{font-size:15px;font-weight:600;margin:0;letter-spacing:-.01em}
+.ov-head p{margin:0;font-size:13px;color:var(--mute)}
+.chart{position:relative;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.lane{display:grid;grid-template-columns:var(--lab) 1fr;align-items:center;height:22px}
+.lane .lab{font-size:11px;font-weight:500;color:var(--mute);letter-spacing:.02em;display:flex;align-items:center;gap:7px;white-space:nowrap}
+.lane .lab i{width:7px;height:7px;border-radius:50%;flex:none}
+.track{position:relative;height:100%}
+.lane.rul{height:100px;margin-bottom:6px}
+.lane.rul .track{border-radius:6px;overflow:hidden;background:var(--soft)}
+.bar{position:absolute;top:0;bottom:0;background:#dedee6;border-right:1px solid #fff;cursor:pointer;transition:background .2s}
+.bar:nth-child(even){background:#cfcfda}
+.bar.v{background:#c8c8f0}.bar.v:nth-child(even){background:#b7b7ea}
+.bar span{position:absolute;left:50%;bottom:7px;visibility:hidden;transform:translateX(-50%) rotate(180deg);writing-mode:vertical-rl;line-height:1;font-size:10.5px;font-weight:500;color:#3a3a46;white-space:nowrap;pointer-events:none}
+.bar.fit span{visibility:visible}
+.bar:hover,.bar.hot{background:var(--acc)!important}
+.bar:hover span,.bar.hot span{color:#fff}
+.dot{position:absolute;top:50%;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;cursor:pointer;transition:transform .2s,opacity .2s}
+.dot:hover{transform:scale(1.9)}
+.chart.focus .dot{opacity:.12}
+.chart.focus .dot.on{opacity:1;transform:scale(1.35)}
+.lane.axis{height:26px}
+.tick{position:absolute;top:4px;font-size:11px;color:var(--mute);transform:translateX(-50%)}
+.tick:before{content:"";position:absolute;left:50%;top:-6px;height:4px;width:1px;background:#d6d6dd}
+.era-band{position:absolute;top:0;bottom:26px;border-left:1px dashed #d9d9e2;pointer-events:none}
+.era-band b{position:absolute;top:-20px;left:6px;font-size:10.5px;font-weight:500;color:var(--mute);white-space:nowrap;letter-spacing:.02em}
+.chart-wrap{padding-top:24px}
+.era-band .sm{display:none}
+
+.tip{position:fixed;z-index:50;pointer-events:none;background:var(--ink);color:#fff;font-size:12.5px;line-height:1.4;padding:7px 10px;border-radius:8px;max-width:260px;opacity:0;transform:translateY(4px);transition:opacity .12s,transform .12s}
+.tip.on{opacity:1;transform:none}
+.tip small{display:block;color:#b9b9c6;font-size:11px}
+
+/* ---------- firsts ---------- */
+.firsts{max-width:1080px;margin:0 auto;padding:56px var(--pad) 20px}
+.sec-t{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 18px}
+.fl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;margin:0;padding:0;list-style:none}
+.fl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:baseline;padding:12px 0;border-top:1px solid var(--line)}
+.fl li span{color:var(--sub);font-size:14px}
+.fl li b{font-weight:600;font-size:15px;text-align:right}
+.fl li b a{cursor:pointer;background:linear-gradient(var(--acc),var(--acc)) 0 100%/0 1px no-repeat;transition:background-size .25s}
+.fl li b a:hover{background-size:100% 1px}
+
+/* ---------- mini scrubber ---------- */
+.mini{position:fixed;left:0;right:0;top:0;z-index:40;height:var(--miniH);background:rgba(255,255,255,.88);
+  -webkit-backdrop-filter:saturate(1.6) blur(14px);backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line);
+  transform:translateY(-101%);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.mini.show{transform:none}
+.mini-in{max-width:1080px;margin:0 auto;height:100%;padding:0 var(--pad);display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:center}
+.now{min-width:0;line-height:1.25}
+.now small{display:block;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.now b{display:block;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.01em}
+.strip{position:relative;height:26px;cursor:ew-resize;touch-action:none;user-select:none;-webkit-user-select:none}
+.strip .sb{position:absolute;top:9px;height:8px;background:#e1e1e8;border-right:1px solid #fff;transition:background .2s,top .2s,height .2s}
+.strip .sb.v{background:#d0d0ee}
+.strip .sb.cur{background:var(--acc);top:6px;height:14px;border-radius:2px}
+.strip .mk{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--ink);border-radius:2px;pointer-events:none}
+.strip .mk em{position:absolute;bottom:calc(100% + 2px);left:50%;transform:translateX(-50%);font-style:normal;font-size:10px;font-weight:600;background:var(--ink);color:#fff;border-radius:4px;padding:1px 5px;opacity:0;transition:opacity .15s;white-space:nowrap}
+.strip.drag .mk em,.strip:hover .mk em{opacity:1}
+.strip .ey{position:absolute;top:21px;font-size:9px;color:var(--mute);transform:translateX(-50%);pointer-events:none}
+
+/* ---------- timeline body ---------- */
+.tl{position:relative;max-width:1080px;margin:0 auto;padding:40px var(--pad) 20px}
+.spine{position:absolute;top:0;bottom:0;left:calc(var(--pad) + var(--gut) + var(--gap)/2);width:1px;background:var(--line)}
+.spine i{position:absolute;inset:0;background:var(--acc);transform-origin:top;transform:scaleY(0)}
+.blk{position:relative;display:grid;grid-template-columns:var(--gut) minmax(0,1fr);column-gap:var(--gap);padding:56px 0 40px}
+.blk>.dot2{position:absolute;top:66px;left:calc(var(--gut) + var(--gap)/2 - 5px);width:11px;height:11px;border-radius:50%;background:#fff;border:2px solid #cfcfd8;transition:border-color .3s,background .3s}
+.blk.past>.dot2{border-color:var(--acc);background:var(--acc)}
+.gut{position:sticky;top:calc(var(--miniH) + 34px);align-self:start;text-align:right;padding-top:4px}
+.gut .y1{display:block;font-size:30px;font-weight:300;letter-spacing:-.03em;line-height:1}
+.gut .y2{display:block;font-size:15px;color:var(--mute);margin-top:6px}
+.gut .dur{display:block;font-size:12px;color:var(--mute);margin-top:10px}
+.body{min-width:0;max-width:700px}
+.role{font-size:12px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
+.role .mob{display:none}
+.blk h3{font-size:clamp(26px,3.4vw,34px);line-height:1.12;letter-spacing:-.03em;font-weight:600;margin:6px 0 4px}
+.aka{font-size:14px;color:var(--mute);margin:0 0 12px}
+.tag{font-size:17px;font-weight:500;color:var(--acc);margin:0 0 14px;letter-spacing:-.01em}
+.story{font-size:16.5px;line-height:1.7;color:var(--sub);margin:0 0 26px}
+.items{list-style:none;margin:0;padding:0}
+.it{display:grid;grid-template-columns:76px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line);scroll-margin-top:calc(var(--miniH) + 30px);border-radius:6px}
+.it .yr{font-size:14px;color:var(--mute);padding-top:2px;white-space:nowrap}
+.ty{display:inline-block;font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-right:8px;position:relative;top:-1px}
+.it h4{display:inline;font-size:16px;font-weight:600;margin:0;letter-spacing:-.01em;overflow-wrap:anywhere}
+.it p{margin:4px 0 0;font-size:15px;line-height:1.6;color:var(--sub)}
+.hl{background:linear-gradient(transparent 56%,rgba(67,56,202,.16) 56%) 0 0/0% 100% no-repeat;transition:background-size .9s cubic-bezier(.3,.7,.2,1) .25s}
+.in .hl{background-size:100% 100%}
+.chip{display:inline-block;font-size:11px;font-weight:600;color:var(--acc);border:1px solid rgba(67,56,202,.3);border-radius:999px;padding:0 7px;margin-left:6px;line-height:18px;white-space:nowrap;vertical-align:1px}
+.chk{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.06em;color:#a15c00;background:#fff3dc;border-radius:4px;padding:0 6px;margin-left:6px;line-height:18px;vertical-align:1px}
+.mix{margin:18px 0 0;padding:12px 0 0;border-top:1px solid var(--line);font-size:14.5px;color:var(--sub);line-height:1.6}
+.mix .ml{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#b4540b;margin-right:8px}
+.go{color:var(--acc);font-weight:500;cursor:pointer;white-space:nowrap}
+.go:hover{text-decoration:underline;text-underline-offset:3px}
+.flash{animation:flash 1.6s ease}
+@keyframes flash{0%,30%{background:rgba(67,56,202,.1)}100%{background:transparent}}
+
+/* era break */
+.era{position:relative;display:grid;grid-template-columns:var(--gut) minmax(0,1fr);column-gap:var(--gap);padding:110px 0 30px}
+.era .num{font-size:clamp(46px,5.2vw,58px);font-weight:200;letter-spacing:-.05em;line-height:.9;text-align:right;color:#c9c9d3}
+.era h2{font-size:clamp(28px,4vw,42px);font-weight:600;letter-spacing:-.035em;line-height:1.08;margin:0 0 14px}
+.era p{margin:0;font-size:17px;line-height:1.65;color:var(--sub);max-width:62ch}
+.era .eb{font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-bottom:8px;display:block}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- mix-ups + index ---------- */
+.end{max-width:1080px;margin:0 auto;padding:90px var(--pad) 40px}
+.end h2{font-size:clamp(28px,4vw,40px);font-weight:600;letter-spacing:-.035em;margin:0 0 8px}
+.end .sub{color:var(--sub);margin:0 0 28px;max-width:60ch}
+.mx{list-style:none;margin:0;padding:0;columns:2;column-gap:48px}
+.mx li{break-inside:avoid;padding:14px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.6;color:var(--sub)}
+.find{display:flex;align-items:center;gap:12px;border-bottom:1.5px solid var(--ink);padding:6px 0;margin:0 0 30px;max-width:520px}
+.find input{flex:1;min-width:0;border:0;outline:0;font:inherit;font-size:18px;padding:6px 0;background:transparent;color:var(--ink)}
+.find span{font-size:13px;color:var(--mute);white-space:nowrap}
+.idx{columns:2;column-gap:56px}
+.idx .L{break-after:avoid;font-size:13px;font-weight:600;color:var(--acc);margin:22px 0 6px;letter-spacing:.04em}
+.idx .L:first-child{margin-top:0}
+.idx a{display:flex;align-items:baseline;gap:8px;padding:4px 0;font-size:14.5px;break-inside:avoid;cursor:pointer}
+.idx a .t{min-width:0;overflow-wrap:anywhere}
+.idx a .f{flex:1;min-width:16px;border-bottom:1px dotted #c4c4cd;transform:translateY(-4px)}
+.idx a .w{color:var(--sub);white-space:nowrap;font-size:13.5px}
+.idx a .w small{color:var(--mute);margin-left:5px}
+.idx a:hover .t{color:var(--acc)}
+.idx a:hover .f{border-color:var(--acc)}
+.foot{max-width:1080px;margin:0 auto;padding:40px var(--pad) 80px;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+
+/* ---------- small screens ---------- */
+@media (max-width:860px){
+  :root{--gut:110px;--gap:36px}
+  .fl{grid-template-columns:minmax(0,1fr)}
+  .mx,.idx{columns:1}
+}
+@media (max-width:700px){
+  :root{--pad:18px;--miniH:66px}
+  .hero{padding-top:56px}
+  .lede{font-size:16.5px}
+  :root{--lab:58px}
+  .lane .lab{font-size:10px;gap:5px}
+  .bar span{display:none}
+  .lane.rul{height:40px}
+  .era-band b{font-size:9.5px;left:3px}
+  .era-band .lg{display:none}.era-band .sm{display:inline}
+  .ov-head{flex-direction:column;gap:2px}
+  .mini-in{grid-template-columns:1fr;gap:4px;align-content:center;padding-top:2px}
+  .now{display:flex;gap:10px;align-items:baseline}
+  .now small{order:2;flex:1;text-align:right}
+  .now b{font-size:14px}
+  .strip{height:22px}
+  .strip .sb{top:7px;height:7px}.strip .sb.cur{top:4px;height:13px}
+  .strip .ey{display:none}
+  .spine{left:calc(var(--pad) + 7px)}
+  .blk,.era{display:block;padding-left:30px}
+  .blk{padding-top:44px}
+  .blk>.dot2{left:2px;top:50px}
+  .gut{display:none}
+  .role .mob{display:inline}
+  .era{padding-top:84px}
+  .era .num{text-align:left;font-size:54px;margin-bottom:12px}
+  .it{grid-template-columns:minmax(0,1fr);gap:2px}
+  .it .yr{font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  .hl{transition:none}
+  .mini{transition:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="eyebrow">OPSC ASO · General Studies · Polity</div>
+  <h1>How the Constitution grew <span>1773–today</span></h1>
+  <p class="lede">Every Act, Amendment, committee and court case that built Indian polity, in the order it happened. From the Regulating Act of 1773, through the Constituent Assembly, to the latest Amendments, with the Odisha links on the way.</p>
+  <ul class="stats" id="stats"></ul>
+  <p class="how">Just scroll. Once you pass the chart, a bar pinned at the top shows which years you are reading: <em>drag it to travel through time</em>. Tap any bar or dot in the chart to jump to it. Titles with a <em>highlight</em> have been asked in a past ASO paper.</p>
+</header>
+
+<section class="ov" aria-label="Overview chart">
+  <div class="ov-head"><h2>250 years at true scale</h2><p>Bar width = years in the period</p></div>
+  <div class="chart-wrap"><div class="chart" id="chart" data-pen="off"></div></div>
+</section>
+
+<section class="firsts" aria-label="Firsts and lasts">
+  <h2 class="sec-t">Firsts and lasts</h2>
+  <ul class="fl" id="firsts"></ul>
+</section>
+
+<nav class="mini" id="mini" aria-label="Timeline scrubber">
+  <div class="mini-in">
+    <div class="now"><small id="nowRole">Before 1773</small><b id="nowName">The Company’s charters</b></div>
+    <div class="strip" id="strip" data-pen="off"><div class="mk" id="mk"><em id="mkY">1772</em></div></div>
+  </div>
+</nav>
+
+<main class="tl" id="tl">
+  <div class="spine"><i id="spineFill"></i></div>
+</main>
+
+<section class="end" id="mixups">
+  <h2>Easy to mix up</h2>
+  <p class="sub">The pairs examiners use for wrong options. Each one is also shown where it happens above.</p>
+  <ul class="mx" id="mx"></ul>
+</section>
+
+<section class="end" id="index" style="padding-top:60px">
+  <h2>When was it?</h2>
+  <p class="sub">The exam usually gives an Act, Amendment, case or committee and asks the year, the person or what it did. Type to filter; tap a line to jump to it.</p>
+  <label class="find"><input id="q" type="search" placeholder="Kesavananda, 42nd, Cabinet Mission…" autocomplete="off" spellcheck="false"><span id="qn"></span></label>
+  <div class="idx" id="idx"></div>
+</section>
+
+<footer class="foot">
+  Facts are from standard textbooks and our Polity Guide; there is no official answer key. Lines marked <span class="chk" style="margin:0">CHECK</span> need a second source (the 2025–26 news lines most of all). Made 1 Dec 2026 for OPSC ASO 2027.
+</footer>
+
+<div class="tip" id="tip"></div>
+
+<script>
+var TYPES={a:"Act",m:"Amendment",c:"Committee",j:"Case",e:"Event",o:"Odisha"};
+var LANES=[["a","Acts"],["m","Amendments"],["c","Committees"],["j","Cases"],["e","Events"],["o","Odisha"]];
+
+var ERAS={
+ pre:{num:"1600",eb:"Before 1773",h:"A trading company with a charter",p:"The East India Company came to India with a royal charter, a paper from the English king or queen that allowed it to trade. For 150 years it was only a business. After Plassey (1757) and the right to collect Bengal’s revenue (1765), it became a ruler, and the British Parliament decided it must be watched. That is where Indian constitutional history begins."},
+ co:{num:"1773",eb:"1773–1858",h:"Parliament takes charge of the Company",p:"Every 20 years the Company’s charter had to be renewed, and each time Parliament passed a Charter Act with new rules. Step by step the Company lost its trade and became only a government, with the British Parliament, and later the Crown, above it. These Acts are the first layer of the Indian Constitution."},
+ crown:{num:"1858",eb:"1858–1946",h:"The Crown rules, and Indians get a small voice",p:"After the Revolt of 1857 the Crown ruled India directly. Over the next 90 years Britain gave a little more each time: nominated members, then elected ones, then separate electorates, then dyarchy, then provincial self-rule. Each Act was a reply to pressure from the Congress and the freedom movement. Many ideas in the Constitution, such as the Federal Court, the lists of powers and the Governor, come from this period."},
+ mk:{num:"1946",eb:"1946–1950",h:"Indians write their own Constitution",p:"The Constituent Assembly first met on 9 December 1946. In two years, eleven months and eighteen days it wrote the longest written Constitution of any country. It was adopted on 26 November 1949 and came into force on 26 January 1950, the date chosen to match the Poorna Swaraj Day of 1930."},
+ rep:{num:"1950",eb:"1950 to today",h:"The Republic and its changes",p:"A Constitution is a living paper. Parliament has changed it more than a hundred times, and the Supreme Court has said how far it may go. This part follows the three forces that shaped India’s polity: Amendments passed by Parliament, judgments of the Supreme Court, and the commissions and committees that suggested reform."}
+};
+
+var R=[
+{id:"pre",era:"pre",n:"The Company and its charters",s:"Before 1773",role:"Before the Regulating Act",yrs:"1600–1772",y1:"1600",y2:"1772",
+ tag:"From trader to ruler",
+ story:"Queen Elizabeth I gave the Company the right to trade in the East in 1600. The Company set up three trading centres, called presidencies: Calcutta, Madras and Bombay. Its own officers ran them, with no check from anyone in India. After Buxar and the Diwani of 1765 it held the revenue of Bengal. Complaints about its greed grew in London, and that is why Parliament stepped in.",
+ it:[[1600,"e","Charter of Queen Elizabeth I","The ‘Governor and Company of Merchants of London trading into the East Indies’ was given the sole right to trade in the East for fifteen years. Later kings renewed it."],
+ [1726,"a","Royal Charter of 1726","Set up Mayor’s Courts in the three presidencies, and gave the Governor and his council the power to make by-laws. Law-making was now in the hands of the Company’s own men."],
+ [1765,"e","Diwani of Bengal","The Company got the right to collect revenue in Bengal, Bihar and Odisha. Now it had power, but it did not have to answer to anyone."],
+ [1772,"e","Warren Hastings ends Dual Government","The Company took over revenue collection itself. This was the last big step before Parliament’s first Act."]],
+ tr:[]},
+
+{id:"co1",era:"co",n:"Regulating Act to Charter Act 1813",s:"Charters",role:"Company under Parliament",sp:[[1773.2,1833.6]],yrs:"1773–1833",y1:"1773",y2:"1833",dur:"60 years, three Charter renewals",
+ tag:"Parliament starts to watch the Company",
+ story:"The Company was winning wars but losing money. In 1773 it had to ask the government for a loan. Parliament agreed, but made rules: the Regulating Act. It was weak, so Pitt’s India Act of 1784 gave Parliament a Board of Control in London and so created a dual government, with the Directors looking after trade and the Board after politics. The Charter Acts of 1793 and 1813 renewed the Company’s licence with more conditions each time. In 1813 the Company lost its monopoly of trade in India and Parliament said clearly that India belonged to the Crown.",
+ it:[[1773,"a","Regulating Act","The first Act of Parliament to control the Company. The Governor of Bengal became Governor-General of Bengal with a Council of four, and Bombay and Madras were placed under him. Warren Hastings was the first. It also set up a Supreme Court at Calcutta.","2025 Q45"],
+ [1774,"e","Supreme Court at Calcutta","Set up under the Regulating Act. Sir Elijah Impey was its first Chief Justice. It was the first court in India that applied English law and sat under the Crown, not the Company.","2025 Q45"],
+ [1781,"a","Act of Settlement (Amending Act)","Cleared up the quarrel between the Governor-General’s Council and the Supreme Court. Acts done by Company officers in their official work were kept out of the Court’s power."],
+ [1784,"a","Pitt’s India Act","Set up a Board of Control in London with six commissioners to supervise the Company’s political work, while the Court of Directors kept trade and patronage. This is called dual control. Company possessions in India were now called ‘British possessions’."],
+ [1793,"a","Charter Act of 1793","Renewed the Company’s trade monopoly for 20 years. The Board of Control members were paid from Indian revenue. The Governor-General got power to overrule his Council."],
+ [1793,"e","Cornwallis Code","Lord Cornwallis separated the work of the revenue collector from that of the judge, and set up a system of civil and criminal courts. It is the first attempt at the ‘rule of law’ in India."],
+ [1813,"a","Charter Act of 1813","The Company’s trade monopoly in India ended, except in tea and trade with China. The Crown’s sovereignty over India was declared. One lakh rupees a year was set aside for education of Indians, and Christian missionaries were allowed in."]],
+ tr:[["1773 Regulating Act: first Act of Parliament to control the Company. 1784 Pitt’s India Act: Board of Control and dual control.","co1"],
+ ["1813 Charter Act: trade monopoly ended except tea and China. 1833 Charter Act: all trade ended.","co2"]]},
+
+{id:"co2",era:"co",n:"Charter Acts of 1833 and 1853",s:"Charter 1833",role:"The Company as a government",sp:[[1833.6,1858.6]],yrs:"1833–1858",y1:"1833",y2:"1858",dur:"25 years, two Charter Acts and the Revolt",
+ tag:"One government for all India",
+ story:"The Charter Act of 1833 made the Governor-General of Bengal the Governor-General of India, with law-making power over the whole country. It ended the Company’s trade completely, so it was now only a government. It also named the first Law Member, Macaulay. The Act of 1853 was the last Charter Act. It split the Council into an executive and a law-making part, and it opened the Indian Civil Service to an open exam. Five years later the Revolt of 1857 ended the Company’s life.",
+ it:[[1833,"a","Charter Act of 1833","Made the Governor-General of Bengal the Governor-General of India. All civil and military power was in his hands, and law-making power was centralised: Bombay and Madras lost theirs. The Company’s trade ended. A fourth member, the Law Member, joined the Council. Section 87 said no Indian could be barred from office by religion, birth or colour. Though in practice it did little."],
+ [1834,"c","First Law Commission","Headed by T. B. Macaulay. It led to the Indian Penal Code (drafted 1837, passed 1860) and the codes of civil and criminal procedure."],
+ [1853,"a","Charter Act of 1853","The last of the Charter Acts. The Council’s law-making work was separated from its executive work: six legislative members were added. Entry to the Indian Civil Service was now by open competition. The Company was allowed to keep its rule ‘until Parliament otherwise directs’ instead of for 20 years."],
+ [1854,"c","Northcote–Trevelyan Report","Written in Britain. It said the civil service should be neutral and chosen on merit by an open exam, not by patronage. This is the base of the modern civil service.","2021 Q46"],
+ [1854,"c","Macaulay Committee on the civil service","Recommended that the Indian Civil Service exam be held in London and open to all. The first competitive exam was held in 1855.","","c"],
+ [1857,"e","Revolt of 1857","The great revolt shook the Company. Within a year, Parliament ended Company rule."]],
+ tr:[["Northcote–Trevelyan (1854) is for the civil service in Britain. Macaulay Committee (1854) is for the ICS. Do not mix them.","co2"],
+ ["Law Member was added in 1833 (Macaulay was the first). The six legislative members came in 1853.","co2"]]},
+
+{id:"cr1",era:"crown",n:"The Crown takes over",s:"Crown 1858",role:"Crown rule, first phase",sp:[[1858.6,1909.2]],yrs:"1858–1909",y1:"1858",y2:"1909",dur:"50 years, two Councils Acts",
+ tag:"Law-making begins to include Indians",
+ story:"The Government of India Act, 1858 ended the Company and put the Crown in charge, with a Secretary of State and a Council in London. The Governor-General became the Viceroy. Queen Victoria’s Proclamation promised no more annexations and equal treatment. The Councils Act of 1861 brought Indians, though only nominated ones, into the law-making council, and the Act of 1892 added the idea of election in a hidden form. The Congress was formed in 1885, and each Act was a small answer to its demands.",
+ it:[[1858,"a","Government of India Act, 1858","Ended the rule of the East India Company. India was ruled by the Crown through a Secretary of State, helped by a Council of 15 in London. The Governor-General became the Viceroy. The Board of Control and the Court of Directors were abolished."],
+ [1858,"e","Queen Victoria’s Proclamation","Read out on 1 November 1858. It promised that the British would not annex more states, would respect religion and customs, and would treat all subjects alike. It was called the ‘Magna Carta’ of Indian liberties."],
+ [1861,"a","Indian Councils Act, 1861","The Viceroy could nominate non-official Indians to the legislative council. It began the portfolio system (a member takes charge of a department) and restored law-making powers to Bombay and Madras. The Viceroy got power to issue ordinances for six months (Section 23)."],
+ [1861,"a","Indian High Courts Act, 1861","High Courts were set up at Calcutta, Bombay and Madras (opened in 1862). They replaced the Supreme Courts and the old Company courts."],
+ [1861,"c","Indian Civil Service rules","Reserved most senior posts for the Covenanted Civil Service, which was almost wholly British. Indians found it very hard to enter, as the exam was in London."],
+ [1882,"e","Ripon’s Local Self-Government Resolution","Lord Ripon’s Resolution gave elected local boards a bigger role. He is called the ‘Father of Local Self-Government in India’."],
+ [1885,"e","Indian National Congress formed","Founded in Bombay in December 1885 with A. O. Hume as one of the founders and W. C. Bonnerjee as the first president. It asked for more Indian members in the Councils."],
+ [1887,"c","Public Service Commission (Aitchison)","Looked at how to give Indians more jobs in the civil service. It led to a Provincial and a Subordinate Civil Service."],
+ [1892,"a","Indian Councils Act, 1892","The number of additional members in the councils went up. Some were ‘recommended’ by bodies such as municipalities and universities: the first small step towards election. Members could discuss the budget and ask questions, but not vote on it."],
+ [1907,"c","Royal Commission on Decentralisation","Headed by C. E. H. Hobhouse. It said more power should go to provinces and to local bodies such as panchayats."],
+ [1906,"e","Muslim League founded","Formed at Dhaka in December 1906. It asked for separate electorates for Muslims, which came in 1909."]],
+ tr:[["1861 Act: nominated Indians, portfolio system, ordinance power. 1892 Act: ‘indirect election’ through recommendation, and the right to discuss the budget.","cr1"],
+ ["1858 Act ended Company rule. 1861 Act began Indian participation in law-making. Do not swap them.","cr1"]]},
+
+{id:"cr2",era:"crown",n:"Morley–Minto to Montagu–Chelmsford",s:"Dyarchy",role:"Crown rule, reform and protest",sp:[[1909.2,1935.6]],yrs:"1909–1935",y1:"1909",y2:"1935",dur:"26 years, two big Acts and a commission",
+ tag:"Separate electorates, dyarchy and the Simon boycott",
+ story:"The Act of 1909 allowed election of some members, but it also gave Muslims separate electorates, the start of what the Congress called divide and rule. In 1917 Montagu announced that the aim was ‘responsible government’, and the Act of 1919 brought in dyarchy, a split of provincial subjects between ministers and the Governor. It did not satisfy Indians. The Simon Commission of 1927 had no Indian member, and it was boycotted. The Nehru Report of 1928 was the first Indian attempt to write a constitution. The Round Table Conferences ended in the Communal Award and the Poona Pact of 1932.",
+ it:[[1909,"a","Indian Councils Act, 1909 (Morley–Minto Reforms)","Elected members in the councils were increased, and Indians were allowed to move resolutions and ask supplementary questions. Muslims got separate electorates. The first Indian on the Viceroy’s Executive Council was S. P. Sinha (1909). Lord Minto is called the ‘Father of Communal Electorate’."],
+ [1911,"e","Delhi Durbar","George V announced the shift of capital from Calcutta to Delhi, and the Partition of Bengal (1905) was undone."],
+ [1916,"e","Lucknow Pact","The Congress and the Muslim League agreed on a joint plan, and the Congress accepted separate electorates."],
+ [1917,"e","Montagu Declaration","20 August 1917. The aim of British policy was the ‘progressive realisation of responsible government’ in India. The first time such a promise was made."],
+ [1919,"a","Government of India Act, 1919 (Montagu–Chelmsford Reforms)","Introduced dyarchy in the provinces: ‘Transferred’ subjects went to Indian ministers, ‘Reserved’ subjects to the Governor. At the centre a two-house legislature was created: the Council of State and the Legislative Assembly. Some voters could elect directly. It also separated central and provincial lists, set up a High Commissioner in London, and said a Public Service Commission should be set up."],
+ [1921,"e","Railway budget separated","Following the Acworth Committee (1920–21), the Railway budget was separated from the General budget. This custom continued until 2017."],
+ [1924,"c","Lee Commission","Recommended that 40% of the ICS be Europeans, 40% Indians by direct recruitment and 20% Indians promoted from the provincial service. It also recommended a Public Service Commission."],
+ [1926,"e","Public Service Commission set up","Set up in October 1926, with Sir Ross Barker as the first chairman. It became the Federal Public Service Commission in 1935 and the UPSC in 1950."],
+ [1927,"c","Simon Commission announced","Seven British members and not one Indian. ‘Simon Go Back’ was shouted in 1928. Lala Lajpat Rai was hurt in the lathi charge at Lahore and died soon after. Its report (1930) led to the Round Table Conferences."],
+ [1928,"c","Nehru Report","Motilal Nehru’s committee. Asked for Dominion status, joint electorates with reserved seats, and a list of fundamental rights. It was the first Indian attempt to draft a constitution."],
+ [1929,"e","Lahore Congress: Poorna Swaraj","Under Nehru’s presidency the Congress demanded complete independence. 26 January 1930 was marked as Independence Day, and the Constitution later came into force on the same day."],
+ [1930,"e","Round Table Conferences","Three London conferences (1930, 1931, 1932). Gandhi came to the second as the only Congress delegate. They discussed Indian constitutional reform but did not agree."],
+ [1932,"e","Communal Award and Poona Pact","Ramsay MacDonald gave separate electorates to the Depressed Classes too. Gandhi fasted, and the Poona Pact (Gandhi and Ambedkar, 24 September 1932) gave them reserved seats in general electorates instead."],
+ [1933,"c","White Paper and Joint Select Committee","The White Paper of 1933 set out Britain’s plan. A Joint Select Committee under Lord Linlithgow studied it in 1934. Its work became the 1935 Act."],
+ [1912,"o","Bihar and Orissa province created","On 22 March 1912 the Odia-speaking areas were put in the new Bihar and Orissa province. The Utkal Sammilani (1903), led by Madhusudan Das, had asked for a separate Odia province."]],
+ tr:[["1909 Act: separate electorates for Muslims. 1932 Communal Award: separate electorates for Depressed Classes. Poona Pact ended the second.","cr2"],
+ ["Nehru Report (1928) is Indian. Simon Commission (1927) is British. Do not mix them.","cr2"],
+ ["Dyarchy was introduced in the provinces by the 1919 Act, and at the centre only by the 1935 Act (never fully worked).","cr3"]]},
+
+{id:"cr3",era:"crown",n:"The Act of 1935 to the Cabinet Mission",s:"1935 Act",role:"Provincial rule and the last years of the Raj",sp:[[1935.6,1946.4]],yrs:"1935–1946",y1:"1935",y2:"1946",dur:"11 years, one big Act and four missions",
+ tag:"The biggest single source of the Constitution",
+ story:"The Government of India Act, 1935 was the longest Act Parliament had made for any colony. It gave provinces self-rule, set up a Federal Court and a list system of Union, State and Concurrent powers, and planned an All India Federation that never came about. About half of today’s Constitution is copied from it. The 1937 elections gave the Congress eight of the eleven provinces, and then the war began. Britain made a string of offers: the August Offer (1940), the Cripps Mission (1942) and the Cabinet Mission (1946). Only the last led to a Constituent Assembly.",
+ it:[[1935,"a","Government of India Act, 1935","Provincial autonomy replaced dyarchy in the provinces. It planned an All India Federation (never formed) with dyarchy at the centre, set up a Federal Court, a Federal Public Service Commission and a Reserve Bank, and gave three lists: Federal, Provincial and Concurrent. Burma and Aden were separated; Sind and Orissa were made provinces. About half of the Constitution’s words come from this Act."],
+ [1935,"e","Reserve Bank of India started","Started on 1 April 1935 as a shareholders’ bank. It was nationalised in 1949."],
+ [1937,"j","Federal Court begins","Sir Maurice Gwyer was the first Chief Justice. It was India’s highest court till the Supreme Court replaced it in 1950."],
+ [1937,"e","Provincial elections","The Congress won a majority in 8 of the 11 provinces. Ministries were formed, and then resigned in 1939 on the war question."],
+ [1936,"o","Orissa becomes a separate province","On 1 April 1936 Orissa became a province in its own right, the first state made on language in India. Sir John Hubback was the first Governor. This is why Utkal Divas is kept on 1 April.","","c"],
+ [1937,"o","First elections and ministry in Orissa","The Congress won, but as the Governor would not promise to keep out of the ministers’ work it did not at first take office. Krushna Chandra Gajapati formed an interim government in April 1937. The Congress ministry under Bishwanath Das took over in July 1937.","","c"],
+ [1940,"e","August Offer","Lord Linlithgow said Dominion status would come after the war and that the Indians would make their own constitution. It was the first time Britain accepted this principle. The Congress rejected it."],
+ [1942,"c","Cripps Mission","Sir Stafford Cripps offered Dominion status and a Constituent Assembly after the war, but allowed provinces to stay out. Gandhi called it a ‘post-dated cheque on a failing bank’."],
+ [1945,"e","Wavell Plan and Simla Conference","The Viceroy offered to enlarge his Executive Council with Indian members of equal numbers from the Hindus and Muslims. It failed over the choice of Muslim members."],
+ [1946,"c","Cabinet Mission Plan","Three British ministers: Pethick-Lawrence, Stafford Cripps and A. V. Alexander. The plan (16 May 1946) rejected a separate Pakistan, proposed a loose Union of India with groups of provinces, and set up a Constituent Assembly of 389 members (296 from British India, 93 from the princely states). Members were chosen by the provincial assemblies, not by direct vote."],
+ [1946,"e","Interim Government","Formed on 2 September 1946 with Jawaharlal Nehru as Vice-President of the Viceroy’s Executive Council."]],
+ tr:[["1935 Act made provinces self-ruling. The Federation planned in it was never formed because the princes did not join.","cr3"],
+ ["Cripps Mission (1942) and Cabinet Mission (1946) both proposed a Constituent Assembly. Only the second formed it.","cr3"],
+ ["Government of India Act 1935: Federal Court and Reserve Bank. Constitution of 1950: Supreme Court and RBI is only an Act.","mk"]]},
+
+{id:"mk",era:"mk",n:"The Constituent Assembly",s:"Making",role:"Writing the Constitution",sp:[[1946.4,1950.1]],yrs:"1946–1950",y1:"1946",y2:"1950",dur:"2 years, 11 months, 18 days",
+ tag:"From 9 December 1946 to 26 January 1950",
+ story:"The Assembly first met on 9 December 1946. Sachchidananda Sinha, the oldest member, was the temporary president, and Rajendra Prasad was elected permanent president on 11 December. Nehru’s Objectives Resolution of 13 December set the goals and later became the Preamble. After Independence the Assembly was also Parliament, and on 29 August 1947 it set up a Drafting Committee with Dr Ambedkar as the chairman. It sat for 166 days and passed the Constitution on 26 November 1949. 284 members signed it on 24 January 1950. It came into force two days later. The makers borrowed freely: the British gave Parliament and single citizenship, the Irish gave the Directive Principles, the Americans the Fundamental Rights and judicial review.",
+ it:[[1946,"e","Constituent Assembly meets","First met on 9 December 1946. Sachchidananda Sinha was the temporary president (the oldest member, as in France). Rajendra Prasad was elected permanent president on 11 December."],
+ [1946,"e","Objectives Resolution","Moved by Nehru on 13 December 1946 and adopted on 22 January 1947. It declared India an independent sovereign republic and later became the Preamble."],
+ [1946,"o","Odisha in the Assembly","Orissa sent members, among them Harekrushna Mahtab, to the Constituent Assembly. Mahtab was the Premier of Orissa in the same years.","","c"],
+ [1947,"a","Indian Independence Act, 1947","Passed on 18 July 1947. Two Dominions, India and Pakistan, were created from 15 August 1947. British rule over the princely states (paramountcy) ended, and the Constituent Assembly became the legislature of India. The Viceroy became the Governor-General."],
+ [1947,"e","Drafting Committee formed","Set up on 29 August 1947 with seven members, Dr B. R. Ambedkar as chairman. He is called the ‘Father of the Indian Constitution’. Its first draft was based on the work of the Constitutional Adviser B. N. Rau."],
+ [1947,"e","Flag adopted","The Assembly adopted the national flag on 22 July 1947."],
+ [1948,"c","Dar Commission and the JVP Committee","The Dar Commission (S. K. Dar) said states should not be made on language alone. The JVP Committee (Jawaharlal, Vallabhbhai, Pattabhi) said the same in December 1948. Public anger forced a rethink."],
+ [1948,"e","Draft Constitution published","The Draft was published in February 1948 with 315 articles and 8 Schedules. Ambedkar moved it in the Assembly on 4 November 1948, and a detailed reading followed."],
+ [1948,"o","Princely states join Orissa","The princely states of Odisha were merged into the province on 1 January 1948. Mayurbhanj joined a year later, on 1 January 1949.","","c"],
+ [1948,"o","Orissa High Court","The High Court at Cuttack began work in 1948, ending Odisha’s dependence on the Patna High Court.","","c"],
+ [1949,"e","Constitution adopted","Adopted on 26 November 1949 (now Constitution Day). It had a Preamble, 395 Articles, 22 Parts and 8 Schedules. Only some parts (citizenship, elections, provisional Parliament) applied at once."],
+ [1949,"e","What was borrowed","Britain: Parliamentary system, single citizenship, Speaker, rule of law. USA: Fundamental Rights, judicial review, Preamble idea. Ireland: Directive Principles, nominated members in Rajya Sabha, election of the President. Canada: strong Centre. Australia: Concurrent List. Government of India Act, 1935: the base.","2021 Q31, 2025 Q17"],
+ [1950,"e","Constitution comes into force","24 January 1950: 284 members signed, and Rajendra Prasad was elected the first President. 26 January 1950: the Constitution came into force. This date honoured Poorna Swaraj Day of 1930."],
+ [1950,"e","Election Commission starts","Set up on 25 January 1950 under Article 324. It is now celebrated as National Voters’ Day. Sukumar Sen was the first Chief Election Commissioner.","2025 Q34"],
+ [1950,"j","Supreme Court begins","The Supreme Court was inaugurated on 28 January 1950 in the Parliament building, replacing the Federal Court. H. J. Kania was the first Chief Justice."]],
+ tr:[["Constituent Assembly first sat 9 Dec 1946. Constitution adopted 26 Nov 1949. In force 26 Jan 1950. Three dates, three events.","mk"],
+ ["Objectives Resolution (13 Dec 1946, by Nehru) became the Preamble. The Drafting Committee (29 Aug 1947, Ambedkar) prepared the draft.","mk"],
+ ["Temporary president: Sachchidananda Sinha. Permanent president: Rajendra Prasad. Chairman of Drafting Committee: Ambedkar. Constitutional Adviser: B. N. Rau.","mk"]]},
+
+{id:"r1",era:"rep",n:"The Nehru years",s:"Nehru",role:"First amendments and new states",sp:[[1950.1,1964.4]],yrs:"1950–1964",y1:"1950",y2:"1964",dur:"14 years, first 15 Amendments",
+ tag:"Land, language and the states map",
+ story:"The first job of the Republic was to hold elections and redraw the map. The first general election of 1951–52 was the largest in the world to that date. The First Amendment (1951) was passed within a year of the Constitution to protect land reform and to let the state reserve seats. In the same decade India’s states were reorganised on language: the States Reorganisation Act of 1956 made 14 states and 6 Union Territories. The Supreme Court meanwhile began to say what the Fundamental Rights meant.",
+ it:[[1950,"c","Planning Commission","Set up in March 1950 by a Cabinet resolution. It was not a constitutional body. NITI Aayog replaced it on 1 January 2015."],
+ [1950,"j","A. K. Gopalan v. State of Madras","The Court said the preventive detention law was valid as long as procedure was set by a law. This narrow view of Article 21 was changed by Maneka Gandhi (1978)."],
+ [1951,"m","1st Amendment","Added the Ninth Schedule to protect land reform laws from the courts. Added Article 15(4) (special provisions for backward classes), and new limits on freedom of speech: public order, friendly relations with foreign states, incitement to an offence. Came after Champakam Dorairajan."],
+ [1951,"j","State of Madras v. Champakam Dorairajan","A state order that reserved college seats on caste was struck down because Directive Principles cannot override Fundamental Rights. Parliament answered with the First Amendment."],
+ [1951,"j","Shankari Prasad v. Union of India","The Court said Parliament may amend even Fundamental Rights under Article 368. This stayed true until Golaknath (1967)."],
+ [1951,"c","First Finance Commission","Under Article 280, K. C. Neogy was the first chairman. A Finance Commission is appointed every five years.","2021 Q43"],
+ [1951,"e","First general election","Voting ran from October 1951 to February 1952. About 17 crore people were eligible to vote. The Representation of the People Acts of 1950 and 1951 set out the rules."],
+ [1952,"e","First Lok Sabha; Mavalankar becomes Speaker","The first Lok Sabha met in April 1952. G. V. Mavalankar was the first Speaker (from 15 May 1952) and M. Ananthasayanam Ayyangar the first Deputy Speaker.","2018 Q79"],
+ [1952,"o","First assembly elections in Odisha","The first elections to the Odisha Legislative Assembly were held with the national poll in 1951–52.","","c"],
+ [1953,"c","States Reorganisation Commission","Set up in December 1953, with Fazl Ali as chairman and K. M. Panikkar and H. N. Kunzru as members. Report in 1955. Andhra had already been formed in October 1953 after Potti Sriramulu died on a fast."],
+ [1955,"a","Citizenship Act, 1955","Five ways to become an Indian citizen: birth, descent, registration, naturalisation and incorporation of territory. It was amended in 1986, 2003 and 2019."],
+ [1955,"m","4th Amendment","The amount of compensation for property taken by the state could not be questioned in court. It widened Article 31A."],
+ [1956,"m","7th Amendment","Ended the old A, B, C and D classes of states and made 14 states and 6 Union Territories. High Courts and the Governor of two or more states became possible."],
+ [1956,"a","States Reorganisation Act, 1956","Gave effect to the Commission’s report. Language became the main base of states, though not the only one."],
+ [1957,"c","Balwant Rai Mehta Committee","Recommended a three-tier Panchayati Raj: village, block and district. Nagaur in Rajasthan started it on 2 October 1959."],
+ [1959,"o","Odisha’s Zilla Parishad Act","Odisha passed its law for district and block level panchayats at the time of the Balwant Rai Mehta wave.","","c"],
+ [1958,"a","Armed Forces (Special Powers) Act","Gave the army special powers in areas declared ‘disturbed’. First used in the north-east."],
+ [1960,"j","Berubari Union case","The Supreme Court said the Preamble is not a part of the Constitution and that India could cede territory only by a constitutional amendment (9th Amendment, 1960)."],
+ [1960,"e","Bombay split","Maharashtra and Gujarat were made out of Bombay state on 1 May 1960."],
+ [1961,"m","12th Amendment","Goa, Daman and Diu, taken from Portugal in December 1961, were made a Union Territory."],
+ [1962,"m","13th Amendment","Article 371A: special position of Nagaland, which became a state on 1 December 1963."],
+ [1963,"a","Official Languages Act, 1963","English could be used with Hindi for official purposes after 1965, without a time limit. The 1967 amendment made this clearer."],
+ [1964,"c","Santhanam Committee","Looked at corruption in government. It led to the Central Vigilance Commission (1964). Its list of ‘27 modes’ is linked to it.","2021 Q42","c"]],
+ tr:[["Champakam Dorairajan (1951): caste-based seats struck down. The First Amendment (1951) reversed it with Article 15(4).","r1"],
+ ["Shankari Prasad (1951) and Sajjan Singh (1965) said Parliament can amend Fundamental Rights. Golaknath (1967) said it cannot.","r2"],
+ ["Dar Commission (1948) and JVP (1948): against language states. Fazl Ali Commission (1953): for them.","r1"]]},
+
+{id:"r2",era:"rep",n:"Shastri and Indira Gandhi",s:"Indira",role:"Parliament against the Court",sp:[[1964.4,1977.2]],yrs:"1964–1977",y1:"1964",y2:"1977",dur:"13 years of fights over property and the basic structure",
+ tag:"Golaknath, Kesavananda and the Emergency",
+ story:"This is the most dramatic part of India’s constitutional story. In 1967 the Supreme Court said Parliament could not touch Fundamental Rights, and Mrs Gandhi’s government answered with the 24th and 25th Amendments in 1971. In 1973 the Court gave the middle answer in Kesavananda Bharati: Parliament may amend anything, but not the basic structure of the Constitution. Then the Emergency of 1975 to 1977 suspended rights, and the 42nd Amendment (1976) rewrote large parts of the Constitution, including the Preamble.",
+ it:[[1965,"j","Sajjan Singh v. State of Rajasthan","The Court again said Parliament could amend Fundamental Rights, but two judges doubted this."],
+ [1966,"c","First Administrative Reforms Commission","First chaired by Morarji Desai and then by K. Hanumanthaiya. It recommended the Lokpal and Lokayuktas."],
+ [1967,"j","Golaknath v. State of Punjab","An 11-judge bench said 6 to 5 that Parliament cannot amend Fundamental Rights. It used ‘prospective overruling’, so that old laws were safe."],
+ [1967,"e","Congress loses many states","In the fourth general election several states went to other parties. Defection began to topple governments, and the phrase ‘Aya Ram Gaya Ram’ came from Haryana."],
+ [1969,"c","Chavan Committee on defections","Looked at defections, and its work was the base of the anti-defection law of 1985."],
+ [1969,"e","Bank nationalisation","Fourteen big banks were nationalised in July 1969. The Court struck down the Act in R. C. Cooper (1970) because of the compensation."],
+ [1970,"j","Madhav Rao Scindia v. Union of India","The Court struck down the President’s order to end the privy purses of former princes."],
+ [1971,"m","24th Amendment","Parliament’s power to amend any part, including Fundamental Rights, was made clear. The President must give assent to an amendment Bill. Reply to Golaknath."],
+ [1971,"m","25th Amendment","Replaced ‘compensation’ in Article 31 by ‘amount’, and added Article 31C which protected laws made to carry out Directive Principles."],
+ [1971,"m","26th Amendment","Ended the privy purses and other rights of former rulers."],
+ [1973,"j","Kesavananda Bharati v. State of Kerala","13 judges, 7 to 6, on 24 April 1973. Parliament can amend any part of the Constitution but not destroy its basic structure. The longest hearing in India’s history (68 days)."],
+ [1973,"e","A. N. Ray made Chief Justice","Three senior judges were passed over for the post on the day after Kesavananda, and the story ‘a committed judiciary’ began."],
+ [1975,"j","State of U.P. v. Raj Narain","On 12 June 1975 the Allahabad High Court set aside Mrs Gandhi’s election. The Emergency was declared 13 days later."],
+ [1975,"e","Emergency declared","On 25 June 1975 President Fakhruddin Ali Ahmed proclaimed an Emergency under Article 352 on the ground of ‘internal disturbance’. It lasted till 21 March 1977."],
+ [1975,"m","38th and 39th Amendments","38th: the President’s Emergency order and ordinances could not be questioned in court. 39th: elections of the President, Vice-President, Speaker and Prime Minister could not be questioned in an ordinary court."],
+ [1976,"j","ADM Jabalpur v. Shivkant Shukla","The Court said that in an Emergency a person cannot go to court to get released (habeas corpus), 4 to 1. Justice H. R. Khanna alone dissented. It is called a ‘black day’ for the Court."],
+ [1976,"c","Swaran Singh Committee","Recommended Fundamental Duties. They went into the 42nd Amendment as Article 51A.","","c"],
+ [1976,"m","42nd Amendment (‘mini-Constitution’)","Added ‘Socialist’, ‘Secular’ and ‘Integrity’ to the Preamble (the only time it has been amended). Added Fundamental Duties (Part IVA). Moved five subjects to the Concurrent List: education, forests, wild animals and birds, weights and measures, and administration of justice. Extended the Lok Sabha’s term to six years and made Cabinet advice binding on the President.","2025 Q32, 2018 Q39"],
+ [1977,"c","Shah Commission","Set up in May 1977 under J. C. Shah to look at the excesses of the Emergency."]],
+ tr:[["Golaknath (1967): Parliament cannot amend Fundamental Rights. Kesavananda (1973): it can, but not the basic structure.","r2"],
+ ["42nd Amendment (1976) was cut back by the 43rd and 44th Amendments (1977 and 1978) and Minerva Mills (1980).","r3"],
+ ["Emergency 1975–77: Article 352, ‘internal disturbance’. The 44th Amendment replaced it with ‘armed rebellion’.","r3"]]},
+
+{id:"r3",era:"rep",n:"Janata to Rajiv Gandhi",s:"Janata–Rajiv",role:"Setting right the Emergency, new rights",sp:[[1977.2,1991.4]],yrs:"1977–1991",y1:"1977",y2:"1991",dur:"14 years, from the 43rd to the 66th Amendment",
+ tag:"Undoing the 42nd, the PIL, and the anti-defection law",
+ story:"The Janata government took away the worst of the 42nd Amendment. The 44th Amendment (1978) made it harder to declare an Emergency, protected the right to life even during one, and took the right to property out of the Fundamental Rights. In the same period the Court widened Article 21 in Maneka Gandhi (1978), and public interest litigation was born, so that anyone could go to court for the poor. In the 1980s the Sarkaria Commission looked at Centre–State relations, and in 1985 the 52nd Amendment brought the anti-defection law.",
+ it:[[1978,"m","44th Amendment","Right to property removed from Fundamental Rights and made a legal right (Article 300A). Emergency can be declared only on ‘armed rebellion’, with the written advice of the Cabinet. Articles 20 and 21 cannot be suspended in an Emergency. Lok Sabha’s term restored to five years.","2021 Q39"],
+ [1978,"j","Maneka Gandhi v. Union of India","Article 21 needs a procedure that is ‘fair, just and reasonable’. It opened the door to the wide reading of the right to life.","","c"],
+ [1979,"j","Hussainara Khatoon v. State of Bihar","The first big PIL. Thousands of undertrials were in jail longer than the penalty for their crime. The Court said speedy trial is part of Article 21. Justices P. N. Bhagwati and V. R. Krishna Iyer led the way."],
+ [1979,"c","Mandal Commission","Set up in 1979 under B. P. Mandal. It reported in December 1980 that 52% of Indians were OBC and recommended 27% reservation. V. P. Singh’s government acted on it in August 1990."],
+ [1980,"j","Minerva Mills v. Union of India","Struck down parts of the 42nd Amendment. Balance between Fundamental Rights and Directive Principles is part of the basic structure."],
+ [1983,"c","Sarkaria Commission","Justice R. S. Sarkaria looked at Centre–State relations (report 1988). Said the Governor should be an eminent person from outside the state and not a politician. Proposed an Inter-State Council.","2025 Q89"],
+ [1985,"m","52nd Amendment","Added the Tenth Schedule: the anti-defection law. A member who leaves his party or votes against the whip is disqualified. The Speaker decides."],
+ [1985,"j","Mohd. Ahmed Khan v. Shah Bano Begum","A divorced Muslim woman can claim maintenance under Section 125 of the Criminal Procedure Code. Parliament passed the Muslim Women Act 1986, which reduced her right."],
+ [1985,"j","Olga Tellis v. Bombay Municipal Corporation","Right to livelihood is part of the right to life. Pavement dwellers cannot be thrown out without notice."],
+ [1986,"a","Environment (Protection) Act and Consumer Protection Act","Two big laws of 1986. The first is the main Act on pollution and environmental protection, the second began consumer courts."],
+ [1987,"m","53rd to 56th Amendments","Mizoram became a state (53rd), Arunachal Pradesh (55th) and Goa (56th) in 1987."],
+ [1988,"m","61st Amendment","Voting age lowered from 21 to 18. It came into force in March 1989.","2021 Q34"],
+ [1989,"e","Two Election Commissioners","Two other Election Commissioners were appointed for the first time in October 1989. A law of 1993 made the Election Commission a permanent three-member body."],
+ [1990,"e","Mandal reservation implemented","In August 1990 V. P. Singh’s government gave 27% reservation in central government jobs to OBCs. It caused protests."]],
+ tr:[["44th Amendment (1978): Emergency for ‘armed rebellion’, property out of Part III, Lok Sabha term five years.","r3"],
+ ["52nd Amendment (1985): anti-defection, Tenth Schedule. 91st Amendment (2003): tightened it.","r4"],
+ ["Maneka Gandhi (1978): ‘procedure established by law’ must be fair. A. K. Gopalan (1950): any law is enough.","r1"]]},
+
+{id:"r4",era:"rep",n:"Reforms and rights",s:"Reforms",role:"Local government, OBCs and judges",sp:[[1991.4,2004.4]],yrs:"Reforms",y1:"1991",y2:"2004",dur:"13 years of reform and coalition governments",
+ tag:"Panchayats, municipalities and the collegium",
+ story:"In 1992 two Amendments gave constitutional status to the third tier of government: the 73rd for panchayats and the 74th for municipalities. The Court gave India the OBC creamy-layer rule in Indira Sawhney and the 50% cap, S. R. Bommai put a check on the use of Article 356, and the judges worked out how they themselves were to be chosen, the collegium. The Human Rights Commission started in 1993, and the right to education became a Fundamental Right in 2002.",
+ it:[[1991,"m","69th Amendment","Delhi became the National Capital Territory with its own Assembly and Chief Minister (Article 239AA).","2018 Q75"],
+ [1992,"j","Indra Sawhney v. Union of India","The Court upheld the 27% OBC reservation but said the ‘creamy layer’ must be left out, total reservation should not cross 50%, and there should be no reservation in promotions."],
+ [1992,"m","73rd Amendment","Panchayati Raj got constitutional status: Part IX, 11th Schedule with 29 subjects, three tiers, five-year term, one-third seats for women and a State Election Commission. In force on 24 April 1993 (Panchayati Raj Day)."],
+ [1992,"m","74th Amendment","Constitutional status for municipalities: Part IX-A, Articles 243P to 243ZG, 12th Schedule with 18 subjects. In force 1 June 1993.","2018 Q40"],
+ [1993,"j","Second Judges Case","The Chief Justice’s opinion, after talking to the senior judges, is binding in the appointment of judges. This started the ‘collegium’. The 1998 third case made the collegium of five."],
+ [1993,"a","Protection of Human Rights Act","Set up the National Human Rights Commission (NHRC) on 12 October 1993. Justice Ranganath Misra, a former Chief Justice from Odisha, was the first chairperson. The chairperson was a former Chief Justice; the 2019 amendment allowed any former Supreme Court judge.","2021 Q51, 2018 Q65, 2025 Q87"],
+ [1994,"j","S. R. Bommai v. Union of India","President’s Rule under Article 356 can be reviewed by courts, and a government must prove its majority on the floor of the House. Secularism is part of the basic structure."],
+ [1996,"a","PESA Act","Panchayats (Extension to the Scheduled Areas) Act gives gram sabhas in tribal areas power over land, forest produce and local resources. Important for Odisha’s Scheduled Areas."],
+ [1996,"o","PESA and Odisha’s Scheduled Areas","A big part of Odisha (especially districts such as Mayurbhanj, Koraput and Sundargarh) is a Scheduled Area, so PESA matters there.","","c"],
+ [1997,"j","Vishaka v. State of Rajasthan","The Court laid down guidelines against sexual harassment of women at work. They stayed in force until the 2013 Act."],
+ [1998,"j","Third Judges Case","Advice of the Supreme Court on a Presidential reference. The collegium has the Chief Justice and four senior judges."],
+ [2000,"e","Three new states","Chhattisgarh, Uttarakhand and Jharkhand were created in November 2000 under Article 3, by simple Acts of Parliament."],
+ [2000,"c","Venkatachaliah Commission (NCRWC)","Looked again at the working of the Constitution. Reported in 2002. Suggested the Lokpal and an Election Commission of three."],
+ [2002,"m","86th Amendment","Article 21A: free and compulsory education for children from 6 to 14. Also added Fundamental Duty 51A(k) for parents.","2021 Q33"],
+ [2002,"j","Union of India v. Association for Democratic Reforms","Voters have a right to know the background of candidates, including crimes and wealth."],
+ [2003,"m","91st Amendment","Council of Ministers limited to 15% of the Lok Sabha (81 for 543). Stricter anti-defection: the split rule was removed.","2025 Q91"],
+ [2003,"a","Central Vigilance Commission Act","Gave the CVC a statute. Following the Vineet Narain case (1997)."]],
+ tr:[["73rd Amendment: Panchayats (Part IX, 11th Schedule, 29 subjects). 74th: Municipalities (Part IX-A, 12th Schedule, 18 subjects).","r4"],
+ ["Indira Sawhney: 50% cap and creamy layer. EWS (103rd, 2019) is a separate 10%, which the Court upheld in 2022.","r5"],
+ ["NHRC chair: former Chief Justice (till 2019), any former Supreme Court judge (after 2019). First: Ranganath Misra.","r4"]]},
+
+{id:"r5",era:"rep",n:"Rights to know, rights to eat, rights to land",s:"Rights Acts",role:"The age of rights-based laws",sp:[[2004.4,2014.4]],yrs:"2004–2014",y1:"2004",y2:"2014",dur:"10 years of the rights Acts",
+ tag:"RTI, RTE and Lokpal",
+ story:"These ten years gave citizens legal rights to information, to education, to work, to food and to land. The Right to Information Act (2005) is the most famous. The Supreme Court meanwhile limited the use of the Ninth Schedule (Coelho, 2007), and after the Delhi gang rape of December 2012 the criminal law was changed. The Lokpal Act was at last passed in 2013, nearly 50 years after it was first suggested.",
+ it:[[2005,"a","Right to Information Act","Passed in June 2005 and fully in force on 12 October 2005. Any citizen can ask a public body for information and must get a reply within 30 days (48 hours when life or liberty is at stake). Appeals go to the Information Commissions."],
+ [2005,"c","Second Administrative Reforms Commission","Chaired by Veerappa Moily. It sent 15 reports by 2009 on governance."],
+ [2005,"a","Mahatma Gandhi National Rural Employment Guarantee Act","Gave a legal guarantee of 100 days of wage work to a rural household. Launched in February 2006."],
+ [2006,"a","Forest Rights Act","Recognised the rights of tribals and other forest dwellers on forest land. Gram sabhas decide."],
+ [2006,"j","Rameshwar Prasad v. Union of India","The Court said the dissolution of the Bihar Assembly in 2005 was unconstitutional: the Governor’s report cannot be used to keep a party out."],
+ [2007,"j","I. R. Coelho v. State of Tamil Nadu","Laws put in the Ninth Schedule after 24 April 1973 (the Kesavananda date) can be reviewed against the basic structure."],
+ [2007,"c","Punchhi Commission","Justice M. M. Punchhi on Centre–State relations; report in 2010. Recommended limits on the Governor’s powers.","2025 Q89"],
+ [2009,"a","Right of Children to Free and Compulsory Education Act","Gave effect to Article 21A from 1 April 2010. 25% seats in private schools are for weaker sections.","2021 Q33"],
+ [2009,"e","UIDAI set up","The Unique Identification Authority was formed in January 2009. The Aadhaar Act of 2016 gave it a law.","","c"],
+ [2010,"a","National Green Tribunal Act","Set up the National Green Tribunal for environmental cases."],
+ [2010,"e","Women’s Reservation Bill in Rajya Sabha","The Bill for one-third seats for women passed the Rajya Sabha on 9 March 2010 but did not pass the Lok Sabha. It became law only in 2023."],
+ [2011,"m","97th Amendment","Cooperative societies got constitutional status: right to form them as a Fundamental Right (Article 19(1)(c)), Directive Principle (Article 43B) and Part IX-B.","","c"],
+ [2011,"o","Odisha: 50% women in panchayats","Odisha raised women’s reservation in panchayats to 50% before the 2012 elections.","","c"],
+ [2013,"a","Lokpal and Lokayuktas Act","Passed in December 2013, assented on 1 January 2014. A Lokpal at the Centre and Lokayuktas in the states to look at corruption. Selected by a committee including the PM and the Leader of Opposition."],
+ [2013,"c","Justice Verma Committee","Formed after the Delhi gang rape of December 2012. Its report led to the Criminal Law (Amendment) Act 2013."],
+ [2013,"j","People’s Union for Civil Liberties v. Union of India","Gave voters the right to NOTA, ‘None of the Above’, in the voting machine."],
+ [2013,"j","Lily Thomas v. Union of India","A lawmaker convicted for a crime with two years or more of prison loses his seat at once."],
+ [2013,"a","National Food Security Act","Legal right to subsidised grain for up to two-thirds of the population."],
+ [2013,"o","Niyamgiri gram sabhas","On the order of the Supreme Court, the gram sabhas of the Dongria Kondh villages voted on a bauxite mine. All said no, the case of PESA and the Forest Rights Act in Odisha.","","c"],
+ [2014,"e","Telangana formed","The Andhra Pradesh Reorganisation Act made Telangana the 29th state on 2 June 2014."],
+ [2014,"a","National Judicial Appointments Commission Act (99th Amendment)","Passed in 2014 to replace the collegium. Came into force on 13 April 2015. Struck down in October 2015.","2021 Q37","c"],
+ [2014,"o","Odisha Lokayukta Act","Odisha passed a new Lokayukta Act in 2014 after the Lokpal Act.","","c"]],
+ tr:[["RTI Act 2005 (information), RTE Act 2009 (education), MGNREGA 2005 (work), FRA 2006 (forests), NFSA 2013 (food), Lokpal 2013 (corruption).","r5"],
+ ["99th Amendment: passed 2014, came into force 2015, struck down 2015. The question may ask any of the three years.","r6"],
+ ["Women’s Reservation: Rajya Sabha passed it in 2010; it became law in 2023 (106th Amendment).","r6"]]},
+
+{id:"r6",era:"rep",n:"GST, privacy and a changing Constitution",s:"GST era",role:"The present",sp:[[2014.4,2026.95]],yrs:"2014–2026",y1:"2014",y2:"today",dur:"12 years and counting",
+ tag:"GST, Article 370, EWS and the Women’s Reservation",
+ story:"The last decade brought big change. The 101st Amendment (2016) created GST and the GST Council. NITI Aayog replaced the Planning Commission, the Court struck down the NJAC and kept the collegium, and in 2017 it made privacy a Fundamental Right. In 2019 Article 370 was ended, the EWS quota was added and the Citizenship Act was amended. In 2023 Parliament passed the Women’s Reservation Act, and new criminal laws took the place of the IPC. The newest fights are about the Governor’s powers, voter lists and ‘One Nation, One Election’.",
+ it:[[2014,"e","NITI Aayog","Planning Commission was replaced by NITI Aayog on 1 January 2015. The Prime Minister is the chair. It is not a constitutional or statutory body."],
+ [2014,"j","NALSA v. Union of India","Gave legal recognition to transgender persons as a ‘third gender’."],
+ [2015,"j","Supreme Court Advocates-on-Record v. Union of India","Struck down the 99th Amendment and the NJAC Act in October 2015. The collegium stayed.","2021 Q37"],
+ [2015,"j","Shreya Singhal v. Union of India","Struck down Section 66A of the Information Technology Act. It was a vague law that curbed online speech."],
+ [2015,"e","Constitution Day","The government declared 26 November as Constitution Day, in place of the older ‘Law Day’."],
+ [2015,"m","100th Amendment","Gave effect to the India–Bangladesh land boundary agreement, exchanging enclaves."],
+ [2015,"c","14th Finance Commission","Gave the states 42% of the divisible pool of taxes for 2015–20. The 15th (N. K. Singh) set 41% for 2021–26. The 16th (Arvind Panagariya) is for 2026–31.","","c"],
+ [2016,"m","101st Amendment (GST)","Added Article 279A and the GST Council; the Union Finance Minister chairs it. GST began on 1 July 2017."],
+ [2017,"j","K. S. Puttaswamy v. Union of India","A nine-judge bench said on 24 August 2017 that privacy is a Fundamental Right under Article 21, but not an absolute one.","2018 Q16"],
+ [2017,"j","Shayara Bano v. Union of India","Instant triple talaq was held to be unconstitutional. A law followed in 2019."],
+ [2018,"m","102nd Amendment","Gave the National Commission for Backward Classes a constitutional status (Article 338B). Came in August 2018."],
+ [2018,"j","Navtej Singh Johar v. Union of India","Part of Section 377 that made consensual same-sex relations a crime was struck down."],
+ [2018,"j","Indian Young Lawyers Association v. State of Kerala","Sabarimala: the ban on women of a certain age was held illegal. Review was sent to a larger bench."],
+ [2018,"j","Aadhaar judgment","Aadhaar upheld but not for every private use, and banks and mobile firms cannot force it."],
+ [2019,"e","Article 370 ended","On 5 August 2019 Presidential Orders and the J&K Reorganisation Act ended the special status. J&K became a Union Territory with a legislature, and Ladakh one without. Article 35A went. The Supreme Court upheld this in December 2023."],
+ [2019,"m","103rd Amendment (EWS)","10% reservation for the Economically Weaker Sections. The Supreme Court upheld it 3 to 2 in November 2022."],
+ [2019,"a","Citizenship (Amendment) Act","Fast-tracked citizenship for non-Muslim minorities from three neighbouring countries who came before 2015. Rules were notified in 2024."],
+ [2019,"a","Muslim Women (Protection of Rights on Marriage) Act","Made instant triple talaq a crime."],
+ [2019,"j","Ayodhya verdict","On 9 November 2019 a five-judge bench gave the disputed site to the Hindu side and ordered land elsewhere for a mosque."],
+ [2021,"m","105th Amendment","Restored the states’ power to make their own lists of backward classes, after the Maratha reservation case."],
+ [2022,"e","Droupadi Murmu elected President","Elected the 15th President of India on 21 July 2022, the first tribal person and a woman from Odisha to hold the office.","","c"],
+ [2023,"a","Chief Election Commissioner Act","New selection panel for the Election Commissioners: the Prime Minister, a Union Minister and the Leader of Opposition. The Court had said in 2023 that the Chief Justice should be on it (Anoop Baranwal).","","c"],
+ [2023,"m","106th Amendment (Nari Shakti Vandan)","One-third of the seats in the Lok Sabha and State Assemblies are for women. It will take effect after the next Census and delimitation."],
+ [2023,"a","Bharatiya Nyaya Sanhita and two other criminal laws","Replaced the Indian Penal Code, CrPC and Evidence Act. In force from 1 July 2024."],
+ [2024,"j","Electoral Bonds judgment","In February 2024 the Court struck down the electoral bonds scheme as unconstitutional."],
+ [2024,"o","Mohan Charan Majhi becomes Odisha’s CM","The BJP formed its first government in Odisha in June 2024 after the Assembly elections.","","c"],
+ [2024,"e","One Nation, One Election Bill","The 129th Amendment Bill was introduced in December 2024 and sent to a Joint Parliamentary Committee.","","c"],
+ [2025,"a","Waqf (Amendment) Act, 2025","Passed in April 2025. The Supreme Court stayed some parts in an interim order.","","c"],
+ [2025,"e","Governor and bills","In April 2025 the Supreme Court set time limits on the Governor and President to act on state Bills, and a Presidential Reference (Article 143) followed. The Court later declined to fix time limits.","","c"],
+ [2025,"e","New Vice-President","Jagdeep Dhankhar resigned in July 2025 and C. P. Radhakrishnan was elected the new Vice-President.","","c"],
+ [2026,"e","Constitution Day, 26 November 2026","The 77th anniversary of the adoption of the Constitution."]],
+ tr:[["103rd Amendment (EWS, 2019) is not the same as the Indira Sawhney 50% cap. The Court said the cap does not apply to the EWS quota.","r6"],
+ ["101st Amendment: GST (2016, live 2017). 102nd: NCBC status. 103rd: EWS. 105th: states’ OBC lists. 106th: women’s reservation.","r6"],
+ ["Puttaswamy (2017): privacy. Shreya Singhal (2015): Section 66A. Navtej Johar (2018): Section 377.","r6"]]}
+];
+
+var FIRSTS=[
+ ["First Act of Parliament to control the Company","Regulating Act","co1","1773"],
+ ["Company’s trade monopoly ended (except tea and China)","Charter Act of 1813","co1","1813"],
+ ["First Governor-General of India; Law Member added","Charter Act of 1833","co2","1833"],
+ ["End of Company rule; the Viceroy","Government of India Act, 1858","cr1","1858"],
+ ["First Act to bring in Indians (nominated)","Indian Councils Act, 1861","cr1","1861"],
+ ["Separate electorates","Morley–Minto Act","cr2","1909"],
+ ["Dyarchy in the provinces","Montagu–Chelmsford Act","cr2","1919"],
+ ["Provincial autonomy, Federal Court, three lists","Government of India Act, 1935","cr3","1935"],
+ ["Constituent Assembly first meets","9 December 1946","mk","1946"],
+ ["Constitution adopted · in force","26 Nov 1949 · 26 Jan 1950","mk","1949–50"],
+ ["First Amendment; the Ninth Schedule","1st Amendment","r1","1951"],
+ ["Basic structure doctrine","Kesavananda Bharati","r2","1973"],
+ ["‘Mini-Constitution’; Preamble changed","42nd Amendment","r2","1976"],
+ ["Anti-defection law (Tenth Schedule)","52nd Amendment","r3","1985"],
+ ["Panchayats and municipalities","73rd and 74th Amendments","r4","1992"],
+ ["Right to education (Article 21A)","86th Amendment","r4","2002"],
+ ["Right to Information","RTI Act","r5","2005"],
+ ["GST and the GST Council","101st Amendment","r6","2016"],
+ ["Women’s reservation","106th Amendment","r6","2023"]
+];
+
+</script>
+
+<script>
+(function(){
+"use strict";
+var Y0=1772, Y1=2027.2;
+function pct(y){return (y-Y0)/(Y1-Y0)*100}
+function yNum(y){return typeof y==="number"?y:parseInt(String(y),10)}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+function el(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e}
+var RULERS=R.filter(function(r){return r.sp});
+var byId={};R.forEach(function(r){byId[r.id]=r});
+var miniH=function(){return document.getElementById("mini").offsetHeight};
+
+/* ---- stats ---- */
+var nItems=0,nPyq=0,nOd=0,nAct=0,nCom=0,nAm=0,nJ=0;
+R.forEach(function(r){r.it.forEach(function(i){nItems++;if(i[4])nPyq++;if(i[1]==="o")nOd++;if(i[1]==="a")nAct++;if(i[1]==="c")nCom++;if(i[1]==="m")nAm++;if(i[1]==="j")nJ++})});
+document.getElementById("stats").innerHTML=[[RULERS.length,"periods"],[nItems,"dated entries"],[nAct,"Acts"],[nAm,"Amendments"],[nJ,"court cases"],[nCom,"committees"],[nOd,"Odisha links"],[nPyq,"asked in past papers"]]
+ .map(function(s){return "<li><b>"+s[0]+"</b><span>"+s[1]+"</span></li>"}).join("");
+
+/* ---- overview chart ---- */
+var chart=document.getElementById("chart");
+var bands=[["co",1773,"Company rule","Company"],["crown",1858,"Crown rule","Crown"],["mk",1946,"",""],["rep",1950,"The Republic","Republic"]];
+bands.forEach(function(b){var d=el("div","era-band");d.style.left="calc(var(--lab) + (100% - var(--lab)) * "+pct(b[1])/100+")";d.dataset.y=b[1];if(b[2])d.innerHTML="<b><span class=\"lg\">"+b[2]+"</span><span class=\"sm\">"+b[3]+"</span></b>";chart.appendChild(d)});
+var rl=el("div","lane rul");rl.innerHTML='<div class="lab">Periods</div>';var rt=el("div","track");rl.appendChild(rt);chart.appendChild(rl);
+RULERS.forEach(function(r){r.sp.forEach(function(s){
+  var b=el("div","bar"+(r.era==="mk"||r.era==="rep"?" v":""));b.style.left=pct(s[0])+"%";b.style.width=Math.max(pct(s[1])-pct(s[0]),.35)+"%";
+  b.dataset.r=r.id;b.dataset.tip="<b>"+esc(r.n)+"</b><small>"+esc(r.yrs)+" · "+esc(r.role)+"</small>";
+  b.innerHTML="<span>"+esc(r.s)+"</span>";
+  rt.appendChild(b);
+})});
+LANES.forEach(function(L){
+  var ln=el("div","lane");ln.innerHTML='<div class="lab"><i style="background:var(--c-'+L[0]+')"></i>'+L[1]+'</div>';var tk=el("div","track");ln.appendChild(tk);chart.appendChild(ln);
+  R.forEach(function(r){r.it.forEach(function(i,k){if(i[1]!==L[0])return;var y=yNum(i[0]);if(y<Y0)return;
+    var d=el("div","dot");d.style.left=pct(y+.5)+"%";d.style.background="var(--c-"+L[0]+")";d.dataset.r=r.id;d.dataset.go=r.id+"-"+k;
+    d.dataset.tip="<b>"+esc(i[2])+"</b><small>"+esc(i[0])+" · "+esc(r.n)+"</small>";tk.appendChild(d)})});
+});
+function fitLabels(){rt.querySelectorAll('.bar').forEach(function(b){var sp=b.firstChild;b.classList.toggle('fit',!!sp&&sp.offsetWidth>0&&sp.offsetWidth+3<=b.clientWidth&&sp.offsetHeight+12<=b.clientHeight)})}
+fitLabels();addEventListener('resize',fitLabels);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitLabels);
+var ax=el("div","lane axis");ax.innerHTML='<div></div>';var at=el("div","track");ax.appendChild(at);chart.appendChild(ax);
+[1800,1850,1900,1950,2000,2025].forEach(function(y){var t=el("div","tick",y);t.style.left=pct(y)+"%";at.appendChild(t)});
+
+/* tooltip */
+var tip=document.getElementById("tip");
+function showTip(t,x,y){tip.innerHTML=t;tip.classList.add("on");var w=tip.offsetWidth,h=tip.offsetHeight;var L=Math.min(Math.max(8,x-w/2),innerWidth-w-8);var T=y-h-14;if(T<8)T=y+18;tip.style.left=L+"px";tip.style.top=T+"px"}
+function hideTip(){tip.classList.remove("on")}
+chart.addEventListener("pointermove",function(e){var t=e.target.closest("[data-tip]");if(!t){hideTip();chart.classList.remove("focus");clearHot();return}
+  showTip(t.dataset.tip,e.clientX,e.clientY);
+  if(t.classList.contains("bar"))focusRuler(t.dataset.r);else{chart.classList.remove("focus");clearHot()}});
+chart.addEventListener("pointerleave",function(){hideTip();chart.classList.remove("focus");clearHot()});
+function clearHot(){chart.querySelectorAll(".hot,.dot.on").forEach(function(x){x.classList.remove("hot","on")})}
+function focusRuler(id){clearHot();chart.classList.add("focus");chart.querySelectorAll('[data-r="'+id+'"]').forEach(function(x){x.classList.add(x.classList.contains("bar")?"hot":"on")})}
+chart.addEventListener("click",function(e){var t=e.target.closest("[data-r]");if(!t)return;hideTip();
+  if(t.dataset.go)jumpItem(t.dataset.go);else jumpRuler(t.dataset.r)});
+
+/* ---- firsts ---- */
+document.getElementById("firsts").innerHTML=FIRSTS.map(function(f){return '<li><span>'+esc(f[0])+' · '+esc(f[3])+'</span><b><a data-j="'+f[2]+'">'+esc(f[1])+'</a></b></li>'}).join("");
+
+/* ---- timeline body ---- */
+var tl=document.getElementById("tl"),lastEra=null,secs=[];
+R.forEach(function(r){
+  if(r.era!==lastEra){lastEra=r.era;var E=ERAS[r.era];
+    var es=el("section","era");es.innerHTML='<div class="num rv">'+E.num+'</div><div class="rv"><span class="eb">'+esc(E.eb)+'</span><h2>'+esc(E.h)+'</h2><p>'+esc(E.p)+'</p></div>';tl.appendChild(es)}
+  var s=el("section","blk");s.id=r.id;
+  var items=r.it.map(function(i,k){return {i:i,k:k}}).sort(function(a,b){return yNum(a.i[0])-yNum(b.i[0])||a.k-b.k});
+  var h='<span class="dot2"></span><div class="gut"><span class="y1">'+esc(r.y1)+'</span><span class="y2">'+(r.y2!==r.y1?"to "+esc(r.y2):"&nbsp;")+'</span>'+(r.dur?'<span class="dur">'+esc(r.dur)+'</span>':"")+'</div>';
+  h+='<div class="body"><div class="role rv">'+esc(r.role)+'<span class="mob"> · '+esc(r.yrs)+'</span></div><h3 class="rv">'+esc(r.n)+'</h3>'+(r.aka?'<p class="aka rv">'+esc(r.aka)+'</p>':"")+'<p class="tag rv">'+esc(r.tag)+'</p><p class="story rv">'+esc(r.story)+'</p><ul class="items">';
+  items.forEach(function(o){var i=o.i,asked=!!i[4];
+    h+='<li class="it rv" id="'+r.id+'-'+o.k+'"><div class="yr">'+esc(i[0])+'</div><div><span class="ty" style="color:var(--c-'+i[1]+')">'+TYPES[i[1]]+'</span><h4>'+(asked?'<span class="hl">'+esc(i[2])+'</span>':esc(i[2]))+'</h4>'
+     +(asked?String(i[4]).split(/,\s*/).map(function(q){return '<span class="chip">'+esc(q)+'</span>'}).join(""):"")+(i[5]?'<span class="chk">CHECK</span>':"")
+     +'<p>'+esc(i[3])+'</p></div></li>'});
+  h+='</ul>';
+  r.tr.forEach(function(t){h+='<p class="mix rv"><span class="ml">Mix-up</span>'+esc(t[0])+(t[1]&&byId[t[1]]?' <a class="go" data-j="'+t[1]+'">'+esc(byId[t[1]].n)+' →</a>':"")+'</p>'});
+  h+='</div>';
+  s.innerHTML=h;tl.appendChild(s);
+  if(r.sp)secs.push({r:r,el:s,a:r.sp[0][0],b:r.sp[0][1]});
+});
+
+/* ---- mix-ups list ---- */
+var seen={},mx=[];R.forEach(function(r){r.tr.forEach(function(t){if(!seen[t[0]]){seen[t[0]]=1;mx.push('<li>'+esc(t[0])+'</li>')}})});
+document.getElementById("mx").innerHTML=mx.join("");
+
+/* ---- index ---- */
+var ENT=[];R.forEach(function(r){r.it.forEach(function(i,k){ENT.push({t:i[2],w:r.s,y:String(i[0]),go:r.id+"-"+k,s:(i[2]+" "+i[3]+" "+r.n+" "+i[0]).toLowerCase()})})});
+function key(t){return t.replace(/^(The|A)\s+/,"").replace(/^[‘'“"]/,"")}
+ENT.sort(function(a,b){return key(a.t).localeCompare(key(b.t),"en",{sensitivity:"base"})});
+var idx=document.getElementById("idx"),qn=document.getElementById("qn");
+function drawIdx(q){q=(q||"").trim().toLowerCase();var h="",L="",n=0;
+  ENT.forEach(function(e){if(q&&e.s.indexOf(q)<0)return;n++;var c=key(e.t).charAt(0).toUpperCase();if(!/[A-Z]/.test(c))c="#";
+    if(c!==L){L=c;h+='<div class="L">'+c+'</div>'}
+    h+='<a data-go="'+e.go+'"><span class="t">'+esc(e.t)+'</span><span class="f"></span><span class="w">'+esc(e.w)+'<small>'+esc(e.y)+'</small></span></a>'});
+  idx.innerHTML=h||'<p style="color:var(--mute)">Nothing found.</p>';qn.textContent=n+" of "+ENT.length}
+drawIdx("");
+document.getElementById("q").addEventListener("input",function(){drawIdx(this.value)});
+
+/* ---- jumping ---- */
+function topOf(e){return e.getBoundingClientRect().top+scrollY}
+function jumpRuler(id){var e=document.getElementById(id);if(!e)return;scrollTo({top:topOf(e)-miniH()-4,behavior:"smooth"})}
+function jumpItem(id){var e=document.getElementById(id);if(!e)return;e.classList.add("in");scrollTo({top:topOf(e)-miniH()-30,behavior:"smooth"});
+  e.classList.remove("flash");void e.offsetWidth;e.classList.add("flash")}
+document.addEventListener("click",function(e){var a=e.target.closest("[data-j],a[data-go]");if(!a||chart.contains(a))return;e.preventDefault();
+  if(a.dataset.j)jumpRuler(a.dataset.j);else jumpItem(a.dataset.go)});
+
+/* ---- reveal on scroll ---- */
+var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+var rv=[].slice.call(document.querySelectorAll(".rv"));
+if(reduce||!("IntersectionObserver" in window)){rv.forEach(function(x){x.classList.add("in")})}
+else{
+  var io=new IntersectionObserver(function(es){var d=0;es.forEach(function(en){if(en.isIntersecting){var t=en.target;t.style.transitionDelay=Math.min(d,6)*45+"ms";d++;t.classList.add("in");io.unobserve(t);
+    setTimeout(function(){t.style.transitionDelay=""},900)}})},{rootMargin:"0px 0px -8% 0px"});
+  rv.forEach(function(x){io.observe(x)});
+}
+
+/* ---- mini scrubber ---- */
+var mini=document.getElementById("mini"),strip=document.getElementById("strip"),mk=document.getElementById("mk"),mkY=document.getElementById("mkY");
+var nowName=document.getElementById("nowName"),nowRole=document.getElementById("nowRole");
+var sbs={};
+RULERS.forEach(function(r){r.sp.forEach(function(s){var b=el("div","sb"+(r.era==="mk"||r.era==="rep"?" v":""));b.style.left=pct(s[0])+"%";b.style.width=Math.max(pct(s[1])-pct(s[0]),.3)+"%";(sbs[r.id]=sbs[r.id]||[]).push(b);strip.appendChild(b)})});
+[1800,1850,1900,1950,2000].forEach(function(y){var t=el("div","ey",y);t.style.left=pct(y)+"%";strip.appendChild(t)});
+var ov=document.querySelector(".ov");
+new IntersectionObserver(function(es){es.forEach(function(en){mini.classList.toggle("show",!en.isIntersecting&&en.boundingClientRect.top<0)})},{threshold:0}).observe(ov);
+
+var geo=[],dragging=false;
+function measure(){geo=secs.map(function(s){var t=topOf(s.el);return {s:s,t:t,h:s.el.offsetHeight}})}
+var cur=null;
+function setCur(s){if(cur===s)return;if(cur&&sbs[cur.r.id])sbs[cur.r.id].forEach(function(b){b.classList.remove("cur")});cur=s;
+  if(s){sbs[s.r.id].forEach(function(b){b.classList.add("cur")});nowName.textContent=s.r.n+" · "+s.r.yrs;nowRole.textContent=s.r.role}
+  else{nowName.textContent="The Company’s charters";nowRole.textContent="Before 1773"}}
+var spineFill=document.getElementById("spineFill");
+function onScroll(){
+  var y=scrollY+miniH()+60,g=null;
+  for(var i=0;i<geo.length;i++){if(geo[i].t<=y)g=geo[i];else break}
+  var yr;
+  if(g){var f=Math.min(Math.max((y-g.t)/g.h,0),1);yr=g.s.a+f*(g.s.b-g.s.a);setCur(g.s);
+    if(dragging){var nx=g.s.el.nextElementSibling;[g.s.el,nx].forEach(function(z){if(z)z.querySelectorAll('.rv:not(.in)').forEach(function(q){q.classList.add('in')})})}}
+  else{yr=Y0;setCur(null)}
+  if(!dragging){mk.style.left=pct(yr)+"%";mkY.textContent=Math.floor(yr)}
+  geo.forEach(function(x){x.s.el.classList.toggle("past",x.t<=y)});
+  var tr=tl.getBoundingClientRect(),p=(innerHeight*.45-tr.top)/tr.height;spineFill.style.transform="scaleY("+Math.min(Math.max(p,0),1)+")";
+}
+var ticking=false;
+function req(){if(!ticking){ticking=true;requestAnimationFrame(function(){ticking=false;onScroll()})}}
+addEventListener("scroll",req,{passive:true});
+addEventListener("resize",function(){measure();req()});
+if("ResizeObserver" in window)new ResizeObserver(function(){measure();req()}).observe(tl);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){measure();req()});
+measure();onScroll();
+
+/* scrub: drag the strip to travel through time */
+function yearAt(x){var r=strip.getBoundingClientRect();return Y0+Math.min(Math.max((x-r.left)/r.width,0),1)*(Y1-Y0)}
+function scrubTo(yr){
+  var g=null,best=1e9;
+  geo.forEach(function(x){var d=yr<x.s.a?x.s.a-yr:(yr>x.s.b?yr-x.s.b:0);if(d<best){best=d;g=x}});
+  if(!g)return;var f=Math.min(Math.max((yr-g.s.a)/(g.s.b-g.s.a),0),1);
+  if(!document.getElementById(g.s.r.id))return;
+  scrollTo({top:g.t+f*g.h-miniH()-60,behavior:"instant"});
+  mk.style.left=pct(yr)+"%";mkY.textContent=Math.floor(yr);onScroll();
+}
+strip.addEventListener("pointerdown",function(e){if(e.button!==0)return;e.preventDefault();dragging=true;strip.classList.add("drag");try{strip.setPointerCapture(e.pointerId)}catch(_){}scrubTo(yearAt(e.clientX))});
+strip.addEventListener("pointermove",function(e){if(dragging)scrubTo(yearAt(e.clientX))});
+function endDrag(){if(!dragging)return;dragging=false;strip.classList.remove("drag");req()}
+strip.addEventListener("pointerup",endDrag);strip.addEventListener("pointercancel",endDrag);strip.addEventListener("lostpointercapture",endDrag);
+})();
+</script>
+<script src="pen-scroll.js?v=8" defer></script>
+</body>
+</html>
