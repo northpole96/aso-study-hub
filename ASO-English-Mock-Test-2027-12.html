@@ -1,0 +1,552 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ASO English Mock 12</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Silkscreen&display=swap">
+<style>
+/* Layout: a reference-manual page. Masthead + drop-cap intro beside a grid-paper figure,
+   a dotted-leader table of contents, then each section as prose beside a FIG_ box of blue line art. */
+:root{
+  --bg:#fbfbfb; --paper:#ffffff; --fg:#111111; --muted:#6e6e73; --rule:#d7d7da; --grid:#eef0f6;
+  --blue:#2b4cff; --blue-soft:#e0e6ff; --on-blue:#ffffff; --warn:#b4410b;
+  --f-serif:"EB Garamond","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --f-pixel:"Silkscreen","IBM Plex Mono",ui-monospace,monospace;
+}
+:root{color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{background:var(--bg);color:var(--fg);font:18px/1.8 var(--f-serif);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--fg);text-decoration:underline dotted;text-decoration-color:var(--blue);text-underline-offset:3px}
+a:hover{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-weight:400;margin:0;text-wrap:balance;line-height:1.25}
+p{margin:0}
+b,strong{font-weight:600}
+i{font-style:italic}
+
+.page{max-width:1200px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px));padding-block:40px 96px}
+.mono,.eyebrow,.chip,.yr,.chk,.seal,.fl,.fr,.fy{font-family:var(--f-mono);text-transform:uppercase;letter-spacing:.08em}
+
+/* top utility bar */
+.util{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.theme{display:flex;gap:2px}
+.theme button{border:1px solid var(--rule);background:var(--paper);padding:3px 10px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.theme button[aria-pressed="true"]{border-color:var(--blue);color:var(--blue)}
+
+/* masthead */
+.mast{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:24px 48px;align-items:end;margin-top:28px}
+.mast h1{font-family:var(--f-pixel);color:var(--blue);font-size:clamp(2.1rem,5.6vw,4.2rem);line-height:1;letter-spacing:.02em}
+.mast .tag{text-align:right;font-size:1.02rem;line-height:1.6}
+.mast .tag b{font-weight:600}
+@media (max-width:820px){.mast{grid-template-columns:1fr}.mast .tag{text-align:left}}
+.orn{margin-block:22px 8px;height:12px;color:var(--muted);overflow:hidden;white-space:nowrap;font-family:var(--f-mono);font-size:11px;letter-spacing:.3em;line-height:12px;opacity:.7}
+
+/* intro spread */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 56px;align-items:start;padding-block:32px 24px}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+.dropcap::first-letter{float:left;font-size:4.1em;line-height:.82;padding:6px 8px 0 0;font-weight:400}
+@media (min-width:900px){.hero .lead,.sh .intro p{text-align:justify;hyphens:auto}}
+.hero .lead+.lead{margin-top:16px}
+.meta{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;border:1px solid var(--rule);background:var(--paper);padding:2px 10px;font-size:11px;color:var(--fg)}
+.legend{display:grid;gap:6px;margin-top:20px;font-size:.95rem;color:var(--muted)}
+.ok{color:var(--blue);font-family:var(--f-mono)}
+.chk{display:inline-block;font-size:10px;color:var(--warn);border:1px dashed currentColor;padding:0 5px;margin-left:4px;vertical-align:2px;line-height:1.7}
+
+/* figure boxes */
+.fig{position:relative;margin:0;border:1px dashed var(--rule);background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:10px 10px;padding:30px 34px}
+.fig svg{display:block;width:100%;height:auto;max-width:100%}
+.fl,.fr,.fy{position:absolute;font-size:10px;color:var(--muted);writing-mode:vertical-rl;line-height:1}
+.fl{left:9px;top:12px;transform:rotate(180deg)}
+.fr{right:9px;top:12px}
+.fy{right:9px;bottom:12px}
+.fig svg .ln{fill:var(--paper);stroke:var(--blue);stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round}
+.fig svg .lt{fill:var(--blue-soft);stroke:var(--blue);stroke-width:1.2;stroke-linejoin:round}
+.fig svg .bl{fill:var(--blue)}
+.fig svg .nf{fill:none;stroke:var(--blue);stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.fig svg .dt{fill:none;stroke:var(--blue);stroke-width:1;stroke-dasharray:2 3}
+.fig svg .lb{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.06em;fill:var(--blue)}
+.fig svg .lbm{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.06em;fill:var(--muted)}
+.fig svg .big{font-family:var(--f-pixel);font-size:18px;fill:var(--blue)}
+
+/* contents */
+.toc{padding-block:56px 24px}
+.tochead{display:flex;align-items:center;gap:16px}
+.tochead h2{font-size:1.25rem;white-space:nowrap}
+.tochead .v{font-family:var(--f-mono);font-size:10px;color:var(--muted);align-self:flex-start}
+.tochead .line{flex:1;height:1px;background:var(--fg);min-width:20px}
+.tochead .r{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.tochead .r span{color:var(--blue)}
+.toclist{list-style:none;margin:36px 0 0;padding:0;columns:2 340px;column-gap:56px}
+.toclist li{break-inside:avoid;display:flex;align-items:baseline;gap:8px;padding:5px 0;font-size:1rem}
+.toclist .n{font-family:var(--f-mono);font-size:12px;color:var(--muted);min-width:2.4em}
+.toclist a{text-decoration:none}
+.toclist .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:16px}
+.toclist .c{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
+
+/* sections */
+section.spread{padding-block:72px 8px;scroll-margin-top:16px}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:32px 56px;align-items:start}
+@media (max-width:860px){.sh{grid-template-columns:1fr}.sh .fig{max-width:420px}}
+.sectrule{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.sectrule .line{flex:1;height:1px;background:var(--fg)}
+.eyebrow{font-size:11px;color:var(--muted)}
+.eyebrow b{color:var(--blue);font-weight:400}
+.sh h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-top:6px}
+.sh .intro{margin-top:16px;max-width:66ch}
+.sh .intro p+p{margin-top:14px}
+.sh .intro p:first-child::first-letter{float:left;font-size:3.6em;line-height:.82;padding:6px 8px 0 0}
+
+h3.sub{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:44px 0 10px;display:flex;align-items:center;gap:12px}
+h3.sub::after{content:"";flex:1;border-bottom:1px dotted var(--muted)}
+.prose{max-width:68ch}
+.prose p+p{margin-top:12px}
+
+.asked{margin-top:28px;border-top:1px solid var(--fg);border-bottom:1px solid var(--rule);padding-block:12px 14px}
+.asked h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.asked ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.asked li{font-size:1rem;padding-left:16px;position:relative}
+.asked li::before{content:"";position:absolute;left:0;top:.75em;width:5px;height:5px;background:var(--fg)}
+.yr{display:inline-block;font-size:10px;color:var(--blue);border:1px solid var(--blue);padding:0 5px;margin-right:6px;vertical-align:2px;line-height:1.7;font-variant-numeric:tabular-nums}
+
+.slips{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;margin-top:12px;border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+.slip{padding:14px 16px;min-width:0;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--paper)}
+.slip .t{font-weight:600;line-height:1.35}
+.slip .d{font-size:.95rem;margin-top:6px;line-height:1.6}
+.slip.hot .t::before{content:"";display:inline-block;width:7px;height:7px;background:var(--blue);margin-right:8px;vertical-align:2px}
+
+.rows{margin-top:10px;border-top:1px solid var(--fg)}
+.row{display:grid;grid-template-columns:minmax(150px,240px) minmax(0,1fr);gap:4px 24px;padding:10px 0;border-bottom:1px dotted var(--muted)}
+.row>div:first-child{font-weight:600}
+.row>div{min-width:0}
+@media (max-width:600px){.row{grid-template-columns:1fr}}
+.fam .row{grid-template-columns:minmax(150px,220px) minmax(0,1fr) minmax(0,1.15fr)}
+@media (max-width:760px){.fam .row{grid-template-columns:1fr}}
+.fam .head>div{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400}
+
+.trap{margin-top:24px;max-width:80ch;border:1px dashed var(--blue);background:var(--paper);padding:14px 18px;font-size:.98rem}
+.trap b:first-child{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400;margin-right:6px}
+
+.method{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;margin-top:28px;border-top:1px solid var(--fg)}
+.method .m{padding:16px 18px 16px 0;min-width:0;border-bottom:1px dotted var(--muted)}
+.method .m .big{font-family:var(--f-pixel);font-size:2rem;color:var(--blue);line-height:1}
+.method .m p{font-size:.95rem;margin-top:8px}
+
+/* flip cards */
+.likely{margin-top:40px}
+.likely h3{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.likely h3::after{content:"";flex:1;border-bottom:1px dotted var(--muted)}
+.likely .hint{font-size:.9rem;color:var(--muted);margin-top:4px}
+.deck{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:14px}
+.card{perspective:1000px;border:0;background:none;padding:0;cursor:pointer;text-align:left;min-height:210px;display:block;width:100%}
+.card .in{position:relative;display:block;width:100%;height:100%;min-height:210px;transition:transform .5s;transform-style:preserve-3d}
+.card.flip .in{transform:rotateY(180deg)}
+.card .f,.card .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:14px 16px;display:flex;flex-direction:column;gap:10px;overflow:auto}
+.card .f{background-color:var(--paper);border:1px solid var(--fg);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.card .f .n{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.card .f .q{font-size:1.02rem;line-height:1.45}
+.card .f::after{content:"TAP TO TURN \2192";position:absolute;left:16px;bottom:10px;font-family:var(--f-mono);font-size:9px;letter-spacing:.1em;color:var(--blue)}
+.card .b{background:var(--blue);color:var(--on-blue);transform:rotateY(180deg);border:1px solid var(--blue)}
+.card .b .a{font-size:1.15rem;line-height:1.35}
+.card .b .x{font-size:.92rem;line-height:1.5;opacity:.9}
+.card:hover .f{border-color:var(--blue)}
+.seal{position:absolute;right:12px;top:12px;font-size:9px;color:var(--blue);border:1px solid var(--blue);padding:1px 5px;background:var(--paper);line-height:1.5}
+.card .f .n{padding-right:96px}
+@media (prefers-reduced-motion: reduce){.card .in{transition:none}}
+
+.practice{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:32px 56px;align-items:start;margin-top:22px}
+@media (max-width:800px){.practice{grid-template-columns:1fr}}
+.practice .card{min-height:280px}.practice .card .in{min-height:280px}
+.pbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pbtns button{border:1px solid var(--fg);background:var(--paper);padding:5px 14px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border-radius:3px}
+.pbtns button.pri{border-color:var(--blue);color:var(--blue)}
+.pbtns button:hover{background:var(--blue-soft)}
+.score{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted);margin-top:10px;font-variant-numeric:tabular-nums}
+
+.check ul{columns:2 320px;column-gap:40px;padding-left:1.1em}
+.check li{break-inside:avoid;margin-bottom:6px}
+.src{font-size:.9rem;color:var(--muted)}
+.src ul{columns:3 260px;column-gap:28px;padding-left:1.1em}
+.src li{break-inside:avoid;margin-bottom:3px;overflow-wrap:anywhere}
+footer{padding-top:36px;font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+.totop{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;
+  font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--blue);background:var(--paper);border:1px solid var(--blue);padding:6px 10px;border-radius:3px}
+
+:root{--ok:#0f7a3d;--ok-soft:#e3f4ea;--warn-soft:#fbe9df;--mark:#e0a400}
+
+.wrap{max-width:980px}
+[hidden]{display:none!important}
+.intro2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;padding-block:28px 8px}
+@media (max-width:860px){.intro2{grid-template-columns:1fr}}
+.rules{margin-top:18px;border-top:1px solid var(--fg)}
+.rules div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px dotted var(--muted);font-size:.98rem}
+.rules b{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:400;color:var(--muted);padding-top:4px}
+.bp{list-style:none;margin:16px 0 0;padding:0}
+.bp li{display:flex;align-items:baseline;gap:8px;padding:4px 0;font-size:.98rem}
+.bp .n{font-family:var(--f-mono);font-size:11px;color:var(--muted);min-width:2em}
+.bp .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:12px}
+.bp .c{font-family:var(--f-mono);font-size:10px;letter-spacing:.06em;color:var(--muted);text-align:right}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{border:1px solid var(--fg);background:var(--paper);padding:8px 16px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border-radius:3px;color:var(--fg)}
+.btn.pri{border-color:var(--blue);background:var(--blue);color:var(--on-blue)}
+.btn:hover{border-color:var(--blue)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.sm{padding:5px 12px}
+/* test screen */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:15;background:var(--bg);border-bottom:1px solid var(--fg);padding:10px 0;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.top .mode{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.top .clock{font-family:var(--f-pixel);font-size:1.5rem;color:var(--blue);font-variant-numeric:tabular-nums;line-height:1}
+.top .clock.low{color:var(--warn)}
+.top .sp{flex:1}
+.top .cnt{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted)}
+.qwrap{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:28px 40px;padding-top:24px;align-items:start}
+@media (max-width:860px){.qwrap{grid-template-columns:1fr}}
+.qmeta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.qmeta .no{font-family:var(--f-pixel);font-size:1.6rem;color:var(--blue);line-height:1;margin-right:8px}
+.tag{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--rule);padding:0 6px;color:var(--muted);line-height:1.8;background:var(--paper)}
+.tag.news{border-color:var(--blue);color:var(--blue)}
+.tag.chk{border:1px dashed var(--warn);color:var(--warn)}
+.qtext{margin-top:14px;font-size:1.12rem;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
+.opts{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px}
+.opt{width:100%;text-align:left;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:start;border:1px solid var(--rule);background:var(--paper);padding:10px 12px;cursor:pointer;font:inherit;font-size:1.02rem;line-height:1.45;color:var(--fg);border-radius:2px}
+.opt:hover{border-color:var(--blue)}
+.opt .l{font-family:var(--f-mono);font-size:12px;color:var(--muted);padding-top:3px}
+.opt.sel{border-color:var(--blue);background:var(--blue-soft)}
+.opt.sel .l{color:var(--blue)}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--warn);background:var(--warn-soft)}
+.opt[disabled]{cursor:default}
+.expl{margin-top:16px;border-left:2px solid var(--blue);padding:6px 0 6px 14px;font-size:.98rem;line-height:1.6}
+.expl .v{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.expl .v.ok{color:var(--ok)} .expl .v.no{color:var(--warn)}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding-top:14px;border-top:1px dotted var(--muted)}
+.nav .sp{flex:1}
+.pal h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin-top:10px}
+.grid button{aspect-ratio:1;border:1px solid var(--rule);background:var(--paper);font-family:var(--f-mono);font-size:10px;cursor:pointer;padding:0;color:var(--muted);border-radius:2px;min-width:0}
+.grid button.ans{background:var(--blue);border-color:var(--blue);color:var(--on-blue)}
+.grid button.mk{box-shadow:inset 0 -3px 0 var(--mark)}
+.grid button.cur{outline:2px solid var(--fg);outline-offset:1px}
+.grid button.r{background:var(--ok);border-color:var(--ok);color:var(--on-blue)}
+.grid button.w{background:var(--warn);border-color:var(--warn);color:var(--on-blue)}
+.pal .key{font-size:.85rem;color:var(--muted);margin-top:10px;line-height:1.5}
+@media (max-width:860px){.grid{grid-template-columns:repeat(10,minmax(0,1fr))}}
+/* result */
+.big4{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));border-top:1px solid var(--fg);margin-top:22px}
+.big4 div{padding:14px 12px 14px 0;border-bottom:1px dotted var(--muted)}
+.big4 .b{font-family:var(--f-pixel);font-size:2rem;color:var(--blue);line-height:1}
+.big4 p{font-size:.9rem;color:var(--muted);margin-top:6px}
+.sec{margin-top:26px;border-top:1px solid var(--fg)}
+.sec .row{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,.6fr)) minmax(0,1.4fr);gap:6px 12px;padding:8px 0;border-bottom:1px dotted var(--muted);align-items:center;font-size:.95rem}
+.sec .row.h{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.sec .row .num{font-family:var(--f-mono);font-size:12px;font-variant-numeric:tabular-nums}
+.bar2{height:6px;background:var(--grid);position:relative}
+.bar2 i{position:absolute;left:0;top:0;bottom:0;background:var(--blue)}
+@media (max-width:640px){.sec .row{grid-template-columns:minmax(0,1fr) repeat(3,minmax(0,.5fr))}.sec .row .hm{display:none}}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-top:28px}
+.filters button[aria-pressed="true"]{border-color:var(--blue);color:var(--blue);background:var(--blue-soft)}
+.rv{margin-top:12px;border-top:1px solid var(--fg)}
+.rvq{padding:16px 0;border-bottom:1px dotted var(--muted)}
+.rvq .qtext{font-size:1.02rem;margin-top:8px}
+.rvq ol{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:3px;font-size:.97rem}
+.rvq li{padding-left:28px;position:relative;overflow-wrap:anywhere}
+.rvq li .l{position:absolute;left:0;font-family:var(--f-mono);font-size:11px;color:var(--muted);top:3px}
+.rvq li.ok{color:var(--ok);font-weight:600}
+.rvq li.bad{color:var(--warn);text-decoration:line-through}
+.st{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:0 6px;line-height:1.8;border:1px solid}
+.st.r{color:var(--ok)} .st.w{color:var(--warn)} .st.s{color:var(--muted)}
+
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:16;background:var(--bg)}
+.cf{position:fixed;inset:0;z-index:30;background:color-mix(in srgb,var(--fg) 35%,transparent);display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-left,0px))}
+.cf .box{background:var(--paper);border:1px solid var(--fg);max-width:420px;width:100%;padding:22px 22px 18px;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.cf .box h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400}
+.cf .box p{margin-top:10px;font-size:1.05rem;line-height:1.5}
+.cf .btns{margin-top:18px}
+body.testing .totop{display:none}
+@media (max-width:640px){
+  body{font-size:17px}
+  .util{gap:8px}
+  .mast h1{font-size:2.3rem}
+  .top{gap:6px 12px;padding:8px 0}
+  .top .mode{display:none}
+  .top .clock{font-size:1.25rem}
+  .qwrap{padding-top:16px;gap:24px}
+  .qtext{font-size:1.06rem}
+  .opt{padding:12px 10px;grid-template-columns:28px minmax(0,1fr);min-height:48px}
+  .nav{position:sticky;bottom:0;z-index:12;background:var(--bg);margin-top:16px;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .nav .sp{display:none}
+  .nav #b-prev{order:1}.nav #b-next{order:2}.nav #b-clear{order:3}.nav #b-mark{order:4}.nav #b-show{order:5;grid-column:1/-1}
+  .nav .btn{padding:10px 8px;text-align:center}
+  .nav #b-prev,.nav #b-next{padding:13px 8px;font-size:12px}
+  .grid{gap:4px}
+  .grid button{font-size:11px}
+  .rules div{grid-template-columns:1fr;gap:2px}
+  .btns .btn{flex:1 1 100%;padding:12px 16px}
+}
+.pass{margin-top:14px;border-left:2px solid var(--blue);padding:10px 14px;background:var(--paper);font-size:1rem;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
+details.pass summary{cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.qfig{margin-top:14px;border:1px dashed var(--rule);padding:12px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.qfig svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}
+.send{margin-top:24px;border:1px dashed var(--rule);padding:16px 16px 14px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.send h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400}
+.send p{margin-top:8px;font-size:1rem;line-height:1.55}
+.send .btns{margin-top:12px;align-items:center}
+.send .cmsg{font-family:var(--f-mono);font-size:11px;letter-spacing:.04em;color:var(--ok)}
+.send textarea{display:block;width:100%;box-sizing:border-box;margin-top:12px;font-family:var(--f-mono);font-size:12px;line-height:1.5;border:1px solid var(--rule);background:var(--paper);color:var(--fg);padding:10px;resize:vertical;white-space:pre-wrap;overflow-wrap:anywhere}
+</style>
+<body>
+<div class="page wrap">
+<div class="util"><span>OPSC ASO 2027 · English Paper III · Mock 12</span></div>
+
+<!-- START -->
+<section class="screen" id="s-start">
+<header class="mast"><h1>English Mock 12</h1>
+<p class="tag">100 questions on the <b>2021 layout</b>,<br>moderate level, drawn by probability.</p></header>
+<div class="orn" aria-hidden="true">· · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · ·</div>
+<div class="intro2">
+<div>
+<p class="lead dropcap">This full English paper (45 minutes) follows the 2021 booklet: a mixed grammar opener of twenty, six parts of speech, eight pick-the-correct-sentence and spot-the-error questions, six mixed questions, sixteen vocabulary questions, ten prepositions, ten articles, five tenses, four rearrangements, ten agreement questions and one reading passage.</p>
+<p class="lead" style="margin-top:14px">The level is moderate: one rule in each question, a known trap in half of them. Three are exact past questions (2025 Q25, 2021 Q71 and 2021 Q17). The passage is about the Chhau dance of Mayurbhanj.</p>
+<div class="rules">
+<div><b>Paper</b><span>100 questions · 45 minutes · 100 marks</span></div>
+<div><b>Marking</b><span>+1 for a right answer, −0.25 for a wrong one, 0 for a skipped one</span></div>
+<div><b>Exam mode</b><span>Timer on. No answers until you submit. The test submits itself when time runs out.</span></div>
+<div><b>Practice</b><span>No timer. The answer and a plain-English reason show as soon as you pick.</span></div>
+<div><b>After the test</b><span>Press “Copy answers” on the result page and paste the report into the chat. Claude will bring back what you got wrong or skipped.</span></div>
+<div><b>Tags</b><span><span class="tag news">2026</span> needs recent news · <span class="tag chk">Check</span> based on one news report, so confirm before the exam</span></div>
+</div>
+<div class="btns">
+<button class="btn pri" id="b-exam">Start exam mode · 45 min</button>
+<button class="btn" id="b-prac">Start practice mode</button>
+<button class="btn" id="b-resume" hidden>Resume saved attempt</button>
+</div>
+</div>
+<div>
+<div class="tochead"><h2>Blueprint.</h2><span class="line"></span><span class="r"><span>100</span> questions</span></div>
+<ol class="bp"><li><span class="n">05</span><span>Vocabulary</span><span class="dots"></span><span class="c"></span></li><li><span class="n">09</span><span>Tenses</span><span class="dots"></span><span class="c"></span></li><li><span class="n">12</span><span>Subject–verb agreement</span><span class="dots"></span><span class="c"></span></li><li><span class="n">14</span><span>Preposition</span><span class="dots"></span><span class="c"></span></li><li><span class="n">05</span><span>Adverb</span><span class="dots"></span><span class="c"></span></li><li><span class="n">10</span><span>Articles</span><span class="dots"></span><span class="c"></span></li><li><span class="n">06</span><span>Verb</span><span class="dots"></span><span class="c"></span></li><li><span class="n">13</span><span>Error spotting</span><span class="dots"></span><span class="c"></span></li><li><span class="n">06</span><span>Synonyms</span><span class="dots"></span><span class="c"></span></li><li><span class="n">05</span><span>Antonyms</span><span class="dots"></span><span class="c"></span></li><li><span class="n">05</span><span>Comprehension</span><span class="dots"></span><span class="c"></span></li><li><span class="n">04</span><span>Sentence rearrangement</span><span class="dots"></span><span class="c"></span></li><li><span class="n">06</span><span>Parts of speech</span><span class="dots"></span><span class="c"></span></li></ol>
+<p class="src" style="margin-top:14px">Topic counts follow the 2018, 2021 and 2025 papers (2021 and 2025 weighted fully, 2018 at half) and the official syllabus.</p>
+</div>
+</div>
+</section>
+
+<!-- TEST -->
+<section class="screen" id="s-test" hidden>
+<div class="top">
+<span class="mode" id="t-mode">Exam mode</span>
+<span class="clock" id="t-clock">45:00</span>
+<span class="sp"></span>
+<span class="cnt" id="t-cnt">0 / 100 answered</span>
+<button class="btn sm pri" id="b-submit">Submit test</button>
+</div>
+<div class="qwrap">
+<div>
+<div class="qmeta" id="q-meta"></div>
+<div class="pass" id="q-pass" hidden></div>
+<div class="qtext" id="q-text"></div>
+<div class="qfig" id="q-fig" hidden></div>
+<ol class="opts" id="q-opts"></ol>
+<div id="q-expl"></div>
+<div class="nav">
+<button class="btn sm" id="b-prev">← Previous</button>
+<button class="btn sm" id="b-clear">Clear answer</button>
+<button class="btn sm" id="b-show" hidden>Show answer</button>
+<button class="btn sm" id="b-mark">Mark for review</button>
+<span class="sp"></span>
+<button class="btn sm pri" id="b-next">Next →</button>
+</div>
+</div>
+<aside class="pal">
+<h3>All questions</h3>
+<div class="grid" id="grid"></div>
+<p class="key">Blue = answered · yellow line = marked for review · outlined = current question.</p>
+</aside>
+</div>
+<div class="cf" id="cf" hidden role="dialog" aria-modal="true" aria-labelledby="cf-h"><div class="box"><h3 id="cf-h">Submit test</h3><p id="cf-msg"></p><div class="btns"><button class="btn pri" id="cf-yes">Submit now</button><button class="btn" id="cf-no">Keep going</button></div></div></div>
+</section>
+
+<!-- RESULT -->
+<section class="screen" id="s-result" hidden>
+<div class="sectrule" style="margin-top:28px"><span class="eyebrow">Result</span><span class="line"></span><span class="eyebrow" id="r-mode"></span></div>
+<h2 style="font-size:clamp(1.7rem,3vw,2.3rem)">Your score.</h2>
+<div class="big4" id="r-big"></div>
+<p class="prose" id="r-note" style="margin-top:16px"></p>
+<div class="send">
+<h3>Send your answers to Claude</h3>
+<p>Copy this report and paste it into the chat. It lists every wrong and skipped question with your choice and the right answer, so the next mock can bring those back.</p>
+<div class="btns"><button class="btn pri" id="b-copy">Copy answers</button><span class="cmsg" id="copy-msg" aria-live="polite"></span></div>
+<textarea id="r-copy" readonly rows="9" aria-label="Answer report"></textarea>
+</div>
+<div class="sec" id="r-sec"></div>
+<div class="filters" role="toolbar" aria-label="Review filter">
+<button class="btn sm" data-f="all" aria-pressed="true">All</button>
+<button class="btn sm" data-f="w" aria-pressed="false">Wrong</button>
+<button class="btn sm" data-f="s" aria-pressed="false">Skipped</button>
+<button class="btn sm" data-f="r" aria-pressed="false">Right</button>
+<button class="btn sm" data-f="n" aria-pressed="false">2026 news</button>
+</div>
+<div class="rv" id="r-list"></div>
+<div class="btns"><button class="btn" id="b-again">Start again</button></div>
+</section>
+
+<footer>OPSC ASO 2027 · ASO English Mock 12 · built 3 Dec 2026 from the official syllabus and the 2018, 2021 and 2025 papers. Questions tagged Check rest on facts that could not be confirmed: check them before the exam.</footer>
+</div>
+<a class="totop" href="#">Top ↑</a>
+<script>
+var Q = [{"s": "Verb", "q": "Choose the correct passive form: The teacher is explaining the lesson to the students.", "o": ["The lesson is explained to the students by the teacher.", "The lesson is being explained to the students by the teacher.", "The lesson has been explained to the students by the teacher.", "The lesson was being explained to the students by the teacher."], "a": 1, "e": "A present continuous active (is explaining) becomes 'is being + past participle' in the passive: is being explained. Plain 'is explained' loses the 'going on now' sense. Family: voice (2025 passive questions).", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "Choose the correct passive form: Why did the committee reject my application?", "o": ["Why my application was rejected by the committee?", "Why was rejected my application by the committee?", "Why is my application rejected by the committee?", "Why was my application rejected by the committee?"], "a": 3, "e": "A 'Why' question keeps its question order in the passive: Why + was + object + past participle + by the doer. The tense stays simple past. Family: voice.", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "Choose the correct passive form: They will hold the meeting in the town hall.", "o": ["The meeting would be held in the town hall.", "The meeting will be held in the town hall.", "The meeting will held in the town hall.", "The meeting will be holding in the town hall."], "a": 1, "e": "Future simple passive = will be + past participle: will be held. 'Will held' misses 'be'. 'Would' changes the tense. Family: voice.", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "You ____ smoke at the petrol pump; it is strictly against the rules and can cause a fire.", "o": ["would not", "did not", "need not", "must not"], "a": 3, "e": "A strong ban is 'must not'. 'Need not' means it is not necessary (permission), which is the opposite idea. Family: modals (prohibition and need).", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "The old man gave up ____ after the doctor warned him about his lungs, and now he walks every morning.", "o": ["smoke", "smoked", "to smoke", "smoking"], "a": 3, "e": "'Give up' (stop) is followed by a gerund: gave up smoking. Others like it: avoid, enjoy, finish, practise, mind, keep. Family: gerund and infinitive (2025).", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "The doctor advised him ____ sweets for a month because his sugar level was high.", "o": ["avoid", "avoiding", "to avoid", "for avoiding"], "a": 2, "e": "'Advise someone + to-infinitive': advised him to avoid. 'Advised him avoid' drops the 'to'; 'avoiding' would need 'against' (advised against eating). Family: gerund and infinitive.", "k": "one", "n": false, "c": false}, {"s": "Tenses", "q": "By the time the police reached the spot, the thief ____ through the back door.", "o": ["is escaping", "would escape", "had escaped", "has escaped"], "a": 2, "e": "Two past actions, and the escape came first, so the earlier one takes the past perfect: had escaped. Family: past perfect (2025 Q10, Q27).", "k": "one", "n": false, "c": false}, {"s": "Tenses", "q": "If only I ____ the answer, I could help you with this question.", "o": ["knew", "know", "have known", "will know"], "a": 0, "e": "'If only' for a present wish that is not true takes the simple past: If only I knew (but I do not). The 'could help' in the main part confirms the unreal present. Family: wish and unreal past (2018, 2025).", "k": "one", "n": false, "c": false}, {"s": "Adverb", "q": "The road was blocked by a fallen tree; ____, we reached the station on time by taking the lane behind the school.", "o": ["besides", "nevertheless", "moreover", "therefore"], "a": 1, "e": "The second part goes against what we expect from the first (a blocked road, yet on time), so the connector of contrast is 'nevertheless'. 'Therefore' gives a result, and 'moreover' and 'besides' add a point. Family: adverbs as connectors.", "k": "one", "n": false, "c": false}, {"s": "Adverb", "q": "This year's flood was ____ worse than last year's, and many more villages went under water.", "o": ["most", "more", "much", "very"], "a": 2, "e": "A comparative (worse) is strengthened with 'much', 'far' or 'a lot', not 'very' (very good, but much better). 'More worse' is a double comparative. Family: adverbs of degree (2025).", "k": "one", "n": false, "c": false}, {"s": "Adverb", "q": "The nurse spoke ____ to the frightened child and slowly took her out of the dark room.", "o": ["gentleness", "gently", "more gentle", "gentle"], "a": 1, "e": "'Spoke' is an action, so it needs an adverb to say how: gently. 'Gentle' is an adjective and would describe a noun. Family: adjective or adverb.", "k": "one", "n": false, "c": false}, {"s": "Preposition", "q": "The farmers have decided to rely ____ the new canal rather than on the rains.", "o": ["with", "on", "to", "at"], "a": 1, "e": "'Rely on' is a fixed pair (like depend on, count on). The second 'on' in the sentence also helps. Family: fixed verb + preposition (2025).", "k": "one", "n": false, "c": false}, {"s": "Preposition", "q": "Our team is superior ____ theirs in every department, so we expect an easy win.", "o": ["from", "to", "than", "over"], "a": 1, "e": "Words ending in -or that come from Latin (superior, inferior, senior, junior, prior) take 'to', never 'than'. Family: fixed adjective + preposition (2021).", "k": "one", "n": false, "c": false}, {"s": "Preposition", "q": "The sports meet was put off ____ the heavy rain that lasted the whole week.", "o": ["in spite of", "instead of", "on account of", "in place of"], "a": 2, "e": "Rain is the reason, so 'on account of' (because of). 'In spite of' means 'although there was rain', which the sentence does not say. Family: phrase prepositions.", "k": "one", "n": false, "c": false}, {"s": "Preposition", "q": "He was born ____ the 14th of April, 1990, in a small village near Balasore.", "o": ["on", "in", "at", "by"], "a": 0, "e": "A particular date takes 'on' (on the 14th of April), a month or year alone takes 'in' (in April, in 1990). Family: prepositions of time (2021).", "k": "one", "n": false, "c": false}, {"s": "Error spotting", "q": "Choose how the part in brackets can be improved. If no change is needed, choose 'No improvement'.\nThe price of vegetables (have gone) up since the festival, and the poor are hit the hardest.", "o": ["have been gone", "has gone", "No improvement", "are going"], "a": 1, "e": "The subject is 'the price' (singular), not 'vegetables': has gone. The plural noun after 'of' misleads. Family: sentence improvement (2021 Q12–16).", "k": "one", "n": false, "c": false}, {"s": "Error spotting", "q": "Choose how the part in brackets can be improved. If no change is needed, choose 'No improvement'.\nI have been working in this bank (since five years) and I like it.", "o": ["for five years", "before five years", "from five years", "No improvement"], "a": 0, "e": "'Since' goes with a starting point (since 2019), 'for' goes with a length of time (for five years). Family: sentence improvement and since/for.", "k": "one", "n": false, "c": false}, {"s": "Error spotting", "q": "Choose how the part in brackets can be improved. If no change is needed, choose 'No improvement'.\nMy cousin is (more taller) than I am, though she is two years younger.", "o": ["taller", "No improvement", "the taller", "more tall"], "a": 0, "e": "'Taller' is already a comparative (-er); 'more' must not be added. Family: sentence improvement (double comparative).", "k": "one", "n": false, "c": false}, {"s": "Error spotting", "q": "Choose how the part in brackets can be improved. If no change is needed, choose 'No improvement'.\nThe manager insisted (to pay) the bill himself, although we had offered to share it.", "o": ["for paying", "No improvement", "on paying", "paying"], "a": 2, "e": "'Insist' takes 'on' and then a gerund: insisted on paying. 'Insisted to pay' is a common error. Family: sentence improvement.", "k": "one", "n": false, "c": false}, {"s": "Error spotting", "q": "Choose how the part in brackets can be improved. If no change is needed, choose 'No improvement'.\nThe committee (has decided) to meet again on Friday to settle the matter.", "o": ["were decided", "has been decide", "is decided", "No improvement"], "a": 3, "e": "A committee acting as one body takes a singular verb: has decided. The sentence is already right, so no change is needed. Every paper has a few 'no change' answers.", "k": "one", "n": false, "c": false}, {"s": "Parts of speech", "q": "Choose the correct part of speech for the word in bracket: He ran (fast) to catch the last bus.", "o": ["Preposition", "Adjective", "Noun", "Adverb"], "a": 3, "e": "'Fast' tells how he ran, so it is an adverb here. In 'a fast train' the same word is an adjective. Family: parts of speech (2021 Q17–22).", "k": "one", "n": false, "c": false}, {"s": "Parts of speech", "q": "Choose the correct part of speech for the word in bracket: The (early) bird catches the worm.", "o": ["Verb", "Noun", "Adjective", "Adverb"], "a": 2, "e": "'Early' describes the noun 'bird', so it is an adjective. In 'He came early' it would be an adverb. Family: words that are both adjective and adverb.", "k": "one", "n": false, "c": false}, {"s": "Parts of speech", "q": "Choose the correct part of speech for the word in bracket: (Walking) is a good exercise for old people.", "o": ["Infinitive", "Participle", "Gerund", "Adjective"], "a": 2, "e": "An -ing word that works as a noun (here the subject) is a gerund. A participle works as an adjective or part of a verb. Family: gerund, participle, infinitive.", "k": "one", "n": false, "c": false}, {"s": "Parts of speech", "q": "Choose the correct part of speech for the word in bracket: I shall finish this work (before) you return from the market.", "o": ["Adjective", "Conjunction", "Adverb", "Preposition"], "a": 1, "e": "Here 'before' is followed by a clause (you return), so it is a conjunction. With a noun (before noon) it is a preposition; alone (I have seen it before) it is an adverb. Family: one word, different parts of speech.", "k": "one", "n": false, "c": false}, {"s": "Parts of speech", "q": "Choose the correct part of speech for the word in bracket: Everyone (but) Ravi was present at the meeting.", "o": ["Preposition", "Conjunction", "Adverb", "Adjective"], "a": 0, "e": "Here 'but' means 'except' and is followed by a noun, so it is a preposition. In 'He tried but failed', it joins two verbs and is a conjunction. Family: one word, different parts of speech.", "k": "one", "n": false, "c": false}, {"s": "Parts of speech", "q": "Choose the correct part of speech for the words in bracket: She (as well as) her sister is engaged.", "o": ["Preposition", "Conjunction", "Adjective", "Adverb"], "a": 1, "e": "Past question (2021 Q17), asked again. Exact past question (2021 Q17). 'As well as' joins two nouns of equal rank, like 'and', so it is a conjunction.", "k": "one", "n": false, "c": false}, {"s": "Error spotting", "q": "Choose the grammatically correct sentence:", "o": ["I congratulate you for your success.", "I congratulate to you on your success.", "I congratulate you by your success.", "I congratulate you on your success."], "a": 3, "e": "'Congratulate' takes the person directly (no 'to') and then 'on' the achievement: congratulate you on your success. Family: fixed verb + preposition in a sentence (2021 pick-correct).", "k": "one", "n": false, "c": false}, {"s": "Error spotting", "q": "Choose the grammatically correct sentence:", "o": ["The teacher gave us some advice about the exam.", "The teacher gave us an advice about the exam.", "The teacher gave us some advices about the exam.", "The teacher gave us many advice about the exam."], "a": 0, "e": "'Advice' is uncountable: no 'an', no plural, and 'some' (not 'many'). A piece of advice is the way to count it. Family: uncountable nouns.", "k": "one", "n": false, "c": false}, {"s": "Error spotting", "q": "Choose the grammatically correct sentence:", "o": ["He asked me whether did I see the film.", "He asked me whether I had seen the film.", "He asked me that whether I had seen the film.", "He asked me whether had I seen the film."], "a": 1, "e": "After 'whether' the order is that of a statement (subject first): whether I had seen. The question order (had I, did I) is wrong here. Family: sentence order.", "k": "one", "n": false, "c": false}, {"s": "Error spotting", "q": "Choose the grammatically correct sentence:", "o": ["This is the beautifullest of the two temples.", "This is more beautiful of the two temples.", "This is the most beautiful of the two temples.", "This is the more beautiful of the two temples."], "a": 3, "e": "Between two things use the comparative with 'the': the more beautiful of the two. The superlative (most) is for three or more. Family: degrees of comparison.", "k": "one", "n": false, "c": false}, {"s": "Error spotting", "q": "Choose the grammatically correct sentence:", "o": ["I would rather walking than wait for the bus.", "I would rather walk than wait for the bus.", "I would rather to walk than wait for the bus.", "I would rather walk than to wait for the bus."], "a": 1, "e": "'Would rather' is followed by the bare verb on both sides: would rather walk than wait. No 'to' and no -ing. Family: bare infinitive after modals.", "k": "one", "n": false, "c": false}, {"s": "Error spotting", "q": "Choose the grammatically correct sentence:", "o": ["She is married with a doctor.", "She is married by a doctor.", "She is married a doctor.", "She is married to a doctor."], "a": 3, "e": "'Married to' someone is the fixed form (also: engaged to, related to). 'Marry' alone takes no preposition: She married a doctor. Family: fixed verb + preposition in a sentence.", "k": "one", "n": false, "c": false}, {"s": "Error spotting", "q": "Identify the incorrect segment in the sentence below:\nI [have seen] this film [last year] with [my cousins] at [the new theatre].", "o": ["have seen", "last year", "my cousins", "the new theatre"], "a": 0, "e": "A definite past time (last year) needs the simple past: I saw this film last year. The present perfect cannot go with a finished time word. Family: spot the error (tense).", "k": "one", "n": false, "c": false}, {"s": "Error spotting", "q": "Identify the incorrect segment in the sentence below:\n[Though] the road was bad, [but] we reached [the village] [before dark].", "o": ["Though", "but", "the village", "before dark"], "a": 1, "e": "'Though … but' is a double link. Use either 'Though the road was bad, we reached…' or 'The road was bad, but we reached…'. Family: spot the error (connectors).", "k": "one", "n": false, "c": false}, {"s": "Tenses", "q": "If it rains tomorrow, I ____ my umbrella.", "o": ["was bringing", "will bring", "be bringing", "brings"], "a": 1, "e": "Past question (2025 Q25), asked again. Exact past question (2025 Q25). First conditional: if + present, will + verb.", "k": "one", "n": false, "c": false}, {"s": "Tenses", "q": "The Sun ____ in the east and sets in the west.", "o": ["is rising", "rises", "rose", "has risen"], "a": 1, "e": "A fact that is always true takes the simple present: rises. Family: simple present for general truths.", "k": "one", "n": false, "c": false}, {"s": "Subject–verb agreement", "q": "Every one of the houses near the river ____ damaged in the flood last August.", "o": ["are", "were", "have been", "was"], "a": 3, "e": "'Every one' is singular, and 'of the houses' does not change that. Last August is past, so: was. Family: each and every (2018, 2025).", "k": "one", "n": false, "c": false}, {"s": "Subject–verb agreement", "q": "Physics ____ taught in the second period, and the students like it very much.", "o": ["were", "are", "have been", "is"], "a": 3, "e": "Names of subjects that end in -s (physics, mathematics, economics, politics) are singular. Family: singular subjects with a plural look.", "k": "one", "n": false, "c": false}, {"s": "Adverb", "q": "Hurry up ____ you will miss the train, and then you will have to wait four hours.", "o": ["and", "or", "so", "but"], "a": 1, "e": "A command followed by a bad result takes 'or' (otherwise): Hurry up, or you will miss it. 'And' would be right for a good result (Work hard and you will pass). Family: connectors.", "k": "one", "n": false, "c": false}, {"s": "Adverb", "q": "Under no circumstances ____ the gate of the school be left open after the evening bell.", "o": ["is", "should", "does", "should not"], "a": 1, "e": "A sentence that starts with 'Under no circumstances' has a negative already, so the helping verb comes before the subject without another 'not'. Here the subject 'the gate' follows 'should'. Family: inversion after a negative opener (2025).", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "Choose the word most similar in meaning to OBSOLETE:", "o": ["Hidden", "Rough", "Fragile", "Outdated"], "a": 3, "e": "Obsolete means no longer in use because something newer has taken its place: outdated. Family: synonyms (2021 Q43–45).", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "Choose the word most similar in meaning to PERPLEXED:", "o": ["Punished", "Pleased", "Prepared", "Puzzled"], "a": 3, "e": "Perplexed means confused, not knowing what to do or think: puzzled. The other three are sound traps that start with 'P'. Family: synonyms.", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "Choose the word most similar in meaning to BENEVOLENT:", "o": ["Wise", "Brave", "Kind", "Proud"], "a": 2, "e": "Benevolent (bene = good, volent = wishing) means kind and wishing well to others. Family: synonyms.", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "Choose the word closest in meaning to the word in bracket: The minister gave an (evasive) reply to the reporters and moved on to the next question.", "o": ["indirect, avoiding the point", "long and detailed", "clear and brief", "angry and loud"], "a": 0, "e": "Evasive means avoiding a direct answer. The clue is that he 'moved on'. Family: meaning of the bracketed word (2021 Q41–42).", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "Choose the word closest in meaning to the word in bracket: The old man's (taciturn) nature kept him from saying much at family gatherings.", "o": ["very proud", "quick to anger", "fond of jokes", "speaking very little"], "a": 3, "e": "Taciturn means saying little by habit. The clue is 'kept him from saying much'. Family: meaning of the bracketed word.", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "Choose the word closest in meaning to the word in bracket: The shopkeeper was (adamant) that he would not lower the price even for a regular customer.", "o": ["unwilling to change his mind", "afraid", "very glad", "sad"], "a": 0, "e": "Adamant means firm and not ready to change one's mind. The clue is 'would not lower the price'. Family: meaning of the bracketed word.", "k": "one", "n": false, "c": false}, {"s": "Antonyms", "q": "Choose the word opposite in meaning to FEEBLE:", "o": ["Slow", "Sick", "Strong", "Weary"], "a": 2, "e": "Feeble means weak, without strength; strong is the opposite. Family: antonyms (2021 Q46–50).", "k": "one", "n": false, "c": false}, {"s": "Antonyms", "q": "Choose the word opposite in meaning to DILIGENT:", "o": ["Quiet", "Clever", "Lazy", "Weak"], "a": 2, "e": "Diligent means hard-working and careful; lazy is the opposite. Family: antonyms.", "k": "one", "n": false, "c": false}, {"s": "Antonyms", "q": "Choose the word opposite in meaning to VICE:", "o": ["Fault", "Crime", "Sin", "Virtue"], "a": 3, "e": "Vice is a bad habit or evil; virtue is a good quality. The other three are close to vice, not opposite. Family: antonyms (2021).", "k": "one", "n": false, "c": false}, {"s": "Antonyms", "q": "Choose the word opposite in meaning to GLOOMY:", "o": ["Quiet", "Dark", "Heavy", "Cheerful"], "a": 3, "e": "Gloomy means sad or dark in mood; cheerful is the opposite. Family: antonyms.", "k": "one", "n": false, "c": false}, {"s": "Antonyms", "q": "Choose the word opposite in meaning to HASTY:", "o": ["Rare", "Quick", "Clever", "Cautious"], "a": 3, "e": "Hasty means done too quickly, without thought; cautious means careful. 'Quick' is a near word. Family: antonyms.", "k": "one", "n": false, "c": false}, {"s": "Vocabulary", "q": "The chairman's ____ speech bored the audience; it went on for two hours without a single new idea.", "o": ["tedious", "lucid", "concise", "brisk"], "a": 0, "e": "Two hours and no new idea show the speech was long and dull: tedious. Lucid means clear and concise means short, both opposite to what the sentence says. Family: the clue word sits in the sentence (2025 Q50–59).", "k": "one", "n": false, "c": false}, {"s": "Vocabulary", "q": "Unlike her ____ sister, who never lost heart, Rina gave up at the first failure.", "o": ["timid", "fickle", "tenacious", "careless"], "a": 2, "e": "'Unlike' sets two sisters against each other. Rina gave up, so the other sister held on: tenacious (holding firmly to a goal). Family: contrast clue (2025).", "k": "one", "n": false, "c": false}, {"s": "Vocabulary", "q": "The cashier was so ____ that he returned the extra ten rupees the customer had paid by mistake.", "o": ["stubborn", "reckless", "scrupulous", "greedy"], "a": 2, "e": "Returning extra money shows he was very careful about what is right: scrupulous. Family: context word.", "k": "one", "n": false, "c": false}, {"s": "Vocabulary", "q": "After the long march in the hot sun, the travellers were ____ and fell asleep as soon as they sat down.", "o": ["elated", "exhilarated", "vigilant", "exhausted"], "a": 3, "e": "Falling asleep at once shows great tiredness: exhausted. 'Exhilarated' and 'elated' mean very happy and 'vigilant' means watchful. Family: context word (2025).", "k": "one", "n": false, "c": false}, {"s": "Vocabulary", "q": "Choose the meaning of the word in bracket: The judge showed great (leniency) towards the boy, who was a first-time offender.", "o": ["delay", "anger", "mercy", "interest"], "a": 2, "e": "Leniency means being gentle in punishing; the clue is 'first-time offender'. Family: word meaning (2018 Q65, Q84).", "k": "one", "n": false, "c": false}, {"s": "Preposition", "q": "The jury found him guilty ____ murder after a trial of three weeks.", "o": ["for", "with", "of", "in"], "a": 2, "e": "'Guilty of' a crime; 'accused of' also takes 'of'. Family: fixed adjective + preposition.", "k": "one", "n": false, "c": false}, {"s": "Preposition", "q": "The teacher was angry ____ the boys ____ their carelessness in the laboratory.", "o": ["at – with", "to – for", "with – at", "on – at"], "a": 2, "e": "'Angry with' a person, 'angry at' (or about) a thing. Family: multi-blank prepositions (2021).", "k": "one", "n": false, "c": false}, {"s": "Preposition", "q": "The minister is accustomed ____ addressing large crowds, so he did not feel nervous.", "o": ["for", "to", "with", "at"], "a": 1, "e": "'Accustomed to' + gerund (the 'to' is a preposition). Family: fixed adjective + preposition.", "k": "one", "n": false, "c": false}, {"s": "Preposition", "q": "He took ____ the family business after his father's death and soon made it bigger.", "o": ["over", "away", "out", "off"], "a": 0, "e": "'Take over' means to begin to control or run something. 'Take off' is to remove or rise (a plane). Family: phrasal verbs (2021).", "k": "one", "n": false, "c": false}, {"s": "Preposition", "q": "She was blamed ____ the failure of the project, though the fault was not hers.", "o": ["of", "with", "on", "for"], "a": 3, "e": "'Blame someone for something'; 'blame something on someone'. Here a person is blamed, so 'for'. Family: fixed verb + preposition.", "k": "one", "n": false, "c": false}, {"s": "Preposition", "q": "The train from Puri will arrive ____ ten minutes, so please be ready on the platform.", "o": ["at", "in", "on", "by"], "a": 1, "e": "'In ten minutes' means ten minutes from now. 'By' would give a deadline (by 5 p.m.). Family: prepositions of time.", "k": "one", "n": false, "c": false}, {"s": "Preposition", "q": "The orphan boy was brought ____ by his uncle and sent to the village school.", "o": ["off", "out", "in", "up"], "a": 3, "e": "'Bring up' means to raise a child. 'Bring out' is to publish. Family: phrasal verbs.", "k": "one", "n": false, "c": false}, {"s": "Preposition", "q": "He has been living in Bhubaneswar ____ 2012 and has never visited his village.", "o": ["by", "from", "since", "for"], "a": 2, "e": "'Since' goes with a fixed starting point (2012). 'For' needs a length (for ten years). Family: since/for (2021).", "k": "one", "n": false, "c": false}, {"s": "Preposition", "q": "He is very keen ____ learning the Odia language and reads a page of the newspaper every day.", "o": ["on", "of", "at", "for"], "a": 0, "e": "'Keen on' (also 'keen to'). Family: fixed adjective + preposition.", "k": "one", "n": false, "c": false}, {"s": "Preposition", "q": "The old lady is suffering ____ high blood pressure and must take her medicine on time.", "o": ["of", "with", "from", "by"], "a": 2, "e": "'Suffer from' an illness. Family: fixed verb + preposition.", "k": "one", "n": false, "c": false}, {"s": "Articles", "q": "I haven't seen him in ____ five years.", "o": ["an", "No article", "the", "a"], "a": 1, "e": "Past question (2021 Q71), asked again. Exact past question (2021 Q71). 'In five years' has no article before the number.", "k": "one", "n": false, "c": false}, {"s": "Articles", "q": "____ Ganga is the holiest river for Hindus, and millions bathe in it every year.", "o": ["A", "The", "An", "No article"], "a": 1, "e": "Names of rivers take 'the': the Ganga, the Mahanadi. Family: the with proper names (2021).", "k": "one", "n": false, "c": false}, {"s": "Articles", "q": "My uncle is ____ electrician in the railway workshop at Khurda.", "o": ["the", "No article", "a", "an"], "a": 3, "e": "'Electrician' starts with a vowel sound, so 'an'. Family: a or an by sound.", "k": "one", "n": false, "c": false}, {"s": "Articles", "q": "We stayed at ____ home all day because of the heavy rain and the flooded road.", "o": ["an", "the", "a", "No article"], "a": 3, "e": "'At home', 'at work', 'by bus', 'at night' are fixed phrases without an article. Family: zero article.", "k": "one", "n": false, "c": false}, {"s": "Articles", "q": "There is ____ milk in the pot; you can make a cup of tea for one person.", "o": ["a little", "a few", "few", "little"], "a": 0, "e": "'A little' means some, enough for a use. 'Little' means almost none, and 'few' or 'a few' go only with countable nouns. Family: determiners.", "k": "one", "n": false, "c": false}, {"s": "Articles", "q": "The government has promised to build free houses for ____ poor in the coastal villages.", "o": ["a", "the", "an", "No article"], "a": 1, "e": "'The' + adjective names a whole group of people: the poor, the rich, the old. Family: the with a group.", "k": "one", "n": false, "c": false}, {"s": "Articles", "q": "My sister wants to become ____ doctor and serve the poor in the hill villages.", "o": ["a", "an", "No article", "the"], "a": 0, "e": "'Doctor' starts with a consonant sound, and a job is mentioned for the first time: a doctor. Family: a or an.", "k": "one", "n": false, "c": false}, {"s": "Articles", "q": "He has climbed ____ Mount Kanchenjunga twice, and now he plans to go to Everest.", "o": ["No article", "the", "an", "a"], "a": 0, "e": "A single mountain (Mount Kanchenjunga) takes no article; a range takes 'the' (the Himalayas, the Alps). Family: zero article with names.", "k": "one", "n": false, "c": false}, {"s": "Articles", "q": "What ____ beautiful flower this is! I have never seen one like it.", "o": ["a", "the", "an", "No article"], "a": 0, "e": "In an exclamation, 'what' is followed by 'a' with a singular countable noun: What a beautiful flower. Family: a or an.", "k": "one", "n": false, "c": false}, {"s": "Articles", "q": "He is ____ only son of a poor farmer, and the whole village is proud of him.", "o": ["the", "a", "No article", "an"], "a": 0, "e": "'Only' means one of its kind, which makes it definite: the only son. Family: the with 'only', 'first', 'same'.", "k": "one", "n": false, "c": false}, {"s": "Tenses", "q": "If I ____ the lottery, I would build a free school in my village.", "o": ["won", "had won", "will win", "win"], "a": 0, "e": "Type 2 (unreal present): if + simple past, would + verb. Family: conditionals (2018 Q93, 2025 Q13, Q38).", "k": "one", "n": false, "c": false}, {"s": "Tenses", "q": "If the doctor had arrived earlier, the patient ____.", "o": ["will survive", "would have survived", "would survive", "had survived"], "a": 1, "e": "Type 3 (unreal past): if + past perfect, would have + past participle. Family: conditionals.", "k": "one", "n": false, "c": false}, {"s": "Tenses", "q": "He wishes he ____ more careful with money when he was young; now he has nothing saved.", "o": ["would be", "has been", "had been", "was"], "a": 2, "e": "A wish about the past takes the past perfect: wishes he had been. 'When he was young' shows a past regret. Family: wish and unreal past.", "k": "one", "n": false, "c": false}, {"s": "Tenses", "q": "She is tired because she ____ in the kitchen since six o'clock this morning.", "o": ["worked", "was working", "is working", "has been working"], "a": 3, "e": "'Since' with an action that began in the past and is still going on takes the present perfect continuous: has been working. Family: perfect continuous (2018 Q3, 2025 Q23).", "k": "one", "n": false, "c": false}, {"s": "Tenses", "q": "Please be quiet; the baby ____ and I do not want to wake her.", "o": ["is sleeping", "has slept", "sleeps", "slept"], "a": 0, "e": "An action in progress at the moment of speaking takes the present continuous: is sleeping. Family: present continuous.", "k": "one", "n": false, "c": false}, {"s": "Sentence rearrangement", "q": "Rearrange the following parts to make a meaningful sentence:\nP: to the old people in the village\nQ: the young volunteers\nR: carried water and food\nS: after the cyclone", "o": ["QRSP", "QRPS", "RQPS", "QPRS"], "a": 1, "e": "the young volunteers (Q) carried water and food (R) to the old people in the village (P) after the cyclone (S). The subject comes first, then the verb with its object, then who it was for, and the time last. Family: sentence parts (2025).", "k": "one", "n": false, "c": false}, {"s": "Sentence rearrangement", "q": "Rearrange the following parts to make a meaningful sentence:\nP: that the river had changed its course\nQ: the old fisherman told us\nR: many years ago\nS: and the fish had moved away", "o": ["QPSR", "QRPS", "QPRS", "PQRS"], "a": 2, "e": "the old fisherman told us (Q) that the river had changed its course (P) many years ago (R) and the fish had moved away (S). 'Told us' needs 'that…' right after it, and 'and' joins the second event last. Family: sentence parts.", "k": "one", "n": false, "c": false}, {"s": "Sentence rearrangement", "q": "Rearrange the following parts to make a meaningful sentence:\nP: to be careful with the electric wires\nQ: the notice board\nR: warned the villagers\nS: near the pump house", "o": ["QSRP", "SQRP", "QSPR", "QRSP"], "a": 0, "e": "the notice board (Q) near the pump house (S) warned the villagers (R) to be careful with the electric wires (P). 'Near the pump house' describes the notice board, so it follows it; 'warned' takes its object and then 'to be careful…'. Family: sentence parts.", "k": "one", "n": false, "c": false}, {"s": "Sentence rearrangement", "q": "Rearrange the following sentences to make a meaningful paragraph:\nP: within minutes the whole street had joined the chain of buckets\nQ: a thin line of smoke rose from the thatched roof of the old shop\nR: the shopkeeper's cry brought the nearest neighbours running\nS: by the time the fire engine arrived, the fire was out", "o": ["QRPS", "RQPS", "QPRS", "QRSP"], "a": 0, "e": "Smoke first (Q), the cry that follows it (R), then the whole street joins (P), and the fire engine arrives last (S). Each sentence grows from the one before; the end shows the result. Family: paragraph rearrangement (2025).", "k": "one", "n": false, "c": false}, {"s": "Subject–verb agreement", "q": "Swimming in the river during the rains ____ dangerous, so the elders do not allow the children to go.", "o": ["is", "were", "have been", "are"], "a": 0, "e": "A gerund phrase as the subject is singular (swimming is). The plural 'rains' sits inside the phrase. Family: gerund as subject.", "k": "one", "n": false, "c": false}, {"s": "Subject–verb agreement", "q": "Three years ____ a long time to wait for a promotion, said the angry clerk.", "o": ["are", "were", "have been", "is"], "a": 3, "e": "A length of time, a sum or a distance is one amount and takes a singular verb. Family: singular subjects.", "k": "one", "n": false, "c": false}, {"s": "Subject–verb agreement", "q": "Each of the two clerks ____ a separate table and a separate register.", "o": ["are having", "has", "have", "were having"], "a": 1, "e": "'Each' is singular. The 'of the two clerks' does not make it plural. Family: each and every.", "k": "one", "n": false, "c": false}, {"s": "Subject–verb agreement", "q": "A large number of tourists ____ visited Konark last winter to see the dance festival.", "o": ["was", "is", "have", "has"], "a": 2, "e": "'A number of' means 'many' and takes a plural verb; 'The number of' means the total and takes a singular verb. Family: number of (2025).", "k": "one", "n": false, "c": false}, {"s": "Subject–verb agreement", "q": "Many a house ____ washed away in the super cyclone of 1999.", "o": ["are", "were", "was", "have been"], "a": 2, "e": "'Many a' is followed by a singular noun and a singular verb: Many a house was. The meaning is plural but the grammar is singular. Family: many a.", "k": "one", "n": false, "c": false}, {"s": "Subject–verb agreement", "q": "The cattle ____ grazing in the field behind the temple when the storm began.", "o": ["was", "is", "were", "has been"], "a": 2, "e": "'Cattle' is always plural (like people and police), so it never takes 'is' or 'was'. Family: plural nouns with no -s.", "k": "one", "n": false, "c": false}, {"s": "Subject–verb agreement", "q": "The police ____ looking for the missing child since last night.", "o": ["have been", "was", "has been", "is"], "a": 0, "e": "'Police' is plural and 'since last night' needs the present perfect continuous: have been looking. Family: collective nouns used as plural.", "k": "one", "n": false, "c": false}, {"s": "Subject–verb agreement", "q": "Rice and fish ____ the staple food of the people of coastal Odisha.", "o": ["has been", "are", "was", "is"], "a": 1, "e": "Two different things joined by 'and' take a plural verb. (It is singular only if both names mean one thing, like 'bread and butter'.) Family: subjects joined by 'and'.", "k": "one", "n": false, "c": false}, {"s": "Subject–verb agreement", "q": "Either Rani or her brothers ____ coming to receive you at the station.", "o": ["is", "has been", "are", "was"], "a": 2, "e": "With 'either … or' the verb agrees with the nearer subject, 'her brothers', which is plural. Family: either/or and neither/nor (2018, 2025).", "k": "one", "n": false, "c": false}, {"s": "Subject–verb agreement", "q": "Half of the cake ____ already been eaten before the guests arrived.", "o": ["are", "were", "have", "has"], "a": 3, "e": "With 'half of', the verb agrees with the noun after 'of': cake is singular, so 'has'. (Half of the apples have…). Family: fractions and quantities.", "k": "one", "n": false, "c": false}, {"s": "Comprehension", "q": "Read the passage on Chhau and answer the question.\nWhich form of Chhau is danced without masks?", "o": ["The Mayurbhanj form", "None of the three forms", "The Seraikela form", "The Purulia form"], "a": 0, "e": "Paragraph 1: 'The Mayurbhanj form is the only one in which the dancers do not wear masks.' A detail question, as in the 2025 passages.", "k": "one", "n": false, "c": false, "p": "Chhau is a dance of the hills that is part war drill and part story. It is performed in three forms: in Mayurbhanj in Odisha, in Seraikela in Jharkhand and in Purulia in West Bengal. The Mayurbhanj form is the only one in which the dancers do not wear masks. Their faces must show feeling, and the dance depends on strong, quick steps and high leaps.\n\nThe roots of Chhau lie in the village drills of old soldiers and in the folk dances of the tribes. The dancers learn the movements of fighting, such as the steps of attack and defence, and also copy the walk of a bird or the work of a farmer. The stories come from the Ramayana, the Mahabharata and the Puranas, though a dance may also show a simple scene from daily life.\n\nThe best-known performance is held every year at Baripada, the town of Mayurbhanj, during the spring festival of Chaitra Parba in April. For several nights the whole town gathers in an open ground. There is no stage, and the drums beat through the night, with the high sound of a reed pipe called the mahuri.\n\nIn 2010 UNESCO added Chhau to its list of the intangible cultural heritage of humanity. Training schools at Baripada now teach young dancers, so that the art, once passed on only from father to son, reaches many more young people."}, {"s": "Comprehension", "q": "Read the passage on Chhau and answer the question.\nAccording to the passage, the roots of Chhau lie in:", "o": ["the village drills of old soldiers and the folk dances of tribes", "the rituals of the Jagannath temple at Puri", "the court dances of kings", "the games played in schools"], "a": 0, "e": "Paragraph 2 opens with the roots: village drills of old soldiers and the folk dances of the tribes. A detail question.", "k": "one", "n": false, "c": false, "p": "Chhau is a dance of the hills that is part war drill and part story. It is performed in three forms: in Mayurbhanj in Odisha, in Seraikela in Jharkhand and in Purulia in West Bengal. The Mayurbhanj form is the only one in which the dancers do not wear masks. Their faces must show feeling, and the dance depends on strong, quick steps and high leaps.\n\nThe roots of Chhau lie in the village drills of old soldiers and in the folk dances of the tribes. The dancers learn the movements of fighting, such as the steps of attack and defence, and also copy the walk of a bird or the work of a farmer. The stories come from the Ramayana, the Mahabharata and the Puranas, though a dance may also show a simple scene from daily life.\n\nThe best-known performance is held every year at Baripada, the town of Mayurbhanj, during the spring festival of Chaitra Parba in April. For several nights the whole town gathers in an open ground. There is no stage, and the drums beat through the night, with the high sound of a reed pipe called the mahuri.\n\nIn 2010 UNESCO added Chhau to its list of the intangible cultural heritage of humanity. Training schools at Baripada now teach young dancers, so that the art, once passed on only from father to son, reaches many more young people."}, {"s": "Comprehension", "q": "Read the passage on Chhau and answer the question.\nWhere is the best-known performance of Chhau held every year?", "o": ["At Puri, during the Rath Yatra", "At Purulia, during the rains", "At Baripada, during Chaitra Parba", "At Seraikela, during the winter"], "a": 2, "e": "Paragraph 3: the best-known performance is at Baripada in the spring festival of Chaitra Parba, in April. A detail question.", "k": "one", "n": false, "c": false, "p": "Chhau is a dance of the hills that is part war drill and part story. It is performed in three forms: in Mayurbhanj in Odisha, in Seraikela in Jharkhand and in Purulia in West Bengal. The Mayurbhanj form is the only one in which the dancers do not wear masks. Their faces must show feeling, and the dance depends on strong, quick steps and high leaps.\n\nThe roots of Chhau lie in the village drills of old soldiers and in the folk dances of the tribes. The dancers learn the movements of fighting, such as the steps of attack and defence, and also copy the walk of a bird or the work of a farmer. The stories come from the Ramayana, the Mahabharata and the Puranas, though a dance may also show a simple scene from daily life.\n\nThe best-known performance is held every year at Baripada, the town of Mayurbhanj, during the spring festival of Chaitra Parba in April. For several nights the whole town gathers in an open ground. There is no stage, and the drums beat through the night, with the high sound of a reed pipe called the mahuri.\n\nIn 2010 UNESCO added Chhau to its list of the intangible cultural heritage of humanity. Training schools at Baripada now teach young dancers, so that the art, once passed on only from father to son, reaches many more young people."}, {"s": "Comprehension", "q": "Read the passage on Chhau and answer the question.\nWhy must the Mayurbhanj dancers show feeling on their faces?", "o": ["Because the dance has no steps", "Because there is no music", "Because the stage is very small", "Because they do not wear masks"], "a": 3, "e": "Paragraph 1 says the dancers wear no masks and then adds 'Their faces must show feeling'. The link between the two sentences is the inference. An inference question, as in 2025.", "k": "one", "n": false, "c": false, "p": "Chhau is a dance of the hills that is part war drill and part story. It is performed in three forms: in Mayurbhanj in Odisha, in Seraikela in Jharkhand and in Purulia in West Bengal. The Mayurbhanj form is the only one in which the dancers do not wear masks. Their faces must show feeling, and the dance depends on strong, quick steps and high leaps.\n\nThe roots of Chhau lie in the village drills of old soldiers and in the folk dances of the tribes. The dancers learn the movements of fighting, such as the steps of attack and defence, and also copy the walk of a bird or the work of a farmer. The stories come from the Ramayana, the Mahabharata and the Puranas, though a dance may also show a simple scene from daily life.\n\nThe best-known performance is held every year at Baripada, the town of Mayurbhanj, during the spring festival of Chaitra Parba in April. For several nights the whole town gathers in an open ground. There is no stage, and the drums beat through the night, with the high sound of a reed pipe called the mahuri.\n\nIn 2010 UNESCO added Chhau to its list of the intangible cultural heritage of humanity. Training schools at Baripada now teach young dancers, so that the art, once passed on only from father to son, reaches many more young people."}, {"s": "Comprehension", "q": "Read the passage on Chhau and answer the question.\nThe best title for the passage is:", "o": ["A History of the Wars of Odisha", "Masks of Eastern India", "Chhau: The Dance of the Hills", "The Festivals of Baripada"], "a": 2, "e": "The whole passage is about the Chhau dance, its forms, roots and performance. The other titles name a side detail. A title question, as in 2021.", "k": "one", "n": false, "c": false, "p": "Chhau is a dance of the hills that is part war drill and part story. It is performed in three forms: in Mayurbhanj in Odisha, in Seraikela in Jharkhand and in Purulia in West Bengal. The Mayurbhanj form is the only one in which the dancers do not wear masks. Their faces must show feeling, and the dance depends on strong, quick steps and high leaps.\n\nThe roots of Chhau lie in the village drills of old soldiers and in the folk dances of the tribes. The dancers learn the movements of fighting, such as the steps of attack and defence, and also copy the walk of a bird or the work of a farmer. The stories come from the Ramayana, the Mahabharata and the Puranas, though a dance may also show a simple scene from daily life.\n\nThe best-known performance is held every year at Baripada, the town of Mayurbhanj, during the spring festival of Chaitra Parba in April. For several nights the whole town gathers in an open ground. There is no stage, and the drums beat through the night, with the high sound of a reed pipe called the mahuri.\n\nIn 2010 UNESCO added Chhau to its list of the intangible cultural heritage of humanity. Training schools at Baripada now teach young dancers, so that the art, once passed on only from father to son, reaches many more young people."}];
+(function(){
+  var SK="aso-english-mock-2027-12";
+
+  var $=function(id){return document.getElementById(id)};
+  var L="ABCD", N=Q.length, DUR=45*60;
+  var st=null, tick=null;
+  function save(){ try{localStorage.setItem(SK,JSON.stringify(st));}catch(e){} }
+  function load(){ try{var s=JSON.parse(localStorage.getItem(SK)||"null"); return s;}catch(e){return null;} }
+  function clearSave(){ try{localStorage.removeItem(SK);}catch(e){} }
+  function show(id){ ["s-start","s-test","s-result"].forEach(function(x){$(x).hidden=(x!==id);}); document.body.classList.toggle("testing",id==="s-test"); window.scrollTo(0,0); }
+  function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+
+  var saved=load();
+  if(saved && !saved.done){ $("b-resume").hidden=false; $("b-resume").textContent="Resume saved attempt ("+(saved.mode==="exam"?"exam":"practice")+")"; }
+
+  function start(mode){
+    st={mode:mode, ans:new Array(N).fill(-1), mark:new Array(N).fill(false), cur:0, left:DUR, done:false};
+    save(); openTest();
+  }
+  $("b-exam").onclick=function(){start("exam")};
+  $("b-prac").onclick=function(){start("practice")};
+  $("b-resume").onclick=function(){ st=load(); openTest(); };
+
+  function openTest(){
+    $("t-mode").textContent = st.mode==="exam" ? "Exam mode" : "Practice mode";
+    $("t-clock").hidden = st.mode!=="exam";
+    var g=$("grid"); g.innerHTML="";
+    for(var i=0;i<N;i++){ var b=document.createElement("button"); b.textContent=i+1; b.setAttribute("aria-label","Question "+(i+1)); (function(k){b.onclick=function(){go(k)}})(i); g.appendChild(b); }
+    show("s-test"); render();
+    if(tick) clearInterval(tick);
+    if(st.mode==="exam"){ tick=setInterval(function(){ st.left--; clock(); if(st.left%10===0) save(); if(st.left<=0){ finish(true); } },1000); clock(); }
+  }
+  function clock(){ var m=Math.floor(Math.max(st.left,0)/60), s=Math.max(st.left,0)%60; var c=$("t-clock"); c.textContent=(m<10?"0":"")+m+":"+(s<10?"0":"")+s; c.classList.toggle("low",st.left<300); }
+  function go(i){ st.cur=Math.max(0,Math.min(N-1,i)); save(); render(); var t=$("q-meta"); if(t.getBoundingClientRect().top<0) t.scrollIntoView({block:"start"}); }
+
+  function render(){
+    var i=st.cur, q=Q[i], a=st.ans[i], prac=st.mode==="practice"; st.rev=st.rev||{}; var rv=prac && !!st.rev[i], locked=prac && (a>=0 || rv);
+    var kind={stmt:"Statements",match:"Match the lists",order:"Arrange in order",not:"Find the odd one",fig:"Figure",one:""}[q.k];
+    $("q-meta").innerHTML='<span class="no">'+(i+1<10?"0":"")+(i+1)+'</span><span class="tag">'+esc(q.s)+'</span>'+(kind?'<span class="tag">'+kind+'</span>':'')+(q.n?'<span class="tag news">News</span>':'')+(q.c?'<span class="tag chk">Check</span>':'');
+    $("q-text").textContent=q.q; var pz=$("q-pass"); pz.hidden=!q.p; pz.textContent=q.p||""; var fz=$("q-fig"); fz.hidden=!q.f; fz.innerHTML=q.f||"";
+    var ol=$("q-opts"); ol.innerHTML="";
+    q.o.forEach(function(o,j){
+      var li=document.createElement("li"), b=document.createElement("button");
+      b.className="opt"; b.innerHTML='<span class="l">('+L[j]+')</span><span>'+esc(o)+'</span>';
+      if(a===j) b.classList.add("sel");
+      if(locked){ b.disabled=true; if(j===q.a) b.classList.add("right"); else if(j===a) b.classList.add("wrong"); }
+      b.setAttribute("aria-pressed",String(a===j));
+      b.onclick=function(){ st.ans[i]=j; save(); render(); };
+      li.appendChild(b); ol.appendChild(li);
+    });
+    $("q-expl").innerHTML = locked ? '<div class="expl"><span class="v '+(a<0?'ok">Answer ('+L[q.a]+')':a===q.a?'ok">Right':'no">Wrong · answer ('+L[q.a]+')')+'</span><p>'+esc(q.e)+'</p></div>' : "";
+    $("b-clear").disabled = locked || a<0; $("b-show").hidden = !prac || locked;
+    $("b-mark").textContent = st.mark[i] ? "Unmark" : "Mark for review";
+    $("b-prev").disabled = i===0;
+    $("b-next").textContent = i===N-1 ? "Finish →" : "Next →";
+    var n=0; st.ans.forEach(function(x){ if(x>=0) n++; });
+    $("t-cnt").textContent=n+" / "+N+" answered";
+    var bs=$("grid").children;
+    for(var k=0;k<N;k++){ var c=bs[k]; c.className=""; var x=st.ans[k];
+      if(prac && x>=0) c.classList.add(x===Q[k].a?"r":"w"); else if(x>=0) c.classList.add("ans");
+      if(st.mark[k]) c.classList.add("mk"); if(k===i) c.classList.add("cur"); }
+  }
+  $("b-prev").onclick=function(){go(st.cur-1)};
+  $("b-next").onclick=function(){ if(st.cur===N-1) askSubmit(); else go(st.cur+1); };
+  $("b-clear").onclick=function(){ st.ans[st.cur]=-1; save(); render(); };
+  $("b-show").onclick=function(){ st.rev=st.rev||{}; st.rev[st.cur]=true; save(); render(); };
+  $("b-mark").onclick=function(){ st.mark[st.cur]=!st.mark[st.cur]; save(); render(); };
+  $("b-submit").onclick=askSubmit;
+  function askSubmit(){
+    var left=st.ans.filter(function(x){return x<0}).length, mk=st.mark.filter(Boolean).length;
+    $("cf-msg").textContent = (left ? left+" question"+(left>1?"s are":" is")+" not answered. " : "All 100 questions are answered. ")+(mk? mk+" marked for review. ":"")+"Submit the test now?";
+    $("cf").hidden=false; $("cf-yes").focus();
+  }
+  $("cf-yes").onclick=function(){ $("cf").hidden=true; finish(false); };
+  $("cf-no").onclick=function(){ $("cf").hidden=true; };
+  document.addEventListener("keydown",function(e){
+    if(e.key==="Escape" && !$("cf").hidden){ $("cf").hidden=true; return; }
+    if($("s-test").hidden || !$("cf").hidden || (e.target.closest && e.target.closest("input,textarea"))) return;
+    if(e.key==="ArrowRight") go(st.cur+1); else if(e.key==="ArrowLeft") go(st.cur-1);
+    else if("1234abcd".indexOf(e.key.toLowerCase())>=0 && e.key.length===1){ var j="1234".indexOf(e.key); if(j<0) j="abcd".indexOf(e.key.toLowerCase());
+      if(!(st.mode==="practice" && st.ans[st.cur]>=0)){ st.ans[st.cur]=j; save(); render(); } }
+  });
+
+  function finish(timeUp){
+    if(tick){clearInterval(tick); tick=null;}
+    st.done=true; st.timeUp=!!timeUp; st.at=Date.now(); save();
+    var r=0,w=0,s=0, by={};
+    Q.forEach(function(q,i){ var b=by[q.s]||(by[q.s]={r:0,w:0,s:0,t:0}); b.t++;
+      if(st.ans[i]<0){s++;b.s++;} else if(st.ans[i]===q.a){r++;b.r++;} else {w++;b.w++;} });
+    var net=r-0.25*w;
+    $("r-mode").textContent=(st.mode==="exam"?"Exam mode":"Practice mode")+(timeUp?" · time ran out":"");
+    $("r-big").innerHTML='<div><div class="b">'+net.toFixed(2)+'</div><p>net marks out of 100</p></div><div><div class="b">'+r+'</div><p>right (+'+r+')</p></div><div><div class="b">'+w+'</div><p>wrong (−'+(w*0.25).toFixed(2)+')</p></div><div><div class="b">'+s+'</div><p>skipped</p></div>';
+    var acc = (r+w) ? Math.round(100*r/(r+w)) : 0;
+    $("r-note").textContent = "You attempted "+(r+w)+" question"+((r+w)===1?"":"s")+" with "+acc+"% accuracy. "+(acc>=80?"High accuracy: you can afford to attempt more questions.":acc>=60?"Good. Each wrong answer costs a quarter mark, so attempt a question only when you can rule out two options.":"Too many wrong answers. Attempt only when you can rule out at least two options; at this accuracy, guessing costs marks.")+" Revise the topic with the lowest net score first.";
+    var order=["Vocabulary", "Tenses", "Subject–verb agreement", "Preposition", "Adverb", "Articles", "Verb", "Error spotting", "Synonyms", "Antonyms", "Comprehension", "Sentence rearrangement", "Parts of speech"];
+    var h='<div class="row h"><span>Topic</span><span>Qs</span><span>Right</span><span>Wrong</span><span class="hm">Net</span><span class="hm">Net %</span></div>';
+    order.forEach(function(k){ var b=by[k]; if(!b) return; var n=b.r-0.25*b.w, p=Math.max(0,Math.round(100*n/b.t));
+      h+='<div class="row"><span>'+k+'</span><span class="num">'+b.t+'</span><span class="num">'+b.r+'</span><span class="num">'+b.w+'</span><span class="num hm">'+n.toFixed(2)+'</span><span class="hm"><span class="bar2"><i style="width:'+p+'%"></i></span></span></div>'; });
+    $("r-sec").innerHTML=h;
+    $("r-copy").value=report(r,w,s,net,by,order); $("copy-msg").textContent="";
+    review("all"); show("s-result");
+  }
+  function one(i){ return String(Q[i].q).replace(/\s*\n\s*/g," / ").replace(/\s+/g," ").trim(); }
+  function report(r,w,s,net,by,order){
+    var d=new Date(st.at||Date.now()), out=[];
+    out.push("ASO ENGLISH MOCK 12 — MY ANSWERS");
+    out.push((st.mode==="exam"?"Exam mode":"Practice mode")+(st.timeUp?" (time ran out)":"")+" · "+d.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}));
+    out.push("Net "+net.toFixed(2)+" / "+N+" · Right "+r+" · Wrong "+w+" · Skipped "+s);
+    out.push("Please bring my wrong and skipped questions back in the next mock.");
+    out.push("");
+    out.push("BY TOPIC (right / wrong / skipped of total)");
+    order.forEach(function(k){ var b=by[k]; if(b) out.push("- "+k+": "+b.r+" / "+b.w+" / "+b.s+" of "+b.t); });
+    var W=[],S=[],M=[],RR=[];
+    Q.forEach(function(q,i){ var a=st.ans[i]; if(a<0) S.push(i); else if(a!==q.a) W.push(i); else { RR.push(i+1); if(st.mark[i]) M.push(i); } });
+    function line(i,withPick){ var q=Q[i], a=st.ans[i], h="Q"+(i+1)+" ["+q.s+"]";
+      if(withPick) h+=" — I chose ("+L[a]+") "+q.o[a]+"; answer ("+L[q.a]+") "+q.o[q.a];
+      else h+=" — answer ("+L[q.a]+") "+q.o[q.a];
+      return h+"\n   "+one(i); }
+    out.push(""); out.push("WRONG ("+W.length+")"); W.forEach(function(i){ out.push(line(i,true)); });
+    out.push(""); out.push("SKIPPED ("+S.length+")"); S.forEach(function(i){ out.push(line(i,false)); });
+    if(M.length){ out.push(""); out.push("RIGHT BUT MARKED FOR REVIEW — maybe guessed ("+M.length+")"); M.forEach(function(i){ out.push(line(i,false)); }); }
+    out.push(""); out.push("RIGHT ("+RR.length+"): "+(RR.join(", ")||"none"));
+    return out.join("\n");
+  }
+  $("b-copy").onclick=function(){
+    var t=$("r-copy"), msg=$("copy-msg"), txt=t.value;
+    function fallback(){ t.focus(); t.select(); t.setSelectionRange(0,txt.length); var ok=false; try{ ok=document.execCommand("copy"); }catch(e){}
+      msg.textContent = ok ? "Copied. Paste it into the chat." : "Your browser blocked copying. The text below is selected: copy it by hand."; }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(function(){ msg.textContent="Copied. Paste it into the chat."; }, fallback); }
+    else fallback();
+  };
+  function review(f){
+    document.querySelectorAll(".filters button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.f===f));});
+    var out="";
+    Q.forEach(function(q,i){ var a=st.ans[i], k=a<0?"s":(a===q.a?"r":"w");
+      if(f!=="all" && !(f===k || (f==="n" && q.n))) return;
+      var lis=q.o.map(function(o,j){ return '<li class="'+(j===q.a?"ok":(j===a?"bad":""))+'"><span class="l">('+L[j]+')</span>'+esc(o)+'</li>'; }).join("");
+      out+='<div class="rvq"><div class="qmeta"><span class="no" style="font-size:1.1rem">'+(i+1)+'</span><span class="st '+k+'">'+({r:"Right",w:"Wrong",s:"Skipped"})[k]+'</span><span class="tag">'+esc(q.s)+'</span>'+(q.n?'<span class="tag news">News</span>':'')+(q.c?'<span class="tag chk">Check</span>':'')+'</div>'+(q.p?'<details class="pass"><summary>Passage</summary>'+esc(q.p)+'</details>':'')+'<div class="qtext">'+esc(q.q)+'</div>'+(q.f?'<div class="qfig">'+q.f+'</div>':'')+'<ol>'+lis+'</ol><div class="expl"><p>'+esc(q.e)+'</p></div></div>';
+    });
+    $("r-list").innerHTML = out || '<p class="src" style="padding:16px 0">Nothing in this group.</p>';
+  }
+  document.querySelectorAll(".filters button").forEach(function(b){ b.onclick=function(){review(b.dataset.f)}; });
+  $("b-again").onclick=function(){ clearSave(); $("b-resume").hidden=true; show("s-start"); };
+})();
+</script>
+<script src="pen-scroll.js?v=8" defer></script>
+</body>
