@@ -1,0 +1,552 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ASO Maths Mock 08 (2021 pattern, 50 marks)</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Silkscreen&display=swap">
+<style>
+/* Layout: a reference-manual page. Masthead + drop-cap intro beside a grid-paper figure,
+   a dotted-leader table of contents, then each section as prose beside a FIG_ box of blue line art. */
+:root{
+  --bg:#fbfbfb; --paper:#ffffff; --fg:#111111; --muted:#6e6e73; --rule:#d7d7da; --grid:#eef0f6;
+  --blue:#2b4cff; --blue-soft:#e0e6ff; --on-blue:#ffffff; --warn:#b4410b;
+  --f-serif:"EB Garamond","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --f-pixel:"Silkscreen","IBM Plex Mono",ui-monospace,monospace;
+}
+:root{color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{background:var(--bg);color:var(--fg);font:18px/1.8 var(--f-serif);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--fg);text-decoration:underline dotted;text-decoration-color:var(--blue);text-underline-offset:3px}
+a:hover{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-weight:400;margin:0;text-wrap:balance;line-height:1.25}
+p{margin:0}
+b,strong{font-weight:600}
+i{font-style:italic}
+
+.page{max-width:1200px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px));padding-block:40px 96px}
+.mono,.eyebrow,.chip,.yr,.chk,.seal,.fl,.fr,.fy{font-family:var(--f-mono);text-transform:uppercase;letter-spacing:.08em}
+
+/* top utility bar */
+.util{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.theme{display:flex;gap:2px}
+.theme button{border:1px solid var(--rule);background:var(--paper);padding:3px 10px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.theme button[aria-pressed="true"]{border-color:var(--blue);color:var(--blue)}
+
+/* masthead */
+.mast{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:24px 48px;align-items:end;margin-top:28px}
+.mast h1{font-family:var(--f-pixel);color:var(--blue);font-size:clamp(2.1rem,5.6vw,4.2rem);line-height:1;letter-spacing:.02em}
+.mast .tag{text-align:right;font-size:1.02rem;line-height:1.6}
+.mast .tag b{font-weight:600}
+@media (max-width:820px){.mast{grid-template-columns:1fr}.mast .tag{text-align:left}}
+.orn{margin-block:22px 8px;height:12px;color:var(--muted);overflow:hidden;white-space:nowrap;font-family:var(--f-mono);font-size:11px;letter-spacing:.3em;line-height:12px;opacity:.7}
+
+/* intro spread */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 56px;align-items:start;padding-block:32px 24px}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+.dropcap::first-letter{float:left;font-size:4.1em;line-height:.82;padding:6px 8px 0 0;font-weight:400}
+@media (min-width:900px){.hero .lead,.sh .intro p{text-align:justify;hyphens:auto}}
+.hero .lead+.lead{margin-top:16px}
+.meta{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;border:1px solid var(--rule);background:var(--paper);padding:2px 10px;font-size:11px;color:var(--fg)}
+.legend{display:grid;gap:6px;margin-top:20px;font-size:.95rem;color:var(--muted)}
+.ok{color:var(--blue);font-family:var(--f-mono)}
+.chk{display:inline-block;font-size:10px;color:var(--warn);border:1px dashed currentColor;padding:0 5px;margin-left:4px;vertical-align:2px;line-height:1.7}
+
+/* figure boxes */
+.fig{position:relative;margin:0;border:1px dashed var(--rule);background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:10px 10px;padding:30px 34px}
+.fig svg{display:block;width:100%;height:auto;max-width:100%}
+.fl,.fr,.fy{position:absolute;font-size:10px;color:var(--muted);writing-mode:vertical-rl;line-height:1}
+.fl{left:9px;top:12px;transform:rotate(180deg)}
+.fr{right:9px;top:12px}
+.fy{right:9px;bottom:12px}
+.fig svg .ln{fill:var(--paper);stroke:var(--blue);stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round}
+.fig svg .lt{fill:var(--blue-soft);stroke:var(--blue);stroke-width:1.2;stroke-linejoin:round}
+.fig svg .bl{fill:var(--blue)}
+.fig svg .nf{fill:none;stroke:var(--blue);stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.fig svg .dt{fill:none;stroke:var(--blue);stroke-width:1;stroke-dasharray:2 3}
+.fig svg .lb{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.06em;fill:var(--blue)}
+.fig svg .lbm{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.06em;fill:var(--muted)}
+.fig svg .big{font-family:var(--f-pixel);font-size:18px;fill:var(--blue)}
+
+/* contents */
+.toc{padding-block:56px 24px}
+.tochead{display:flex;align-items:center;gap:16px}
+.tochead h2{font-size:1.25rem;white-space:nowrap}
+.tochead .v{font-family:var(--f-mono);font-size:10px;color:var(--muted);align-self:flex-start}
+.tochead .line{flex:1;height:1px;background:var(--fg);min-width:20px}
+.tochead .r{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.tochead .r span{color:var(--blue)}
+.toclist{list-style:none;margin:36px 0 0;padding:0;columns:2 340px;column-gap:56px}
+.toclist li{break-inside:avoid;display:flex;align-items:baseline;gap:8px;padding:5px 0;font-size:1rem}
+.toclist .n{font-family:var(--f-mono);font-size:12px;color:var(--muted);min-width:2.4em}
+.toclist a{text-decoration:none}
+.toclist .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:16px}
+.toclist .c{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
+
+/* sections */
+section.spread{padding-block:72px 8px;scroll-margin-top:16px}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:32px 56px;align-items:start}
+@media (max-width:860px){.sh{grid-template-columns:1fr}.sh .fig{max-width:420px}}
+.sectrule{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.sectrule .line{flex:1;height:1px;background:var(--fg)}
+.eyebrow{font-size:11px;color:var(--muted)}
+.eyebrow b{color:var(--blue);font-weight:400}
+.sh h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-top:6px}
+.sh .intro{margin-top:16px;max-width:66ch}
+.sh .intro p+p{margin-top:14px}
+.sh .intro p:first-child::first-letter{float:left;font-size:3.6em;line-height:.82;padding:6px 8px 0 0}
+
+h3.sub{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:44px 0 10px;display:flex;align-items:center;gap:12px}
+h3.sub::after{content:"";flex:1;border-bottom:1px dotted var(--muted)}
+.prose{max-width:68ch}
+.prose p+p{margin-top:12px}
+
+.asked{margin-top:28px;border-top:1px solid var(--fg);border-bottom:1px solid var(--rule);padding-block:12px 14px}
+.asked h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.asked ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.asked li{font-size:1rem;padding-left:16px;position:relative}
+.asked li::before{content:"";position:absolute;left:0;top:.75em;width:5px;height:5px;background:var(--fg)}
+.yr{display:inline-block;font-size:10px;color:var(--blue);border:1px solid var(--blue);padding:0 5px;margin-right:6px;vertical-align:2px;line-height:1.7;font-variant-numeric:tabular-nums}
+
+.slips{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;margin-top:12px;border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+.slip{padding:14px 16px;min-width:0;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--paper)}
+.slip .t{font-weight:600;line-height:1.35}
+.slip .d{font-size:.95rem;margin-top:6px;line-height:1.6}
+.slip.hot .t::before{content:"";display:inline-block;width:7px;height:7px;background:var(--blue);margin-right:8px;vertical-align:2px}
+
+.rows{margin-top:10px;border-top:1px solid var(--fg)}
+.row{display:grid;grid-template-columns:minmax(150px,240px) minmax(0,1fr);gap:4px 24px;padding:10px 0;border-bottom:1px dotted var(--muted)}
+.row>div:first-child{font-weight:600}
+.row>div{min-width:0}
+@media (max-width:600px){.row{grid-template-columns:1fr}}
+.fam .row{grid-template-columns:minmax(150px,220px) minmax(0,1fr) minmax(0,1.15fr)}
+@media (max-width:760px){.fam .row{grid-template-columns:1fr}}
+.fam .head>div{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400}
+
+.trap{margin-top:24px;max-width:80ch;border:1px dashed var(--blue);background:var(--paper);padding:14px 18px;font-size:.98rem}
+.trap b:first-child{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400;margin-right:6px}
+
+.method{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;margin-top:28px;border-top:1px solid var(--fg)}
+.method .m{padding:16px 18px 16px 0;min-width:0;border-bottom:1px dotted var(--muted)}
+.method .m .big{font-family:var(--f-pixel);font-size:2rem;color:var(--blue);line-height:1}
+.method .m p{font-size:.95rem;margin-top:8px}
+
+/* flip cards */
+.likely{margin-top:40px}
+.likely h3{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.likely h3::after{content:"";flex:1;border-bottom:1px dotted var(--muted)}
+.likely .hint{font-size:.9rem;color:var(--muted);margin-top:4px}
+.deck{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:14px}
+.card{perspective:1000px;border:0;background:none;padding:0;cursor:pointer;text-align:left;min-height:210px;display:block;width:100%}
+.card .in{position:relative;display:block;width:100%;height:100%;min-height:210px;transition:transform .5s;transform-style:preserve-3d}
+.card.flip .in{transform:rotateY(180deg)}
+.card .f,.card .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:14px 16px;display:flex;flex-direction:column;gap:10px;overflow:auto}
+.card .f{background-color:var(--paper);border:1px solid var(--fg);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.card .f .n{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.card .f .q{font-size:1.02rem;line-height:1.45}
+.card .f::after{content:"TAP TO TURN \2192";position:absolute;left:16px;bottom:10px;font-family:var(--f-mono);font-size:9px;letter-spacing:.1em;color:var(--blue)}
+.card .b{background:var(--blue);color:var(--on-blue);transform:rotateY(180deg);border:1px solid var(--blue)}
+.card .b .a{font-size:1.15rem;line-height:1.35}
+.card .b .x{font-size:.92rem;line-height:1.5;opacity:.9}
+.card:hover .f{border-color:var(--blue)}
+.seal{position:absolute;right:12px;top:12px;font-size:9px;color:var(--blue);border:1px solid var(--blue);padding:1px 5px;background:var(--paper);line-height:1.5}
+.card .f .n{padding-right:96px}
+@media (prefers-reduced-motion: reduce){.card .in{transition:none}}
+
+.practice{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:32px 56px;align-items:start;margin-top:22px}
+@media (max-width:800px){.practice{grid-template-columns:1fr}}
+.practice .card{min-height:280px}.practice .card .in{min-height:280px}
+.pbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pbtns button{border:1px solid var(--fg);background:var(--paper);padding:5px 14px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border-radius:3px}
+.pbtns button.pri{border-color:var(--blue);color:var(--blue)}
+.pbtns button:hover{background:var(--blue-soft)}
+.score{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted);margin-top:10px;font-variant-numeric:tabular-nums}
+
+.check ul{columns:2 320px;column-gap:40px;padding-left:1.1em}
+.check li{break-inside:avoid;margin-bottom:6px}
+.src{font-size:.9rem;color:var(--muted)}
+.src ul{columns:3 260px;column-gap:28px;padding-left:1.1em}
+.src li{break-inside:avoid;margin-bottom:3px;overflow-wrap:anywhere}
+footer{padding-top:36px;font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+.totop{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;
+  font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--blue);background:var(--paper);border:1px solid var(--blue);padding:6px 10px;border-radius:3px}
+
+:root{--ok:#0f7a3d;--ok-soft:#e3f4ea;--warn-soft:#fbe9df;--mark:#e0a400}
+
+.wrap{max-width:980px}
+[hidden]{display:none!important}
+.intro2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;padding-block:28px 8px}
+@media (max-width:860px){.intro2{grid-template-columns:1fr}}
+.rules{margin-top:18px;border-top:1px solid var(--fg)}
+.rules div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px dotted var(--muted);font-size:.98rem}
+.rules b{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:400;color:var(--muted);padding-top:4px}
+.bp{list-style:none;margin:16px 0 0;padding:0}
+.bp li{display:flex;align-items:baseline;gap:8px;padding:4px 0;font-size:.98rem}
+.bp .n{font-family:var(--f-mono);font-size:11px;color:var(--muted);min-width:2em}
+.bp .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:12px}
+.bp .c{font-family:var(--f-mono);font-size:10px;letter-spacing:.06em;color:var(--muted);text-align:right}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{border:1px solid var(--fg);background:var(--paper);padding:8px 16px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border-radius:3px;color:var(--fg)}
+.btn.pri{border-color:var(--blue);background:var(--blue);color:var(--on-blue)}
+.btn:hover{border-color:var(--blue)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.sm{padding:5px 12px}
+/* test screen */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:15;background:var(--bg);border-bottom:1px solid var(--fg);padding:10px 0;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.top .mode{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.top .clock{font-family:var(--f-pixel);font-size:1.5rem;color:var(--blue);font-variant-numeric:tabular-nums;line-height:1}
+.top .clock.low{color:var(--warn)}
+.top .sp{flex:1}
+.top .cnt{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted)}
+.qwrap{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:28px 40px;padding-top:24px;align-items:start}
+@media (max-width:860px){.qwrap{grid-template-columns:1fr}}
+.qmeta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.qmeta .no{font-family:var(--f-pixel);font-size:1.6rem;color:var(--blue);line-height:1;margin-right:8px}
+.tag{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--rule);padding:0 6px;color:var(--muted);line-height:1.8;background:var(--paper)}
+.tag.news{border-color:var(--blue);color:var(--blue)}
+.tag.chk{border:1px dashed var(--warn);color:var(--warn)}
+.qtext{margin-top:14px;font-size:1.12rem;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
+.opts{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px}
+.opt{width:100%;text-align:left;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:start;border:1px solid var(--rule);background:var(--paper);padding:10px 12px;cursor:pointer;font:inherit;font-size:1.02rem;line-height:1.45;color:var(--fg);border-radius:2px}
+.opt:hover{border-color:var(--blue)}
+.opt .l{font-family:var(--f-mono);font-size:12px;color:var(--muted);padding-top:3px}
+.opt.sel{border-color:var(--blue);background:var(--blue-soft)}
+.opt.sel .l{color:var(--blue)}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--warn);background:var(--warn-soft)}
+.opt[disabled]{cursor:default}
+.expl{margin-top:16px;border-left:2px solid var(--blue);padding:6px 0 6px 14px;font-size:.98rem;line-height:1.6}
+.expl .v{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.expl .v.ok{color:var(--ok)} .expl .v.no{color:var(--warn)}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding-top:14px;border-top:1px dotted var(--muted)}
+.nav .sp{flex:1}
+.pal h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin-top:10px}
+.grid button{aspect-ratio:1;border:1px solid var(--rule);background:var(--paper);font-family:var(--f-mono);font-size:10px;cursor:pointer;padding:0;color:var(--muted);border-radius:2px;min-width:0}
+.grid button.ans{background:var(--blue);border-color:var(--blue);color:var(--on-blue)}
+.grid button.mk{box-shadow:inset 0 -3px 0 var(--mark)}
+.grid button.cur{outline:2px solid var(--fg);outline-offset:1px}
+.grid button.r{background:var(--ok);border-color:var(--ok);color:var(--on-blue)}
+.grid button.w{background:var(--warn);border-color:var(--warn);color:var(--on-blue)}
+.pal .key{font-size:.85rem;color:var(--muted);margin-top:10px;line-height:1.5}
+@media (max-width:860px){.grid{grid-template-columns:repeat(10,minmax(0,1fr))}}
+/* result */
+.big4{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));border-top:1px solid var(--fg);margin-top:22px}
+.big4 div{padding:14px 12px 14px 0;border-bottom:1px dotted var(--muted)}
+.big4 .b{font-family:var(--f-pixel);font-size:2rem;color:var(--blue);line-height:1}
+.big4 p{font-size:.9rem;color:var(--muted);margin-top:6px}
+.sec{margin-top:26px;border-top:1px solid var(--fg)}
+.sec .row{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,.6fr)) minmax(0,1.4fr);gap:6px 12px;padding:8px 0;border-bottom:1px dotted var(--muted);align-items:center;font-size:.95rem}
+.sec .row.h{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.sec .row .num{font-family:var(--f-mono);font-size:12px;font-variant-numeric:tabular-nums}
+.bar2{height:6px;background:var(--grid);position:relative}
+.bar2 i{position:absolute;left:0;top:0;bottom:0;background:var(--blue)}
+@media (max-width:640px){.sec .row{grid-template-columns:minmax(0,1fr) repeat(3,minmax(0,.5fr))}.sec .row .hm{display:none}}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-top:28px}
+.filters button[aria-pressed="true"]{border-color:var(--blue);color:var(--blue);background:var(--blue-soft)}
+.rv{margin-top:12px;border-top:1px solid var(--fg)}
+.rvq{padding:16px 0;border-bottom:1px dotted var(--muted)}
+.rvq .qtext{font-size:1.02rem;margin-top:8px}
+.rvq ol{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:3px;font-size:.97rem}
+.rvq li{padding-left:28px;position:relative;overflow-wrap:anywhere}
+.rvq li .l{position:absolute;left:0;font-family:var(--f-mono);font-size:11px;color:var(--muted);top:3px}
+.rvq li.ok{color:var(--ok);font-weight:600}
+.rvq li.bad{color:var(--warn);text-decoration:line-through}
+.st{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:0 6px;line-height:1.8;border:1px solid}
+.st.r{color:var(--ok)} .st.w{color:var(--warn)} .st.s{color:var(--muted)}
+
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:16;background:var(--bg)}
+.cf{position:fixed;inset:0;z-index:30;background:color-mix(in srgb,var(--fg) 35%,transparent);display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-left,0px))}
+.cf .box{background:var(--paper);border:1px solid var(--fg);max-width:420px;width:100%;padding:22px 22px 18px;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.cf .box h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400}
+.cf .box p{margin-top:10px;font-size:1.05rem;line-height:1.5}
+.cf .btns{margin-top:18px}
+body.testing .totop{display:none}
+@media (max-width:640px){
+  body{font-size:17px}
+  .util{gap:8px}
+  .mast h1{font-size:2.3rem}
+  .top{gap:6px 12px;padding:8px 0}
+  .top .mode{display:none}
+  .top .clock{font-size:1.25rem}
+  .qwrap{padding-top:16px;gap:24px}
+  .qtext{font-size:1.06rem}
+  .opt{padding:12px 10px;grid-template-columns:28px minmax(0,1fr);min-height:48px}
+  .nav{position:sticky;bottom:0;z-index:12;background:var(--bg);margin-top:16px;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .nav .sp{display:none}
+  .nav #b-prev{order:1}.nav #b-next{order:2}.nav #b-clear{order:3}.nav #b-mark{order:4}.nav #b-show{order:5;grid-column:1/-1}
+  .nav .btn{padding:10px 8px;text-align:center}
+  .nav #b-prev,.nav #b-next{padding:13px 8px;font-size:12px}
+  .grid{gap:4px}
+  .grid button{font-size:11px}
+  .rules div{grid-template-columns:1fr;gap:2px}
+  .btns .btn{flex:1 1 100%;padding:12px 16px}
+}
+.pass{margin-top:14px;border-left:2px solid var(--blue);padding:10px 14px;background:var(--paper);font-size:1rem;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
+details.pass summary{cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.qfig{margin-top:14px;border:1px dashed var(--rule);padding:12px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.qfig svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}
+.send{margin-top:24px;border:1px dashed var(--rule);padding:16px 16px 14px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.send h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400}
+.send p{margin-top:8px;font-size:1rem;line-height:1.55}
+.send .btns{margin-top:12px;align-items:center}
+.send .cmsg{font-family:var(--f-mono);font-size:11px;letter-spacing:.04em;color:var(--ok)}
+.send textarea{display:block;width:100%;box-sizing:border-box;margin-top:12px;font-family:var(--f-mono);font-size:12px;line-height:1.5;border:1px solid var(--rule);background:var(--paper);color:var(--fg);padding:10px;resize:vertical;white-space:pre-wrap;overflow-wrap:anywhere}
+</style>
+<body>
+<div class="page wrap">
+<div class="util"><span>OPSC ASO 2027 · Paper II (B) · Mathematics · Mock 08</span></div>
+
+<!-- START -->
+<section class="screen" id="s-start">
+<header class="mast"><h1>Maths M08</h1>
+<p class="tag">50 questions, 50 marks, in the <b>2021 paper's mix</b>:<br>17 arithmetic, 14 algebra, 3 mensuration, 16 statistics and probability.<br>Moderate level, <b>all new</b>.</p></header>
+<div class="orn" aria-hidden="true">· · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · ·</div>
+<div class="intro2">
+<div>
+<p class="lead dropcap">This is a standard full Maths paper on the 2021 plan, at the 2021 level: Class 10 ideas, one to three short steps, nothing that needs more than a minute and a half. The mix is the 2021 mix: arithmetic and statistics with probability make up two thirds of the paper, algebra a little over a quarter and mensuration only three questions. Each question is worth one mark and a wrong answer costs a quarter mark.</p>
+<p class="lead" style="margin-top:14px">Nothing is carried over from your earlier mocks. Five questions are real 2021 questions word for word (Q59, Q81, Q89, Q95, Q98) and the other 45 are new. Give each question about 50 seconds: if it needs more, mark it and come back. In the last five minutes, guess where you can cross out one option. Press Copy answers at the end to get a report you can paste into the chat.</p>
+<div class="rules">
+<div><b>Paper</b><span>50 questions · 45 minutes · 50 marks</span></div>
+<div><b>Marking</b><span>+1 for a right answer, −0.25 for a wrong one, 0 for a skipped one</span></div>
+<div><b>Exam mode</b><span>Timer on. No answers until you submit. The test submits itself when time runs out.</span></div>
+<div><b>Practice</b><span>No timer. The answer and a plain-English reason show as soon as you pick.</span></div>
+<div><b>After the test</b><span>Press “Copy answers” on the result page and paste the report into the chat. Claude will bring back what you got wrong or skipped.</span></div>
+<div><b>Tags</b><span><span class="tag news">2026</span> needs recent news · <span class="tag chk">Check</span> based on one news report, so confirm before the exam</span></div>
+</div>
+<div class="btns">
+<button class="btn pri" id="b-exam">Start exam mode · 45 min</button>
+<button class="btn" id="b-prac">Start practice mode</button>
+<button class="btn" id="b-resume" hidden>Resume saved attempt</button>
+</div>
+</div>
+<div>
+<div class="tochead"><h2>Blueprint.</h2><span class="line"></span><span class="r"><span>50</span> questions</span></div>
+<ol class="bp"><li><span class="n">17</span><span>Arithmetic</span><span class="dots"></span><span class="c"></span></li><li><span class="n">14</span><span>Algebra</span><span class="dots"></span><span class="c"></span></li><li><span class="n">03</span><span>Mensuration</span><span class="dots"></span><span class="c"></span></li><li><span class="n">16</span><span>Statistics &amp; Probability</span><span class="dots"></span><span class="c"></span></li></ol>
+<p class="src" style="margin-top:14px">Topic counts copy the 2021 paper (17 arithmetic, 14 algebra, 3 mensuration, 16 statistics and probability). The 2025 mix is not used here.</p>
+</div>
+</div>
+</section>
+
+<!-- TEST -->
+<section class="screen" id="s-test" hidden>
+<div class="top">
+<span class="mode" id="t-mode">Exam mode</span>
+<span class="clock" id="t-clock">45:00</span>
+<span class="sp"></span>
+<span class="cnt" id="t-cnt">0 / 50 answered</span>
+<button class="btn sm pri" id="b-submit">Submit test</button>
+</div>
+<div class="qwrap">
+<div>
+<div class="qmeta" id="q-meta"></div>
+<div class="pass" id="q-pass" hidden></div>
+<div class="qtext" id="q-text"></div>
+<div class="qfig" id="q-fig" hidden></div>
+<ol class="opts" id="q-opts"></ol>
+<div id="q-expl"></div>
+<div class="nav">
+<button class="btn sm" id="b-prev">← Previous</button>
+<button class="btn sm" id="b-clear">Clear answer</button>
+<button class="btn sm" id="b-show" hidden>Show answer</button>
+<button class="btn sm" id="b-mark">Mark for review</button>
+<span class="sp"></span>
+<button class="btn sm pri" id="b-next">Next →</button>
+</div>
+</div>
+<aside class="pal">
+<h3>All questions</h3>
+<div class="grid" id="grid"></div>
+<p class="key">Blue = answered · yellow line = marked for review · outlined = current question.</p>
+</aside>
+</div>
+<div class="cf" id="cf" hidden role="dialog" aria-modal="true" aria-labelledby="cf-h"><div class="box"><h3 id="cf-h">Submit test</h3><p id="cf-msg"></p><div class="btns"><button class="btn pri" id="cf-yes">Submit now</button><button class="btn" id="cf-no">Keep going</button></div></div></div>
+</section>
+
+<!-- RESULT -->
+<section class="screen" id="s-result" hidden>
+<div class="sectrule" style="margin-top:28px"><span class="eyebrow">Result</span><span class="line"></span><span class="eyebrow" id="r-mode"></span></div>
+<h2 style="font-size:clamp(1.7rem,3vw,2.3rem)">Your score.</h2>
+<div class="big4" id="r-big"></div>
+<p class="prose" id="r-note" style="margin-top:16px"></p>
+<div class="send">
+<h3>Send your answers to Claude</h3>
+<p>Copy this report and paste it into the chat. It lists every wrong and skipped question with your choice and the right answer, so the next mock can bring those back.</p>
+<div class="btns"><button class="btn pri" id="b-copy">Copy answers</button><span class="cmsg" id="copy-msg" aria-live="polite"></span></div>
+<textarea id="r-copy" readonly rows="9" aria-label="Answer report"></textarea>
+</div>
+<div class="sec" id="r-sec"></div>
+<div class="filters" role="toolbar" aria-label="Review filter">
+<button class="btn sm" data-f="all" aria-pressed="true">All</button>
+<button class="btn sm" data-f="w" aria-pressed="false">Wrong</button>
+<button class="btn sm" data-f="s" aria-pressed="false">Skipped</button>
+<button class="btn sm" data-f="r" aria-pressed="false">Right</button>
+<button class="btn sm" data-f="n" aria-pressed="false">2026 news</button>
+</div>
+<div class="rv" id="r-list"></div>
+<div class="btns"><button class="btn" id="b-again">Start again</button></div>
+</section>
+
+<footer>OPSC ASO 2027 · ASO Maths Mock 08 (2021 pattern, 50 marks) · built 3 Dec 2026 from the official syllabus and the 2018, 2021 and 2025 papers. Questions tagged Check rest on facts that could not be confirmed: check them before the exam.</footer>
+</div>
+<a class="totop" href="#">Top ↑</a>
+<script>
+var Q = [{"s": "Arithmetic", "q": "√0.0729 = ?", "o": ["0.027", "2.7", "0.27", "0.207"], "a": 2, "e": "0.0729 = 729/10,000, and 729 = 27² and 10,000 = 100². So √0.0729 = 27/100 = 0.27. Check: 0.27 × 0.27 = 0.0729 ✓ (four decimal places from two plus two). Trap: 0.027 and 2.7 have the right digits but the point in the wrong place. Slot: Q63 of 2021 (roots of decimals). Next: √1.5625 (= 1.25) or √(0.0169 × 100).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The H.C.F. of two numbers is 12 and their L.C.M. is 144. If one of the numbers is 48, the other number is:", "o": ["24", "72", "12", "36"], "a": 3, "e": "For two numbers, the product of the numbers = H.C.F. × L.C.M. So 48 × other = 12 × 144 = 1,728 and the other = 1,728 ÷ 48 = 36. Check: H.C.F. of 48 and 36 is 12 ✓ and their L.C.M. is 144 ✓. Trap: 72 is half of the L.C.M. and 12 is the H.C.F. itself. Slot: Q52 and Q53 of 2021 (H.C.F. and L.C.M.). Next: two numbers when their sum, H.C.F. and L.C.M. are given.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The value of (4.2 × 0.03) ÷ 0.007 is:", "o": ["0.18", "180", "1.8", "18"], "a": 3, "e": "Multiply the top first: 4.2 × 0.03 = 0.126. Then 0.126 ÷ 0.007 = 126 ÷ 7 = 18. Quick way to place the point: 4.2 × 3 = 12.6, so with two decimal places 0.126; dividing by 0.007 moves the point three places the other way. Trap: 1.8 and 180 are the same digits with the point in the wrong place. Slot: Q54 of 2021 (decimals). Next: 0.0144 ÷ 0.012, or 0.6 × 0.06 × 0.006.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The value of (7.5² − 2.5²) ÷ 5 is:", "o": ["12.5", "50", "6.25", "10"], "a": 3, "e": "The top is a difference of squares: 7.5² − 2.5² = (7.5 − 2.5)(7.5 + 2.5) = 5 × 10 = 50. Then 50 ÷ 5 = 10. Check by hand: 56.25 − 6.25 = 50 ✓. Trap: 50 forgets the final division. Slot: Q55 of 2021 (an identity with decimals). Next: (6.4² − 3.6²) ÷ 2.8, or a sum of squares such as 8.5² + 1.5² + 2 × 8.5 × 1.5.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The recurring decimal 0.4545... (45 repeating) is equal to the fraction:", "o": ["9/20", "4/9", "45/100", "5/11"], "a": 3, "e": "Let x = 0.4545... Two digits repeat, so multiply by 100: 100x = 45.4545.... Subtract: 99x = 45, so x = 45/99 = 5/11. Check: 5 ÷ 11 = 0.4545... ✓. Trap: 45/100 is 0.45 exactly, with nothing repeating. Slot: Q56 of 2021 (recurring decimals). Next: 0.1666... (one digit not repeating), or the sum of two recurring decimals.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "In an election between two candidates, one candidate got 45% of the votes and lost by 1,200 votes. The total number of votes cast was:", "o": ["24,000", "13,200", "10,000", "12,000"], "a": 3, "e": "The winner got 100 − 45 = 55%. The gap is 55 − 45 = 10% of the votes, and 10% = 1,200. So the total = 1,200 ÷ 0.10 = 12,000. Trap: 24,000 takes 5% as the gap. Slot: Q58 of 2021 (percent of a total). Next: the number of votes the winner got (6,600).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "11 oranges are bought for Rs. 10 and 10 oranges for Rs. 11. What is the gain in percentage?", "o": ["21%", "10%", "20%", "11%"], "a": 0, "e": "Past question (2021 Q59), asked again. Work with the same number of oranges. Cost of 1 orange = 10/11 rupees. Selling price of 1 orange = 11/10 rupees. Gain % = (11/10 − 10/11) ÷ (10/11) × 100 = (121 − 100)/100 × 100 = 21%. Check with 110 oranges: cost = 100 and selling price = 121, so the gain is 21 on 100. Trap: 10% is the difference in the rupee figures (11 − 10) taken as a percent. Slot: Q59 of 2021, asked word for word. Next: 8 articles bought for Rs. 9 and 9 sold for Rs. 8.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A trader sells two articles at Rs. 1,200 each. On one he gains 20% and on the other he loses 20%. His net loss in rupees is:", "o": ["Rs. 100", "Rs. 240", "Rs. 0", "Rs. 120"], "a": 0, "e": "Gain 20%: cost = 1,200 ÷ 1.2 = Rs. 1,000. Loss 20%: cost = 1,200 ÷ 0.8 = Rs. 1,500. Total cost = Rs. 2,500 and total selling price = Rs. 2,400. Net loss = Rs. 100 (which is 4%). Trap: 'no loss, no gain' feels right because the percents are equal, but the loss is on a larger cost price. Slot: Q59 of 2021 (profit and loss). Next: the same with a gain and a loss of 10% (a loss of 1%).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "At what rate percent per annum will a sum of money double itself in 8 years at simple interest?", "o": ["15%", "8%", "12.5%", "10%"], "a": 2, "e": "If the sum doubles, the interest is equal to the sum. So P = P × R × 8 ÷ 100 and R = 100 ÷ 8 = 12.5%. Trap: 8% mixes up the rate and the time. Slot: Q60 of 2021 (interest). Next: in how many years will a sum become three times at 10% per annum (20 years).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "12 men working 8 hours a day can finish a piece of work in 9 days. In how many days will 6 men working 12 hours a day finish the same work?", "o": ["9 days", "12 days", "6 days", "18 days"], "a": 1, "e": "The work is measured in man-hours: 12 × 8 × 9 = 864. The second group does 6 × 12 = 72 man-hours a day. Days = 864 ÷ 72 = 12. Trap: 18 days only halves the men and forgets that they work longer each day. Slot: Q61 of 2021 (work). Next: how many men are needed to finish the work in 6 days working 9 hours a day.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A train 150 m long crosses a pole in 6 seconds. The time it takes to cross a bridge 350 m long is:", "o": ["20 seconds", "14 seconds", "24 seconds", "6 seconds"], "a": 0, "e": "Speed = 150 ÷ 6 = 25 m/s. To cross the bridge the train must travel its own length plus the bridge: 150 + 350 = 500 m. Time = 500 ÷ 25 = 20 seconds. Trap: 14 seconds uses only the bridge length (350 ÷ 25). Slot: Q62 of 2021 (speed and time). Next: the speed of a train that crosses a 200 m platform in 20 seconds.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "Three numbers are in the ratio 1 : 2 : 3 and the sum of their squares is 504. The largest number is:", "o": ["12", "6", "24", "18"], "a": 3, "e": "Let the numbers be k, 2k and 3k. Their squares add to k² + 4k² + 9k² = 14k² = 504, so k² = 36 and k = 6. The numbers are 6, 12 and 18, and the largest is 18. Check: 36 + 144 + 324 = 504 ✓. Trap: 6 is k, the smallest number. Slot: Q67 of 2021 (ratio and proportion). Next: the sum of the numbers (= 36).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The value of √(7 + 4√3) is:", "o": ["7 + √3", "4 + √3", "2 − √3", "2 + √3"], "a": 3, "e": "Try to write 7 + 4√3 as a perfect square (a + b)² = a² + b² + 2ab. Take 4√3 = 2 × 2 × √3, so a = 2 and b = √3. Then a² + b² = 4 + 3 = 7 ✓. So 7 + 4√3 = (2 + √3)², and its square root is 2 + √3. Trap: 2 − √3 is smaller than 1; the root of a number bigger than 7 must be bigger than 2. Slot: Q63 of 2021 (roots and surds). Next: √(11 − 6√2) = 3 − √2, or √(6 + 2√5).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "If 2^(x + 3) − 2^(x + 1) = 192, then x = ?", "o": ["5", "6", "4", "3"], "a": 0, "e": "Take 2^(x + 1) common: 2^(x + 1) × (2² − 1) = 192, so 2^(x + 1) × 3 = 192 and 2^(x + 1) = 64 = 2⁶. So x + 1 = 6 and x = 5. Check: 2⁸ − 2⁶ = 256 − 64 = 192 ✓. Trap: 6 is x + 1, not x. Slot: Q65 of 2021 (indices). Next: 3^(x + 2) + 3^x = 90 (x = 2).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "For every natural number n, the number n³ − n is always divisible by:", "o": ["9", "6", "12", "8"], "a": 1, "e": "n³ − n = n(n − 1)(n + 1), which is the product of three consecutive numbers. Among any three in a row, one is a multiple of 3 and at least one is even, so the product is divisible by 2 × 3 = 6. Check: for n = 2 the value is 6, which is not divisible by 8, 12 or 9, so only 6 works for every n. Slot: Q66 of 2021 (6n² + 6n is divisible by 12; the same idea). Next: n² + n is always even, or n(n + 1)(n + 2) is divisible by 6.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The third proportional to 4 and 6 is:", "o": ["8", "12", "9", "3"], "a": 2, "e": "If a, b and c are in continued proportion, a : b = b : c, so c = b² ÷ a = 36 ÷ 4 = 9. Check: 4 : 6 = 6 : 9 because both are 2 : 3 ✓. Trap: 8 is the fourth proportional of 4, 6 and 12 mixed up with this one, and 3 is 6 ÷ 2. Slot: Q68 of 2021 (proportion; the fourth proportional was asked). Next: the mean proportional between 4 and 9 (= 6).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A man walks to his office at 5 km/h and reaches 12 minutes late. If he walks at 6 km/h he reaches exactly on time. The distance of the office is:", "o": ["6 km", "7.2 km", "5 km", "12 km"], "a": 0, "e": "Let the distance be d km. Time at 5 km/h minus time at 6 km/h = 12 minutes = 1/5 hour. So d/5 − d/6 = 1/5, which is d/30 = 1/5, so d = 6 km. Check: 6/5 hour = 72 minutes and 6/6 = 60 minutes, and the gap is 12 minutes ✓. Trap: 12 km takes the 12 minutes as 12. Slot: Q62 of 2021 (speed and time). Next: the same when he is 10 minutes late at one speed and 5 minutes early at the other.", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "If the sum of the roots of the equation 2x² − (k + 1)x + 6 = 0 is 5, then k = ?", "o": ["5", "10", "9", "−11"], "a": 2, "e": "For ax² + bx + c = 0 the sum of the roots is −b/a. Here −b/a = (k + 1)/2. Set it equal to 5: k + 1 = 10 and k = 9. Check: the equation becomes 2x² − 10x + 6 = 0, with roots adding to 10/2 = 5 ✓. Trap: 10 is k + 1, not k. Slot: Q64 of 2021 (quadratics from roots). Next: the product of the roots is 3, so the roots are not asked directly; or the sum equal to the product.", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "The roots of the equation 2x² − 6x + 5 = 0 are:", "o": ["real and equal", "not real", "rational and distinct", "real and distinct"], "a": 1, "e": "The discriminant is b² − 4ac = 36 − 40 = −4. A negative discriminant means the equation has no real roots. Trap: 'real and distinct' needs D > 0, and 'real and equal' needs D = 0. Slot: Q72 of 2021 (discriminant). Next: the value of k for which kx² − 6x + 9 = 0 has equal roots (k = 1).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "If 2x + y = 11 and x − y = 1, then x² + y² = ?", "o": ["13", "17", "5", "25"], "a": 3, "e": "Add the two equations: 3x = 12, so x = 4. Then y = x − 1 = 3. So x² + y² = 16 + 9 = 25. Check: 2 × 4 + 3 = 11 ✓. Trap: 17 is 16 + 1, which takes y = 1. Slot: Q71 of 2021 (a pair of linear equations). Next: the value of xy (= 12).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "For what value of a does the pair of equations ax + 6y = 5 and 4x + 3y = 7 not have a unique solution?", "o": ["8", "2", "12", "4"], "a": 0, "e": "A pair has no unique solution when a₁/a₂ = b₁/b₂. Here a/4 = 6/3 = 2, so a = 8. Check: with a = 8 the first equation is 8x + 6y = 5, which is parallel to 8x + 6y = 14 (twice the second), and 5 ≠ 14, so there is no solution at all. Trap: 2 is the ratio 6/3, not a. Slot: Q71 and Q73 of 2021 (kinds of solutions). Next: the value of a for which the pair has exactly one solution (any a other than 8).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "The 10th term of an A.P. is 52, and its 17th term is 20 more than its 13th term. The first term is:", "o": ["5", "9", "7", "3"], "a": 2, "e": "The 17th term minus the 13th term = 4 steps = 4d = 20, so d = 5. The 10th term is a + 9d = 52, so a = 52 − 45 = 7. Check: the terms are 7, 12, 17, ..., and the 10th is 7 + 45 = 52 ✓. Trap: 5 is the common difference. Slot: Q74 to Q76 of 2021 (A.P. terms). Next: the 18th term of this A.P. (= 92).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "The sum of the first 16 terms of an A.P. whose first term is 4 and common difference is 5 is:", "o": ["1,328", "332", "664", "680"], "a": 2, "e": "S₁₆ = 16/2 × [2 × 4 + 15 × 5] = 8 × [8 + 75] = 8 × 83 = 664. Check by the last term: the 16th term is 4 + 75 = 79, and 16/2 × (4 + 79) = 664 ✓. Trap: 1,328 forgets the ÷ 2. Slot: Q75 of 2021 (sum of n terms). Next: the sum from the 5th to the 10th term, or the first term when the sum is given.", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "Which term of the A.P. 3, 8, 13, 18, ... is 78?", "o": ["17th", "16th", "14th", "15th"], "a": 1, "e": "Here a = 3 and d = 5. The n-th term is 3 + (n − 1) × 5 = 78, so (n − 1) × 5 = 75, n − 1 = 15 and n = 16. Check: the 16th term is 3 + 15 × 5 = 78 ✓. Trap: 15th forgets the '+ 1'. Slot: Q74 to Q76 of 2021 (A.P.). Next: is 100 a term of this A.P.? (No: 97 is not a multiple of 5.)", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "In a class of 60 students, 35 like cricket, 28 like football and 8 like neither. The number of students who like both games is:", "o": ["11", "27", "19", "7"], "a": 0, "e": "Those who like at least one game = 60 − 8 = 52. Add the two groups and take away the overlap that was counted twice: 35 + 28 − both = 52, so both = 63 − 52 = 11. Check: cricket only = 24, football only = 17, both = 11 and neither = 8, which adds to 60 ✓. Trap: 7 forgets those who like neither (63 − 56). Slot: Q78 of 2021 (sets). Next: the number who like cricket only (24).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "In a group of 500 students, 300 can speak Odia and 250 can speak Hindi. Every student speaks at least one of the two languages. The number of students who can speak Odia only is:", "o": ["50", "200", "300", "250"], "a": 3, "e": "Students who speak Hindi (with or without Odia) = 250. So those who speak Odia only = 500 − 250 = 250. Check: both = 300 + 250 − 500 = 50, so Odia only = 300 − 50 = 250 ✓. Trap: 200 is Hindi-only (250 − 50) mixed up with Odia-only. Slot: Q78 of 2021 (Hindi only). Next: the number of students who speak both (50).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "If x + 1/x = 5, then x² + 1/x² = ?", "o": ["25", "21", "23", "27"], "a": 2, "e": "Square both sides: (x + 1/x)² = x² + 2 + 1/x² = 25. So x² + 1/x² = 25 − 2 = 23. Trap: 25 forgets to take away the 2. Slot: Q55 of 2021 (identities). Next: x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 125 − 15 = 110.", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "If the determinant |2, x; 3, 5| equals 4, then x = ?", "o": ["2", "6", "−2", "14/3"], "a": 0, "e": "For |a, b; c, d| the value is ad − bc. Here 2 × 5 − x × 3 = 10 − 3x. Set it equal to 4: 3x = 6, so x = 2. Trap: 14/3 comes from 10 + 4 = 3x with the sign wrong. Slot: Q69 of 2021 (determinants). Next: the value of x for which |x, 2; 3, 4| = 10.", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "If 9^(x − 1) = 27^(x − 2), then x = ?", "o": ["6", "3", "4", "2"], "a": 2, "e": "Write both sides with base 3: 9 = 3² and 27 = 3³. So 3^(2(x − 1)) = 3^(3(x − 2)). The powers are equal: 2x − 2 = 3x − 6, so x = 4. Check: 9³ = 729 and 27² = 729 ✓. Trap: 6 comes from solving 2x = 3x − 6 after forgetting the −2. Slot: Q65 of 2021 (indices). Next: 4^(x + 1) = 8^(x − 1) (x = 5).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "A taxi charges a fixed amount plus a fixed rate for every km. The fare for 10 km is Rs. 105 and for 15 km is Rs. 155. The fare for 25 km is:", "o": ["Rs. 205", "Rs. 230", "Rs. 275", "Rs. 255"], "a": 3, "e": "The extra 5 km cost 155 − 105 = Rs. 50, so the rate is Rs. 10 per km. The fixed charge = 105 − 10 × 10 = Rs. 5. For 25 km: 5 + 25 × 10 = Rs. 255. Trap: Rs. 205 is the fare for 20 km (155 + 50), not 25 km. Slot: Q71 of 2021 (a linear pair in words). Next: the distance for a fare of Rs. 305.", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "The sum of the first n terms of an A.P. is 2n² + 3n. The 10th term of the A.P. is:", "o": ["43", "39", "41", "230"], "a": 2, "e": "The n-th term = Sₙ − Sₙ₋₁. S₁₀ = 2 × 100 + 30 = 230 and S₉ = 2 × 81 + 27 = 189. So the 10th term = 230 − 189 = 41. Check: the first term is S₁ = 5 and the common difference is 4, so the 10th term is 5 + 9 × 4 = 41 ✓. Trap: 230 is the sum of 10 terms, not the 10th term. Slot: Q75 and Q76 of 2021 (sum of n terms to the n-th term). Next: the common difference (= 4) or the first term (= 5).", "k": "one", "n": false, "c": false}, {"s": "Mensuration", "q": "The angle of elevation of the top of a pole from a point 20 m away from its foot is 60°. The height of the pole is:", "o": ["10√3 m", "20√3 m", "20/√3 m", "20 m"], "a": 1, "e": "In the right triangle, tan 60° = height ÷ distance, so height = 20 × tan 60° = 20 × √3 = 20√3 m (about 34.6 m). Trap: 20/√3 m is the height for an angle of 30° (tan 30° = 1/√3), so it mixes up tan 30° and tan 60°. Slot: Q86 of 2021 (heights and angles). Next: the length of the shadow when the sun's elevation is 45°.", "k": "one", "n": false, "c": false}, {"s": "Mensuration", "q": "The perimeter of a semicircular park of radius 7 m (including the straight edge) is (take π = 22/7):", "o": ["22 m", "44 m", "36 m", "29 m"], "a": 2, "e": "The curved part is half of the circle: π r = 22/7 × 7 = 22 m. The straight edge is the diameter = 14 m. Total = 22 + 14 = 36 m. Trap: 22 m is only the curved part, and 44 m is the whole circle. Slot: Q87 of 2021 (circle and semicircle). Next: the area of the park (77 m²), or the cost of fencing it.", "k": "one", "n": false, "c": false}, {"s": "Mensuration", "q": "A cylindrical tank has a radius of 7 m and a height of 5 m. Its capacity in litres is (take π = 22/7; 1 m³ = 1,000 litres):", "o": ["1,54,000", "7,70,000", "77,000", "3,85,000"], "a": 1, "e": "Volume = π r² h = 22/7 × 7 × 7 × 5 = 770 m³. Each m³ is 1,000 litres, so the capacity = 770 × 1,000 = 7,70,000 litres. Trap: 77,000 slips a zero, and 1,54,000 is 22/7 × 49 (the base area) × 1,000. Slot: Q88 of 2021 (volume). Next: the curved surface area of the tank (220 m²).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "If a number is selected from the numbers 1 to 25, then find the probability that it is a prime number:", "o": ["9/25", "11/25", "8/25", "10/25"], "a": 0, "e": "Past question (2021 Q81), asked again. The prime numbers up to 25 are 2, 3, 5, 7, 11, 13, 17, 19 and 23: nine of them. The probability is 9/25. Trap: 1 is not a prime, and 2 is the only even prime; leaving out 2 gives 8/25. Slot: Q81 of 2021, asked word for word. Next: a number from 1 to 30 (10 primes) or a number that is neither prime nor composite.", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "Two coins are tossed together. The probability of getting at most one head is:", "o": ["2/3", "3/4", "1/2", "1/4"], "a": 1, "e": "The 4 outcomes are HH, HT, TH, TT. At most one head means 0 or 1 head: HT, TH, TT, which is 3 outcomes. The probability is 3/4. Trap: 1/4 is the chance of two heads (HH only), and 1/2 is the chance of exactly one head. Slot: Q90 of 2021 (coins). Next: at least one head (3/4 as well), or two heads (1/4).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "A card is drawn at random from a well-shuffled pack of 52 cards. The probability that it is a red face card (king, queen or jack) is:", "o": ["3/26", "1/13", "1/26", "3/13"], "a": 0, "e": "The face cards are king, queen and jack in each of 4 suits: 12 in all, and half of them (the hearts and the diamonds) are red: 6. The probability is 6/52 = 3/26. Trap: 3/13 counts all the 12 face cards; 1/26 is the chance of a red king. Slot: Q81 and Q92 of 2021 (cards). Next: a black card that is not a face card.", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "A bag contains 4 red balls and 3 white balls. Two balls are drawn one after another without putting the first back. The probability that both are white is:", "o": ["1/7", "9/49", "2/7", "3/7"], "a": 0, "e": "The first ball is white with probability 3/7. If it is not put back, 2 white balls are left out of 6, so the second is white with probability 2/6. Both white = 3/7 × 2/6 = 6/42 = 1/7. Trap: 9/49 is the answer with replacement (3/7 × 3/7). Slot: Q85 of 2021 (two selections). Next: one red and one white (4/7).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "A and B are two independent events with P(A) = 0.4 and P(B) = 0.3. The probability that exactly one of them happens is:", "o": ["0.12", "0.7", "0.46", "0.58"], "a": 2, "e": "Exactly one happens means A only or B only. A only = 0.4 × (1 − 0.3) = 0.28. B only = (1 − 0.4) × 0.3 = 0.18. Add: 0.28 + 0.18 = 0.46. Trap: 0.7 is P(A) + P(B), which counts the case when both happen twice. And 0.58 is P(A or B) = 0.4 + 0.3 − 0.12. Slot: Q91 of 2021 (probability of events). Next: the probability that neither happens (0.42).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "A single letter is drawn at random from the word \"ASPIRATION\", the probability that it is a vowel is:", "o": ["3/5", "3/10", "2/5", "1/2"], "a": 3, "e": "Past question (2021 Q89), asked again. ASPIRATION has 10 letters: A, S, P, I, R, A, T, I, O, N. The vowels are A, I, A, I, O, which is 5 letters (repeats count). The probability is 5/10 = 1/2. Trap: 3/10 counts the different vowels only once (A, I, O), but each letter of the word is a separate chance. Slot: Q89 of 2021, asked word for word. Next: a consonant from the word EDUCATION, or the probability of the letter A.", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "Two dice are thrown together. The probability that the sum of the two numbers is greater than 9 is:", "o": ["1/12", "1/6", "5/36", "1/9"], "a": 1, "e": "The sums above 9 are 10, 11 and 12. Sum 10: (4,6), (5,5), (6,4). Sum 11: (5,6), (6,5). Sum 12: (6,6). That is 3 + 2 + 1 = 6 outcomes out of 36. 6/36 = 1/6. Trap: 5/36 forgets one of the pairs (the sum 10 has three pairs, not two), and 1/12 counts only 3 pairs. Slot: Q80 to Q92 of 2021 (dice). Next: the sum is less than 5 (6/36 = 1/6 again) or the sum is a multiple of 4.", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "A number is chosen at random from the numbers 1 to 30. The probability that it is a multiple of 4 or of 6 is:", "o": ["2/5", "1/2", "4/15", "1/3"], "a": 3, "e": "Multiples of 4 up to 30: 4, 8, 12, 16, 20, 24, 28, which is 7. Multiples of 6: 6, 12, 18, 24, 30, which is 5. The numbers 12 and 24 are in both lists, so take them away once: 7 + 5 − 2 = 10. The probability is 10/30 = 1/3. Trap: 2/5 (= 12/30) does not take away the common multiples. Slot: Q81 of 2021 (counting favourable cases). Next: a multiple of both 4 and 6 (= multiple of 12, 2/30 = 1/15).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "A die is rolled once. The probability that the number is a prime or an even number is:", "o": ["2/3", "5/6", "1/6", "1/2"], "a": 1, "e": "Primes on a die: 2, 3, 5. Even numbers: 2, 4, 6. Combine and count 2 only once: {2, 3, 4, 5, 6}, which is 5 numbers. The probability is 5/6. Trap: 1 is the only number left out; 6/6 would add 3 + 3 and count the 2 twice. Slot: Q92 of 2021 (a die). Next: a number that is neither prime nor even (1/6).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "The mean of the five observations x, x + 2, x + 4, x + 6 and x + 8 is 11. Then x = ?", "o": ["7", "11", "3", "9"], "a": 0, "e": "Add the five numbers: 5x + (2 + 4 + 6 + 8) = 5x + 20. The mean is (5x + 20) ÷ 5 = x + 4. So x + 4 = 11 and x = 7. Check: 7, 9, 11, 13, 15 have the mean 11 ✓ (the middle value in an evenly spaced list). Trap: 11 is the mean, which is the middle term, not the first. Slot: Q94 to Q97 of 2021 (mean). Next: the median of the same numbers (also 11).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "The median of the data 7, 3, 12, 9, 5, 15, 11, 4 is:", "o": ["9", "7", "8", "7.5"], "a": 2, "e": "First arrange in order: 3, 4, 5, 7, 9, 11, 12, 15. There are 8 numbers (an even count), so the median is the average of the 4th and 5th: (7 + 9) ÷ 2 = 8. Trap: taking the 4th or the 5th value alone (7 or 9) forgets the average; and the numbers must be sorted first. Slot: Q100 of 2021 (median, ungrouped in this form). Next: the median after adding the number 20 to the data (then the 5th value, 9).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "The range of the data 12, 7, 25, 18, 3, 30 is:", "o": ["33", "27", "30", "17"], "a": 1, "e": "Range = highest value − lowest value = 30 − 3 = 27. Trap: 33 adds them; 30 is the highest value only. Slot: Q94 to Q100 of 2021 (data and spread). Next: the range after removing the highest value (22).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "In a grouped data of 50 observations, the median class is 20–30. The cumulative frequency of the class before it is 15 and the frequency of the median class is 20. The median is:", "o": ["27.5", "25", "30", "20"], "a": 1, "e": "Use median = l + [(N/2 − cf) ÷ f] × h. Here l = 20, N/2 = 25, cf = 15, f = 20 and h = 10. Median = 20 + [(25 − 15) ÷ 20] × 10 = 20 + 5 = 25. Trap: 20 is only the lower limit of the class. Slot: Q100 of 2021 (median of a grouped table). Next: the same with N = 60, or finding the median class first.", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "The mean of the first six even natural numbers is:", "o": ["6", "12", "6.5", "7"], "a": 3, "e": "The numbers are 2, 4, 6, 8, 10, 12. Their sum is 42 and the mean is 42 ÷ 6 = 7. Shortcut: the mean of the first n even numbers is n + 1 = 7. Trap: 6 is the number of terms, and 12 is the last term. Slot: Q98 of 2021 (mean of the first few terms). Next: the mean of the first 10 odd numbers (= 10).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "What is the mean of 1st 5 multiples of 7?", "o": ["21", "28", "35", "14"], "a": 0, "e": "Past question (2021 Q98), asked again. The first five multiples of 7 are 7, 14, 21, 28 and 35. Their sum is 105 and the mean is 105 ÷ 5 = 21. Shortcut: for evenly spaced numbers the mean is the middle one (the 3rd), which is 21. Trap: 35 is the last multiple, and 28 is the 4th. Slot: Q98 of 2021, asked word for word. Next: the mean of the first 6 multiples of 5 (= 17.5).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "The average of 30 numbers is 12. The average of the first 20 of them is 11 and that of the next 9 is 10. The last number is:", "o": ["60", "50", "40", "30"], "a": 1, "e": "Past question (2021 Q95), asked again. Use totals. The sum of all 30 = 30 × 12 = 360. The first 20 add up to 20 × 11 = 220 and the next 9 to 9 × 10 = 90. The last number = 360 − 220 − 90 = 50. Trap: 30 averages the three groups' means without using the group sizes. Slot: Q95 of 2021, asked word for word. Next: the average of two numbers left out, or the 11th number of 21 numbers.", "k": "one", "n": false, "c": false}];
+(function(){
+  var SK="aso-maths-mock-2027-8";
+
+  var $=function(id){return document.getElementById(id)};
+  var L="ABCD", N=Q.length, DUR=45*60;
+  var st=null, tick=null;
+  function save(){ try{localStorage.setItem(SK,JSON.stringify(st));}catch(e){} }
+  function load(){ try{var s=JSON.parse(localStorage.getItem(SK)||"null"); return s;}catch(e){return null;} }
+  function clearSave(){ try{localStorage.removeItem(SK);}catch(e){} }
+  function show(id){ ["s-start","s-test","s-result"].forEach(function(x){$(x).hidden=(x!==id);}); document.body.classList.toggle("testing",id==="s-test"); window.scrollTo(0,0); }
+  function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+
+  var saved=load();
+  if(saved && !saved.done){ $("b-resume").hidden=false; $("b-resume").textContent="Resume saved attempt ("+(saved.mode==="exam"?"exam":"practice")+")"; }
+
+  function start(mode){
+    st={mode:mode, ans:new Array(N).fill(-1), mark:new Array(N).fill(false), cur:0, left:DUR, done:false};
+    save(); openTest();
+  }
+  $("b-exam").onclick=function(){start("exam")};
+  $("b-prac").onclick=function(){start("practice")};
+  $("b-resume").onclick=function(){ st=load(); openTest(); };
+
+  function openTest(){
+    $("t-mode").textContent = st.mode==="exam" ? "Exam mode" : "Practice mode";
+    $("t-clock").hidden = st.mode!=="exam";
+    var g=$("grid"); g.innerHTML="";
+    for(var i=0;i<N;i++){ var b=document.createElement("button"); b.textContent=i+1; b.setAttribute("aria-label","Question "+(i+1)); (function(k){b.onclick=function(){go(k)}})(i); g.appendChild(b); }
+    show("s-test"); render();
+    if(tick) clearInterval(tick);
+    if(st.mode==="exam"){ tick=setInterval(function(){ st.left--; clock(); if(st.left%10===0) save(); if(st.left<=0){ finish(true); } },1000); clock(); }
+  }
+  function clock(){ var m=Math.floor(Math.max(st.left,0)/60), s=Math.max(st.left,0)%60; var c=$("t-clock"); c.textContent=(m<10?"0":"")+m+":"+(s<10?"0":"")+s; c.classList.toggle("low",st.left<300); }
+  function go(i){ st.cur=Math.max(0,Math.min(N-1,i)); save(); render(); var t=$("q-meta"); if(t.getBoundingClientRect().top<0) t.scrollIntoView({block:"start"}); }
+
+  function render(){
+    var i=st.cur, q=Q[i], a=st.ans[i], prac=st.mode==="practice"; st.rev=st.rev||{}; var rv=prac && !!st.rev[i], locked=prac && (a>=0 || rv);
+    var kind={stmt:"Statements",match:"Match the lists",order:"Arrange in order",not:"Find the odd one",fig:"Figure",one:""}[q.k];
+    $("q-meta").innerHTML='<span class="no">'+(i+1<10?"0":"")+(i+1)+'</span><span class="tag">'+esc(q.s)+'</span>'+(kind?'<span class="tag">'+kind+'</span>':'')+(q.n?'<span class="tag news">News</span>':'')+(q.c?'<span class="tag chk">Check</span>':'');
+    $("q-text").textContent=q.q; var pz=$("q-pass"); pz.hidden=!q.p; pz.textContent=q.p||""; var fz=$("q-fig"); fz.hidden=!q.f; fz.innerHTML=q.f||"";
+    var ol=$("q-opts"); ol.innerHTML="";
+    q.o.forEach(function(o,j){
+      var li=document.createElement("li"), b=document.createElement("button");
+      b.className="opt"; b.innerHTML='<span class="l">('+L[j]+')</span><span>'+esc(o)+'</span>';
+      if(a===j) b.classList.add("sel");
+      if(locked){ b.disabled=true; if(j===q.a) b.classList.add("right"); else if(j===a) b.classList.add("wrong"); }
+      b.setAttribute("aria-pressed",String(a===j));
+      b.onclick=function(){ st.ans[i]=j; save(); render(); };
+      li.appendChild(b); ol.appendChild(li);
+    });
+    $("q-expl").innerHTML = locked ? '<div class="expl"><span class="v '+(a<0?'ok">Answer ('+L[q.a]+')':a===q.a?'ok">Right':'no">Wrong · answer ('+L[q.a]+')')+'</span><p>'+esc(q.e)+'</p></div>' : "";
+    $("b-clear").disabled = locked || a<0; $("b-show").hidden = !prac || locked;
+    $("b-mark").textContent = st.mark[i] ? "Unmark" : "Mark for review";
+    $("b-prev").disabled = i===0;
+    $("b-next").textContent = i===N-1 ? "Finish →" : "Next →";
+    var n=0; st.ans.forEach(function(x){ if(x>=0) n++; });
+    $("t-cnt").textContent=n+" / "+N+" answered";
+    var bs=$("grid").children;
+    for(var k=0;k<N;k++){ var c=bs[k]; c.className=""; var x=st.ans[k];
+      if(prac && x>=0) c.classList.add(x===Q[k].a?"r":"w"); else if(x>=0) c.classList.add("ans");
+      if(st.mark[k]) c.classList.add("mk"); if(k===i) c.classList.add("cur"); }
+  }
+  $("b-prev").onclick=function(){go(st.cur-1)};
+  $("b-next").onclick=function(){ if(st.cur===N-1) askSubmit(); else go(st.cur+1); };
+  $("b-clear").onclick=function(){ st.ans[st.cur]=-1; save(); render(); };
+  $("b-show").onclick=function(){ st.rev=st.rev||{}; st.rev[st.cur]=true; save(); render(); };
+  $("b-mark").onclick=function(){ st.mark[st.cur]=!st.mark[st.cur]; save(); render(); };
+  $("b-submit").onclick=askSubmit;
+  function askSubmit(){
+    var left=st.ans.filter(function(x){return x<0}).length, mk=st.mark.filter(Boolean).length;
+    $("cf-msg").textContent = (left ? left+" question"+(left>1?"s are":" is")+" not answered. " : "All 50 questions are answered. ")+(mk? mk+" marked for review. ":"")+"Submit the test now?";
+    $("cf").hidden=false; $("cf-yes").focus();
+  }
+  $("cf-yes").onclick=function(){ $("cf").hidden=true; finish(false); };
+  $("cf-no").onclick=function(){ $("cf").hidden=true; };
+  document.addEventListener("keydown",function(e){
+    if(e.key==="Escape" && !$("cf").hidden){ $("cf").hidden=true; return; }
+    if($("s-test").hidden || !$("cf").hidden || (e.target.closest && e.target.closest("input,textarea"))) return;
+    if(e.key==="ArrowRight") go(st.cur+1); else if(e.key==="ArrowLeft") go(st.cur-1);
+    else if("1234abcd".indexOf(e.key.toLowerCase())>=0 && e.key.length===1){ var j="1234".indexOf(e.key); if(j<0) j="abcd".indexOf(e.key.toLowerCase());
+      if(!(st.mode==="practice" && st.ans[st.cur]>=0)){ st.ans[st.cur]=j; save(); render(); } }
+  });
+
+  function finish(timeUp){
+    if(tick){clearInterval(tick); tick=null;}
+    st.done=true; st.timeUp=!!timeUp; st.at=Date.now(); save();
+    var r=0,w=0,s=0, by={};
+    Q.forEach(function(q,i){ var b=by[q.s]||(by[q.s]={r:0,w:0,s:0,t:0}); b.t++;
+      if(st.ans[i]<0){s++;b.s++;} else if(st.ans[i]===q.a){r++;b.r++;} else {w++;b.w++;} });
+    var net=r-0.25*w;
+    $("r-mode").textContent=(st.mode==="exam"?"Exam mode":"Practice mode")+(timeUp?" · time ran out":"");
+    $("r-big").innerHTML='<div><div class="b">'+net.toFixed(2)+'</div><p>net marks out of 50</p></div><div><div class="b">'+r+'</div><p>right (+'+r+')</p></div><div><div class="b">'+w+'</div><p>wrong (−'+(w*0.25).toFixed(2)+')</p></div><div><div class="b">'+s+'</div><p>skipped</p></div>';
+    var acc = (r+w) ? Math.round(100*r/(r+w)) : 0;
+    $("r-note").textContent = "You attempted "+(r+w)+" question"+((r+w)===1?"":"s")+" with "+acc+"% accuracy. "+(acc>=80?"High accuracy: you can afford to attempt more questions.":acc>=60?"Good. Each wrong answer costs a quarter mark, so attempt a question only when you can rule out two options.":"Too many wrong answers. Attempt only when you can rule out at least two options; at this accuracy, guessing costs marks.")+" Revise the topic with the lowest net score first.";
+    var order=["Arithmetic", "Algebra", "Mensuration", "Statistics & Probability"];
+    var h='<div class="row h"><span>Topic</span><span>Qs</span><span>Right</span><span>Wrong</span><span class="hm">Net</span><span class="hm">Net %</span></div>';
+    order.forEach(function(k){ var b=by[k]; if(!b) return; var n=b.r-0.25*b.w, p=Math.max(0,Math.round(100*n/b.t));
+      h+='<div class="row"><span>'+k+'</span><span class="num">'+b.t+'</span><span class="num">'+b.r+'</span><span class="num">'+b.w+'</span><span class="num hm">'+n.toFixed(2)+'</span><span class="hm"><span class="bar2"><i style="width:'+p+'%"></i></span></span></div>'; });
+    $("r-sec").innerHTML=h;
+    $("r-copy").value=report(r,w,s,net,by,order); $("copy-msg").textContent="";
+    review("all"); show("s-result");
+  }
+  function one(i){ return String(Q[i].q).replace(/\s*\n\s*/g," / ").replace(/\s+/g," ").trim(); }
+  function report(r,w,s,net,by,order){
+    var d=new Date(st.at||Date.now()), out=[];
+    out.push("ASO MATHS MOCK 08 (2021 PATTERN, 50 MARKS) — MY ANSWERS");
+    out.push((st.mode==="exam"?"Exam mode":"Practice mode")+(st.timeUp?" (time ran out)":"")+" · "+d.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}));
+    out.push("Net "+net.toFixed(2)+" / "+N+" · Right "+r+" · Wrong "+w+" · Skipped "+s);
+    out.push("Please bring my wrong and skipped questions back in the next mock.");
+    out.push("");
+    out.push("BY TOPIC (right / wrong / skipped of total)");
+    order.forEach(function(k){ var b=by[k]; if(b) out.push("- "+k+": "+b.r+" / "+b.w+" / "+b.s+" of "+b.t); });
+    var W=[],S=[],M=[],RR=[];
+    Q.forEach(function(q,i){ var a=st.ans[i]; if(a<0) S.push(i); else if(a!==q.a) W.push(i); else { RR.push(i+1); if(st.mark[i]) M.push(i); } });
+    function line(i,withPick){ var q=Q[i], a=st.ans[i], h="Q"+(i+1)+" ["+q.s+"]";
+      if(withPick) h+=" — I chose ("+L[a]+") "+q.o[a]+"; answer ("+L[q.a]+") "+q.o[q.a];
+      else h+=" — answer ("+L[q.a]+") "+q.o[q.a];
+      return h+"\n   "+one(i); }
+    out.push(""); out.push("WRONG ("+W.length+")"); W.forEach(function(i){ out.push(line(i,true)); });
+    out.push(""); out.push("SKIPPED ("+S.length+")"); S.forEach(function(i){ out.push(line(i,false)); });
+    if(M.length){ out.push(""); out.push("RIGHT BUT MARKED FOR REVIEW — maybe guessed ("+M.length+")"); M.forEach(function(i){ out.push(line(i,false)); }); }
+    out.push(""); out.push("RIGHT ("+RR.length+"): "+(RR.join(", ")||"none"));
+    return out.join("\n");
+  }
+  $("b-copy").onclick=function(){
+    var t=$("r-copy"), msg=$("copy-msg"), txt=t.value;
+    function fallback(){ t.focus(); t.select(); t.setSelectionRange(0,txt.length); var ok=false; try{ ok=document.execCommand("copy"); }catch(e){}
+      msg.textContent = ok ? "Copied. Paste it into the chat." : "Your browser blocked copying. The text below is selected: copy it by hand."; }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(function(){ msg.textContent="Copied. Paste it into the chat."; }, fallback); }
+    else fallback();
+  };
+  function review(f){
+    document.querySelectorAll(".filters button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.f===f));});
+    var out="";
+    Q.forEach(function(q,i){ var a=st.ans[i], k=a<0?"s":(a===q.a?"r":"w");
+      if(f!=="all" && !(f===k || (f==="n" && q.n))) return;
+      var lis=q.o.map(function(o,j){ return '<li class="'+(j===q.a?"ok":(j===a?"bad":""))+'"><span class="l">('+L[j]+')</span>'+esc(o)+'</li>'; }).join("");
+      out+='<div class="rvq"><div class="qmeta"><span class="no" style="font-size:1.1rem">'+(i+1)+'</span><span class="st '+k+'">'+({r:"Right",w:"Wrong",s:"Skipped"})[k]+'</span><span class="tag">'+esc(q.s)+'</span>'+(q.n?'<span class="tag news">News</span>':'')+(q.c?'<span class="tag chk">Check</span>':'')+'</div>'+(q.p?'<details class="pass"><summary>Passage</summary>'+esc(q.p)+'</details>':'')+'<div class="qtext">'+esc(q.q)+'</div>'+(q.f?'<div class="qfig">'+q.f+'</div>':'')+'<ol>'+lis+'</ol><div class="expl"><p>'+esc(q.e)+'</p></div></div>';
+    });
+    $("r-list").innerHTML = out || '<p class="src" style="padding:16px 0">Nothing in this group.</p>';
+  }
+  document.querySelectorAll(".filters button").forEach(function(b){ b.onclick=function(){review(b.dataset.f)}; });
+  $("b-again").onclick=function(){ clearSave(); $("b-resume").hidden=true; show("s-start"); };
+})();
+</script>
+<script src="pen-scroll.js?v=8" defer></script>
+</body>
