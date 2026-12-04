@@ -1,0 +1,552 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ASO Maths Mock 10 (full syllabus, 100 marks)</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Silkscreen&display=swap">
+<style>
+/* Layout: a reference-manual page. Masthead + drop-cap intro beside a grid-paper figure,
+   a dotted-leader table of contents, then each section as prose beside a FIG_ box of blue line art. */
+:root{
+  --bg:#fbfbfb; --paper:#ffffff; --fg:#111111; --muted:#6e6e73; --rule:#d7d7da; --grid:#eef0f6;
+  --blue:#2b4cff; --blue-soft:#e0e6ff; --on-blue:#ffffff; --warn:#b4410b;
+  --f-serif:"EB Garamond","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --f-pixel:"Silkscreen","IBM Plex Mono",ui-monospace,monospace;
+}
+:root{color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{background:var(--bg);color:var(--fg);font:18px/1.8 var(--f-serif);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--fg);text-decoration:underline dotted;text-decoration-color:var(--blue);text-underline-offset:3px}
+a:hover{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-weight:400;margin:0;text-wrap:balance;line-height:1.25}
+p{margin:0}
+b,strong{font-weight:600}
+i{font-style:italic}
+
+.page{max-width:1200px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px));padding-block:40px 96px}
+.mono,.eyebrow,.chip,.yr,.chk,.seal,.fl,.fr,.fy{font-family:var(--f-mono);text-transform:uppercase;letter-spacing:.08em}
+
+/* top utility bar */
+.util{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.theme{display:flex;gap:2px}
+.theme button{border:1px solid var(--rule);background:var(--paper);padding:3px 10px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.theme button[aria-pressed="true"]{border-color:var(--blue);color:var(--blue)}
+
+/* masthead */
+.mast{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:24px 48px;align-items:end;margin-top:28px}
+.mast h1{font-family:var(--f-pixel);color:var(--blue);font-size:clamp(2.1rem,5.6vw,4.2rem);line-height:1;letter-spacing:.02em}
+.mast .tag{text-align:right;font-size:1.02rem;line-height:1.6}
+.mast .tag b{font-weight:600}
+@media (max-width:820px){.mast{grid-template-columns:1fr}.mast .tag{text-align:left}}
+.orn{margin-block:22px 8px;height:12px;color:var(--muted);overflow:hidden;white-space:nowrap;font-family:var(--f-mono);font-size:11px;letter-spacing:.3em;line-height:12px;opacity:.7}
+
+/* intro spread */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 56px;align-items:start;padding-block:32px 24px}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+.dropcap::first-letter{float:left;font-size:4.1em;line-height:.82;padding:6px 8px 0 0;font-weight:400}
+@media (min-width:900px){.hero .lead,.sh .intro p{text-align:justify;hyphens:auto}}
+.hero .lead+.lead{margin-top:16px}
+.meta{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;border:1px solid var(--rule);background:var(--paper);padding:2px 10px;font-size:11px;color:var(--fg)}
+.legend{display:grid;gap:6px;margin-top:20px;font-size:.95rem;color:var(--muted)}
+.ok{color:var(--blue);font-family:var(--f-mono)}
+.chk{display:inline-block;font-size:10px;color:var(--warn);border:1px dashed currentColor;padding:0 5px;margin-left:4px;vertical-align:2px;line-height:1.7}
+
+/* figure boxes */
+.fig{position:relative;margin:0;border:1px dashed var(--rule);background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:10px 10px;padding:30px 34px}
+.fig svg{display:block;width:100%;height:auto;max-width:100%}
+.fl,.fr,.fy{position:absolute;font-size:10px;color:var(--muted);writing-mode:vertical-rl;line-height:1}
+.fl{left:9px;top:12px;transform:rotate(180deg)}
+.fr{right:9px;top:12px}
+.fy{right:9px;bottom:12px}
+.fig svg .ln{fill:var(--paper);stroke:var(--blue);stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round}
+.fig svg .lt{fill:var(--blue-soft);stroke:var(--blue);stroke-width:1.2;stroke-linejoin:round}
+.fig svg .bl{fill:var(--blue)}
+.fig svg .nf{fill:none;stroke:var(--blue);stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.fig svg .dt{fill:none;stroke:var(--blue);stroke-width:1;stroke-dasharray:2 3}
+.fig svg .lb{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.06em;fill:var(--blue)}
+.fig svg .lbm{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.06em;fill:var(--muted)}
+.fig svg .big{font-family:var(--f-pixel);font-size:18px;fill:var(--blue)}
+
+/* contents */
+.toc{padding-block:56px 24px}
+.tochead{display:flex;align-items:center;gap:16px}
+.tochead h2{font-size:1.25rem;white-space:nowrap}
+.tochead .v{font-family:var(--f-mono);font-size:10px;color:var(--muted);align-self:flex-start}
+.tochead .line{flex:1;height:1px;background:var(--fg);min-width:20px}
+.tochead .r{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.tochead .r span{color:var(--blue)}
+.toclist{list-style:none;margin:36px 0 0;padding:0;columns:2 340px;column-gap:56px}
+.toclist li{break-inside:avoid;display:flex;align-items:baseline;gap:8px;padding:5px 0;font-size:1rem}
+.toclist .n{font-family:var(--f-mono);font-size:12px;color:var(--muted);min-width:2.4em}
+.toclist a{text-decoration:none}
+.toclist .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:16px}
+.toclist .c{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
+
+/* sections */
+section.spread{padding-block:72px 8px;scroll-margin-top:16px}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:32px 56px;align-items:start}
+@media (max-width:860px){.sh{grid-template-columns:1fr}.sh .fig{max-width:420px}}
+.sectrule{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.sectrule .line{flex:1;height:1px;background:var(--fg)}
+.eyebrow{font-size:11px;color:var(--muted)}
+.eyebrow b{color:var(--blue);font-weight:400}
+.sh h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-top:6px}
+.sh .intro{margin-top:16px;max-width:66ch}
+.sh .intro p+p{margin-top:14px}
+.sh .intro p:first-child::first-letter{float:left;font-size:3.6em;line-height:.82;padding:6px 8px 0 0}
+
+h3.sub{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:44px 0 10px;display:flex;align-items:center;gap:12px}
+h3.sub::after{content:"";flex:1;border-bottom:1px dotted var(--muted)}
+.prose{max-width:68ch}
+.prose p+p{margin-top:12px}
+
+.asked{margin-top:28px;border-top:1px solid var(--fg);border-bottom:1px solid var(--rule);padding-block:12px 14px}
+.asked h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.asked ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.asked li{font-size:1rem;padding-left:16px;position:relative}
+.asked li::before{content:"";position:absolute;left:0;top:.75em;width:5px;height:5px;background:var(--fg)}
+.yr{display:inline-block;font-size:10px;color:var(--blue);border:1px solid var(--blue);padding:0 5px;margin-right:6px;vertical-align:2px;line-height:1.7;font-variant-numeric:tabular-nums}
+
+.slips{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;margin-top:12px;border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+.slip{padding:14px 16px;min-width:0;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--paper)}
+.slip .t{font-weight:600;line-height:1.35}
+.slip .d{font-size:.95rem;margin-top:6px;line-height:1.6}
+.slip.hot .t::before{content:"";display:inline-block;width:7px;height:7px;background:var(--blue);margin-right:8px;vertical-align:2px}
+
+.rows{margin-top:10px;border-top:1px solid var(--fg)}
+.row{display:grid;grid-template-columns:minmax(150px,240px) minmax(0,1fr);gap:4px 24px;padding:10px 0;border-bottom:1px dotted var(--muted)}
+.row>div:first-child{font-weight:600}
+.row>div{min-width:0}
+@media (max-width:600px){.row{grid-template-columns:1fr}}
+.fam .row{grid-template-columns:minmax(150px,220px) minmax(0,1fr) minmax(0,1.15fr)}
+@media (max-width:760px){.fam .row{grid-template-columns:1fr}}
+.fam .head>div{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400}
+
+.trap{margin-top:24px;max-width:80ch;border:1px dashed var(--blue);background:var(--paper);padding:14px 18px;font-size:.98rem}
+.trap b:first-child{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400;margin-right:6px}
+
+.method{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;margin-top:28px;border-top:1px solid var(--fg)}
+.method .m{padding:16px 18px 16px 0;min-width:0;border-bottom:1px dotted var(--muted)}
+.method .m .big{font-family:var(--f-pixel);font-size:2rem;color:var(--blue);line-height:1}
+.method .m p{font-size:.95rem;margin-top:8px}
+
+/* flip cards */
+.likely{margin-top:40px}
+.likely h3{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.likely h3::after{content:"";flex:1;border-bottom:1px dotted var(--muted)}
+.likely .hint{font-size:.9rem;color:var(--muted);margin-top:4px}
+.deck{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:14px}
+.card{perspective:1000px;border:0;background:none;padding:0;cursor:pointer;text-align:left;min-height:210px;display:block;width:100%}
+.card .in{position:relative;display:block;width:100%;height:100%;min-height:210px;transition:transform .5s;transform-style:preserve-3d}
+.card.flip .in{transform:rotateY(180deg)}
+.card .f,.card .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:14px 16px;display:flex;flex-direction:column;gap:10px;overflow:auto}
+.card .f{background-color:var(--paper);border:1px solid var(--fg);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.card .f .n{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.card .f .q{font-size:1.02rem;line-height:1.45}
+.card .f::after{content:"TAP TO TURN \2192";position:absolute;left:16px;bottom:10px;font-family:var(--f-mono);font-size:9px;letter-spacing:.1em;color:var(--blue)}
+.card .b{background:var(--blue);color:var(--on-blue);transform:rotateY(180deg);border:1px solid var(--blue)}
+.card .b .a{font-size:1.15rem;line-height:1.35}
+.card .b .x{font-size:.92rem;line-height:1.5;opacity:.9}
+.card:hover .f{border-color:var(--blue)}
+.seal{position:absolute;right:12px;top:12px;font-size:9px;color:var(--blue);border:1px solid var(--blue);padding:1px 5px;background:var(--paper);line-height:1.5}
+.card .f .n{padding-right:96px}
+@media (prefers-reduced-motion: reduce){.card .in{transition:none}}
+
+.practice{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:32px 56px;align-items:start;margin-top:22px}
+@media (max-width:800px){.practice{grid-template-columns:1fr}}
+.practice .card{min-height:280px}.practice .card .in{min-height:280px}
+.pbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pbtns button{border:1px solid var(--fg);background:var(--paper);padding:5px 14px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border-radius:3px}
+.pbtns button.pri{border-color:var(--blue);color:var(--blue)}
+.pbtns button:hover{background:var(--blue-soft)}
+.score{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted);margin-top:10px;font-variant-numeric:tabular-nums}
+
+.check ul{columns:2 320px;column-gap:40px;padding-left:1.1em}
+.check li{break-inside:avoid;margin-bottom:6px}
+.src{font-size:.9rem;color:var(--muted)}
+.src ul{columns:3 260px;column-gap:28px;padding-left:1.1em}
+.src li{break-inside:avoid;margin-bottom:3px;overflow-wrap:anywhere}
+footer{padding-top:36px;font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+.totop{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;
+  font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--blue);background:var(--paper);border:1px solid var(--blue);padding:6px 10px;border-radius:3px}
+
+:root{--ok:#0f7a3d;--ok-soft:#e3f4ea;--warn-soft:#fbe9df;--mark:#e0a400}
+
+.wrap{max-width:980px}
+[hidden]{display:none!important}
+.intro2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;padding-block:28px 8px}
+@media (max-width:860px){.intro2{grid-template-columns:1fr}}
+.rules{margin-top:18px;border-top:1px solid var(--fg)}
+.rules div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px dotted var(--muted);font-size:.98rem}
+.rules b{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:400;color:var(--muted);padding-top:4px}
+.bp{list-style:none;margin:16px 0 0;padding:0}
+.bp li{display:flex;align-items:baseline;gap:8px;padding:4px 0;font-size:.98rem}
+.bp .n{font-family:var(--f-mono);font-size:11px;color:var(--muted);min-width:2em}
+.bp .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:12px}
+.bp .c{font-family:var(--f-mono);font-size:10px;letter-spacing:.06em;color:var(--muted);text-align:right}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{border:1px solid var(--fg);background:var(--paper);padding:8px 16px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border-radius:3px;color:var(--fg)}
+.btn.pri{border-color:var(--blue);background:var(--blue);color:var(--on-blue)}
+.btn:hover{border-color:var(--blue)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.sm{padding:5px 12px}
+/* test screen */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:15;background:var(--bg);border-bottom:1px solid var(--fg);padding:10px 0;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.top .mode{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.top .clock{font-family:var(--f-pixel);font-size:1.5rem;color:var(--blue);font-variant-numeric:tabular-nums;line-height:1}
+.top .clock.low{color:var(--warn)}
+.top .sp{flex:1}
+.top .cnt{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted)}
+.qwrap{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:28px 40px;padding-top:24px;align-items:start}
+@media (max-width:860px){.qwrap{grid-template-columns:1fr}}
+.qmeta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.qmeta .no{font-family:var(--f-pixel);font-size:1.6rem;color:var(--blue);line-height:1;margin-right:8px}
+.tag{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--rule);padding:0 6px;color:var(--muted);line-height:1.8;background:var(--paper)}
+.tag.news{border-color:var(--blue);color:var(--blue)}
+.tag.chk{border:1px dashed var(--warn);color:var(--warn)}
+.qtext{margin-top:14px;font-size:1.12rem;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
+.opts{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px}
+.opt{width:100%;text-align:left;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:start;border:1px solid var(--rule);background:var(--paper);padding:10px 12px;cursor:pointer;font:inherit;font-size:1.02rem;line-height:1.45;color:var(--fg);border-radius:2px}
+.opt:hover{border-color:var(--blue)}
+.opt .l{font-family:var(--f-mono);font-size:12px;color:var(--muted);padding-top:3px}
+.opt.sel{border-color:var(--blue);background:var(--blue-soft)}
+.opt.sel .l{color:var(--blue)}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--warn);background:var(--warn-soft)}
+.opt[disabled]{cursor:default}
+.expl{margin-top:16px;border-left:2px solid var(--blue);padding:6px 0 6px 14px;font-size:.98rem;line-height:1.6}
+.expl .v{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.expl .v.ok{color:var(--ok)} .expl .v.no{color:var(--warn)}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding-top:14px;border-top:1px dotted var(--muted)}
+.nav .sp{flex:1}
+.pal h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin-top:10px}
+.grid button{aspect-ratio:1;border:1px solid var(--rule);background:var(--paper);font-family:var(--f-mono);font-size:10px;cursor:pointer;padding:0;color:var(--muted);border-radius:2px;min-width:0}
+.grid button.ans{background:var(--blue);border-color:var(--blue);color:var(--on-blue)}
+.grid button.mk{box-shadow:inset 0 -3px 0 var(--mark)}
+.grid button.cur{outline:2px solid var(--fg);outline-offset:1px}
+.grid button.r{background:var(--ok);border-color:var(--ok);color:var(--on-blue)}
+.grid button.w{background:var(--warn);border-color:var(--warn);color:var(--on-blue)}
+.pal .key{font-size:.85rem;color:var(--muted);margin-top:10px;line-height:1.5}
+@media (max-width:860px){.grid{grid-template-columns:repeat(10,minmax(0,1fr))}}
+/* result */
+.big4{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));border-top:1px solid var(--fg);margin-top:22px}
+.big4 div{padding:14px 12px 14px 0;border-bottom:1px dotted var(--muted)}
+.big4 .b{font-family:var(--f-pixel);font-size:2rem;color:var(--blue);line-height:1}
+.big4 p{font-size:.9rem;color:var(--muted);margin-top:6px}
+.sec{margin-top:26px;border-top:1px solid var(--fg)}
+.sec .row{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,.6fr)) minmax(0,1.4fr);gap:6px 12px;padding:8px 0;border-bottom:1px dotted var(--muted);align-items:center;font-size:.95rem}
+.sec .row.h{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.sec .row .num{font-family:var(--f-mono);font-size:12px;font-variant-numeric:tabular-nums}
+.bar2{height:6px;background:var(--grid);position:relative}
+.bar2 i{position:absolute;left:0;top:0;bottom:0;background:var(--blue)}
+@media (max-width:640px){.sec .row{grid-template-columns:minmax(0,1fr) repeat(3,minmax(0,.5fr))}.sec .row .hm{display:none}}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-top:28px}
+.filters button[aria-pressed="true"]{border-color:var(--blue);color:var(--blue);background:var(--blue-soft)}
+.rv{margin-top:12px;border-top:1px solid var(--fg)}
+.rvq{padding:16px 0;border-bottom:1px dotted var(--muted)}
+.rvq .qtext{font-size:1.02rem;margin-top:8px}
+.rvq ol{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:3px;font-size:.97rem}
+.rvq li{padding-left:28px;position:relative;overflow-wrap:anywhere}
+.rvq li .l{position:absolute;left:0;font-family:var(--f-mono);font-size:11px;color:var(--muted);top:3px}
+.rvq li.ok{color:var(--ok);font-weight:600}
+.rvq li.bad{color:var(--warn);text-decoration:line-through}
+.st{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:0 6px;line-height:1.8;border:1px solid}
+.st.r{color:var(--ok)} .st.w{color:var(--warn)} .st.s{color:var(--muted)}
+
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:16;background:var(--bg)}
+.cf{position:fixed;inset:0;z-index:30;background:color-mix(in srgb,var(--fg) 35%,transparent);display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-left,0px))}
+.cf .box{background:var(--paper);border:1px solid var(--fg);max-width:420px;width:100%;padding:22px 22px 18px;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.cf .box h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400}
+.cf .box p{margin-top:10px;font-size:1.05rem;line-height:1.5}
+.cf .btns{margin-top:18px}
+body.testing .totop{display:none}
+@media (max-width:640px){
+  body{font-size:17px}
+  .util{gap:8px}
+  .mast h1{font-size:2.3rem}
+  .top{gap:6px 12px;padding:8px 0}
+  .top .mode{display:none}
+  .top .clock{font-size:1.25rem}
+  .qwrap{padding-top:16px;gap:24px}
+  .qtext{font-size:1.06rem}
+  .opt{padding:12px 10px;grid-template-columns:28px minmax(0,1fr);min-height:48px}
+  .nav{position:sticky;bottom:0;z-index:12;background:var(--bg);margin-top:16px;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .nav .sp{display:none}
+  .nav #b-prev{order:1}.nav #b-next{order:2}.nav #b-clear{order:3}.nav #b-mark{order:4}.nav #b-show{order:5;grid-column:1/-1}
+  .nav .btn{padding:10px 8px;text-align:center}
+  .nav #b-prev,.nav #b-next{padding:13px 8px;font-size:12px}
+  .grid{gap:4px}
+  .grid button{font-size:11px}
+  .rules div{grid-template-columns:1fr;gap:2px}
+  .btns .btn{flex:1 1 100%;padding:12px 16px}
+}
+.pass{margin-top:14px;border-left:2px solid var(--blue);padding:10px 14px;background:var(--paper);font-size:1rem;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
+details.pass summary{cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.qfig{margin-top:14px;border:1px dashed var(--rule);padding:12px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.qfig svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}
+.send{margin-top:24px;border:1px dashed var(--rule);padding:16px 16px 14px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.send h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400}
+.send p{margin-top:8px;font-size:1rem;line-height:1.55}
+.send .btns{margin-top:12px;align-items:center}
+.send .cmsg{font-family:var(--f-mono);font-size:11px;letter-spacing:.04em;color:var(--ok)}
+.send textarea{display:block;width:100%;box-sizing:border-box;margin-top:12px;font-family:var(--f-mono);font-size:12px;line-height:1.5;border:1px solid var(--rule);background:var(--paper);color:var(--fg);padding:10px;resize:vertical;white-space:pre-wrap;overflow-wrap:anywhere}
+</style>
+<body>
+<div class="page wrap">
+<div class="util"><span>OPSC ASO 2027 · Paper II (B) · Mathematics · Mock 10</span></div>
+
+<!-- START -->
+<section class="screen" id="s-start">
+<header class="mast"><h1>Maths M10</h1>
+<p class="tag">100 questions, <b>every family of the syllabus</b>:<br>57 arithmetic, 20 algebra, 8 mensuration, 15 statistics and probability.<br>Easy, moderate and a few hard, <b>all new</b> except four exact past questions.</p></header>
+<div class="orn" aria-hidden="true">· · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · ·</div>
+<div class="intro2">
+<div>
+<p class="lead dropcap">This is a full-syllabus Maths paper of 100 questions. It is built from every question family that the 2015, 2018, 2021 and 2025 papers asked, and it also covers the standard types that this kind of Class 10 level exam is known for: divisibility rules, recurring decimals, remainders, successive discounts, alligation, calendar and clocks, boats and streams, probability, grouped data and quartiles. Each question is worth one mark and a wrong answer costs a quarter mark.</p>
+<p class="lead" style="margin-top:14px">Some questions are easy, most are moderate and a few take two or three steps, like the 2025 paper. Four questions are real past questions word for word (2021 Q93, 2021 Q67, 2021 Q87 and 2025 Q57). Give each question about 50 seconds. If it needs more, mark it and come back. Press Copy answers at the end to get a report you can paste into the chat.</p>
+<div class="rules">
+<div><b>Paper</b><span>100 questions · 90 minutes · 100 marks</span></div>
+<div><b>Marking</b><span>+1 for a right answer, −0.25 for a wrong one, 0 for a skipped one</span></div>
+<div><b>Exam mode</b><span>Timer on. No answers until you submit. The test submits itself when time runs out.</span></div>
+<div><b>Practice</b><span>No timer. The answer and a plain-English reason show as soon as you pick.</span></div>
+<div><b>After the test</b><span>Press “Copy answers” on the result page and paste the report into the chat. Claude will bring back what you got wrong or skipped.</span></div>
+<div><b>Tags</b><span><span class="tag news">2026</span> needs recent news · <span class="tag chk">Check</span> based on one news report, so confirm before the exam</span></div>
+</div>
+<div class="btns">
+<button class="btn pri" id="b-exam">Start exam mode · 90 min</button>
+<button class="btn" id="b-prac">Start practice mode</button>
+<button class="btn" id="b-resume" hidden>Resume saved attempt</button>
+</div>
+</div>
+<div>
+<div class="tochead"><h2>Blueprint.</h2><span class="line"></span><span class="r"><span>100</span> questions</span></div>
+<ol class="bp"><li><span class="n">57</span><span>Arithmetic</span><span class="dots"></span><span class="c"></span></li><li><span class="n">20</span><span>Algebra</span><span class="dots"></span><span class="c"></span></li><li><span class="n">08</span><span>Mensuration</span><span class="dots"></span><span class="c"></span></li><li><span class="n">15</span><span>Statistics &amp; Probability</span><span class="dots"></span><span class="c"></span></li></ol>
+<p class="src" style="margin-top:14px">Plan drawn by draw.py maths --n 100 --seed 4120261, counts then set by hand so that every family of the map is asked at least once.</p>
+</div>
+</div>
+</section>
+
+<!-- TEST -->
+<section class="screen" id="s-test" hidden>
+<div class="top">
+<span class="mode" id="t-mode">Exam mode</span>
+<span class="clock" id="t-clock">90:00</span>
+<span class="sp"></span>
+<span class="cnt" id="t-cnt">0 / 100 answered</span>
+<button class="btn sm pri" id="b-submit">Submit test</button>
+</div>
+<div class="qwrap">
+<div>
+<div class="qmeta" id="q-meta"></div>
+<div class="pass" id="q-pass" hidden></div>
+<div class="qtext" id="q-text"></div>
+<div class="qfig" id="q-fig" hidden></div>
+<ol class="opts" id="q-opts"></ol>
+<div id="q-expl"></div>
+<div class="nav">
+<button class="btn sm" id="b-prev">← Previous</button>
+<button class="btn sm" id="b-clear">Clear answer</button>
+<button class="btn sm" id="b-show" hidden>Show answer</button>
+<button class="btn sm" id="b-mark">Mark for review</button>
+<span class="sp"></span>
+<button class="btn sm pri" id="b-next">Next →</button>
+</div>
+</div>
+<aside class="pal">
+<h3>All questions</h3>
+<div class="grid" id="grid"></div>
+<p class="key">Blue = answered · yellow line = marked for review · outlined = current question.</p>
+</aside>
+</div>
+<div class="cf" id="cf" hidden role="dialog" aria-modal="true" aria-labelledby="cf-h"><div class="box"><h3 id="cf-h">Submit test</h3><p id="cf-msg"></p><div class="btns"><button class="btn pri" id="cf-yes">Submit now</button><button class="btn" id="cf-no">Keep going</button></div></div></div>
+</section>
+
+<!-- RESULT -->
+<section class="screen" id="s-result" hidden>
+<div class="sectrule" style="margin-top:28px"><span class="eyebrow">Result</span><span class="line"></span><span class="eyebrow" id="r-mode"></span></div>
+<h2 style="font-size:clamp(1.7rem,3vw,2.3rem)">Your score.</h2>
+<div class="big4" id="r-big"></div>
+<p class="prose" id="r-note" style="margin-top:16px"></p>
+<div class="send">
+<h3>Send your answers to Claude</h3>
+<p>Copy this report and paste it into the chat. It lists every wrong and skipped question with your choice and the right answer, so the next mock can bring those back.</p>
+<div class="btns"><button class="btn pri" id="b-copy">Copy answers</button><span class="cmsg" id="copy-msg" aria-live="polite"></span></div>
+<textarea id="r-copy" readonly rows="9" aria-label="Answer report"></textarea>
+</div>
+<div class="sec" id="r-sec"></div>
+<div class="filters" role="toolbar" aria-label="Review filter">
+<button class="btn sm" data-f="all" aria-pressed="true">All</button>
+<button class="btn sm" data-f="w" aria-pressed="false">Wrong</button>
+<button class="btn sm" data-f="s" aria-pressed="false">Skipped</button>
+<button class="btn sm" data-f="r" aria-pressed="false">Right</button>
+<button class="btn sm" data-f="n" aria-pressed="false">2026 news</button>
+</div>
+<div class="rv" id="r-list"></div>
+<div class="btns"><button class="btn" id="b-again">Start again</button></div>
+</section>
+
+<footer>OPSC ASO 2027 · ASO Maths Mock 10 (full syllabus, 100 marks) · built 4 Dec 2026 from the official syllabus and the 2018, 2021 and 2025 papers. Questions tagged Check rest on facts that could not be confirmed: check them before the exam.</footer>
+</div>
+<a class="totop" href="#">Top ↑</a>
+<script>
+var Q = [{"s": "Arithmetic", "q": "If the five-digit number 5678x is divisible by 9, then the digit x is:", "o": ["0", "3", "1", "7"], "a": 2, "e": "A number is divisible by 9 when the sum of its digits is divisible by 9. The digits 5 + 6 + 7 + 8 = 26, and 26 + x must be a multiple of 9. The next multiple of 9 after 26 is 27, so x = 1. Check: 56781 ÷ 9 = 6309 ✓. Trap: x = 0 gives 26, which is not a multiple of 9. Family: number system (divisibility, 2025 Q100). Next: 4x72 divisible by 3 and 9 together.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "If the number 47x32 is divisible by 11, then the digit x is:", "o": ["7", "0", "4", "9"], "a": 2, "e": "Rule for 11: take the digits from the right, add the 1st, 3rd, 5th and subtract the 2nd and 4th. The result must be 0 or a multiple of 11. Here (2 + x + 4) − (3 + 7) = x − 4. For x − 4 to be 0, x = 4. Check: 47432 ÷ 11 = 4312 ✓. Trap: 7 comes from adding all the digits. Family: number system (divisibility by 11). Next: 8x419 divisible by 11.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The least number which, when divided by 12, 16 and 18, leaves a remainder of 3 in each case, is:", "o": ["435", "147", "144", "150"], "a": 1, "e": "The number is a multiple of the L.C.M. plus 3. L.C.M. of 12, 16 and 18: 12 = 2²·3, 16 = 2⁴, 18 = 2·3², so L.C.M. = 2⁴ × 3² = 144. The least number = 144 + 3 = 147. Trap: 144 itself is divisible, with remainder 0. Family: number system (least number with the same remainder, 2025 Q70 and 2018 Q82). Next: the greatest four-digit number that leaves remainder 3 with 12, 16 and 18 (9,987).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A number when divided successively by 4 and 5 leaves remainders 1 and 4 respectively. When it is divided by 20 the remainder will be:", "o": ["1", "17", "13", "9"], "a": 1, "e": "Let the quotient after dividing by 4 and then by 5 be q. The number = 4 × (5q + 4) + 1 = 20q + 17. So the remainder on division by 20 is 17. Check with q = 0: 17 ÷ 4 = 4 remainder 1, then 4 ÷ 5 = 0 remainder 4 ✓. Trap: adding the remainders gives 5. Family: number system (successive division, 2025 Q70). Next: divide by 3 and 7 with remainders 2 and 5.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The least number that must be subtracted from 1,672 so that the result is exactly divisible by 17 is:", "o": ["6", "9", "4", "11"], "a": 0, "e": "Divide: 17 × 98 = 1,666 and 1,672 − 1,666 = 6, so the remainder is 6. Subtracting the remainder gives a multiple of 17. Trap: 11 is 17 − 6, which is the number to add. Family: number system (least number to subtract, 2025 Q56). Next: the least number to add to 1,672 to make it divisible by 17 (11).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The smallest number that must be added to 3,500 to make it a perfect square is:", "o": ["81", "100", "64", "19"], "a": 1, "e": "59² = 3,481 is below 3,500 and 60² = 3,600 is above it. So the next perfect square is 3,600 and the number to add is 3,600 − 3,500 = 100. Trap: 19 is 3,500 − 3,481, which is what you subtract. Family: square roots (2025 Q99). Next: the least number to subtract from 3,500 to get a perfect square (19).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "0.4666... (that is, 0.4 followed by endless 6s) written as a fraction in the simplest form is:", "o": ["14/30", "23/50", "7/15", "47/99"], "a": 2, "e": "Let x = 0.4666... Then 10x = 4.666... and 100x = 46.666... Subtract: 100x − 10x = 46.666... − 4.666... = 42, so 90x = 42 and x = 42/90 = 7/15. Check: 7 ÷ 15 = 0.4666... ✓. Trap: 47/99 treats 47 as the repeating block. Family: recurring decimals (2018 Q56, 2021 Q56). Next: 0.1(35) with the bar over two digits.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The value of 0.272727... + 0.363636... (both repeating) is:", "o": ["9/11", "0.63", "63/100", "7/11"], "a": 3, "e": "A two-digit repeating block ab becomes ab/99. So 0.2727... = 27/99 = 3/11 and 0.3636... = 36/99 = 4/11. Their sum is 7/11 = 0.6363... Trap: 0.63 and 63/100 stop the decimal. Family: recurring decimals (2021 Q56, 2018 Q56). Next: 0.(63) + 0.(37) + 0.(80).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The unit digit of 7⁴⁵ is:", "o": ["1", "3", "7", "9"], "a": 2, "e": "Powers of 7 end in 7, 9, 3, 1 and then repeat every 4 powers. 45 ÷ 4 leaves remainder 1, so 7⁴⁵ ends like 7¹, which is 7. Trap: 1 is the digit of 7⁴ and 7⁴⁴. Family: number system (cyclic last digits). Next: the unit digit of 3²⁰²⁶ (9).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "What is the sum of two consecutive even numbers, the difference of whose squares is 84?", "o": ["46", "42", "34", "38"], "a": 1, "e": "Past question (2021 Q93), asked again. (n + 2)² − n² = 4n + 4 = 84, so n = 20. The numbers are 20 and 22 and their sum is 42. Slot: 2021 Q93 and 2025 Q71, asked word for word. Next: three consecutive odd numbers whose sum is 69 (21, 23, 25).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The greatest number that divides 60, 84 and 108 and leaves the same remainder in each case is:", "o": ["36", "24", "48", "12"], "a": 1, "e": "When the same remainder is left, the number divides the differences between the numbers. 84 − 60 = 24 and 108 − 84 = 24. The greatest number that divides 24 and 24 is 24. Check: 60 = 2 × 24 + 12, 84 = 3 × 24 + 12 and 108 = 4 × 24 + 12 ✓. Trap: 12 is the remainder, not the divisor. Family: H.C.F. (same remainder). Next: the same for 91, 133 and 175 (42).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The H.C.F. of 4/9, 10/27 and 16/45 is:", "o": ["40/3", "2/9", "2/135", "4/135"], "a": 2, "e": "H.C.F. of fractions = H.C.F. of the numerators ÷ L.C.M. of the denominators. H.C.F. of 4, 10, 16 is 2. L.C.M. of 9, 27, 45 is 135 (27 = 3³ and 45 = 3² × 5). So the H.C.F. is 2/135. Trap: 40/3 is the L.C.M. of the top over the H.C.F. of the bottom (the L.C.M. rule). Family: H.C.F. of fractions (2018 Q53, 2021 Q53). Next: the L.C.M. of the same three fractions (80/9).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "Three bells ring at intervals of 12, 15 and 20 minutes. They ring together at 8:00 a.m. At what time will they next ring together?", "o": ["8:30 a.m.", "9:00 a.m.", "8:45 a.m.", "10:00 a.m."], "a": 1, "e": "They ring together after the L.C.M. of 12, 15 and 20 minutes. 12 = 2²·3, 15 = 3·5, 20 = 2²·5, so L.C.M. = 2² × 3 × 5 = 60 minutes. 8:00 a.m. + 60 minutes = 9:00 a.m. Trap: 30 minutes is the L.C.M. of 10 and 15, which are not the intervals. Family: L.C.M. (together again, 2025 Q61). Next: how many times they ring together in 6 hours.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The biggest tape that can measure exactly 3 m 60 cm, 5 m 40 cm and 7 m 20 cm is:", "o": ["120 cm", "180 cm", "360 cm", "90 cm"], "a": 1, "e": "Change to centimetres: 360, 540 and 720. The biggest measure is the H.C.F. 360 = 2³·3²·5, 540 = 2²·3³·5, 720 = 2⁴·3²·5, and the common part is 2² × 3² × 5 = 180. Trap: 360 divides the first length only. Family: H.C.F. (largest measure, 2025 Q84). Next: how many such tapes fit each length (2, 3 and 4).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The ratio of two numbers is 3 : 4 and their L.C.M. is 48. The sum of the two numbers is:", "o": ["56", "21", "35", "28"], "a": 3, "e": "Let the numbers be 3x and 4x. Their L.C.M. is 12x (3 and 4 have no common factor), so 12x = 48 and x = 4. The numbers are 12 and 16, and their sum is 28. Trap: 48 is the L.C.M. itself. Family: H.C.F. and L.C.M. (numbers from a ratio, 2025 Q79). Next: the same with H.C.F. 6 and ratio 3 : 4.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "If the H.C.F. of 96 and 404 is 4, then their L.C.M. is:", "o": ["9,696", "4,848", "38,784", "2,424"], "a": 0, "e": "For two numbers, the product = H.C.F. × L.C.M. So L.C.M. = (96 × 404) ÷ 4 = 38,784 ÷ 4 = 9,696. Trap: 38,784 is the product. Family: real numbers (2015: H.C.F. × L.C.M. = product). Next: Euclid's division on 404 and 96.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "1/(1·3) + 1/(3·5) + 1/(5·7) + ... + 1/(19·21) = ?", "o": ["10/21", "9/21", "1/21", "20/21"], "a": 0, "e": "Each term is 1/2 × (1/a − 1/b), because the gap is 2. The sum telescopes: 1/2 × (1 − 1/21) = 1/2 × 20/21 = 10/21. Trap: 20/21 forgets the 1/2. Family: series of fractions (2021 Q51 had the same pattern up to 7·9). Next: the gap-4 series 1/(1·5) + 1/(5·9) + ... .", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The value of 12 + 18 ÷ 3 of 2 is:", "o": ["15", "18", "21", "14"], "a": 0, "e": "In BODMAS, 'of' is worked out first: 3 of 2 = 3 × 2 = 6. Then division: 18 ÷ 6 = 3. Then addition: 12 + 3 = 15. Trap: 18 comes from doing 18 ÷ 3 = 6 first, then 6 × 2 = 12 and 12 + 6 = 18; 'of' must be solved before the division. Family: simplification (BODMAS). Next: 20 − 12 ÷ 4 of 3 (19).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The cube root of 0.000125 is:", "o": ["0.5", "0.005", "0.05", "0.025"], "a": 2, "e": "0.000125 = 125/1,000,000. The cube root of 125 is 5 and the cube root of 1,000,000 is 100. So the cube root = 5/100 = 0.05. Check: 0.05 × 0.05 × 0.05 = 0.000125 ✓. Trap: 0.5 and 0.005 misplace the point. Family: square and cube roots of decimals (2018 Q63). Next: the square root of 0.000169 (0.013).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "If x = 3 + 2√2, then x + 1/x is:", "o": ["3", "6√2", "2√2", "6"], "a": 3, "e": "1/x = 1/(3 + 2√2) = (3 − 2√2)/(9 − 8) = 3 − 2√2. So x + 1/x = (3 + 2√2) + (3 − 2√2) = 6. Trap: 6√2 comes from adding the root parts instead of cancelling them. Family: surds and rationalising (2025 Q93, 2018 Q65). Next: x − 1/x (4√2).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "In standard form, the product (2.4 × 10⁻³) × (5 × 10⁻²) is:", "o": ["1.2 × 10⁻⁵", "12 × 10⁻⁵", "1.2 × 10⁻⁶", "1.2 × 10⁻⁴"], "a": 3, "e": "Multiply the numbers: 2.4 × 5 = 12. Add the powers: 10⁻³ × 10⁻² = 10⁻⁵. So the product is 12 × 10⁻⁵. Standard form needs one digit before the point, so 12 × 10⁻⁵ = 1.2 × 10⁻⁴. Trap: 12 × 10⁻⁵ is correct in value but is not in standard form. Family: decimals and powers (6.48 × 10⁻⁴, 2021). Next: (6.48 × 10⁻⁴) ÷ (1.2 × 10⁻²).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "If 1/(√7 − √6) is simplified, the result is:", "o": ["1", "13", "√7 + √6", "√7 − √6"], "a": 2, "e": "Multiply top and bottom by (√7 + √6): (√7 + √6) / (7 − 6) = √7 + √6. Check: √7 ≈ 2.646 and √6 ≈ 2.449, so 1/0.197 ≈ 5.09 and √7 + √6 ≈ 5.095 ✓. Trap: 13 is 7 + 6. Family: surds (rationalising). Next: 1/(√3 + √2) + 1/(√3 − √2) = 2√3.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The value of the expression [(7.5)² − (2.5)²] ÷ (7.5 + 2.5) is:", "o": ["50", "10", "5", "2.5"], "a": 2, "e": "Use a² − b² = (a + b)(a − b). So the expression is (a + b)(a − b) ÷ (a + b) = a − b = 7.5 − 2.5 = 5. Trap: 50 is the value of the top alone. Family: simplification (2018 Q55 pattern). Next: [(489 + 375)² − (489 − 375)²] ÷ (489 × 375) = 4.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "If 15% of 40 is greater than 25% of a number by 2, then the number is:", "o": ["32", "10", "16", "40"], "a": 2, "e": "Past question (2025 Q57), asked again. 15% of 40 = 6. So 25% of the number = 6 − 2 = 4, and the number = 4 × 4 = 16. Check: 25% of 16 = 4 and 6 − 4 = 2 ✓. Trap: 32 comes from adding the 2 instead of subtracting it (6 + 2 = 8, then × 4). Slot: 2025 Q57, asked word for word. Next: 15% of 40 is less than 25% of a number by 2 (32).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "In an examination, 40% of the students failed in Maths, 30% failed in English and 15% failed in both. The percentage of students who passed in both subjects is:", "o": ["55%", "45%", "70%", "30%"], "a": 1, "e": "Failed in at least one = 40 + 30 − 15 = 55%. Passed in both = 100 − 55 = 45%. Trap: 55% is the number who failed in at least one subject. Family: percentage (overlap of two groups). Next: the percentage who failed only in Maths (25%).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The price of a television is first raised by 20% and then reduced by 25%. The net change in the price is:", "o": ["10% decrease", "5% increase", "no change", "5% decrease"], "a": 0, "e": "Take the price as 100. After the rise: 120. After a 25% cut: 120 × 0.75 = 90. The price falls from 100 to 90, a 10% decrease. Shortcut: 20 − 25 − (20 × 25)/100 = −10. Trap: simply adding +20 and −25 gives −5. Family: percentage (successive changes). Next: +25% then −20% (no change).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A man sells an article at a loss of 5%. If he had sold it for Rs. 90 more, he would have gained 5%. The cost price of the article is:", "o": ["Rs. 1,800", "Rs. 450", "Rs. 900", "Rs. 950"], "a": 2, "e": "The difference between a 5% gain and a 5% loss is 10% of the cost price. So 10% of the cost = Rs. 90 and the cost = Rs. 900. Check: the first selling price is 855 and the second is 945, and 945 − 855 = 90 ✓. Trap: Rs. 450 takes the 90 as 20%. Family: profit and loss (two selling prices). Next: the selling price at the loss (Rs. 855).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "If the cost price of 15 tables is equal to the selling price of 12 tables, the gain percent is:", "o": ["25%", "20%", "30%", "15%"], "a": 0, "e": "Let the cost of one table be 1. Then 12 tables are sold for 15, so one table sells for 15/12 = 1.25. Gain = 0.25 on a cost of 1, which is 25%. Trap: 20% divides the 3 tables gained by 15. Family: profit and loss (2025 Q72, toffees). Next: the cost price of 20 pens equals the selling price of 16 pens (25%).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The simple interest on a sum for 3 years at 5% per year is Rs. 1,350. The compound interest on the same sum for 2 years at the same rate is:", "o": ["Rs. 922.50", "Rs. 1,000", "Rs. 900", "Rs. 945"], "a": 0, "e": "Principal = SI × 100 ÷ (R × T) = 1,350 × 100 ÷ 15 = Rs. 9,000. CI for 2 years = 9,000 × [(1.05)² − 1] = 9,000 × 0.1025 = Rs. 922.50. Trap: Rs. 900 is the simple interest for 2 years. Family: SI and CI (2018 Q60, 2021 Q60). Next: the difference between CI and SI for the 2 years (Rs. 22.50).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A sum of Rs. 1,600 amounts to Rs. 1,936 in 2 years at compound interest. The rate of interest per year is:", "o": ["12%", "9%", "10%", "11%"], "a": 2, "e": "1,936 ÷ 1,600 = 1.21 = (1 + r/100)². So 1 + r/100 = 1.1 and r = 10%. Check: 1,600 × 1.1 × 1.1 = 1,936 ✓. Trap: dividing the interest 336 by 2 years and 1,600 gives 10.5%. Family: compound interest (rate from the amount). Next: the amount after 3 years (Rs. 2,129.60).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A sum of Rs. 800 amounts to Rs. 920 in 3 years at simple interest. If the interest rate is increased by 3%, it would amount to how much?", "o": ["Rs. 1,040", "Rs. 960", "Rs. 992", "Rs. 1,000"], "a": 2, "e": "Interest = 920 − 800 = Rs. 120 in 3 years, so the rate = 120 × 100 ÷ (800 × 3) = 5%. At 8%: SI = 800 × 8 × 3 ÷ 100 = Rs. 192. Amount = 800 + 192 = Rs. 992. Trap: the 3% is extra on the rate, so find the old rate (5%) first; guessing from the amount gives Rs. 960. Family: SI (2025 Q78). Next: the time at which the amount is Rs. 1,000.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A sum of money put at simple interest for 3 years would have fetched Rs. 360 more if the rate were 2% higher. The sum is:", "o": ["Rs. 7,200", "Rs. 6,000", "Rs. 4,500", "Rs. 3,600"], "a": 1, "e": "Extra interest = P × 2 × 3 ÷ 100 = 360, so 6P/100 = 360 and P = 6,000. Trap: Rs. 3,600 divides 360 by 10 by habit. Family: SI (2025 Q90). Next: the same with a gain of Rs. 90 for 3% more in 2 years.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "Five years hence, a father will be three times as old as his son. Five years ago he was seven times as old as his son. The present age of the son is:", "o": ["8 years", "15 years", "10 years", "12 years"], "a": 2, "e": "Let the son be s and the father f. Five years hence: f + 5 = 3(s + 5), so f = 3s + 10. Five years ago: f − 5 = 7(s − 5), so f = 7s − 30. Equate: 3s + 10 = 7s − 30, so 4s = 40 and s = 10. Then f = 40. Check: in 5 years 45 = 3 × 15 ✓; 5 years ago 35 = 7 × 5 ✓. Trap: 12 mixes up the two conditions. Family: ages (2025 Q52). Next: the father's present age (40).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The fourth proportional to 4, 9 and 12 is:", "o": ["27", "108", "16", "3"], "a": 0, "e": "The fourth proportional x satisfies 4 : 9 = 12 : x. So x = 9 × 12 ÷ 4 = 27. Check: 4 × 27 = 108 = 9 × 12 ✓. Trap: 16 is the third proportional of 9 and 12 mixed up with the 4. Family: ratio and proportion (fourth proportional, 2018 Q68, 2021 Q68). Next: the third proportional to 9 and 12 (16).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "If the ratio of income to expenditure of a man is 5 : 4 and he saves Rs. 4,000 a year, his income for the year is:", "o": ["Rs. 16,000", "Rs. 36,000", "Rs. 20,000", "Rs. 25,000"], "a": 2, "e": "Income : expenditure = 5 : 4, so savings = 5 − 4 = 1 part = Rs. 4,000. Income = 5 parts = Rs. 20,000. Trap: Rs. 16,000 is the expenditure. Family: ratio and proportion (parts and savings). Next: the expenditure when savings are Rs. 6,000 (Rs. 24,000).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The average of three numbers x, x + 2 and x + 4 is 15. The value of x is:", "o": ["13", "15", "11", "9"], "a": 0, "e": "The three numbers are evenly spaced, so their average is the middle one, x + 2 = 15 and x = 13. Check: 13 + 15 + 17 = 45 and 45 ÷ 3 = 15 ✓. Trap: 15 is the middle number, not the first. Family: averages (2025 Q68, 2021 Q95). Next: the average of 5 consecutive numbers whose smallest is 13.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A starts a business with Rs. 5,000. B joins him after 6 months with Rs. 8,000. At the end of the year the profit is Rs. 9,000. A's share of the profit is:", "o": ["Rs. 4,500", "Rs. 6,000", "Rs. 4,000", "Rs. 5,000"], "a": 3, "e": "A's money × time = 5,000 × 12 = 60,000. B's = 8,000 × 6 = 48,000. The ratio is 60 : 48 = 5 : 4. A's share = 5/9 × 9,000 = Rs. 5,000. Trap: Rs. 4,500 splits the profit equally. Family: partnership (2025 Q81, a partner joining later). Next: B's share (Rs. 4,000).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "In what ratio must rice costing Rs. 36 per kg be mixed with rice costing Rs. 48 per kg so that the mixture is worth Rs. 40 per kg?", "o": ["2 : 1", "1 : 2", "4 : 3", "3 : 2"], "a": 0, "e": "Alligation: the cheaper rice goes in the ratio of (dearer − mean) to (mean − cheaper) = (48 − 40) : (40 − 36) = 8 : 4 = 2 : 1. Check: 2 kg × 36 + 1 kg × 48 = 120 for 3 kg, which is Rs. 40 per kg ✓. Trap: 1 : 2 reverses the ratio. Family: mixtures and alligation (in R. S. Aggarwal, not yet asked). Next: the same for milk and water.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A tank is 3/5 full. When 30 litres are taken out, it is 2/5 full. The capacity of the tank is:", "o": ["75 litres", "60 litres", "100 litres", "150 litres"], "a": 3, "e": "The 30 litres taken out are 3/5 − 2/5 = 1/5 of the tank. So the capacity = 30 × 5 = 150 litres. Trap: 75 takes the 30 litres as 2/5. Family: fractions in word problems (2025 Q51). Next: the quantity of water in the tank at the start (90 litres).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "Ram spends 1/3 of his salary on rent and then 1/4 of the remainder on food. He is left with Rs. 3,000. His salary is:", "o": ["Rs. 9,000", "Rs. 4,500", "Rs. 5,000", "Rs. 6,000"], "a": 3, "e": "After rent he has 2/3 of the salary. Food takes 1/4 of that, which is 1/6 of the salary. What is left: 2/3 − 1/6 = 1/2 of the salary. So the salary = 3,000 × 2 = Rs. 6,000. Trap: Rs. 4,500 takes 1/4 of the whole salary for food. Family: fractions (2025 Q51, a boy reading a book). Next: what he spent on food (Rs. 1,000).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "In a farm there are hens and goats. The total number of heads is 50 and the total number of legs is 140. The number of goats is:", "o": ["25", "30", "15", "20"], "a": 3, "e": "Suppose all 50 animals were hens: legs = 100. The extra 40 legs come from goats, each goat adding 2 more legs than a hen. So goats = 40 ÷ 2 = 20 and hens = 30. Check: 30 × 2 + 20 × 4 = 140 ✓. Trap: 30 is the number of hens. Family: heads and legs (2025 Q75). Next: hens, goats and camels with keepers.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A and B can do a piece of work in 10 days and 15 days respectively. They work together for 3 days and then A leaves. In how many more days will B finish the work?", "o": ["6 days", "7.5 days", "9 days", "5 days"], "a": 1, "e": "A + B do 1/10 + 1/15 = 1/6 of the work in a day. In 3 days they finish 3/6 = 1/2. The other half is done by B alone: 1/2 ÷ (1/15) = 7.5 days. Trap: 6 treats the remaining half as the work of A and B together. Family: time and work (2018 Q61, 2025 Q83). Next: the days if B had left instead (5).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A can do a piece of work in 15 days and B in 20 days. With the help of C they finish it in 5 days. C alone can do it in:", "o": ["10 days", "15 days", "12 days", "60 days"], "a": 2, "e": "In one day, A + B + C do 1/5. A + B do 1/15 + 1/20 = 7/60. So C does 1/5 − 7/60 = 12/60 − 7/60 = 5/60 = 1/12. C alone needs 12 days. Trap: 60 is the L.C.M., not the answer. Family: time and work (pair and trio, 2018 Q61). Next: A and C together (about 6.67 days).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "2 men or 4 boys can finish a piece of work in 12 days. How many days will 4 men and 4 boys take to finish the same work?", "o": ["4 days", "8 days", "3 days", "6 days"], "a": 0, "e": "2 men = 4 boys, so 1 man = 2 boys. Then 4 men + 4 boys = 8 boys + 4 boys = 12 boys. 4 boys take 12 days, so 12 boys take 12 × 4 ÷ 12 = 4 days. Trap: 6 days treats 4 men + 4 boys as 8 boys. Family: time and work (men and boys, 2025 Q83). Next: the days taken by 1 man alone (24).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A can do a piece of work in 12 days, B in 18 days and C in 36 days. Working together, they will finish the work in:", "o": ["9 days", "6 days", "5 days", "8 days"], "a": 1, "e": "In one day: 1/12 + 1/18 + 1/36 = 3/36 + 2/36 + 1/36 = 6/36 = 1/6. So they finish in 6 days. Trap: 9 days is a guess from the three times; always add the work done in one day. Family: time and work (three workers). Next: the work left after 2 days (2/3).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "8 men working 9 hours a day can build a wall in 20 days. How many days will 12 men working 6 hours a day take to build the same wall?", "o": ["30 days", "20 days", "15 days", "25 days"], "a": 1, "e": "Total work = men × hours × days = 8 × 9 × 20 = 1,440 man-hours. 12 men working 6 hours do 72 man-hours a day, so they need 1,440 ÷ 72 = 20 days. Trap: 15 days uses only the men ratio 8/12. Family: time and work (men-hours-days, 2025 Q77). Next: 10 men working 8 hours a day (18 days).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A fort has food for 30 men for 40 days. After 10 days, 10 men leave the fort. For how many more days will the food last for the remaining men?", "o": ["40 days", "60 days", "30 days", "45 days"], "a": 3, "e": "Total food = 30 × 40 = 1,200 man-days. In 10 days 30 men eat 300 man-days, leaving 900. The remaining 20 men eat it in 900 ÷ 20 = 45 days. Trap: 60 divides the original 1,200 by 20. Family: chain rule (2025 Q95). Next: 20 more men join after 10 days (18 days).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A pipe can fill a tank in 12 hours and another pipe can fill it in 15 hours. A waste pipe can empty the full tank in 20 hours. If all three are opened together, the tank will be filled in:", "o": ["10 hours", "20/3 hours", "9 hours", "12 hours"], "a": 0, "e": "In one hour: 1/12 + 1/15 − 1/20 = 5/60 + 4/60 − 3/60 = 6/60 = 1/10. So the tank fills in 10 hours. Trap: 20/3 hours (6.67 h) is the time if the waste pipe were closed. Family: pipes and cisterns (2025 Q91, Q97). Next: how long the waste pipe alone takes to empty a half-full tank (10 hours).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A pump fills a tank in 6 hours. Because of a leak, it takes 8 hours to fill it. If the tank is full, the leak alone will empty it in:", "o": ["2 hours", "14 hours", "24 hours", "48 hours"], "a": 2, "e": "Pump alone: 1/6 per hour. With the leak: 1/8 per hour. So the leak removes 1/6 − 1/8 = 4/24 − 3/24 = 1/24 per hour. It empties the tank in 24 hours. Trap: 14 hours adds 6 + 8. Family: pipes (leak, 2025 Q74). Next: the time with the leak if the pump fills in 3 hours and the tank empties in 12.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A train covers 300 km at a certain speed. If its speed were 10 km/h more, the journey would take 1 hour less. The original speed of the train is:", "o": ["40 km/h", "45 km/h", "60 km/h", "50 km/h"], "a": 3, "e": "Original time 300/x and new time 300/(x + 10). The difference is 1 hour: 300/x − 300/(x + 10) = 1. So 3,000 = x(x + 10), i.e. x² + 10x − 3,000 = 0, and (x − 50)(x + 60) = 0, so x = 50. Check: 300/50 = 6 hours and 300/60 = 5 hours ✓. Trap: 60 km/h is the new speed. Family: speed, time and distance (2025 Q64). Next: the original time (6 hours).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "Two trains, 120 m and 180 m long, run in opposite directions on parallel tracks at 54 km/h and 36 km/h. The time they take to cross each other is:", "o": ["12 seconds", "10 seconds", "60 seconds", "15 seconds"], "a": 0, "e": "For opposite directions the speeds add: 54 + 36 = 90 km/h = 90 × 5/18 = 25 m/s. Distance to cover = 120 + 180 = 300 m. Time = 300 ÷ 25 = 12 seconds. Trap: 60 seconds uses the difference of the speeds, which is right only for the same direction. Family: trains (two trains, 2025 Q59, Q82). Next: the same trains in the same direction (60 seconds).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A train 200 m long runs at 72 km/h. A man runs in the same direction at 8 km/h. The time the train takes to pass the man is:", "o": ["11.25 seconds", "12.5 seconds", "9 seconds", "10 seconds"], "a": 0, "e": "For the same direction, subtract the speeds: 72 − 8 = 64 km/h = 64 × 5/18 = 160/9 m/s. Time = 200 ÷ (160/9) = 200 × 9/160 = 11.25 seconds. Trap: 10 seconds is the time to pass a standing man (200 m at 20 m/s). Family: trains (passing a man, 2025 Q59 and Q82). Next: the man runs towards the train.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "In a 200 m race, A beats B by 20 m and A beats C by 38 m. In a 500 m race, B will beat C by:", "o": ["90 m", "45 m", "18 m", "50 m"], "a": 3, "e": "When A runs 200 m, B runs 180 m and C runs 162 m. So B : C = 180 : 162 = 10 : 9. In a 500 m race, when B runs 500 m, C runs 500 × 9/10 = 450 m. B beats C by 50 m. Trap: 18 m is the gap in the 200 m race. Family: races (2025 Q60, Q65). Next: C's speed if B runs at 10 m/s.", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A man rows 15 km upstream in 5 hours and 21 km downstream in 3 hours. His speed in still water is:", "o": ["3 km/h", "7 km/h", "2 km/h", "5 km/h"], "a": 3, "e": "Upstream speed = 15 ÷ 5 = 3 km/h. Downstream speed = 21 ÷ 3 = 7 km/h. Speed in still water = (7 + 3) ÷ 2 = 5 km/h and the stream speed = (7 − 3) ÷ 2 = 2 km/h. Trap: 2 km/h is the stream. Family: boats and streams (2015 Q66). Next: the time for 10 km upstream (about 3.3 hours).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "A man walking at 5/6 of his usual speed reaches his office 12 minutes late. His usual time to reach the office is:", "o": ["72 minutes", "60 minutes", "48 minutes", "50 minutes"], "a": 1, "e": "Speed is 5/6 of the usual, so the time is 6/5 of the usual. The extra time is 6/5 − 1 = 1/5 of the usual time. So 1/5 of the usual time = 12 minutes and the usual time = 60 minutes. Trap: 72 minutes is the new time. Family: speed and time (late and early, 2025 Q54). Next: the usual speed if the distance is 6 km (6 km/h).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "The angle between the hour hand and the minute hand of a clock at 4:30 is:", "o": ["75°", "60°", "30°", "45°"], "a": 3, "e": "At 4:30 the minute hand is on 6, which is 180° from 12. The hour hand moves 30° per hour and 0.5° per minute: 4 × 30 + 30 × 0.5 = 135°. The angle = 180 − 135 = 45°. Trap: 30° ignores the hour hand's movement during the half hour. Family: clocks (angle, 2025 Q55 and Q69). Next: the angle at 3:40 (130°).", "k": "one", "n": false, "c": false}, {"s": "Arithmetic", "q": "If today is Tuesday, what day of the week will it be 100 days from today?", "o": ["Thursday", "Wednesday", "Tuesday", "Friday"], "a": 0, "e": "A week has 7 days. 100 ÷ 7 = 14 weeks and 2 days left over (7 × 14 = 98). Tuesday + 2 days = Thursday. Trap: Wednesday counts only 1 extra day. Family: calendar (day of the week, a standard type in similar exams; not asked yet). Next: the day on 26 January 2027 if 26 January 2026 was a Monday (Tuesday).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "If x/5 = y/9 then (x + 5) : (y + 9) = ?", "o": ["5 : 9", "13 : 8", "3 : 5", "9 : 5"], "a": 0, "e": "Past question (2021 Q67), asked again. Put x = 5k and y = 9k. Then (5k + 5) : (9k + 9) = 5(k + 1) : 9(k + 1) = 5 : 9. Slot: 2021 Q67, asked word for word (a ratio kept by adding the same part). Next: (2x + 5y) : (5x − 7y) = 5 : 3 gives x : y (2018 Q67).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "The roots of a quadratic equation are α and β with α + β = 14 and α − β = 4. The equation is:", "o": ["x² − 14x + 45 = 0", "x² − 14x + 49 = 0", "x² − 4x + 45 = 0", "x² + 14x + 45 = 0"], "a": 0, "e": "Add and subtract: 2α = 18, so α = 9 and β = 5. Sum = 14 and product = 45. The equation is x² − 14x + 45 = 0. Check: (x − 9)(x − 5) ✓. Trap: 49 is (sum/2)², which would need equal roots. Family: quadratic roots (2018 Q64). Next: the equation whose roots are 1/9 and 1/5.", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "The discriminant of the quadratic equation √2x² + 7x + 5√2 = 0 is:", "o": ["−9", "9", "89", "49"], "a": 1, "e": "D = b² − 4ac = 49 − 4 × √2 × 5√2 = 49 − 4 × 10 = 9. Since D > 0 and a perfect square, the roots are real and distinct (and rational here). Trap: 49 forgets 4ac. Family: discriminant (2018 Q72, 2021 Q72). Next: the nature of the roots of 2x² − 4x + 3 = 0 (D = −8, none real).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "If α and β are the roots of x² − 5x + 6 = 0, then 1/α + 1/β is:", "o": ["1/6", "6/5", "5/6", "−5/6"], "a": 2, "e": "α + β = 5 and αβ = 6. So 1/α + 1/β = (α + β)/(αβ) = 5/6. Check: the roots are 2 and 3, and 1/2 + 1/3 = 5/6 ✓. Trap: 6/5 turns the fraction over. Family: quadratic roots (sum and product). Next: α² + β² (13).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "The value of k for which the pair of equations kx + 3y = k − 3 and 12x + ky = k has infinitely many solutions is:", "o": ["12", "3", "−6", "6"], "a": 3, "e": "Infinitely many solutions need a₁/a₂ = b₁/b₂ = c₁/c₂, that is k/12 = 3/k = (k − 3)/k. From k/12 = 3/k: k² = 36 and k = ±6. From 3/k = (k − 3)/k: k − 3 = 3 and k = 6. Only k = 6 satisfies all three. Check: 6/12 = 3/6 = 3/6 = 1/2 ✓. Trap: −6 satisfies only the first equality. Family: linear pairs (2018 Q71, Q73). Next: the value of k for no solution (k = −6).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "A fraction becomes 1/3 when 1 is subtracted from its numerator, and it becomes 1/4 when 8 is added to its denominator. The fraction is:", "o": ["6/13", "1/3", "4/9", "5/12"], "a": 3, "e": "Let the fraction be x/y. First condition: (x − 1)/y = 1/3, so y = 3x − 3. Second: x/(y + 8) = 1/4, so y + 8 = 4x and y = 4x − 8. Equate: 3x − 3 = 4x − 8, so x = 5 and y = 12. Check: 4/12 = 1/3 ✓ and 5/20 = 1/4 ✓. Trap: 1/3 is the value after the first change. Family: linear equations in two variables (fraction problems). Next: the sum of the digits of a two-digit number.", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "The 3rd term of an A.P. is 12 and its 7th term is 28. The 10th term is:", "o": ["40", "38", "36", "44"], "a": 0, "e": "The 7th term minus the 3rd term = 4d = 16, so d = 4. Then a + 2d = 12 gives a = 4. The 10th term = a + 9d = 4 + 36 = 40. Check: the terms are 4, 8, 12, 16, 20, 24, 28 ✓. Trap: 36 uses d = 4 from the 9th term. Family: A.P. terms (2018 Q74). Next: the sum of the first 10 terms (220).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "Three numbers in A.P. have the sum 21 and the product 336. The largest of them is:", "o": ["6", "8", "9", "7"], "a": 1, "e": "Let the numbers be a − d, a and a + d. The sum is 3a = 21, so a = 7. The product 7(49 − d²) = 336 gives 49 − d² = 48 and d = ±1. The numbers are 6, 7, 8 and the largest is 8. Check: 6 × 7 × 8 = 336 ✓. Trap: 7 is the middle term. Family: A.P. terms (2018 Q76, three numbers). Next: the same with sum 15 and product 105 (3, 5, 7).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "The sum of the first n terms of an A.P. is Sₙ = 3n² + n. The common difference is:", "o": ["6", "4", "10", "3"], "a": 0, "e": "S₁ = 3 + 1 = 4, so the first term is 4. S₂ = 12 + 2 = 14, so the second term = 14 − 4 = 10. The common difference = 10 − 4 = 6. Trap: 4 is the first term and 10 is the second term. Family: A.P. sum (first term from Sₙ). Next: the 10th term (a₁₀ = S₁₀ − S₉ = 310 − 252 = 58).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "The sum of all multiples of 3 between 10 and 100 is:", "o": ["1,584", "1,665", "1,815", "1,683"], "a": 1, "e": "The multiples are 12, 15, ..., 99. The number of terms = (99 − 12)/3 + 1 = 30. The sum = 30/2 × (12 + 99) = 15 × 111 = 1,665. Trap: the other options come from counting 29, 31 or 33 terms instead of 30. Family: A.P. sum (2018 Q77, 2025 Q71-type). Next: the sum of odd numbers between 2 and 100 (2,499).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "Which of the following lists of numbers is in A.P.?", "o": ["1, 1/2, 1/3, 1/4, ...", "5, 2, −1, −4, ...", "1, 4, 9, 16, ...", "3, 6, 12, 24, ..."], "a": 1, "e": "In an A.P. the difference between neighbours is the same. 5, 2, −1, −4 has a constant difference of −3. In 1, 4, 9, 16 the differences are 3, 5, 7. In 3, 6, 12, 24 they are 3, 6, 12 (a G.P., with a common ratio of 2). In 1, 1/2, 1/3, 1/4 they are −1/2, −1/6, −1/12. Trap: 3, 6, 12, 24 doubles each time, but that is a G.P. Family: A.P. identify (2018 Q75).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "If M = |2, 1; 0, 3| and N = |1, −1; 2, 0|, then 3M − N is:", "o": ["|5, 2; −2, 9|", "|7, 2; 2, 9|", "|5, 4; −2, 9|", "|5, 4; 2, 9|"], "a": 2, "e": "3M = |6, 3; 0, 9|. Subtract N entry by entry: 6 − 1 = 5, 3 − (−1) = 4, 0 − 2 = −2, 9 − 0 = 9. So 3M − N = |5, 4; −2, 9|. Trap: |7, 2; 2, 9| is 3M + N. Family: matrices (2021 Q70, 2018 Q70). Next: 2M + 3N.", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "If the determinant |x, 2; 3, 4| = |2, 1; 0, 3|, then the value of x is:", "o": ["6", "3", "−3", "3/2"], "a": 1, "e": "Right side: 2 × 3 − 1 × 0 = 6. Left side: 4x − 6. So 4x − 6 = 6, 4x = 12 and x = 3. Check: |3, 2; 3, 4| = 12 − 6 = 6 ✓. Trap: 6 is the value of the determinant. Family: determinants (2018 Q69, 2021 Q69). Next: two unknowns in one determinant.", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "The value of the determinant |5, 3; 4, 2| is:", "o": ["22", "−22", "2", "−2"], "a": 3, "e": "For |a, b; c, d| the value is ad − bc = 5 × 2 − 3 × 4 = 10 − 12 = −2. Trap: 2 swaps the order of subtraction; 22 adds the products. Family: determinants. Next: |x + 1, 3; 2, x − 1| = 0.", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "A set has 4 elements. The number of its proper subsets is:", "o": ["14", "16", "15", "8"], "a": 2, "e": "The number of subsets of a set of n elements is 2ⁿ = 2⁴ = 16. A proper subset is any subset except the set itself, so 16 − 1 = 15. (The empty set counts as a proper subset.) Trap: 16 is the size of the power set. Family: sets (power set, 2018 Q83, 2021 Q83). Next: the number of subsets that have exactly 2 elements (6).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "If n(A ∪ B) = 70, n(A) = 45 and n(B) = 40, then the number of elements in A only (that is, A but not B) is:", "o": ["15", "25", "30", "40"], "a": 2, "e": "n(A ∩ B) = n(A) + n(B) − n(A ∪ B) = 45 + 40 − 70 = 15. Elements in A only = n(A) − n(A ∩ B) = 45 − 15 = 30. Trap: 15 is the overlap. Family: sets (2018 Q78, 2021 Q78). Next: the number in B only (25).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "If (x − 1) is a factor of x³ − 4x² + kx − 2, then the value of k is:", "o": ["1", "3", "−5", "5"], "a": 3, "e": "If (x − 1) is a factor, the polynomial is zero at x = 1: 1 − 4 + k − 2 = 0, so k − 5 = 0 and k = 5. Trap: −5 slips a sign. Family: remainder and factor theorem (2018 Q66). Next: the remainder when 2x³ − 3x² + 5x − 7 is divided by x − 2 (7).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "If 2ˣ × 4ˣ = 64, then x = ?", "o": ["2", "3/2", "6", "1"], "a": 0, "e": "4ˣ = 2²ˣ, so 2ˣ × 2²ˣ = 2³ˣ = 64 = 2⁶. So 3x = 6 and x = 2. Check: 2² × 4² = 4 × 16 = 64 ✓. Trap: 6 is the total exponent 3x, not x. Family: indices and equations (2025 Q80, p^(5x+3) = 1 in 2018). Next: 3ˣ × 9ˣ = 243 (x = 5/3).", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "For every natural number n, the number 6n² + 6n is always divisible by:", "o": ["18", "12", "24", "36"], "a": 1, "e": "6n² + 6n = 6n(n + 1). Among two consecutive numbers n and n + 1 one is even, so n(n + 1) is a multiple of 2 and 6n(n + 1) is a multiple of 12. Check: n = 1 gives 12, n = 2 gives 36 and n = 3 gives 72; the common divisor is 12. Trap: 18, 24 and 36 divide only some values. Family: divisibility in algebra (6n² + 6n is divisible by 12). Next: n³ − n is always divisible by 6.", "k": "one", "n": false, "c": false}, {"s": "Algebra", "q": "If α and β are the zeroes of the polynomial x² − 3x − 10, then α² + β² is:", "o": ["49", "29", "−11", "9"], "a": 1, "e": "α + β = 3 and αβ = −10. So α² + β² = (α + β)² − 2αβ = 9 + 20 = 29. Check: the zeroes are 5 and −2 and 25 + 4 = 29 ✓. Trap: 9 is only the square of the sum. Family: polynomials (2015 Q71-73, zeroes). Next: the polynomial whose zeroes are α + 1 and β + 1.", "k": "one", "n": false, "c": false}, {"s": "Mensuration", "q": "A wheel has a diameter of 70 cm. How many complete revolutions will it make in covering 1.76 km? (take π = 22/7)", "o": ["800", "80", "400", "8,000"], "a": 0, "e": "Circumference = π × d = 22/7 × 70 = 220 cm. Distance = 1.76 km = 1,76,000 cm. Revolutions = 1,76,000 ÷ 220 = 800. Trap: 400 uses the radius as the diameter. Family: circle (wheel, 2018 Q87). Next: the distance covered in 500 revolutions (1.1 km).", "k": "one", "n": false, "c": false}, {"s": "Mensuration", "q": "If a circle and a semi-circle have the same radius as 14 cm, then the ratio of their perimeters is:", "o": ["6 : 7", "11 : 9", "12 : 9", "5 : 1"], "a": 1, "e": "Past question (2021 Q87), asked again. Circle: 2πr = 88 cm. Semicircle: πr + 2r = 44 + 28 = 72 cm. 88 : 72 = 11 : 9. Slot: 2021 Q87, asked word for word. Next: the ratio of their areas (2 : 1).", "k": "one", "n": false, "c": false}, {"s": "Mensuration", "q": "The area of a sector of a circle of radius 14 cm with a central angle of 90° is (take π = 22/7):", "o": ["44 cm²", "154 cm²", "616 cm²", "77 cm²"], "a": 1, "e": "A sector with angle θ has area θ/360 × πr². Here 90/360 = 1/4, so the area = 1/4 × 22/7 × 14 × 14 = 154 cm². Trap: 616 is the whole circle and 44 is the arc length. Family: circle (sector and segment, 2018 Q88). Next: the length of that arc (22 cm).", "k": "one", "n": false, "c": false}, {"s": "Mensuration", "q": "A solid metal cone of radius 6 cm and height 8 cm is melted and recast into small spheres of radius 2 cm. The number of spheres is:", "o": ["6", "18", "9", "12"], "a": 2, "e": "Volume of the cone = 1/3 π × 6² × 8 = 96π. Volume of one sphere = 4/3 π × 2³ = 32π/3. Number = 96π ÷ (32π/3) = 9. Trap: 18 uses the volume of a cylinder. Family: volume recast (2018 Q86, cylinder into spheres). Next: how many cones of radius 2 and height 3 can be made from a sphere of radius 3 (9).", "k": "one", "n": false, "c": false}, {"s": "Mensuration", "q": "From a point 30 m away from the foot of a tower, the angle of elevation of the top of the tower is 30°. The height of the tower is:", "o": ["30√3 m", "10√3 m", "15 m", "30 m"], "a": 1, "e": "tan 30° = height ÷ distance, so height = 30 × tan 30° = 30 × 1/√3 = 10√3 m (about 17.3 m). Trap: 30√3 uses tan 60°. Family: heights and distances. Next: the same tower from the point at 60° (10√3 ÷ √3 = 10 m away).", "k": "one", "n": false, "c": false}, {"s": "Mensuration", "q": "The sides of a triangle are 9 cm, 12 cm and 15 cm. Its area is:", "o": ["67.5 cm²", "108 cm²", "90 cm²", "54 cm²"], "a": 3, "e": "9² + 12² = 81 + 144 = 225 = 15², so the triangle is right-angled and the area is 1/2 × 9 × 12 = 54 cm². Heron's formula agrees: s = 18 and √(18 × 9 × 6 × 3) = 54. Trap: 108 forgets the 1/2. Family: area of a triangle (Heron, 2015). Next: the height on the side 15 cm (7.2 cm).", "k": "one", "n": false, "c": false}, {"s": "Mensuration", "q": "The length of the longest pole that can be kept in a room 12 m long, 9 m wide and 8 m high is:", "o": ["15 m", "13 m", "29 m", "17 m"], "a": 3, "e": "The longest pole is the diagonal of the room: √(l² + b² + h²) = √(144 + 81 + 64) = √289 = 17 m. Trap: 15 m is only the diagonal of the floor (√(144 + 81)). Family: solids (cuboid, 2015). Next: the total surface area of the room (2 × (108 + 96 + 72) = 552 m²).", "k": "one", "n": false, "c": false}, {"s": "Mensuration", "q": "Two tangents PA and PB are drawn to a circle with centre O from an external point P. If ∠APB = 80°, then ∠AOB is:", "o": ["90°", "100°", "110°", "80°"], "a": 1, "e": "The radius is perpendicular to the tangent at the touching point, so ∠OAP = ∠OBP = 90°. In the quadrilateral OAPB, the angles add to 360°: ∠AOB = 360° − 90° − 90° − 80° = 100°. Trap: 80° confuses the two angles. Family: geometry facts (tangents, 2015). Next: the length of the tangent PA if OP = 13 and OA = 5 (12).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "Two dice are thrown together. The probability that the sum of the numbers is less than 4 is:", "o": ["1/18", "1/9", "1/6", "1/12"], "a": 3, "e": "A sum less than 4 means 2 or 3: (1, 1), (1, 2), (2, 1), so 3 outcomes out of 36. P = 3/36 = 1/12. Trap: 1/6 counts 6 outcomes. Family: dice (2018 Q80, Q92). Next: the sum is more than 9 (6/36 = 1/6).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "Three coins are tossed together. The probability of getting exactly one head is:", "o": ["7/8", "1/8", "3/8", "1/2"], "a": 2, "e": "There are 2³ = 8 outcomes. Exactly one head: HTT, THT, TTH = 3 outcomes. P = 3/8. Trap: 1/8 counts one outcome (like all tails). Family: coins (2018 Q81). Next: at most one head (4/8 = 1/2).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "A bag contains 4 red and 3 blue balls. Two balls are drawn together at random. The probability that both have the same colour is:", "o": ["1/3", "4/7", "3/7", "2/7"], "a": 2, "e": "Total ways to pick 2 of 7: 7C2 = 21. Both red: 4C2 = 6. Both blue: 3C2 = 3. Same colour = 9 ways. P = 9/21 = 3/7. Check: P(different) = 12/21 = 4/7 and 3/7 + 4/7 = 1 ✓. Trap: 4/7 is the chance of different colours. Family: probability with bags (2018 Q91, socks). Next: the probability of at least one red (6/7).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "A letter is chosen at random from the word EDUCATION. The probability that it is a consonant is:", "o": ["4/9", "4/5", "1/2", "5/9"], "a": 0, "e": "EDUCATION has 9 letters: E, D, U, C, A, T, I, O, N. The vowels are E, U, A, I, O = 5. The consonants are D, C, T, N = 4. P(consonant) = 4/9. Trap: 5/9 is the chance of a vowel. Family: letters (PROBABILITY 2018 Q89, ASPIRATION 2021 Q89). Next: a vowel from the word MATHEMATICS (4/11).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "A number is chosen at random from the numbers 1 to 40. The probability that it is a prime number is:", "o": ["13/40", "1/4", "11/40", "3/10"], "a": 3, "e": "The primes up to 40 are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31 and 37: 12 numbers. P = 12/40 = 3/10. Trap: 11/40 and 13/40 miss or add one prime (1 is not prime). Family: probability with numbers (a prime from 1 to 25, 2021 Q81). Next: a perfect square from 1 to 40 (6/40 = 3/20).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "The probability that a leap year chosen at random has only 52 Mondays is:", "o": ["5/7", "2/7", "6/7", "1/7"], "a": 0, "e": "A leap year has 52 weeks and 2 extra days. It has 53 Mondays when Monday is one of the two extra days, which has probability 2/7. So P(only 52 Mondays) = 1 − 2/7 = 5/7. Trap: 2/7 is the chance of 53 Mondays. Family: calendar probability. Next: 53 Sundays in a non-leap year (1/7).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "One card is drawn at random from a well-shuffled pack of 52 cards. The probability that it is neither a heart nor an ace is:", "o": ["4/13", "3/4", "9/13", "10/13"], "a": 2, "e": "Hearts: 13 cards. Aces: 4 cards, and the ace of hearts is in both groups. So hearts or aces = 13 + 4 − 1 = 16. Neither = 52 − 16 = 36. P = 36/52 = 9/13. Trap: 10/13 counts the ace of hearts twice. Family: cards (2015 Q100). Next: a heart or an ace (4/13).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "The mean of the following data is: x = 10, 20, 30, 40 with frequencies f = 2, 3, 4, 1.", "o": ["24", "25", "20", "30"], "a": 0, "e": "Σfx = 10 × 2 + 20 × 3 + 30 × 4 + 40 × 1 = 20 + 60 + 120 + 40 = 240. Σf = 2 + 3 + 4 + 1 = 10. Mean = 240 ÷ 10 = 24. Trap: 25 is the mean of the four values 10, 20, 30, 40 without frequencies. Family: mean (grouped data). Next: the mean if the frequencies are 1, 2, 3, 4 (30).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "The median of the following grouped data is: class 0–10 with frequency 6, 10–20 with 10, 20–30 with 8 and 30–40 with 6.", "o": ["19", "15", "20", "17.5"], "a": 0, "e": "Total frequency N = 30, so N/2 = 15. The running totals are 6, 16, 24, 30, so the median class is 10–20 (cumulative frequency before it = 6, frequency 10, class width 10). Median = 10 + (15 − 6)/10 × 10 = 19. Trap: 15 is only the middle position. Family: median of grouped data (2021 Q100). Next: the mode of the same data (13.3, class 10–20).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "The mode of the data 2, 3, 3, 4, 4, 5 is:", "o": ["4", "3", "3.5", "3 and 4"], "a": 3, "e": "The mode is the value that appears most often. Here 3 appears twice and 4 appears twice, more than the others. So the data has two modes, 3 and 4 (bimodal). Trap: 3.5 is the mean of the two modes, which is not the mode. Family: mode (2018 Q98). Next: the mode of a frequency table, which is the value with the highest frequency.", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "The variance of the first 10 natural numbers is:", "o": ["99", "8.5", "8.25", "9.17"], "a": 2, "e": "For the first n natural numbers, variance = (n² − 1)/12. For n = 10: (100 − 1)/12 = 99/12 = 8.25. Check: mean 5.5 and the sum of squares of deviations = 82.5, and 82.5 ÷ 10 = 8.25 ✓. Trap: 99 forgets to divide by 12. Family: dispersion (2018 Q99, variance of n natural numbers). Next: the standard deviation of the first 5 natural numbers (√2).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "The upper quartile (third quartile) of the data 3, 5, 7, 8, 10, 12, 15 is:", "o": ["8", "12", "10", "7"], "a": 1, "e": "The data is already in order and n = 7. The third quartile Q₃ is the 3(n + 1)/4 = 6th value, which is 12. (Q₁ is the 2nd value, 5, and the median is the 4th, 8.) Trap: 8 is the median. Family: dispersion (lower quartile, 2018 Q100). Next: the inter-quartile range (12 − 5 = 7).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "The geometric mean of 5, 25 and 125 is:", "o": ["15", "5", "35", "25"], "a": 3, "e": "GM of three numbers = cube root of their product = ∛(5 × 25 × 125) = ∛15,625 = 25. In powers of 5: 5¹ × 5² × 5³ = 5⁶, and 5⁶ to the one-third power is 5² = 25. Trap: 35 is the arithmetic mean. Family: geometric mean (2021 Q94, 2018 Q94). Next: the GM of 2, 4, 8 (4).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "The standard deviation of the data 2, 4, 4, 4, 5, 5, 7, 9 is:", "o": ["√5", "5", "4", "2"], "a": 3, "e": "The mean = 40/8 = 5. The deviations are −3, −1, −1, −1, 0, 0, 2, 4, and their squares are 9, 1, 1, 1, 0, 0, 4, 16 = 32. Variance = 32/8 = 4 and the standard deviation = √4 = 2. Trap: 4 is the variance. Family: dispersion (standard deviation). Next: the coefficient of variation (2/5 × 100 = 40%).", "k": "one", "n": false, "c": false}, {"s": "Statistics & Probability", "q": "A committee of 2 boys and 3 girls is to be formed from 5 boys and 4 girls. The number of ways is:", "o": ["20", "60", "14", "40"], "a": 3, "e": "Choose the boys: 5C2 = 10. Choose the girls: 4C3 = 4. Multiply for the committee: 10 × 4 = 40. Trap: 14 adds the two counts (10 + 4), but both choices are made together, so multiply. Family: combinations (15C11, 2025 Q88). Next: the committee with at least one boy.", "k": "one", "n": false, "c": false}];
+(function(){
+  var SK="aso-maths-mock-2027-10";
+
+  var $=function(id){return document.getElementById(id)};
+  var L="ABCD", N=Q.length, DUR=90*60;
+  var st=null, tick=null;
+  function save(){ try{localStorage.setItem(SK,JSON.stringify(st));}catch(e){} }
+  function load(){ try{var s=JSON.parse(localStorage.getItem(SK)||"null"); return s;}catch(e){return null;} }
+  function clearSave(){ try{localStorage.removeItem(SK);}catch(e){} }
+  function show(id){ ["s-start","s-test","s-result"].forEach(function(x){$(x).hidden=(x!==id);}); document.body.classList.toggle("testing",id==="s-test"); window.scrollTo(0,0); }
+  function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+
+  var saved=load();
+  if(saved && !saved.done){ $("b-resume").hidden=false; $("b-resume").textContent="Resume saved attempt ("+(saved.mode==="exam"?"exam":"practice")+")"; }
+
+  function start(mode){
+    st={mode:mode, ans:new Array(N).fill(-1), mark:new Array(N).fill(false), cur:0, left:DUR, done:false};
+    save(); openTest();
+  }
+  $("b-exam").onclick=function(){start("exam")};
+  $("b-prac").onclick=function(){start("practice")};
+  $("b-resume").onclick=function(){ st=load(); openTest(); };
+
+  function openTest(){
+    $("t-mode").textContent = st.mode==="exam" ? "Exam mode" : "Practice mode";
+    $("t-clock").hidden = st.mode!=="exam";
+    var g=$("grid"); g.innerHTML="";
+    for(var i=0;i<N;i++){ var b=document.createElement("button"); b.textContent=i+1; b.setAttribute("aria-label","Question "+(i+1)); (function(k){b.onclick=function(){go(k)}})(i); g.appendChild(b); }
+    show("s-test"); render();
+    if(tick) clearInterval(tick);
+    if(st.mode==="exam"){ tick=setInterval(function(){ st.left--; clock(); if(st.left%10===0) save(); if(st.left<=0){ finish(true); } },1000); clock(); }
+  }
+  function clock(){ var m=Math.floor(Math.max(st.left,0)/60), s=Math.max(st.left,0)%60; var c=$("t-clock"); c.textContent=(m<10?"0":"")+m+":"+(s<10?"0":"")+s; c.classList.toggle("low",st.left<300); }
+  function go(i){ st.cur=Math.max(0,Math.min(N-1,i)); save(); render(); var t=$("q-meta"); if(t.getBoundingClientRect().top<0) t.scrollIntoView({block:"start"}); }
+
+  function render(){
+    var i=st.cur, q=Q[i], a=st.ans[i], prac=st.mode==="practice"; st.rev=st.rev||{}; var rv=prac && !!st.rev[i], locked=prac && (a>=0 || rv);
+    var kind={stmt:"Statements",match:"Match the lists",order:"Arrange in order",not:"Find the odd one",fig:"Figure",one:""}[q.k];
+    $("q-meta").innerHTML='<span class="no">'+(i+1<10?"0":"")+(i+1)+'</span><span class="tag">'+esc(q.s)+'</span>'+(kind?'<span class="tag">'+kind+'</span>':'')+(q.n?'<span class="tag news">News</span>':'')+(q.c?'<span class="tag chk">Check</span>':'');
+    $("q-text").textContent=q.q; var pz=$("q-pass"); pz.hidden=!q.p; pz.textContent=q.p||""; var fz=$("q-fig"); fz.hidden=!q.f; fz.innerHTML=q.f||"";
+    var ol=$("q-opts"); ol.innerHTML="";
+    q.o.forEach(function(o,j){
+      var li=document.createElement("li"), b=document.createElement("button");
+      b.className="opt"; b.innerHTML='<span class="l">('+L[j]+')</span><span>'+esc(o)+'</span>';
+      if(a===j) b.classList.add("sel");
+      if(locked){ b.disabled=true; if(j===q.a) b.classList.add("right"); else if(j===a) b.classList.add("wrong"); }
+      b.setAttribute("aria-pressed",String(a===j));
+      b.onclick=function(){ st.ans[i]=j; save(); render(); };
+      li.appendChild(b); ol.appendChild(li);
+    });
+    $("q-expl").innerHTML = locked ? '<div class="expl"><span class="v '+(a<0?'ok">Answer ('+L[q.a]+')':a===q.a?'ok">Right':'no">Wrong · answer ('+L[q.a]+')')+'</span><p>'+esc(q.e)+'</p></div>' : "";
+    $("b-clear").disabled = locked || a<0; $("b-show").hidden = !prac || locked;
+    $("b-mark").textContent = st.mark[i] ? "Unmark" : "Mark for review";
+    $("b-prev").disabled = i===0;
+    $("b-next").textContent = i===N-1 ? "Finish →" : "Next →";
+    var n=0; st.ans.forEach(function(x){ if(x>=0) n++; });
+    $("t-cnt").textContent=n+" / "+N+" answered";
+    var bs=$("grid").children;
+    for(var k=0;k<N;k++){ var c=bs[k]; c.className=""; var x=st.ans[k];
+      if(prac && x>=0) c.classList.add(x===Q[k].a?"r":"w"); else if(x>=0) c.classList.add("ans");
+      if(st.mark[k]) c.classList.add("mk"); if(k===i) c.classList.add("cur"); }
+  }
+  $("b-prev").onclick=function(){go(st.cur-1)};
+  $("b-next").onclick=function(){ if(st.cur===N-1) askSubmit(); else go(st.cur+1); };
+  $("b-clear").onclick=function(){ st.ans[st.cur]=-1; save(); render(); };
+  $("b-show").onclick=function(){ st.rev=st.rev||{}; st.rev[st.cur]=true; save(); render(); };
+  $("b-mark").onclick=function(){ st.mark[st.cur]=!st.mark[st.cur]; save(); render(); };
+  $("b-submit").onclick=askSubmit;
+  function askSubmit(){
+    var left=st.ans.filter(function(x){return x<0}).length, mk=st.mark.filter(Boolean).length;
+    $("cf-msg").textContent = (left ? left+" question"+(left>1?"s are":" is")+" not answered. " : "All 100 questions are answered. ")+(mk? mk+" marked for review. ":"")+"Submit the test now?";
+    $("cf").hidden=false; $("cf-yes").focus();
+  }
+  $("cf-yes").onclick=function(){ $("cf").hidden=true; finish(false); };
+  $("cf-no").onclick=function(){ $("cf").hidden=true; };
+  document.addEventListener("keydown",function(e){
+    if(e.key==="Escape" && !$("cf").hidden){ $("cf").hidden=true; return; }
+    if($("s-test").hidden || !$("cf").hidden || (e.target.closest && e.target.closest("input,textarea"))) return;
+    if(e.key==="ArrowRight") go(st.cur+1); else if(e.key==="ArrowLeft") go(st.cur-1);
+    else if("1234abcd".indexOf(e.key.toLowerCase())>=0 && e.key.length===1){ var j="1234".indexOf(e.key); if(j<0) j="abcd".indexOf(e.key.toLowerCase());
+      if(!(st.mode==="practice" && st.ans[st.cur]>=0)){ st.ans[st.cur]=j; save(); render(); } }
+  });
+
+  function finish(timeUp){
+    if(tick){clearInterval(tick); tick=null;}
+    st.done=true; st.timeUp=!!timeUp; st.at=Date.now(); save();
+    var r=0,w=0,s=0, by={};
+    Q.forEach(function(q,i){ var b=by[q.s]||(by[q.s]={r:0,w:0,s:0,t:0}); b.t++;
+      if(st.ans[i]<0){s++;b.s++;} else if(st.ans[i]===q.a){r++;b.r++;} else {w++;b.w++;} });
+    var net=r-0.25*w;
+    $("r-mode").textContent=(st.mode==="exam"?"Exam mode":"Practice mode")+(timeUp?" · time ran out":"");
+    $("r-big").innerHTML='<div><div class="b">'+net.toFixed(2)+'</div><p>net marks out of 100</p></div><div><div class="b">'+r+'</div><p>right (+'+r+')</p></div><div><div class="b">'+w+'</div><p>wrong (−'+(w*0.25).toFixed(2)+')</p></div><div><div class="b">'+s+'</div><p>skipped</p></div>';
+    var acc = (r+w) ? Math.round(100*r/(r+w)) : 0;
+    $("r-note").textContent = "You attempted "+(r+w)+" question"+((r+w)===1?"":"s")+" with "+acc+"% accuracy. "+(acc>=80?"High accuracy: you can afford to attempt more questions.":acc>=60?"Good. Each wrong answer costs a quarter mark, so attempt a question only when you can rule out two options.":"Too many wrong answers. Attempt only when you can rule out at least two options; at this accuracy, guessing costs marks.")+" Revise the topic with the lowest net score first.";
+    var order=["Arithmetic", "Algebra", "Mensuration", "Statistics & Probability"];
+    var h='<div class="row h"><span>Topic</span><span>Qs</span><span>Right</span><span>Wrong</span><span class="hm">Net</span><span class="hm">Net %</span></div>';
+    order.forEach(function(k){ var b=by[k]; if(!b) return; var n=b.r-0.25*b.w, p=Math.max(0,Math.round(100*n/b.t));
+      h+='<div class="row"><span>'+k+'</span><span class="num">'+b.t+'</span><span class="num">'+b.r+'</span><span class="num">'+b.w+'</span><span class="num hm">'+n.toFixed(2)+'</span><span class="hm"><span class="bar2"><i style="width:'+p+'%"></i></span></span></div>'; });
+    $("r-sec").innerHTML=h;
+    $("r-copy").value=report(r,w,s,net,by,order); $("copy-msg").textContent="";
+    review("all"); show("s-result");
+  }
+  function one(i){ return String(Q[i].q).replace(/\s*\n\s*/g," / ").replace(/\s+/g," ").trim(); }
+  function report(r,w,s,net,by,order){
+    var d=new Date(st.at||Date.now()), out=[];
+    out.push("ASO MATHS MOCK 10 (FULL SYLLABUS, 100 MARKS) — MY ANSWERS");
+    out.push((st.mode==="exam"?"Exam mode":"Practice mode")+(st.timeUp?" (time ran out)":"")+" · "+d.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}));
+    out.push("Net "+net.toFixed(2)+" / "+N+" · Right "+r+" · Wrong "+w+" · Skipped "+s);
+    out.push("Please bring my wrong and skipped questions back in the next mock.");
+    out.push("");
+    out.push("BY TOPIC (right / wrong / skipped of total)");
+    order.forEach(function(k){ var b=by[k]; if(b) out.push("- "+k+": "+b.r+" / "+b.w+" / "+b.s+" of "+b.t); });
+    var W=[],S=[],M=[],RR=[];
+    Q.forEach(function(q,i){ var a=st.ans[i]; if(a<0) S.push(i); else if(a!==q.a) W.push(i); else { RR.push(i+1); if(st.mark[i]) M.push(i); } });
+    function line(i,withPick){ var q=Q[i], a=st.ans[i], h="Q"+(i+1)+" ["+q.s+"]";
+      if(withPick) h+=" — I chose ("+L[a]+") "+q.o[a]+"; answer ("+L[q.a]+") "+q.o[q.a];
+      else h+=" — answer ("+L[q.a]+") "+q.o[q.a];
+      return h+"\n   "+one(i); }
+    out.push(""); out.push("WRONG ("+W.length+")"); W.forEach(function(i){ out.push(line(i,true)); });
+    out.push(""); out.push("SKIPPED ("+S.length+")"); S.forEach(function(i){ out.push(line(i,false)); });
+    if(M.length){ out.push(""); out.push("RIGHT BUT MARKED FOR REVIEW — maybe guessed ("+M.length+")"); M.forEach(function(i){ out.push(line(i,false)); }); }
+    out.push(""); out.push("RIGHT ("+RR.length+"): "+(RR.join(", ")||"none"));
+    return out.join("\n");
+  }
+  $("b-copy").onclick=function(){
+    var t=$("r-copy"), msg=$("copy-msg"), txt=t.value;
+    function fallback(){ t.focus(); t.select(); t.setSelectionRange(0,txt.length); var ok=false; try{ ok=document.execCommand("copy"); }catch(e){}
+      msg.textContent = ok ? "Copied. Paste it into the chat." : "Your browser blocked copying. The text below is selected: copy it by hand."; }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(function(){ msg.textContent="Copied. Paste it into the chat."; }, fallback); }
+    else fallback();
+  };
+  function review(f){
+    document.querySelectorAll(".filters button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.f===f));});
+    var out="";
+    Q.forEach(function(q,i){ var a=st.ans[i], k=a<0?"s":(a===q.a?"r":"w");
+      if(f!=="all" && !(f===k || (f==="n" && q.n))) return;
+      var lis=q.o.map(function(o,j){ return '<li class="'+(j===q.a?"ok":(j===a?"bad":""))+'"><span class="l">('+L[j]+')</span>'+esc(o)+'</li>'; }).join("");
+      out+='<div class="rvq"><div class="qmeta"><span class="no" style="font-size:1.1rem">'+(i+1)+'</span><span class="st '+k+'">'+({r:"Right",w:"Wrong",s:"Skipped"})[k]+'</span><span class="tag">'+esc(q.s)+'</span>'+(q.n?'<span class="tag news">News</span>':'')+(q.c?'<span class="tag chk">Check</span>':'')+'</div>'+(q.p?'<details class="pass"><summary>Passage</summary>'+esc(q.p)+'</details>':'')+'<div class="qtext">'+esc(q.q)+'</div>'+(q.f?'<div class="qfig">'+q.f+'</div>':'')+'<ol>'+lis+'</ol><div class="expl"><p>'+esc(q.e)+'</p></div></div>';
+    });
+    $("r-list").innerHTML = out || '<p class="src" style="padding:16px 0">Nothing in this group.</p>';
+  }
+  document.querySelectorAll(".filters button").forEach(function(b){ b.onclick=function(){review(b.dataset.f)}; });
+  $("b-again").onclick=function(){ clearSave(); $("b-resume").hidden=true; show("s-start"); };
+})();
+</script>
+<script src="pen-scroll.js?v=8" defer></script>
+</body>
