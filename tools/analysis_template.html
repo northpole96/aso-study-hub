@@ -102,13 +102,26 @@ th.sel{cursor:pointer}th.sel:hover{color:var(--blue)}
  .qhead .back{display:inline-block}
 }
 @media(max-width:600px){.qhead{padding:12px 14px 10px}.qbody{padding:4px 12px 60px}.q{padding:10px 12px}}
+/* Odia tab: all words in Odia, no letter-spacing (it breaks conjuncts), a font that has the glyphs */
+body.od,body.od *{letter-spacing:0!important;text-transform:none!important}
+body.od,body.od .mono,body.od th,body.od summary,body.od .chip,body.od .btn,body.od .tier,body.od .yr,body.od .util,body.od .trail,body.od .tr,body.od .fig .lab,body.od .fig h3,body.od .q .meta,body.od .grp,body.od .top,body.od .legend b,body.od h2 .mono{font-family:"Noto Sans Oriya","IBM Plex Mono",sans-serif}
+body.od{font-size:17px;line-height:1.85}
+body.od h1{font:700 clamp(1.6rem,5vw,2.8rem)/1.4 "Noto Sans Oriya",sans-serif;color:var(--blue)}
+body.od .lead::first-letter{float:none;font-size:inherit;line-height:inherit;padding:0}
+body.od .chip,body.od .btn,body.od th,body.od summary,body.od .util,body.od .tr,body.od .trail,body.od .q .meta,body.od .grp,body.od h2 .mono,body.od .fig h3,body.od .top{font-size:13px}
+body.od .tier{font-size:13px}
+tr.gr td{background:#f4f6ff;font-weight:600;color:var(--blue);border-top:1px solid var(--blue)}
+tr.gr td.n{font-family:var(--mono)}
+tr.sg td{background:#fafbff;color:var(--blue);font-weight:600;font-size:.95rem;padding-top:9px}
+.gh{margin:64px 0 -28px;font:600 1.45rem/1.5 "Noto Sans Oriya",sans-serif;color:var(--blue);border-bottom:2px solid var(--blue);padding-bottom:4px}
+.gh span{font:400 .9rem "Noto Sans Oriya",sans-serif;color:var(--muted);margin-left:10px}
 </style>
 <div class="shell">
 <div class="left"><div class="page" style="padding:0">
-<div class="util">OPSC ASO · 2018 · 2021 · 2025 (and 2015 where we have it)</div>
-<h1>What was asked</h1>
-<p class="lead">Pick a paper. For every topic, and for every family inside the topic, this page counts the questions that came in each year. A family is one kind of question that keeps coming back, such as "days and themes" in General Awareness or "time and work" in Maths. A dark box means many questions that year; a dot means none.</p>
-<p class="lead" style="margin-top:12px"><b>Click anything to read the real questions on the right.</b> A topic or family name shows every year. A number shows only that year. A year at the top of a column shows that year for the whole topic list. Dotted underlines and outlined boxes are clickable.</p>
+<div class="util" id="util">OPSC ASO · 2018 · 2021 · 2025 (and 2015 where we have it)</div>
+<h1 id="h1">What was asked</h1>
+<p class="lead" id="lead1">Pick a paper. For every topic, and for every family inside the topic, this page counts the questions that came in each year. A family is one kind of question that keeps coming back, such as "days and themes" in General Awareness or "time and work" in Maths. A dark box means many questions that year; a dot means none.</p>
+<p class="lead" id="lead2" style="margin-top:12px"><b>Click anything to read the real questions on the right.</b> A topic or family name shows every year. A number shows only that year. A year at the top of a column shows that year for the whole topic list. Dotted underlines and outlined boxes are clickable.</p>
 <div class="orn">· · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · ·</div>
 <div class="tabs" id="tabs"></div>
 <div class="opts" id="opts"></div>
@@ -122,6 +135,26 @@ th.sel{cursor:pointer}th.sel:hover{color:var(--blue)}
 var AN=__DATA__;   /* the tables; the questions themselves are D, T, PG, FG from pyq-data.js */
 var UK="aso-analysis-ui",ui={once:0,note:0,ans:0};try{ui=Object.assign(ui,JSON.parse(localStorage.getItem(UK)||"{}"))}catch(e){}
 function save(){try{localStorage.setItem(UK,JSON.stringify(ui))}catch(e){}}
+var OD=null;
+var EN={title:"ASO PYQ analysis: what was asked, by topic and year",
+ util:"OPSC ASO · 2018 · 2021 · 2025 (and 2015 where we have it)",h1:"What was asked",lead1:el_("lead1"),lead2:el_("lead2"),
+ optOnce:"Show families asked once",optNote:"Show likely-next notes",
+ chipQ:"{n} past questions",chipT:"{n} topics",chipF:"{n} families asked",chipTwice:"{n} asked twice or more",
+ figTopics:"FIG_001 \u00b7 TOPICS",thTopic:"Topic",thTotal:"Total",thTrend:"Trend",thFam:"Fam.",yearTitle:"All {n} questions",outside:"outside syllabus",all:"All questions",
+ rising:"rising",falling:"falling",steady:"steady",
+ small:'Trend compares the last paper ({n}) with the average of the earlier ones, as a share of the paper: rising or falling means a change of 3 points or more. "Fam." is how many different families were asked in that topic. Click a topic name to read its questions, or scroll down to its families.',
+ qs:"{n} questions",thFamily:"Family",thTier:"Tier",likely:"Likely next: ",noRepeat:"No family in this topic was asked more than once.",
+ onceSum:"Asked once \u00b7 {n} families",neverSum:"Not asked yet \u00b7 {n} families",keyLab:"KEY \u00b7 TIER",keyH:"What the tier letters mean",
+ foot:"Counts come from the tags in the mock-maker's data ({n}), and the questions on the right come from the PYQ Bank, so the two always agree. Years scanned by OCR may be off by one here and there. Keys are mine, except Reasoning and Odia, which are the Udyam IAS book's; no official key exists. Tiers are the mock-maker's own judgement.",
+ top:"\u2191 Top",allYears:"all years",qCount:"{n} question{s}",ansShown:"Answers: shown",ansHidden:"Answers: hidden",clear:"Clear",back:"\u2190 Back to tables",
+ emptyH:"Click a topic, a family or a number.",emptyP1:"The real questions will show here, newest first, with their options. Press <b>Show answer</b> on a card to see the key and the explanation.",
+ emptyP2:"A topic or family name shows <b>every year</b>. A number shows <b>only that year</b>. A year at the top of a column shows that year for every topic.",
+ try:"Try: {n} \u2192 click its name.",noQ:"No questions here.",showAns:"Show answer",hideAns:"Hide answer",passage:"Passage",answer:"Answer",notValued:"Not valued",keyMissing:"Key missing",chk:"CHECK",qn:"Q",figLab:"FIG_00"};
+function el_(i){return document.getElementById(i).innerHTML}
+function S(k,n){var s=(OD&&OD.s[k]!=null)?OD.s[k]:EN[k];return n===undefined?s:s.replace("{n}",n).replace("{s}",n===1?"":"s")}
+function tl(k){return OD&&OD.tl[k]||k}
+function tname(id,en){return OD&&OD.tn[id]||en}
+function fname(full,en){return OD&&OD.fn[full]||en}
 var TIER={S:"Asked in two or three papers, or grew in 2025",A:"Asked once recently, or a clear syllabus line",B:"Old or thin: asked long ago or only once",C:"A syllabus line never asked yet",D:"A dropped kind of question",X:"Outside the syllabus, never expect it","?":"Seen only in a 2015 question; not in the mock-maker\u2019s map yet"};
 function el(i){return document.getElementById(i)}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
@@ -138,40 +171,61 @@ function cell(n,big,sz,attr){if(!n)return '<td class="n z">·</td>';var k=big?(n
   return '<td class="n h'+k+(attr?' sel" tabindex="0" role="button" '+attr:'"')+'>'+n+'</td>'}
 function sa(t,f,y){return 'data-t="'+(t||"")+'" data-f="'+(f||"")+'" data-y="'+(y||"")+'"'}
 function trend(P,y){var L=y.length-1,sz=P.sizes;if(L<1)return"";var prev=sum(y.slice(0,L))/L/(sum(sz.slice(0,L))/L),now=y[L]/sz[L],d=(now-prev)*100;
-  if(d>=3)return['up','&uarr; <span class="trw">rising</span>'];if(d<=-3)return['dn','&darr; <span class="trw">falling</span>'];return['st','&rarr; <span class="trw">steady</span>']}
-function topicName(P,t){for(var i=0;i<P.topics.length;i++)if(P.topics[i].id===t)return P.topics[i].name;return t}
+  if(d>=3)return['up','&uarr; <span class="trw">'+S("rising")+'</span>'];if(d<=-3)return['dn','&darr; <span class="trw">'+S("falling")+'</span>'];return['st','&rarr; <span class="trw">'+S("steady")+'</span>']}
+function topicName(P,t){for(var i=0;i<P.topics.length;i++)if(P.topics[i].id===t)return tname(t,P.topics[i].name);return t}
 
 /* ---- left: the tables ---- */
+function setLang(P){OD=P.od||null;document.body.classList.toggle("od",!!OD);
+  el("util").textContent=S("util");el("h1").textContent=S("h1");el("lead1").innerHTML=S("lead1");el("lead2").innerHTML=S("lead2");
+  el("up").textContent=S("top");document.title=S("title");document.documentElement.lang=OD?"or":"en"}
+function topicOrder(P){var ts=P.topics.slice();
+  if(!OD)return ts.sort(function(a,b){return sum(b.y)-sum(a.y)});
+  var o=[];OD.groups.forEach(function(g){g.t.forEach(function(id){ts.forEach(function(t){if(t.id===id)o.push(t)})})});return o}
+function groupOf(id){for(var i=0;i<OD.groups.length;i++)if(OD.groups[i].t.indexOf(id)>=0)return i;return -1}
+function groupSum(P,gi){var r=P.years.map(function(){return 0});OD.groups[gi].t.forEach(function(id){P.topics.forEach(function(t){if(t.id===id)t.y.forEach(function(v,i){r[i]+=v})})});return r}
+function odw(w){if(!OD||!w)return w;OD.tr.forEach(function(p){w=w.split(p[0]).join(p[1])});return w}
+function fnm(f){return fname(f.f,nice(f.f))}
 function draw(){
-  var P=pap(cur);cur=P.id;
-  el("tabs").innerHTML=AN.map(function(p){return '<button class="btn" data-p="'+p.id+'" aria-pressed="'+(p.id===cur)+'">'+esc(p.name)+'</button>'}).join("");
-  el("opts").innerHTML='<button class="btn" data-o="once" aria-pressed="'+!!ui.once+'">Show families asked once</button><button class="btn" data-o="note" aria-pressed="'+!!ui.note+'">Show likely-next notes</button>';
+  var P=pap(cur);cur=P.id;setLang(P);
+  el("tabs").innerHTML=AN.map(function(p){return '<button class="btn" data-p="'+p.id+'" aria-pressed="'+(p.id===cur)+'">'+esc(OD&&OD.tabs[p.id]||p.name)+'</button>'}).join("");
+  el("opts").innerHTML='<button class="btn" data-o="once" aria-pressed="'+!!ui.once+'">'+S("optOnce")+'</button><button class="btn" data-o="note" aria-pressed="'+!!ui.note+'">'+S("optNote")+'</button>';
   document.body.classList.toggle("shownote",!!ui.note);
   var yrs=P.years,Y=yrs.length,asked=P.fam.filter(function(f){return sum(f.y)>0}),twice=asked.filter(function(f){return sum(f.y)>=2});
-  var yh=function(t,f){return yrs.map(function(y){return '<th class="n'+(t||f?'':' sel')+'" '+(t||f?'':sa("","",y)+' tabindex="0" role="button" title="All '+y+' questions"')+'>'+y+'</th>'}).join("")};
-  var h='<div class="chips"><span class="chip">'+P.paper+'</span><span class="chip">'+P.total+' past questions</span><span class="chip">'+P.topics.length+' topics</span><span class="chip">'+asked.length+' families asked</span><span class="chip">'+twice.length+' asked twice or more</span></div>';
+  var yh=function(t,f){return yrs.map(function(y){return '<th class="n'+(t||f?'':' sel')+'" '+(t||f?'':sa("","",y)+' tabindex="0" role="button" title="'+esc(S("yearTitle",y))+'"')+'>'+y+'</th>'}).join("")};
+  var h='<div class="chips"><span class="chip">'+esc(OD?S("paperLab"):P.paper)+'</span><span class="chip">'+S("chipQ",P.total)+'</span><span class="chip">'+S("chipT",P.topics.length)+'</span><span class="chip">'+S("chipF",asked.length)+'</span><span class="chip">'+S("chipTwice",twice.length)+'</span></div>';
   var mx=Math.max.apply(null,P.topics.map(function(t){return sum(t.y)}));
-  h+='<div class="fig"><span class="lab">FIG_001 · TOPICS</span><table><thead><tr><th>Topic</th>'+yh()+'<th class="n">Total</th><th class="bar"></th><th class="tr">Trend</th><th class="n fm">Fam.</th></tr></thead><tbody>';
-  P.topics.slice().sort(function(a,b){return sum(b.y)-sum(a.y)}).forEach(function(t){
+  h+='<div class="fig"><span class="lab">'+S("figTopics")+'</span><table><thead><tr><th>'+S("thTopic")+'</th>'+yh()+'<th class="n">'+S("thTotal")+'</th><th class="bar"></th><th class="tr">'+S("thTrend")+'</th><th class="n fm">'+S("thFam")+'</th></tr></thead><tbody>';
+  var lastg=-1,ord=topicOrder(P);
+  ord.forEach(function(t){
+    if(OD){var gi=groupOf(t.id);if(gi!==lastg){lastg=gi;var gs=groupSum(P,gi);
+      h+='<tr class="gr"><td>'+esc(OD.groups[gi].name)+'</td>'+gs.map(function(v){return '<td class="n">'+v+'</td>'}).join("")+'<td class="n">'+sum(gs)+'</td><td class="bar"></td><td class="tr"></td><td class="n fm"></td></tr>'}}
     var fam=asked.filter(function(f){return f.t===t.id}).length,tr=trend(P,t.y);
-    h+='<tr><td><a href="#" class="sel" '+sa(t.id)+'>'+esc(t.name)+'</a>'+(t.out?' <span class="tier">outside syllabus</span>':'')+'</td>'+t.y.map(function(v,i){return cell(v,1,P.sizes[0],sa(t.id,"",yrs[i]))}).join("")+'<td class="n tot sel" tabindex="0" role="button" '+sa(t.id)+'>'+sum(t.y)+'</td><td class="bar"><i style="width:'+Math.round(100*sum(t.y)/mx)+'%"></i></td><td class="tr '+tr[0]+'">'+tr[1]+'</td><td class="n fm">'+fam+'</td></tr>'});
-  h+='<tr><td><b>All questions</b></td>'+P.sizes.map(function(v,i){return '<td class="n tot sel" tabindex="0" role="button" '+sa("","",yrs[i])+'>'+v+'</td>'}).join("")+'<td class="n tot">'+P.total+'</td><td class="bar"></td><td class="tr"></td><td class="n fm">'+asked.length+'</td></tr></tbody></table></div>';
-  h+='<p class="small">Trend compares the last paper ('+yrs[Y-1]+') with the average of the earlier ones, as a share of the paper: rising or falling means a change of 3 points or more. "Fam." is how many different families were asked in that topic. Click a topic name to read its questions, or scroll down to its families.</p>';
+    h+='<tr><td><a href="#" class="sel" '+sa(t.id)+'>'+esc(tname(t.id,t.name))+'</a>'+(t.out?' <span class="tier">'+S("outside")+'</span>':'')+'</td>'+t.y.map(function(v,i){return cell(v,1,P.sizes[0],sa(t.id,"",yrs[i]))}).join("")+'<td class="n tot sel" tabindex="0" role="button" '+sa(t.id)+'>'+sum(t.y)+'</td><td class="bar"><i style="width:'+Math.round(100*sum(t.y)/mx)+'%"></i></td><td class="tr '+tr[0]+'">'+tr[1]+'</td><td class="n fm">'+fam+'</td></tr>'});
+  h+='<tr><td><b>'+S("all")+'</b></td>'+P.sizes.map(function(v,i){return '<td class="n tot sel" tabindex="0" role="button" '+sa("","",yrs[i])+'>'+v+'</td>'}).join("")+'<td class="n tot">'+P.total+'</td><td class="bar"></td><td class="tr"></td><td class="n fm">'+asked.length+'</td></tr></tbody></table></div>';
+  h+='<p class="small">'+S("small",yrs[Y-1])+'</p>';
   P.mix.forEach(function(m,i){
-    h+='<div class="fig"><span class="lab">FIG_00'+(i+2)+'</span><h3>'+esc(m.title)+'</h3><table><thead><tr><th>Kind</th>'+yrs.map(function(y){return '<th class="n">'+y+'</th>'}).join("")+'<th class="n">Total</th></tr></thead><tbody>'+
+    h+='<div class="fig"><span class="lab">'+S("figLab")+(i+2)+'</span><h3>'+esc(m.title)+'</h3><table><thead><tr><th>Kind</th>'+yrs.map(function(y){return '<th class="n">'+y+'</th>'}).join("")+'<th class="n">'+S("thTotal")+'</th></tr></thead><tbody>'+
       m.rows.map(function(r){return '<tr><td>'+esc(r.name)+'</td>'+r.y.map(function(v){return cell(v,1,P.sizes[0])}).join("")+'<td class="n tot">'+sum(r.y)+'</td></tr>'}).join("")+'</tbody></table></div>'});
-  P.topics.slice().sort(function(a,b){return sum(b.y)-sum(a.y)}).forEach(function(t){
+  lastg=-1;
+  ord.forEach(function(t){
     var all=P.fam.filter(function(f){return f.t===t.id}).sort(function(a,b){return sum(b.y)-sum(a.y)||a.f.localeCompare(b.f)});
     var show=all.filter(function(f){return ui.once?sum(f.y)>=1:sum(f.y)>=2}),never=all.filter(function(f){return sum(f.y)===0}),once=all.filter(function(f){return sum(f.y)===1});
-    h+='<section id="t-'+t.id+'"><h2><a href="#" class="sel" '+sa(t.id)+'>'+esc(t.name)+'</a>'+(t.out?' <span class="out">OUTSIDE SYLLABUS</span>':'')+' <span class="mono">'+sum(t.y)+' questions · '+yrs.map(function(y,i){return y+' '+t.y[i]}).join(' · ')+'</span></h2>';
-    if(show.length){h+='<table><thead><tr><th>Family</th>'+yrs.map(function(y){return '<th class="n sel" '+sa(t.id,"",y)+' tabindex="0" role="button" title="'+esc(t.name)+', '+y+'">'+y+'</th>'}).join("")+'<th class="n">Total</th><th class="n">Tier</th></tr></thead><tbody>';
-      show.forEach(function(f){var s=slug(f.f);h+='<tr><td class="nm"><a href="#" class="sel" '+sa(t.id,s)+'>'+esc(nice(f.f))+'</a></td>'+f.y.map(function(v,i){return cell(v,0,0,sa(t.id,s,yrs[i]))}).join("")+'<td class="n tot sel" tabindex="0" role="button" '+sa(t.id,s)+'>'+sum(f.y)+'</td><td class="n"><span class="tier t'+f.tier+'">'+f.tier+'</span></td></tr>'+(f.n?'<tr class="note"><td colspan="'+(Y+3)+'">Likely next: '+esc(f.n)+'</td></tr>':'')});
-      h+='</tbody></table>'}else h+='<p class="small">No family in this topic was asked more than once.</p>';
-    if(!ui.once&&once.length)h+='<details><summary>Asked once · '+once.length+' families</summary><p class="once">'+once.map(function(f){var y=yrs[f.y.findIndex(function(v){return v})];return '<span class="sel" '+sa(t.id,slug(f.f),y)+' tabindex="0" role="button">'+esc(nice(f.f))+'</span> <span class="yr">'+y+'</span> <span class="tier t'+f.tier+'">'+f.tier+'</span>'}).join('; ')+'</p></details>';
-    if(never.length)h+='<details><summary>Not asked yet · '+never.length+' families</summary><p class="once">'+never.map(function(f){return esc(nice(f.f))+' <span class="tier t'+f.tier+'">'+f.tier+'</span>'}).join('; ')+'</p></details>';
+    var tn=tname(t.id,t.name);
+    if(OD){var gi=groupOf(t.id);if(gi!==lastg){lastg=gi;var gs=groupSum(P,gi);h+='<div class="gh">'+esc(OD.groups[gi].name)+'<span>'+S("qs",sum(gs))+'</span></div>'}}
+    h+='<section id="t-'+t.id+'"><h2><a href="#" class="sel" '+sa(t.id)+'>'+esc(tn)+'</a>'+(t.out?' <span class="out">'+(OD?S("outside"):'OUTSIDE SYLLABUS')+'</span>':'')+' <span class="mono">'+S("qs",sum(t.y))+' · '+yrs.map(function(y,i){return y+' '+t.y[i]}).join(' · ')+'</span></h2>';
+    var row=function(f){var s=slug(f.f);return '<tr><td class="nm"><a href="#" class="sel" '+sa(t.id,s)+'>'+esc(fnm(f))+'</a></td>'+f.y.map(function(v,i){return cell(v,0,0,sa(t.id,s,yrs[i]))}).join("")+'<td class="n tot sel" tabindex="0" role="button" '+sa(t.id,s)+'>'+sum(f.y)+'</td><td class="n"><span class="tier t'+f.tier+'">'+tl(f.tier)+'</span></td></tr>'+(f.n?'<tr class="note"><td colspan="'+(Y+3)+'">'+S("likely")+esc(OD&&OD.nt[f.f]||f.n)+'</td></tr>':'')};
+    if(show.length){h+='<table><thead><tr><th>'+S("thFamily")+'</th>'+yrs.map(function(y){return '<th class="n sel" '+sa(t.id,"",y)+' tabindex="0" role="button" title="'+esc(tn)+', '+y+'">'+y+'</th>'}).join("")+'<th class="n">'+S("thTotal")+'</th><th class="n">'+S("thTier")+'</th></tr></thead><tbody>';
+      var subs=OD&&OD.sub[t.id];
+      if(subs)subs.forEach(function(sg){var rs=show.filter(function(f){return sg.f.indexOf(f.f)>=0});if(!rs.length)return;
+        h+='<tr class="sg"><td colspan="'+(Y+3)+'">'+esc(sg.name)+' · '+S("qs",sum(rs.map(function(f){return sum(f.y)})))+'</td></tr>'+rs.map(row).join("")});
+      else show.forEach(function(f){h+=row(f)});
+      h+='</tbody></table>'}else h+='<p class="small">'+S("noRepeat")+'</p>';
+    if(!ui.once&&once.length)h+='<details><summary>'+S("onceSum",once.length)+'</summary><p class="once">'+once.map(function(f){var y=yrs[f.y.findIndex(function(v){return v})];return '<span class="sel" '+sa(t.id,slug(f.f),y)+' tabindex="0" role="button">'+esc(fnm(f))+'</span> <span class="yr">'+y+'</span> <span class="tier t'+f.tier+'">'+tl(f.tier)+'</span>'}).join('; ')+'</p></details>';
+    if(never.length)h+='<details><summary>'+S("neverSum",never.length)+'</summary><p class="once">'+never.map(function(f){return esc(fnm(f))+' <span class="tier t'+f.tier+'">'+tl(f.tier)+'</span>'}).join('; ')+'</p></details>';
     h+='</section>'});
-  h+='<div class="fig" style="margin-top:44px"><span class="lab">KEY · TIER</span><h3>What the tier letters mean</h3><div class="legend">'+Object.keys(TIER).map(function(k){return '<div><span class="tier t'+k+'">'+k+'</span> '+TIER[k]+'</div>'}).join("")+'</div></div>';
-  h+='<p class="small">Counts come from the tags in the mock-maker\'s data ('+yrs.join(", ")+'), and the questions on the right come from the PYQ Bank, so the two always agree. Years scanned by OCR may be off by one here and there. Keys are mine, except Reasoning and Odia, which are the Udyam IAS book\'s; no official key exists. Tiers are the mock-maker\'s own judgement.</p>';
+  var TT=OD?OD.tier:TIER;
+  h+='<div class="fig" style="margin-top:44px"><span class="lab">'+S("keyLab")+'</span><h3>'+S("keyH")+'</h3><div class="legend">'+Object.keys(TT).map(function(k){return '<div><span class="tier t'+k+'">'+tl(k)+'</span> '+TT[k]+'</div>'}).join("")+'</div></div>';
+  h+='<p class="small">'+S("foot",yrs.join(", "))+'</p>';
   el("panel").innerHTML=h;
   mark();showQ();
 }
@@ -184,23 +238,23 @@ function pick(){var P=pap(cur),r=D.filter(function(d){return d.p===P.bp&&(!sel.t
   var TO={};P.topics.forEach(function(t,i){TO[P.bp+":"+t.id]=i});
   r.sort(function(a,b){return (sel.y?0:b.y-a.y)||(sel.t?0:TO[a.t]-TO[b.t])||(sel.f?0:(a.f<b.f?-1:a.f>b.f?1:0))||a.y-b.y||a.q-b.q});return r}
 function card(d,P){var L="ABCD",o=d.o.map(function(x,i){return '<div class="op'+(ui.ans&&L[i]===d.a?' r':'')+'"><b>'+L[i]+'</b><span>'+esc(x)+'</span></div>'}).join("");
-  var lab=d.a?'<b>Answer '+esc(d.a)+'.</b> ':d.nv?'<b>Not valued.</b> ':d.o.length?'<b>Key missing.</b> ':'';
-  var ps=d.g!=null?'<details><summary class="mono" style="font-size:11px;color:var(--blue);cursor:pointer">Passage</summary><div>'+esc(PG[d.g])+'</div></details>':"";
+  var lab=d.a?'<b>'+S("answer")+' '+esc(d.a)+'.</b> ':d.nv?'<b>'+S("notValued")+'.</b> ':d.o.length?'<b>'+S("keyMissing")+'.</b> ':'';
+  var ps=d.g!=null?'<details><summary class="mono" style="font-size:11px;color:var(--blue);cursor:pointer">'+S("passage")+'</summary><div>'+esc(PG[d.g])+'</div></details>':"";
   var fig=d.i?'<div class="fg">'+d.i.map(function(i){return '<img loading="lazy" alt="figure" src="'+FG[i]+'">'}).join("")+'</div>':"";
-  return '<div class="q'+(d.p==="od"?' od':'')+(ui.ans?' open':'')+'"><div class="meta"><span class="yy">'+d.y+'</span><span>Q'+d.q+'</span><span>'+esc(T[d.t])+'</span>'+(d.f?'<span>'+esc(d.f.replace(/-/g," "))+'</span>':'')+(d.c?'<span class="chk">CHECK</span>':'')+(d.nv?'<span class="chk">NOT VALUED</span>':'')+'</div>'+ps+
-    '<div class="st">'+esc(d.s)+'</div>'+fig+o+(lab||d.w?'<div class="ans">'+lab+esc(d.w)+'</div>':'')+
-    '<div class="tg"><button class="btn" data-a="1">'+(ui.ans?'Hide answer':'Show answer')+'</button></div></div>'}
+  return '<div class="q'+(d.p==="od"?' od':'')+(ui.ans?' open':'')+'"><div class="meta"><span class="yy">'+d.y+'</span><span>'+S("qn")+d.q+'</span><span>'+esc(tname(d.t.split(":")[1],T[d.t]))+'</span>'+(d.f?'<span>'+esc(fname(d.t.split(":")[1]+"."+d.f,d.f.replace(/-/g," ")))+'</span>':'')+(d.c?'<span class="chk">'+S("chk")+'</span>':'')+(d.nv?'<span class="chk">'+S("notValued")+'</span>':'')+'</div>'+ps+
+    '<div class="st">'+esc(d.s)+'</div>'+fig+o+(lab||d.w?'<div class="ans">'+lab+esc(odw(d.w))+'</div>':'')+
+    '<div class="tg"><button class="btn" data-a="1">'+(ui.ans?S("hideAns"):S("showAns"))+'</button></div></div>'}
 function showQ(){
   var P=pap(cur),box=el("qp"),has=sel.t||sel.f||sel.y,rs=has?pick():[];
-  var crumbs=[P.name];if(sel.t)crumbs.push(topicName(P,sel.t));if(sel.f)crumbs.push(sel.f.replace(/-/g," "));if(sel.y)crumbs.push(String(sel.y));
-  if(!has){crumbs.push("all years")}
+  var crumbs=[OD?S('paper'):P.name];if(sel.t)crumbs.push(topicName(P,sel.t));if(sel.f)crumbs.push(fname(sel.t+"."+sel.f,sel.f.replace(/-/g," ")));if(sel.y)crumbs.push(String(sel.y));
+  if(!has){crumbs.push(S("allYears"))}
   var all=!has?D.filter(function(d){return d.p===P.bp}):rs;
-  var head='<div class="qhead"><div class="trail">'+crumbs.map(esc).join(' <i>›</i> ')+'</div><div class="qtools"><span class="cnt">'+(has?rs.length:all.length)+' question'+((has?rs.length:all.length)===1?'':'s')+'</span>'+
-    '<button class="btn" data-ans="1" aria-pressed="'+!!ui.ans+'">Answers: '+(ui.ans?'shown':'hidden')+'</button>'+
-    (has?'<button class="btn" data-clear="1">Clear</button>':'')+'<button class="btn back" data-close="1">← Back to tables</button></div></div>';
+  var head='<div class="qhead"><div class="trail">'+crumbs.map(esc).join(' <i>›</i> ')+'</div><div class="qtools"><span class="cnt">'+S("qCount",has?rs.length:all.length)+'</span>'+
+    '<button class="btn" data-ans="1" aria-pressed="'+!!ui.ans+'">'+(ui.ans?S("ansShown"):S("ansHidden"))+'</button>'+
+    (has?'<button class="btn" data-clear="1">'+S("clear")+'</button>':'')+'<button class="btn back" data-close="1">'+S("back")+'</button></div></div>';
   var body;
-  if(!has)body='<div class="empty"><h3>Click a topic, a family or a number.</h3><p>The real questions will show here, newest first, with their options. Press <b>Show answer</b> on a card to see the key and the explanation.</p><p>A topic or family name shows <b>every year</b>. A number shows <b>only that year</b>. A year at the top of a column shows that year for every topic.</p><p class="mono">Try: '+esc(P.topics[0].name)+' → click its name.</p></div>';
-  else if(!rs.length)body='<div class="empty"><h3>No questions here.</h3></div>';
+  if(!has)body='<div class="empty"><h3>'+S("emptyH")+'</h3><p>'+S("emptyP1")+'</p><p>'+S("emptyP2")+'</p><p class="mono">'+esc(S("try",tname(P.topics[0].id,P.topics[0].name)))+'</p></div>';
+  else if(!rs.length)body='<div class="empty"><h3>'+S("noQ")+'</h3></div>';
   else{var last=null;body='<div class="qbody">'+rs.map(function(d){var g=[];if(!sel.y)g.push(String(d.y));if(!sel.t)g.push(topicName(P,d.t.split(":")[1]));var gk=g.join(" · "),hd="";
       if(gk&&gk!==last){last=gk;var n=rs.filter(function(x){var xs=[];if(!sel.y)xs.push(String(x.y));if(!sel.t)xs.push(topicName(P,x.t.split(":")[1]));return xs.join(" · ")===gk}).length;hd='<div class="grp">'+esc(gk)+' · '+n+'</div>'}
       return hd+card(d,P)}).join("")+'</div>'}
@@ -214,7 +268,7 @@ document.addEventListener("click",function(e){
   var b=e.target.closest("[data-p]");if(b){cur=b.dataset.p;sel={t:"",f:"",y:0};toHash();draw();window.scrollTo(0,0);return}
   b=e.target.closest("[data-o]");if(b){var k=b.dataset.o;ui[k]=ui[k]?0:1;save();draw();return}
   b=e.target.closest("[data-ans]");if(b){ui.ans=ui.ans?0:1;save();var s=el("qp").scrollTop;showQ();el("qp").scrollTop=s;return}
-  b=e.target.closest("[data-a]");if(b){var q=b.closest(".q");q.classList.toggle("open");b.textContent=q.classList.contains("open")?"Hide answer":"Show answer";return}
+  b=e.target.closest("[data-a]");if(b){var q=b.closest(".q");q.classList.toggle("open");b.textContent=q.classList.contains("open")?S("hideAns"):S("showAns");return}
   b=e.target.closest("[data-clear]");if(b){sel={t:"",f:"",y:0};toHash();mark();showQ();return}
   b=e.target.closest("[data-close]");if(b){el("qp").classList.remove("show");return}
   b=e.target.closest(".sel");if(b&&b.dataset.t!==undefined){e.preventDefault();choose(e,b);return}

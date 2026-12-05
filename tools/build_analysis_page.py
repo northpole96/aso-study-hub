@@ -4,7 +4,7 @@ from each topic and each family in every year. Data: the aso-mock skill's tagged
 import sys, re, json, collections, importlib
 sys.path.insert(0, '.claude/skills/aso-mock/scripts'); sys.path.insert(0, '.claude/skills/aso-mock')
 import pyq
-sys.path.insert(0, 'tools'); import pyq2015 as P15
+sys.path.insert(0, 'tools'); import pyq2015 as P15; import analysis_odia as AO
 
 # Reasoning 2015 tags (topic, family) from the PYQ bank builder
 src = open('tools/build_pyq_bank.py', encoding='utf8').read()
@@ -66,6 +66,25 @@ for key, name, paper, size in PAPERS:
     mc = collections.Counter((r['y'], r['topic'], r['family'].split('.', 1)[1]) for r in rows)
     assert bc == mc, (key, list((bc - mc).items())[:5], list((mc - bc).items())[:5])
     out.append(dict(id=key, bp=BP[key], name=name, paper=paper, years=years, sizes=sizes, topics=topics, fam=fam, mix=mix, total=len(rows)))
+    if key == 'odia':   # the Odia tab is written in Odia (digits stay): names, groups, notes, strings
+        ids = [t['id'] for t in topics]
+        assert sorted(sum((g[1] for g in AO.GROUPS), [])) == sorted(ids), 'groups must cover every topic once'
+        assert set(AO.TN) == set(ids), 'every topic needs an Odia name'
+        assert set(AO.FAM) == {f['f'] for f in fam}, ('every family needs an Odia name', set(AO.FAM) ^ {f['f'] for f in fam})
+        for t, subs in AO.SUB.items():
+            assert sorted(sum((s[1] for s in subs), [])) == sorted(f['f'] for f in fam if f['t'] == t), t
+        out[-1]['od'] = dict(s=AO.S, tn=AO.TN, tabs=AO.TABS, tl=AO.TL, tier=AO.TIER,
+                             groups=[dict(name=n, t=ts) for n, ts in AO.GROUPS],
+                             sub={t: [dict(name=n, f=fs) for n, fs in v] for t, v in AO.SUB.items()},
+                             fn={f: v[0] for f, v in AO.FAM.items()}, nt={f: v[1] for f, v in AO.FAM.items()},
+                             tr=[[a, b] for a, b in sorted(AO.NOTES.items(), key=lambda kv: -len(kv[0]))])
+        import re as _re   # every English review note in an Odia answer must be translated
+        for d in BANK:
+            if d['p'] != 'od': continue
+            w = d.get('w') or ''
+            for a, b in out[-1]['od']['tr']: w = w.replace(a, b)
+            left = [x for x in _re.findall(r'[A-Za-z\u1E00-\u1EFF]{2,}', w) if x not in AO.KEEP]
+            assert not left, (d['y'], d['q'], left, w[-200:])
     print(key, years, sizes, len(topics), len(fam))
 tpl = open('tools/analysis_template.html', encoding='utf8').read()
 html = tpl.replace('__DATA__', json.dumps(out, ensure_ascii=False, separators=(',', ':')))
