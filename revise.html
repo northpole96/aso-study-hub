@@ -7,7 +7,7 @@
 <meta name="description" content="Endless GA and Current Affairs questions for the OPSC ASO exam. Every second question is new; missed ones come back within 20.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Silkscreen&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 /* White-and-blue reference-manual look, light mode only. */
 :root{
@@ -15,7 +15,7 @@
   --blue:#2b4cff; --blue-soft:#e0e6ff; --warn:#b4410b;
   --f-serif:"EB Garamond","Iowan Old Style",Georgia,serif;
   --f-mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
-  --f-pixel:"Silkscreen","IBM Plex Mono",ui-monospace,monospace;
+  --f-pixel:"EB Garamond",Georgia,serif;
   color-scheme:light;
 }
 *{box-sizing:border-box}
@@ -170,7 +170,7 @@ var CH={"ga-polity":"Polity","ga-governance":"Governance and Civil Services","ga
  "ca-defence":"Defence news","ca-days":"Days and themes","ca-economy":"Budget and economy","ca-polity":"Polity in the news",
  "ca-odisha":"Odisha in the news","ca-summits":"Summits","ca-world":"World news","ca-reports":"Reports and indices",
  "ca-space":"Space and science prizes","ca-env":"Environment and heritage","ca-awards":"Awards","ca-sports":"Sports"};
-var GUIDE={ga:"ASO-GA-Reference-Manual.html",ca:"ASO-Current-Affairs-2026-Manual.html"};
+var GUIDE={ga:"ga/guides/reference-manual.html",ca:"ga/guides/current-affairs-2026-manual.html"};
 
 var bank=[], S=load(), cur=null, kind=null, order=[], unsure=false, locked=false, timer=null;
 
@@ -295,7 +295,7 @@ function render(e){
 function nextLabel(){ $("next").innerHTML='Next question <span aria-hidden="true">· '+(rnd?'→':'Enter')+'</span>' }
 function idle(){
   var p=$("after"); p.className="panel";
-  p.innerHTML='<div class="lab mono">FIG_ANSWER</div><div class="idle">'+(mcq?'Pick an answer. If you miss it, the right answer and the reason show here.':'Think of the answer, then show it. Then say if you knew it.')+'</div>'+
+  p.innerHTML='<div class="lab mono">ANSWER</div><div class="idle">'+(mcq?'Pick an answer. If you miss it, the right answer and the reason show here.':'Think of the answer, then show it. Then say if you knew it.')+'</div>'+
     '<div class="keys mono">Keys · '+(mcq?'1–4 or A–D answer · ↑ ↓ move, Enter picks · U = not sure':'Space = show answer · 1 = knew it · 2 = missed')+
     '<br>'+(rnd?'← → = previous / next question':'Enter or N = next')+' · G = guide<br>R = algo · M = MCQ · S = show answers</div>';
   nextLabel(); $("next").disabled=!rnd;
@@ -303,7 +303,7 @@ function idle(){
 function panelAnswer(cls,head,note){
   var book=cur.ch.slice(0,2)==="ca"?"ca":"ga", p=$("after");
   p.className="panel "+cls;
-  p.innerHTML='<div class="lab mono">FIG_ANSWER</div><div class="h">'+head+'</div>'+
+  p.innerHTML='<div class="lab mono">ANSWER</div><div class="h">'+head+'</div>'+
     (cur.x?'<div class="x">'+esc(cur.x)+'</div>':'')+(note?'<div class="w mono">'+note+'</div>':'')+
     '<div class="act"><a class="btn" href="'+GUIDE[book]+'" target="_blank" rel="noopener">Open the guide</a></div>';
 }
@@ -367,7 +367,7 @@ function pick(pos){
   nx.disabled=false;
   if(g==="right"){
     p.className="panel ok";
-    p.innerHTML='<div class="lab mono">FIG_ANSWER</div><div class="good">Right.</div><div class="w mono">Next question in a moment</div>';
+    p.innerHTML='<div class="lab mono">ANSWER</div><div class="good">Right.</div><div class="w mono">Next question in a moment</div>';
     timer=setTimeout(show,750); return;
   }
   panelAnswer(right?"ok":"miss",right?"Right, but you weren't sure":"Answer: "+esc(cur.o[0]),windowNote()+(right||rnd?'':', options shuffled'));
@@ -417,6 +417,6 @@ fetch("app/questions.json",{cache:"no-cache"}).then(function(r){return r.json()}
   $("card").innerHTML='<p class="note">Could not load the questions. Open this page from the hub site (it needs app/questions.json next to it).</p>';
 });
 </script>
-<script src="pen-scroll.js?v=8" defer></script>
+<script src="assets/pen-scroll.js?v=8" defer></script>
 </body>
 </html>

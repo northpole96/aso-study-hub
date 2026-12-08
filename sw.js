@@ -1,8 +1,8 @@
 /* Offline support for the ASO study hub.
    Pages: network first (so updates show at once), cached copy when offline.
    Fonts and icons: cache first. Every page you open is saved for offline use. */
-var CACHE = "aso-hub-v4";
-var CORE = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"];
+var CACHE = "aso-hub-v5";
+var CORE = ["./", "index.html", "manifest.webmanifest", "assets/icon.svg", "assets/icon-192.png", "assets/icon-512.png"];
 
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(CORE); }).then(function () { return self.skipWaiting(); }));

@@ -1,11 +1,11 @@
 .DS_Store
 .claude/
 CLAUDE.md
-Solar-System-Orrery/
-ASO-GA-Image-Prompts.md
 # sources stay on this computer; only the built pages are published
-pyq/*.md
-pyq/*.txt
-# the iOS app source stays on this computer; only its cards file (app/) is published
-ios-app/
-ios-stories/
+src/pyq/
+# the iPhone apps stay on this computer; only their data files (app/) are published
+ios/
+# print copies (PDF) stay on this computer
+print/
+# old image prompts
+archive/ga-image-prompts.md

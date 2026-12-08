@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Governors-General & Viceroys of British India · 1773–1950</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#141418; --sub:#55555e; --mute:#9898a2; --line:#ebebef; --soft:#f6f6f8; --bg:#ffffff;
+  --acc:#4338ca; --acc-soft:rgba(67,56,202,.12);
+  --c-a:#4f46e5; --c-r:#0e9384; --c-c:#c27a0a; --c-w:#d6453d; --c-e:#6b7280; --c-o:#c03a7d;
+  --gut:150px; --gap:44px; --lab:86px; --pad:28px; --miniH:60px;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  font-feature-settings:"tnum" 1,"cv11" 1;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+::selection{background:var(--acc-soft)}
+
+/* ---------- hero ---------- */
+.hero{max-width:1080px;margin:0 auto;padding:88px var(--pad) 36px}
+.eyebrow{font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.hero h1{font-size:clamp(34px,5.6vw,60px);line-height:1.04;letter-spacing:-.035em;font-weight:600;margin:14px 0 18px;max-width:16ch}
+.hero h1 span{color:var(--mute);font-weight:300}
+.lede{font-size:18px;line-height:1.6;color:var(--sub);max-width:60ch;margin:0}
+.stats{display:flex;flex-wrap:wrap;gap:12px 40px;margin:34px 0 0;padding:0;list-style:none}
+.stats b{display:block;font-size:28px;font-weight:500;letter-spacing:-.02em}
+.stats span{font-size:13px;color:var(--mute)}
+.how{margin:30px 0 0;font-size:14px;color:var(--mute);max-width:70ch}
+.how em{font-style:normal;color:var(--ink);background:linear-gradient(transparent 58%,var(--acc-soft) 58%)}
+
+/* ---------- overview chart ---------- */
+.ov{max-width:1080px;margin:0 auto;padding:28px var(--pad) 10px}
+.ov-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:14px}
+.ov-head h2{font-size:15px;font-weight:600;margin:0;letter-spacing:-.01em}
+.ov-head p{margin:0;font-size:13px;color:var(--mute)}
+.chart{position:relative;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.lane{display:grid;grid-template-columns:var(--lab) 1fr;align-items:center;height:22px}
+.lane .lab{font-size:11px;font-weight:500;color:var(--mute);letter-spacing:.02em;display:flex;align-items:center;gap:7px;white-space:nowrap}
+.lane .lab i{width:7px;height:7px;border-radius:50%;flex:none}
+.track{position:relative;height:100%}
+.lane.rul{height:100px;margin-bottom:6px}
+.lane.rul .track{border-radius:6px;overflow:hidden;background:var(--soft)}
+.bar{position:absolute;top:0;bottom:0;background:#dedee6;border-right:1px solid #fff;cursor:pointer;transition:background .2s}
+.bar:nth-child(even){background:#cfcfda}
+.bar.v{background:#c8c8f0}.bar.v:nth-child(even){background:#b7b7ea}
+.bar span{position:absolute;left:50%;bottom:7px;visibility:hidden;transform:translateX(-50%) rotate(180deg);writing-mode:vertical-rl;line-height:1;font-size:10.5px;font-weight:500;color:#3a3a46;white-space:nowrap;pointer-events:none}
+.bar.fit span{visibility:visible}
+.bar:hover,.bar.hot{background:var(--acc)!important}
+.bar:hover span,.bar.hot span{color:#fff}
+.dot{position:absolute;top:50%;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;cursor:pointer;transition:transform .2s,opacity .2s}
+.dot:hover{transform:scale(1.9)}
+.chart.focus .dot{opacity:.12}
+.chart.focus .dot.on{opacity:1;transform:scale(1.35)}
+.lane.axis{height:26px}
+.tick{position:absolute;top:4px;font-size:11px;color:var(--mute);transform:translateX(-50%)}
+.tick:before{content:"";position:absolute;left:50%;top:-6px;height:4px;width:1px;background:#d6d6dd}
+.era-band{position:absolute;top:0;bottom:26px;border-left:1px dashed #d9d9e2;pointer-events:none}
+.era-band b{position:absolute;top:-20px;left:6px;font-size:10.5px;font-weight:500;color:var(--mute);white-space:nowrap;letter-spacing:.02em}
+.chart-wrap{padding-top:24px}
+.era-band .sm{display:none}
+
+.tip{position:fixed;z-index:50;pointer-events:none;background:var(--ink);color:#fff;font-size:12.5px;line-height:1.4;padding:7px 10px;border-radius:8px;max-width:260px;opacity:0;transform:translateY(4px);transition:opacity .12s,transform .12s}
+.tip.on{opacity:1;transform:none}
+.tip small{display:block;color:#b9b9c6;font-size:11px}
+
+/* ---------- firsts ---------- */
+.firsts{max-width:1080px;margin:0 auto;padding:56px var(--pad) 20px}
+.sec-t{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 18px}
+.fl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;margin:0;padding:0;list-style:none}
+.fl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:baseline;padding:12px 0;border-top:1px solid var(--line)}
+.fl li span{color:var(--sub);font-size:14px}
+.fl li b{font-weight:600;font-size:15px;text-align:right}
+.fl li b a{cursor:pointer;background:linear-gradient(var(--acc),var(--acc)) 0 100%/0 1px no-repeat;transition:background-size .25s}
+.fl li b a:hover{background-size:100% 1px}
+
+/* ---------- mini scrubber ---------- */
+.mini{position:fixed;left:0;right:0;top:0;z-index:40;height:var(--miniH);background:rgba(255,255,255,.88);
+  -webkit-backdrop-filter:saturate(1.6) blur(14px);backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line);
+  transform:translateY(-101%);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.mini.show{transform:none}
+.mini-in{max-width:1080px;margin:0 auto;height:100%;padding:0 var(--pad);display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:center}
+.now{min-width:0;line-height:1.25}
+.now small{display:block;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.now b{display:block;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.01em}
+.strip{position:relative;height:26px;cursor:ew-resize;touch-action:none;user-select:none;-webkit-user-select:none}
+.strip .sb{position:absolute;top:9px;height:8px;background:#e1e1e8;border-right:1px solid #fff;transition:background .2s,top .2s,height .2s}
+.strip .sb.v{background:#d0d0ee}
+.strip .sb.cur{background:var(--acc);top:6px;height:14px;border-radius:2px}
+.strip .mk{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--ink);border-radius:2px;pointer-events:none}
+.strip .mk em{position:absolute;bottom:calc(100% + 2px);left:50%;transform:translateX(-50%);font-style:normal;font-size:10px;font-weight:600;background:var(--ink);color:#fff;border-radius:4px;padding:1px 5px;opacity:0;transition:opacity .15s;white-space:nowrap}
+.strip.drag .mk em,.strip:hover .mk em{opacity:1}
+.strip .ey{position:absolute;top:21px;font-size:9px;color:var(--mute);transform:translateX(-50%);pointer-events:none}
+
+/* ---------- timeline body ---------- */
+.tl{position:relative;max-width:1080px;margin:0 auto;padding:40px var(--pad) 20px}
+.spine{position:absolute;top:0;bottom:0;left:calc(var(--pad) + var(--gut) + var(--gap)/2);width:1px;background:var(--line)}
+.spine i{position:absolute;inset:0;background:var(--acc);transform-origin:top;transform:scaleY(0)}
+.blk{position:relative;display:grid;grid-template-columns:var(--gut) minmax(0,1fr);column-gap:var(--gap);padding:56px 0 40px}
+.blk>.dot2{position:absolute;top:66px;left:calc(var(--gut) + var(--gap)/2 - 5px);width:11px;height:11px;border-radius:50%;background:#fff;border:2px solid #cfcfd8;transition:border-color .3s,background .3s}
+.blk.past>.dot2{border-color:var(--acc);background:var(--acc)}
+.gut{position:sticky;top:calc(var(--miniH) + 34px);align-self:start;text-align:right;padding-top:4px}
+.gut .y1{display:block;font-size:30px;font-weight:300;letter-spacing:-.03em;line-height:1}
+.gut .y2{display:block;font-size:15px;color:var(--mute);margin-top:6px}
+.gut .dur{display:block;font-size:12px;color:var(--mute);margin-top:10px}
+.body{min-width:0;max-width:700px}
+.role{font-size:12px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
+.role .mob{display:none}
+.blk h3{font-size:clamp(26px,3.4vw,34px);line-height:1.12;letter-spacing:-.03em;font-weight:600;margin:6px 0 4px}
+.aka{font-size:14px;color:var(--mute);margin:0 0 12px}
+.tag{font-size:17px;font-weight:500;color:var(--acc);margin:0 0 14px;letter-spacing:-.01em}
+.story{font-size:16.5px;line-height:1.7;color:var(--sub);margin:0 0 26px}
+.items{list-style:none;margin:0;padding:0}
+.it{display:grid;grid-template-columns:76px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line);scroll-margin-top:calc(var(--miniH) + 30px);border-radius:6px}
+.it .yr{font-size:14px;color:var(--mute);padding-top:2px;white-space:nowrap}
+.ty{display:inline-block;font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-right:8px;position:relative;top:-1px}
+.it h4{display:inline;font-size:16px;font-weight:600;margin:0;letter-spacing:-.01em;overflow-wrap:anywhere}
+.it p{margin:4px 0 0;font-size:15px;line-height:1.6;color:var(--sub)}
+.hl{background:linear-gradient(transparent 56%,rgba(67,56,202,.16) 56%) 0 0/0% 100% no-repeat;transition:background-size .9s cubic-bezier(.3,.7,.2,1) .25s}
+.in .hl{background-size:100% 100%}
+.chip{display:inline-block;font-size:11px;font-weight:600;color:var(--acc);border:1px solid rgba(67,56,202,.3);border-radius:999px;padding:0 7px;margin-left:6px;line-height:18px;white-space:nowrap;vertical-align:1px}
+.chk{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.06em;color:#a15c00;background:#fff3dc;border-radius:4px;padding:0 6px;margin-left:6px;line-height:18px;vertical-align:1px}
+.mix{margin:18px 0 0;padding:12px 0 0;border-top:1px solid var(--line);font-size:14.5px;color:var(--sub);line-height:1.6}
+.mix .ml{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#b4540b;margin-right:8px}
+.go{color:var(--acc);font-weight:500;cursor:pointer;white-space:nowrap}
+.go:hover{text-decoration:underline;text-underline-offset:3px}
+.flash{animation:flash 1.6s ease}
+@keyframes flash{0%,30%{background:rgba(67,56,202,.1)}100%{background:transparent}}
+
+/* era break */
+.era{position:relative;display:grid;grid-template-columns:var(--gut) minmax(0,1fr);column-gap:var(--gap);padding:110px 0 30px}
+.era .num{font-size:clamp(46px,5.2vw,58px);font-weight:200;letter-spacing:-.05em;line-height:.9;text-align:right;color:#c9c9d3}
+.era h2{font-size:clamp(28px,4vw,42px);font-weight:600;letter-spacing:-.035em;line-height:1.08;margin:0 0 14px}
+.era p{margin:0;font-size:17px;line-height:1.65;color:var(--sub);max-width:62ch}
+.era .eb{font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-bottom:8px;display:block}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- mix-ups + index ---------- */
+.end{max-width:1080px;margin:0 auto;padding:90px var(--pad) 40px}
+.end h2{font-size:clamp(28px,4vw,40px);font-weight:600;letter-spacing:-.035em;margin:0 0 8px}
+.end .sub{color:var(--sub);margin:0 0 28px;max-width:60ch}
+.mx{list-style:none;margin:0;padding:0;columns:2;column-gap:48px}
+.mx li{break-inside:avoid;padding:14px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.6;color:var(--sub)}
+.find{display:flex;align-items:center;gap:12px;border-bottom:1.5px solid var(--ink);padding:6px 0;margin:0 0 30px;max-width:520px}
+.find input{flex:1;min-width:0;border:0;outline:0;font:inherit;font-size:18px;padding:6px 0;background:transparent;color:var(--ink)}
+.find span{font-size:13px;color:var(--mute);white-space:nowrap}
+.idx{columns:2;column-gap:56px}
+.idx .L{break-after:avoid;font-size:13px;font-weight:600;color:var(--acc);margin:22px 0 6px;letter-spacing:.04em}
+.idx .L:first-child{margin-top:0}
+.idx a{display:flex;align-items:baseline;gap:8px;padding:4px 0;font-size:14.5px;break-inside:avoid;cursor:pointer}
+.idx a .t{min-width:0;overflow-wrap:anywhere}
+.idx a .f{flex:1;min-width:16px;border-bottom:1px dotted #c4c4cd;transform:translateY(-4px)}
+.idx a .w{color:var(--sub);white-space:nowrap;font-size:13.5px}
+.idx a .w small{color:var(--mute);margin-left:5px}
+.idx a:hover .t{color:var(--acc)}
+.idx a:hover .f{border-color:var(--acc)}
+.foot{max-width:1080px;margin:0 auto;padding:40px var(--pad) 80px;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+
+/* ---------- small screens ---------- */
+@media (max-width:860px){
+  :root{--gut:110px;--gap:36px}
+  .fl{grid-template-columns:minmax(0,1fr)}
+  .mx,.idx{columns:1}
+}
+@media (max-width:700px){
+  :root{--pad:18px;--miniH:66px}
+  .hero{padding-top:56px}
+  .lede{font-size:16.5px}
+  :root{--lab:58px}
+  .lane .lab{font-size:10px;gap:5px}
+  .bar span{display:none}
+  .lane.rul{height:40px}
+  .era-band b{font-size:9.5px;left:3px}
+  .era-band .lg{display:none}.era-band .sm{display:inline}
+  .ov-head{flex-direction:column;gap:2px}
+  .mini-in{grid-template-columns:1fr;gap:4px;align-content:center;padding-top:2px}
+  .now{display:flex;gap:10px;align-items:baseline}
+  .now small{order:2;flex:1;text-align:right}
+  .now b{font-size:14px}
+  .strip{height:22px}
+  .strip .sb{top:7px;height:7px}.strip .sb.cur{top:4px;height:13px}
+  .strip .ey{display:none}
+  .spine{left:calc(var(--pad) + 7px)}
+  .blk,.era{display:block;padding-left:30px}
+  .blk{padding-top:44px}
+  .blk>.dot2{left:2px;top:50px}
+  .gut{display:none}
+  .role .mob{display:inline}
+  .era{padding-top:84px}
+  .era .num{text-align:left;font-size:54px;margin-bottom:12px}
+  .it{grid-template-columns:minmax(0,1fr);gap:2px}
+  .it .yr{font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  .hl{transition:none}
+  .mini{transition:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="eyebrow">OPSC ASO · General Studies · Modern India</div>
+  <h1>Governors-General &amp; Viceroys <span>1773–1950</span></h1>
+  <p class="lede">Every man who ruled British India, in order. What each one brought in (Acts, reforms, commissions), the wars he fought, and what happened in the country while he was in charge, including Odisha.</p>
+  <ul class="stats" id="stats"></ul>
+  <p class="how">Just scroll. Once you pass the chart, a bar pinned at the top shows whose years you are reading: <em>drag it to travel through time</em>. Tap any bar or dot in the chart to jump to it. Titles with a <em>highlight</em> have been asked in a past ASO paper.</p>
+</header>
+
+<section class="ov" aria-label="Overview chart">
+  <div class="ov-head"><h2>175 years at true scale</h2><p>Bar width = years in office</p></div>
+  <div class="chart-wrap"><div class="chart" id="chart" data-pen="off"></div></div>
+</section>
+
+<section class="firsts" aria-label="Firsts and lasts">
+  <h2 class="sec-t">Firsts and lasts</h2>
+  <ul class="fl" id="firsts"></ul>
+</section>
+
+<nav class="mini" id="mini" aria-label="Timeline scrubber">
+  <div class="mini-in">
+    <div class="now"><small id="nowRole">Before 1773</small><b id="nowName">The Company takes Bengal</b></div>
+    <div class="strip" id="strip" data-pen="off"><div class="mk" id="mk"><em id="mkY">1772</em></div></div>
+  </div>
+</nav>
+
+<main class="tl" id="tl">
+  <div class="spine"><i id="spineFill"></i></div>
+</main>
+
+<section class="end" id="mixups">
+  <h2>Easy to mix up</h2>
+  <p class="sub">The pairs examiners use for wrong options. Each one is also shown where it happens above.</p>
+  <ul class="mx" id="mx"></ul>
+</section>
+
+<section class="end" id="index" style="padding-top:60px">
+  <h2>Who was it?</h2>
+  <p class="sub">The exam usually asks it this way round: an Act, war or event, and whose time it was. Type to filter; tap a line to jump to it.</p>
+  <label class="find"><input id="q" type="search" placeholder="Ilbert Bill, Sati, Durand Line…" autocomplete="off" spellcheck="false"><span id="qn"></span></label>
+  <div class="idx" id="idx"></div>
+</section>
+
+<footer class="foot">
+  Facts are from standard textbooks; there is no official answer key. Lines marked <span class="chk" style="margin:0">CHECK</span> need a second source. Years in office are rounded to the month. Made 29 Nov 2026 for OPSC ASO 2027.
+</footer>
+
+<div class="tip" id="tip"></div>
+
+<script>
+/* ============================================================
+   DATA
+   item: [year (number or "1790–92"), type, title, explanation, "2025 Q30, 2018 Q86" (past questions), check?]
+   type: a = Act or law, r = reform or policy, c = commission or committee, w = war, treaty or annexation, e = event, o = Odisha
+   ============================================================ */
+var TYPES={a:"Act",r:"Reform",c:"Commission",w:"War · treaty",e:"Event",o:"Odisha"};
+var LANES=[["a","Acts"],["r","Reforms"],["c","Commissions"],["w","Wars"],["e","Events"],["o","Odisha"]];
+
+var ERAS={
+ pre:{num:"1757",eb:"Before the Governors-General",h:"How the Company got Bengal",p:"The East India Company came to trade. In fifteen years of war it became the ruler of Bengal. Robert Clive won the battles, and the Company began collecting Bengal’s revenue. Parliament then stepped in to control it, and that is where the list of Governors-General begins."},
+ bengal:{num:"1773",eb:"1773–1833",h:"Governors-General of Bengal",p:"The Regulating Act of 1773 put a Governor-General in Fort William, Calcutta, with a council of four. He had power over the presidencies of Bombay and Madras too. He worked for the East India Company, but Parliament now watched over him."},
+ india:{num:"1833",eb:"1833–1858",h:"Governors-General of India",p:"The Charter Act of 1833 turned the Governor-General of Bengal into the Governor-General of India, with law-making power over all British territory. The same Act ended the Company’s trade, so the Company was now only a government. William Bentinck, already in office since 1828, was the first to hold the new title."},
+ vic:{num:"1858",eb:"1858–1947",h:"Viceroys",p:"After the Revolt of 1857, the Government of India Act 1858 ended Company rule. The British Crown ruled India through a Secretary of State in London. The Governor-General stayed, but as the Crown’s personal representative he was now also called the Viceroy (‘in place of the king’). Canning, in office since 1856, was the first."},
+ dom:{num:"1947",eb:"1947–1950",h:"After independence",p:"From 15 August 1947 India was a Dominion: free, but with the British king as head of state, represented by a Governor-General with no real power. The post ended on 26 January 1950, when India became a republic."}
+};
+
+var R=[
+{id:"pre",era:"pre",n:"Robert Clive and the Governors of Bengal",s:"Before 1773",role:"Before the Governors-General",yrs:"1757–1772",y1:"1757",y2:"1772",
+ tag:"Plassey, Buxar and the Diwani",
+ story:"In fifteen years the Company went from trading company to ruler of Bengal. Clive won Plassey with the help of traitors in the Nawab’s camp. Buxar broke the Mughal emperor and the Nawab of Awadh. The right to collect Bengal’s revenue followed in 1765.",
+ it:[[1757,"w","Battle of Plassey","Robert Clive defeated Siraj-ud-Daula, Nawab of Bengal, on 23 June 1757. Mir Jafar, his commander, had changed sides."],
+ [1760,"w","Battle of Wandiwash","Eyre Coote defeated the French under Lally in the Carnatic. It ended the French challenge to the British in India.","2018 Q26"],
+ [1764,"w","Battle of Buxar","Company troops under Hector Munro defeated Mir Qasim, Shuja-ud-Daula of Awadh and Mughal emperor Shah Alam II together."],
+ [1765,"w","Treaty of Allahabad","Shah Alam II gave the Company the Diwani: the right to collect the revenue of Bengal, Bihar and Odisha."],
+ ["1765–72","r","Dual Government","Clive’s system: the Company collected the revenue, but the Nawab’s officers still ran the courts and police. Power without responsibility."],
+ [1770,"e","Great Bengal Famine","About a third of Bengal’s people died, while the Company kept collecting revenue."]],
+ tr:[]},
+
+{id:"hastings",era:"bengal",n:"Warren Hastings",s:"W. Hastings",role:"Governor-General of Bengal",sp:[[1772.3,1785.1]],yrs:"1774–1785",y1:"1772",y2:"1785",dur:"Governor of Bengal from 1772; Governor-General from 1774",
+ tag:"First Governor-General of Fort William (Bengal)",
+ story:"Hastings was already Governor of Bengal in 1772, when he ended Clive’s Dual Government. The Regulating Act of 1773 made him the first Governor-General, but his council of four often outvoted him. He built the Company’s own courts and revenue offices and fought both the Marathas and Mysore. Back in England he was impeached (put on trial by Parliament) for seven years, and in the end acquitted.",
+ it:[[1772,"r","Dual Government ended","The Company took over revenue collection itself. The treasury moved from Murshidabad to Calcutta."],
+ [1772,"r","Diwani and Nizamat Adalats","Two top courts at Calcutta: the Sadr Diwani Adalat for civil cases and the Sadr Nizamat Adalat for criminal cases. Below them came the district courts.","2021 Q24"],
+ [1773,"a","Regulating Act","The first Act of the British Parliament to control the Company. The Governor of Bengal became the Governor-General with a council of four, and Bombay and Madras were placed under him.","2025 Q45"],
+ [1774,"r","Supreme Court at Calcutta","Set up under the Regulating Act. Sir Elijah Impey was its first Chief Justice.","2025 Q45"],
+ [1774,"w","Rohilla War","Company troops helped the Nawab of Awadh conquer Rohilkhand. It became one of the charges against Hastings."],
+ [1775,"e","Nanda Kumar hanged","Nanda Kumar accused Hastings of taking bribes. Soon after, Impey’s court hanged him for forgery. Many called it a judicial murder."],
+ ["1775–82","w","First Anglo-Maratha War","Ended by the Treaty of Salbai (1782). Neither side won, and there was peace with the Marathas for twenty years."],
+ [1780,"e","Hicky’s Bengal Gazette","India’s first newspaper, started in Calcutta by James Augustus Hicky. It was shut in 1782 for attacking Hastings."],
+ ["1780–84","w","Second Anglo-Mysore War","Hyder Ali, and after his death his son Tipu Sultan, fought the Company. Ended by the Treaty of Mangalore (1784)."],
+ [1781,"r","Calcutta Madrasa","Founded by Hastings for the study of Arabic, Persian and Islamic law."],
+ [1784,"a","Pitt’s India Act","Set up a Board of Control in London to direct the Company’s rule in India: a ‘double government’ of the Company and the Crown."],
+ [1784,"e","Asiatic Society of Bengal","Founded by Sir William Jones in Calcutta to study India’s languages, history and law."],
+ [1785,"e","The Gita in English","Charles Wilkins translated the Bhagavad Gita into English. Hastings wrote the preface."]],
+ tr:[["Two different Hastings ruled India. Warren Hastings (1774–85) is the first Governor-General. The Marquess of Hastings, Lord Moira (1813–23), is the one of the Paika Rebellion, the Pindari War and Ryotwari.","moira"]]},
+
+{id:"cornwallis",era:"bengal",n:"Lord Cornwallis",s:"Cornwallis",role:"Governor-General of Bengal",sp:[[1786.7,1793.8],[1805.6,1805.8]],yrs:"1786–1793",y1:"1786",y2:"1793",dur:"Came back for a few months in 1805",
+ tag:"Permanent Settlement; ‘Father of the Civil Services in India’",
+ story:"Cornwallis came to India after losing the American War of Independence. He wanted honest officers, so he banned private trade by Company servants and paid them well instead. That is why he is called the Father of the Civil Services in India. His Permanent Settlement fixed Bengal’s land revenue for ever and shaped village life for 150 years.",
+ it:[["1790–92","w","Third Anglo-Mysore War","Tipu Sultan lost half his kingdom by the Treaty of Seringapatam (1792)."],
+ [1791,"r","Sanskrit College, Benaras","Started by Jonathan Duncan, the British Resident at Benaras."],
+ [1793,"r","Permanent Settlement","Zamindars became owners of the land and paid the Company a fixed revenue for ever. Used in Bengal, Bihar and Odisha. Also called the Zamindari system."],
+ [1793,"a","Cornwallis Code","A set of rules that separated the revenue job (the Collector) from the judge’s job, and set up a ladder of courts in each district.","2021 Q24"],
+ [1793,"r","Police in thanas","Each district was split into thanas (police circles), each under a daroga, an Indian officer."],
+ [1793,"a","Charter Act of 1793","Renewed the Company’s trade monopoly for twenty more years."],
+ [1805,"e","Second term and death","Sent back as Governor-General in 1805. He died a few months later at Ghazipur."]],
+ tr:[["The three land systems: Permanent Settlement (Cornwallis, 1793, Bengal); Ryotwari (Thomas Munro, 1820, Madras and Bombay, under Lord Hastings); Mahalwari (1822, the North-West, under Lord Hastings).","moira"]]},
+
+{id:"shore",era:"bengal",n:"Sir John Shore",s:"Shore",role:"Governor-General of Bengal",sp:[[1793.8,1798.2]],yrs:"1793–1798",y1:"1793",y2:"1798",
+ tag:"Non-intervention: the quiet years",
+ story:"Sir John Shore had worked out the details of the Permanent Settlement. As Governor-General he kept the Company out of Indian wars, as Pitt’s India Act asked.",
+ it:[[1795,"w","Battle of Kharda","The Marathas defeated the Nizam of Hyderabad while the Company, his ally, stood aside."],
+ [1798,"e","Awadh succession","Shore removed Wazir Ali and made Saadat Ali Khan the Nawab of Awadh."]],
+ tr:[]},
+
+{id:"wellesley",era:"bengal",n:"Lord Wellesley",s:"Wellesley",role:"Governor-General of Bengal",sp:[[1798.4,1805.6]],yrs:"1798–1805",y1:"1798",y2:"1805",
+ aka:"Richard Wellesley, elder brother of Arthur Wellesley (later Duke of Wellington)",
+ tag:"Subsidiary Alliance; called himself the ‘Bengal Tiger’",
+ story:"Wellesley came to make the Company the master of India. His Subsidiary Alliance turned Indian rulers into protected states that paid for British armies. His wars broke Mysore and the Marathas. In 1803 Odisha came under British rule.",
+ it:[[1798,"r","Subsidiary Alliance","An Indian ruler kept a British army in his state and paid for it, sent away other Europeans and accepted a British Resident at his court. Hyderabad joined first (1798), then Mysore, Tanjore, Awadh, the Peshwa and others."],
+ [1799,"w","Fourth Anglo-Mysore War","Tipu Sultan was killed defending Seringapatam. Mysore went back to the Wodeyar family under British protection."],
+ [1799,"a","Censorship of the Press Act","Every paper had to print the names of its printer, editor and owner, and show its matter to the government before printing. Brought in for fear of French propaganda.","2025 Q30"],
+ [1800,"r","Fort William College","Set up in Calcutta to train young Company officers in Indian languages and laws."],
+ [1801,"w","Carnatic annexed","The Nawab of the Carnatic’s lands became part of the Madras Presidency."],
+ [1802,"w","Treaty of Bassein","Peshwa Baji Rao II accepted the Subsidiary Alliance. Historians say the British signed it with a ‘cypher’ (a nobody), because the Peshwa had little real power.","2018 Q71"],
+ ["1803–05","w","Second Anglo-Maratha War","Sindhia and Bhonsle were defeated (Assaye, Laswari). Delhi and the Mughal emperor came under the Company."],
+ [1803,"o","Odisha conquered","Company troops took Odisha from the Bhonsles of Nagpur. By the Treaty of Deogaon (December 1803) Cuttack and the coast passed to the British."]],
+ tr:[["The three early press laws: Wellesley censored the press (1799); John Adam brought in licences (1823); Metcalfe freed it (1835).","adam"]]},
+
+{id:"barlow",era:"bengal",n:"Sir George Barlow",s:"Barlow",role:"Governor-General of Bengal (acting)",sp:[[1805.8,1807.6]],yrs:"1805–1807",y1:"1805",y2:"1807",
+ tag:"Vellore Mutiny",
+ story:"Sir George Barlow took charge when Cornwallis died in 1805. He cut back on wars to save money.",
+ it:[[1806,"e","Vellore Mutiny","Sepoys at Vellore, near Madras, rose against new rules that banned caste marks and earrings and brought in a new turban. Tipu’s sons were held in the fort. It was the first big sepoy revolt."]],
+ tr:[]},
+
+{id:"minto1",era:"bengal",n:"Lord Minto I",s:"Minto I",role:"Governor-General of Bengal",sp:[[1807.6,1813.8]],yrs:"1807–1813",y1:"1807",y2:"1813",
+ tag:"Treaty of Amritsar with Ranjit Singh",
+ story:"Lord Minto feared that the French would attack India through Persia and Afghanistan, so he sent envoys west and made peace with Ranjit Singh of Punjab. The Charter Act of 1813, passed in his time, gave the first government money for Indian education.",
+ it:[[1808,"e","Missions to Persia and Kabul","John Malcolm went to Persia and Mountstuart Elphinstone to Kabul, to keep the French out."],
+ [1809,"w","Treaty of Amritsar (1809)","Ranjit Singh agreed to keep his kingdom north of the river Sutlej. Charles Metcalfe signed it for the Company."],
+ [1813,"a","Charter Act of 1813","Ended the Company’s trade monopoly in India (it kept tea and the China trade), let Christian missionaries in, and set aside ₹1 lakh a year for education (Clause 43).","2021 Q23"]],
+ tr:[["Minto I (Treaty of Amritsar, 1809) and Minto II (Morley–Minto Reforms, 1909) are exactly 100 years apart.","minto2"]]},
+
+{id:"moira",era:"bengal",n:"Lord Hastings",s:"Hastings (Moira)",role:"Governor-General of Bengal",sp:[[1813.8,1823.0]],yrs:"1813–1823",y1:"1813",y2:"1823",
+ aka:"Francis Rawdon-Hastings, Lord Moira; Marquess of Hastings. Not Warren Hastings",
+ tag:"Policy of intervention: the Company becomes the paramount power",
+ story:"Lord Moira gave up the quiet policy and fought on every side: Nepal, the Pindaris and the Marathas. By 1818 the Peshwa’s office was gone and the Company was the supreme power in India. New land-revenue systems began in Madras and the North-West, and Odisha saw the Paika Rebellion.",
+ it:[["1814–16","w","Anglo-Nepal War","Ended by the Treaty of Sugauli (1816). Nepal gave up Kumaon, Garhwal and the Shimla hills, and accepted a British Resident at Kathmandu."],
+ [1817,"o","Paika Rebellion","The Paikas (farmer-soldiers) of Khurda rose under Bakshi Jagabandhu against new revenue rules, loss of their lands and costly salt. It is often called the first freedom struggle of Odisha."],
+ [1817,"e","Hindu College, Calcutta","Started by Indians with the help of David Hare. It later became Presidency College."],
+ ["1817–18","w","Pindari War","The Pindaris were bands of raiders who looted central India. They were crushed."],
+ ["1817–18","w","Third Anglo-Maratha War","The Peshwa’s office was abolished and Baji Rao II was sent to Bithur on a pension. Bombay Presidency grew."],
+ [1818,"e","Samachar Darpan","The first Bengali weekly, from the Serampore missionaries. Hastings relaxed press censorship the same year."],
+ [1820,"r","Ryotwari System","Revenue was settled directly with each ryot (farmer), not through a zamindar. Thomas Munro began it in Madras; it spread to Bombay.","2025 Q88"],
+ [1822,"r","Mahalwari System","Revenue was fixed with the whole village (mahal) together. Holt Mackenzie planned it for the North-Western Provinces."]],
+ tr:[["Warren Hastings (1774–85) and this Hastings (1813–23) are different men.","hastings"]]},
+
+{id:"adam",era:"bengal",n:"John Adam",s:"Adam",role:"Governor-General of Bengal (acting)",sp:[[1823.0,1823.6]],yrs:"1823",y1:"1823",y2:"1823",dur:"Seven months",
+ tag:"Licensing Regulation of 1823",
+ story:"John Adam acted as Governor-General for seven months and is remembered for one press law.",
+ it:[[1823,"a","Licensing Regulation","Running a printing press without a government licence became a crime. Raja Rammohan Roy closed his Persian paper Mirat-ul-Akbar in protest."]],
+ tr:[["Press laws in order: 1799 censorship (Wellesley), 1823 licensing (Adam), 1835 freedom (Metcalfe), 1878 Vernacular Press Act (Lytton), 1882 repeal (Ripon), 1908 and 1910 (Minto II).","metcalfe"]]},
+
+{id:"amherst",era:"bengal",n:"Lord Amherst",s:"Amherst",role:"Governor-General of Bengal",sp:[[1823.6,1828.2]],yrs:"1823–1828",y1:"1823",y2:"1828",
+ tag:"First Anglo-Burmese War",
+ story:"Lord Amherst’s years were taken up by the war with Burma, the longest and costliest the Company had fought until then. Assam and Manipur came under British control.",
+ it:[["1824–26","w","First Anglo-Burmese War","Ended by the Treaty of Yandabo (1826). Burma gave up Assam, Manipur, Arakan and Tenasserim."],
+ [1824,"e","Barrackpore Mutiny","Sepoys refused to go to Burma by sea, because crossing the sea broke their caste rules. They were fired upon."],
+ [1824,"r","Sanskrit College, Calcutta","Opened for the study of Sanskrit learning."],
+ [1826,"w","Bharatpur taken","The Jat fort of Bharatpur, which had held out against the British in 1805, fell."]],
+ tr:[]},
+
+{id:"bentinck",era:"india",n:"Lord William Bentinck",s:"Bentinck",role:"Governor-General of Bengal, then of India",sp:[[1828.5,1835.2]],yrs:"1828–1835",y1:"1828",y2:"1835",dur:"Governor-General of India from 1833",
+ tag:"First Governor-General of India; abolished Sati",
+ story:"Bentinck is the great reformer among the Governors-General. With support from Raja Rammohan Roy he banned sati, crushed the Thugs and made English the language of higher education. The Charter Act of 1833 changed his title to Governor-General of India.",
+ it:[[1829,"a","Sati abolished","Regulation XVII of 1829 made the burning of a widow on her husband’s funeral pyre a crime, first in Bengal and then elsewhere."],
+ ["1830s","r","Thuggee suppressed","The Thugs were gangs who strangled travellers and robbed them. Captain William Sleeman hunted them down."],
+ [1831,"w","Mysore taken over","The Company took over the government of Mysore, saying it was badly ruled."],
+ ["1831–32","e","Kol uprising","The Kols of Chotanagpur rose when their land passed to outsiders."],
+ [1833,"a","Charter Act of 1833","Made the Governor-General of Bengal the Governor-General of India, ended all Company trade, and added a Law Member to the council. Macaulay was the first.","2025 Q45"],
+ [1834,"w","Coorg annexed","The small hill kingdom of Coorg was taken."],
+ [1835,"r","English Education Act","After Macaulay’s Minute (February 1835), government money was to go to Western learning taught in English."],
+ [1835,"r","Calcutta Medical College","One of the first colleges of Western medicine in Asia."]],
+ tr:[["Three firsts: first Governor-General of Bengal, Warren Hastings (1773); first Governor-General of India, Bentinck (1833); first Viceroy, Canning (1858).","canning"]]},
+
+{id:"metcalfe",era:"india",n:"Sir Charles Metcalfe",s:"Metcalfe",role:"Governor-General of India (acting)",sp:[[1835.2,1836.2]],yrs:"1835–1836",y1:"1835",y2:"1836",
+ tag:"‘Liberator of the Indian Press’",
+ story:"Sir Charles Metcalfe, who as a young man had signed the Treaty of Amritsar of 1809 with Ranjit Singh, acted as Governor-General for a year.",
+ it:[[1835,"a","Press Act of 1835 (Metcalfe Act)","Repealed the 1823 licensing rule. A printer now only had to declare where his press was. That is why Metcalfe is called the ‘Liberator of the Indian Press’."]],
+ tr:[["Wellesley censored (1799), Adam licensed (1823), Metcalfe freed (1835).","wellesley"]]},
+
+{id:"auckland",era:"india",n:"Lord Auckland",s:"Auckland",role:"Governor-General of India",sp:[[1836.2,1842.1]],yrs:"1836–1842",y1:"1836",y2:"1842",
+ tag:"First Anglo-Afghan War",
+ story:"Lord Auckland feared that Russia would reach India through Afghanistan. He tried to put a friendly ruler, Shah Shuja, on the throne at Kabul. The war ended in one of Britain’s worst defeats.",
+ it:[["1835–37","o","Ghumsur rising","The Kandha people of Ghumsur in Ganjam, led by Dora Bisoi, fought the British in the hills."],
+ [1837,"r","Persian dropped in courts","Persian stopped being the language of the courts. English and the local languages took its place."],
+ ["1837–38","e","Famine in the North-West","A severe famine around Agra and the upper Doab."],
+ [1838,"w","Tripartite Treaty","Between the Company, Ranjit Singh and Shah Shuja, to put Shah Shuja on the Afghan throne. (Shah Shuja belongs to Afghanistan, not Rohilkhand.)","2021 Q21"],
+ ["1839–42","w","First Anglo-Afghan War","Shah Shuja was placed at Kabul, but in January 1842 the British army retreating from Kabul was almost wiped out."]],
+ tr:[]},
+
+{id:"ellenborough",era:"india",n:"Lord Ellenborough",s:"Ellenborough",role:"Governor-General of India",sp:[[1842.1,1844.5]],yrs:"1842–1844",y1:"1842",y2:"1844",
+ tag:"Annexation of Sindh",
+ story:"Lord Ellenborough ended the Afghan war and then turned to Sindh and Gwalior. London recalled him for acting without orders.",
+ it:[[1842,"w","Afghan war ended","An ‘army of retribution’ retook Kabul for a short time and then left Afghanistan."],
+ [1843,"w","Sindh annexed","Charles Napier defeated the Amirs of Sindh at Miani. A famous joke has him report ‘Peccavi’: Latin for ‘I have sinned’."],
+ [1843,"a","Slavery abolished","Act V of 1843 made slavery illegal in British India."],
+ [1843,"w","Gwalior war","Sindhia’s army was beaten at Maharajpur and Punniar."]],
+ tr:[]},
+
+{id:"hardinge1",era:"india",n:"Lord Hardinge I",s:"Hardinge I",role:"Governor-General of India",sp:[[1844.5,1848.0]],yrs:"1844–1848",y1:"1844",y2:"1848",
+ aka:"Sir Henry Hardinge",
+ tag:"First Anglo-Sikh War",
+ story:"Henry Hardinge was a soldier who had fought against Napoleon. Soon after he came, the Sikh army crossed the Sutlej and the First Anglo-Sikh War began.",
+ it:[["1845–46","w","First Anglo-Sikh War","The Sikhs were beaten at Mudki, Ferozeshah and Sobraon. The Treaty of Lahore (1846) took the Jalandhar Doab."],
+ [1845,"o","Meriah Agency","An office set up to stop the meriah (human sacrifice) among the Kandhas of Odisha’s hills.",null,1],
+ [1846,"w","Treaty of Amritsar (1846)","Kashmir was sold to Gulab Singh of Jammu for ₹75 lakh.","2021 Q21"],
+ [1847,"r","Thomason College, Roorkee","One of India’s first engineering colleges, for the Ganga Canal works."]],
+ tr:[["Two Treaties of Amritsar: 1809 with Ranjit Singh (Minto I) and 1846 with Gulab Singh (Hardinge I). Two Hardinges: Hardinge I (Sikh War, 1845) and his grandson Hardinge II (Delhi Durbar, 1911).","hardinge2"]]},
+
+{id:"dalhousie",era:"india",n:"Lord Dalhousie",s:"Dalhousie",role:"Governor-General of India",sp:[[1848.0,1856.2]],yrs:"1848–1856",y1:"1848",y2:"1856",
+ tag:"Doctrine of Lapse; railways, telegraph and cheap post",
+ story:"Dalhousie was only 35 when he came. He added more land to British India than anyone else: by war (Punjab, Lower Burma), by the Doctrine of Lapse, and on charges of misrule (Awadh). He also gave India its first railway, telegraph and cheap post. Much of the anger that burst out in 1857 grew in his years.",
+ it:[["1848–49","w","Second Anglo-Sikh War","Ended with the annexation of Punjab (1849). The boy king Duleep Singh was sent to England.","2021 Q21"],
+ [1848,"r","Doctrine of Lapse","If the ruler of a dependent state died without a son of his own, the state ‘lapsed’ to the Company: an adopted son could not inherit it. Taken this way: Satara (1848), Jaitpur and Sambalpur (1849), Baghat (1850), Udaipur (1852), Jhansi (1853), Nagpur (1854)."],
+ [1849,"o","Sambalpur lapsed","Sambalpur in western Odisha was taken under the Doctrine of Lapse. Surendra Sai of Sambalpur later fought the British for years."],
+ [1852,"w","Second Anglo-Burmese War","Lower Burma (Pegu) was annexed."],
+ [1853,"a","Charter Act of 1853","The last Charter Act. Civil service posts were now to be filled by open competition."],
+ [1853,"r","First railway","Bombay to Thane, 34 km, on 16 April 1853."],
+ [1853,"r","Telegraph","The first long telegraph line, from Calcutta to Agra."],
+ [1854,"a","Post Office Act","One rate for a letter anywhere in India, paid with a half-anna stamp."],
+ [1854,"r","Wood’s Despatch","A plan for education from primary school to university. Called the ‘Magna Carta of English education in India’."],
+ [1854,"r","Public Works Department","Set up to build roads, canals and bridges."],
+ ["1855–56","e","Santhal Hul","The Santhals, led by the brothers Sidhu and Kanhu, rose against moneylenders, landlords and police."],
+ [1856,"w","Awadh annexed","Nawab Wajid Ali Shah was removed on a charge of misrule, not by the Doctrine of Lapse.","2021 Q21"]],
+ tr:[["Awadh (1856) was annexed for ‘misrule’, not by the Doctrine of Lapse. The Widow Remarriage Act was planned under Dalhousie but passed under Canning (July 1856).","canning"]]},
+
+{id:"canning",era:"vic",n:"Lord Canning",s:"Canning",role:"Governor-General, then the first Viceroy",sp:[[1856.2,1862.2]],yrs:"1856–1862",y1:"1856",y2:"1862",dur:"Viceroy from 1 Nov 1858",
+ tag:"Revolt of 1857; the first Viceroy",
+ story:"Canning faced the Revolt of 1857 within a year of arriving. After it the Crown took India from the Company, and Canning became the first Viceroy, the Crown’s own representative. He refused calls for mass revenge and was mocked as ‘Clemency Canning’. The great codes of law and the first High Courts came in his last years.",
+ it:[[1856,"a","Widow Remarriage Act","Hindu widows could marry again. Ishwar Chandra Vidyasagar campaigned for it."],
+ [1856,"a","General Service Enlistment Act","New sepoys had to serve overseas if ordered. One of the causes of 1857."],
+ [1857,"r","Three universities","Calcutta, Bombay and Madras, on the model of London University."],
+ [1857,"e","Revolt of 1857","Began at Meerut on 10 May 1857; the rebels marched to Delhi and declared Bahadur Shah Zafar emperor. Main centres: Kanpur (Nana Sahib), Lucknow (Begum Hazrat Mahal), Jhansi (Rani Lakshmibai), Jagdishpur (Kunwar Singh).","2018 Q29, 2025 Q75"],
+ [1857,"o","Surendra Sai","Freed from Hazaribagh jail by the rebels, he led the revolt in Sambalpur for years afterwards."],
+ [1858,"a","Government of India Act 1858","Company rule ended. A Secretary of State for India in London took charge, and the Governor-General became the Viceroy."],
+ [1858,"e","Queen’s Proclamation","Read at Allahabad on 1 November 1858: no more annexations, and respect for Indian princes and religions."],
+ ["1859–60","e","Indigo Revolt","Bengal farmers refused to grow indigo for European planters. Dinabandhu Mitra’s play Nil Darpan told their story."],
+ [1860,"a","Indian Penal Code","Drafted by Macaulay’s Law Commission and passed in 1860."],
+ [1860,"r","First income tax","Brought in by James Wilson, the finance member, to pay for the revolt."],
+ [1861,"a","Indian Councils Act 1861","Indians were nominated to the council for law-making, and the portfolio system began (each member ran a department)."],
+ [1861,"a","Indian High Courts Act","Allowed High Courts at Calcutta, Bombay and Madras in place of the old courts."],
+ [1861,"a","Police Act 1861","The basic police law, still used in many states."],
+ [1861,"r","Archaeological Survey of India","Alexander Cunningham was its first head."]],
+ tr:[]},
+
+{id:"elgin1",era:"vic",n:"Lord Elgin I",s:"Elgin I",role:"Viceroy",sp:[[1862.2,1863.9]],yrs:"1862–1863",y1:"1862",y2:"1863",
+ tag:"Died in office at Dharamshala",
+ story:"Lord Elgin came after the revolt, ruled for less than two years and died at Dharamshala in 1863, where he is buried.",
+ it:[[1862,"r","High Courts open","The High Courts of Calcutta, Bombay and Madras began work."],
+ [1863,"w","Ambela campaign","Against the Wahabi fighters on the north-west frontier."]],
+ tr:[["Elgin I (1862–63) and Elgin II (1894–99) are father and son.","elgin2"]]},
+
+{id:"lawrence",era:"vic",n:"Sir John Lawrence",s:"Lawrence",role:"Viceroy",sp:[[1864.0,1869.0]],yrs:"1864–1869",y1:"1864",y2:"1869",
+ tag:"‘Masterly inactivity’; the Odisha famine of 1866",
+ story:"Sir John Lawrence had run Punjab during 1857. As Viceroy he kept out of Afghan affairs, a policy called ‘masterly inactivity’. His years saw the terrible Odisha famine of 1866.",
+ it:[[1864,"r","Shimla summer capital","The government began moving to Shimla for the hot months."],
+ [1864,"r","Forest Department","Dietrich Brandis was the first Inspector General of Forests. The first Indian Forest Act followed in 1865."],
+ [1865,"w","Bhutan War","The Duars were annexed by the Treaty of Sinchula."],
+ [1866,"o","Odisha famine (Na-anka)","About a third of Odisha’s people died. A commission under George Campbell blamed poor roads and late help."],
+ [1866,"o","Utkal Dipika","The first Odia weekly, started at Cuttack by Gourishankar Ray."],
+ [1868,"a","Punjab and Oudh Tenancy Acts","Gave tenants some protection from landlords."]],
+ tr:[]},
+
+{id:"mayo",era:"vic",n:"Lord Mayo",s:"Mayo",role:"Viceroy",sp:[[1869.0,1872.1]],yrs:"1869–1872",y1:"1869",y2:"1872",
+ tag:"The only Viceroy killed in office; the first census",
+ story:"Lord Mayo put the finances in order and had India’s people counted for the first time. In 1872, visiting the convict settlement at Port Blair, he was stabbed to death by a prisoner, Sher Ali Afridi.",
+ it:[[1870,"r","Financial decentralisation","Provinces got fixed sums to run police, jails, education and roads themselves."],
+ [1871,"r","Department of Agriculture and Commerce","A new department of the central government."],
+ [1872,"e","Kuka revolt","The Kukas (Namdhari Sikhs) of Punjab rose; captured rebels were blown from guns at Malerkotla."],
+ [1872,"r","First census","India’s people were counted, but not on the same day everywhere (non-synchronous)."],
+ [1872,"r","Mayo College, Ajmer","A school for the sons of princes."],
+ [1872,"e","Assassinated at Port Blair","Killed on 8 February 1872 in the Andaman Islands."]],
+ tr:[["Census: the first (non-synchronous) was in 1872 under Mayo; the first all-India census on one date was in 1881 under Ripon.","ripon"]]},
+
+{id:"northbrook",era:"vic",n:"Lord Northbrook",s:"Northbrook",role:"Viceroy",sp:[[1872.4,1876.3]],yrs:"1872–1876",y1:"1872",y2:"1876",
+ tag:"Bihar famine relief; the Baroda case",
+ story:"Lord Northbrook kept taxes low and handled a famine in Bihar well. He resigned when London wanted a harder line on Afghanistan.",
+ it:[["1873–74","e","Bihar famine","Relief work under Richard Temple saved many lives."],
+ [1875,"e","Baroda case","The Gaekwad, Malhar Rao, was tried for trying to poison the British Resident, and deposed."],
+ [1875,"e","Aligarh college","Sir Syed Ahmad Khan founded the Muhammadan Anglo-Oriental College."],
+ [1875,"e","Arya Samaj","Founded by Swami Dayanand Saraswati at Bombay."],
+ ["1875–76","e","Prince of Wales visits","The future King Edward VII toured India."]],
+ tr:[]},
+
+{id:"lytton",era:"vic",n:"Lord Lytton",s:"Lytton",role:"Viceroy",sp:[[1876.3,1880.5]],yrs:"1876–1880",y1:"1876",y2:"1880",
+ tag:"Delhi Durbar of 1877; Vernacular Press Act",
+ story:"Lord Lytton was also a poet. He held a grand Durbar to proclaim Queen Victoria Empress of India while a great famine was killing millions in the south. His press law and arms law angered educated Indians, who began to organise.",
+ it:[[1876,"a","Royal Titles Act","Gave Queen Victoria the title Kaiser-i-Hind (Empress of India).","2025 Q76"],
+ [1876,"r","ICS age cut to 19","The top age for the civil service exam was cut from 21 to 19, making it harder for Indians."],
+ [1876,"e","Indian Association","Founded in Calcutta by Surendranath Banerjea and Ananda Mohan Bose."],
+ ["1876–78","e","Great Famine","In south and west India; millions died."],
+ [1877,"e","First Delhi Durbar","On 1 January 1877, to proclaim the Queen’s new title."],
+ [1877,"e","Central National Mohammedan Association","Founded by Syed Ameer Ali.","2025 Q57"],
+ [1878,"c","First Famine Commission","Under Richard Strachey. Its report (1880) led to the first Famine Code."],
+ [1878,"a","Vernacular Press Act","Let the government punish papers in Indian languages for ‘seditious’ writing, with no appeal. Called the ‘gagging Act’. Amrita Bazar Patrika turned into an English paper overnight to escape it."],
+ [1878,"a","Arms Act","Indians needed a licence to keep arms; Europeans did not."],
+ ["1878–80","w","Second Anglo-Afghan War","The Treaty of Gandamak (1879) gave Britain control of Afghan foreign affairs."],
+ [1879,"r","Statutory Civil Service","A few high posts for Indians ‘of good family’, by nomination, not exam."]],
+ tr:[["Lytton passed the Vernacular Press Act (1878); Ripon repealed it (1882). In 2025 Q76, ‘Repeal of the Vernacular Press Act – 1878’ was the wrongly matched pair.","ripon"],["Three Delhi Durbars: 1877 (Lytton, Victoria), 1903 (Curzon, Edward VII), 1911 (Hardinge II, George V in person).","hardinge2"]]},
+
+{id:"ripon",era:"vic",n:"Lord Ripon",s:"Ripon",role:"Viceroy",sp:[[1880.5,1884.95]],yrs:"1880–1884",y1:"1880",y2:"1884",
+ tag:"‘Father of Local Self-Government’; the Ilbert Bill",
+ story:"Lord Ripon was a Liberal, sent by Prime Minister Gladstone. He repealed Lytton’s press law, gave towns and districts elected boards, and tried to let Indian judges try Europeans. The Europeans’ uproar over that bill, the Ilbert Bill, taught educated Indians that they needed a national body of their own.",
+ it:[[1881,"a","First Factory Act","Banned work by children under 7 and limited the hours of children.","2025 Q76"],
+ [1881,"r","First synchronous census","The whole country counted on the same date."],
+ [1881,"w","Rendition of Mysore","Mysore was handed back to its own ruler."],
+ [1882,"a","Vernacular Press Act repealed","Lytton’s ‘gagging Act’ was removed.","2025 Q76"],
+ [1882,"r","Local Self-Government Resolution","Elected district boards and municipalities, with an Indian majority. This is why Ripon is called the ‘Father of Local Self-Government’."],
+ [1882,"c","Hunter Commission","Under William Hunter, on primary and secondary education.","2025 Q81"],
+ [1883,"a","Ilbert Bill","Drafted by the Law Member C. P. Ilbert, to let Indian judges try Europeans in district courts. Europeans protested so hard that it was watered down in 1884: a European could ask for a jury that was half European.","2018 Q86, 2025 Q10"]],
+ tr:[["Two Factory Acts: the first (1881) under Ripon, the second (1891) under Lansdowne.","lansdowne"]]},
+
+{id:"dufferin",era:"vic",n:"Lord Dufferin",s:"Dufferin",role:"Viceroy",sp:[[1884.95,1888.95]],yrs:"1884–1888",y1:"1884",y2:"1888",
+ tag:"Indian National Congress founded",
+ story:"Lord Dufferin’s time saw the birth of the Congress. He watched it kindly at first and later called it a ‘microscopic minority’. He also annexed the rest of Burma.",
+ it:[[1885,"e","Indian National Congress","First session at Bombay on 28 December 1885, with 72 delegates. A. O. Hume organised it; W. C. Bonnerjee presided."],
+ [1885,"a","Bengal Tenancy Act","Gave tenants some security against zamindars."],
+ [1885,"r","Lady Dufferin Fund","Medical care for women, with women doctors."],
+ [1885,"w","Third Anglo-Burmese War","Upper Burma was annexed on 1 January 1886."],
+ [1886,"c","Aitchison Commission","On the public services. It led to the Imperial, Provincial and Subordinate services."]],
+ tr:[]},
+
+{id:"lansdowne",era:"vic",n:"Lord Lansdowne",s:"Lansdowne",role:"Viceroy",sp:[[1888.95,1894.8]],yrs:"1888–1894",y1:"1888",y2:"1894",
+ tag:"Durand Line; Indian Councils Act 1892",
+ story:"Lord Lansdowne’s years brought small but real changes: better factory law, a social reform law, and the first step towards elections. The border with Afghanistan was fixed.",
+ it:[[1891,"a","Factory Act 1891","A weekly holiday, and women limited to 11 hours a day."],
+ [1891,"a","Age of Consent Act","Raised the age of consent for girls from 10 to 12. Behramji Malabari campaigned for it."],
+ [1891,"w","Anglo-Manipur War","Manipur came under British control."],
+ [1892,"a","Indian Councils Act 1892","Brought in indirect election to the councils (bodies like municipalities recommended members) and let members discuss the budget. It ‘introduced the principle of election’.","2018 Q28"],
+ [1893,"w","Durand Line","The border between British India and Afghanistan, drawn by Mortimer Durand."]],
+ tr:[["The principle of election: 1892 (Lansdowne). Larger elected councils with separate electorates: 1909 (Minto II).","minto2"]]},
+
+{id:"elgin2",era:"vic",n:"Lord Elgin II",s:"Elgin II",role:"Viceroy",sp:[[1894.8,1899.0]],yrs:"1894–1899",y1:"1894",y2:"1899",
+ aka:"Son of Elgin I",
+ tag:"Famine and plague",
+ story:"Lord Elgin had a hard time: famine and plague came together, and the first political murders followed in Poona.",
+ it:[["1896–97","e","Famine","Over much of India."],
+ [1896,"e","Plague in Bombay","Bubonic plague arrived. Harsh searches of homes angered people."],
+ [1897,"e","Rand murdered","The Chapekar brothers shot W. C. Rand, the plague officer, at Poona. Tilak was jailed for sedition."],
+ [1897,"e","Ramakrishna Mission","Founded by Swami Vivekananda."],
+ [1898,"c","Lyall Famine Commission","Under James Lyall, on the famine of 1896–97."]],
+ tr:[]},
+
+{id:"curzon",era:"vic",n:"Lord Curzon",s:"Curzon",role:"Viceroy",sp:[[1899.0,1905.9]],yrs:"1899–1905",y1:"1899",y2:"1905",
+ tag:"Partition of Bengal; a commission for everything",
+ story:"Lord Curzon was clever, hard-working and proud. He reformed almost every department and set up commissions on police, universities, irrigation and famine. But his Partition of Bengal, meant to weaken Bengali nationalism, set off the Swadeshi movement instead. Odisha’s own movement also began in his years.",
+ it:[[1899,"a","Calcutta Corporation Act","Cut the number of elected members of the Calcutta Corporation.","2025 Q76"],
+ [1901,"c","Famine Commission","Under Antony MacDonnell."],
+ [1901,"c","Irrigation Commission","Under Colin Scott-Moncrieff."],
+ [1901,"r","North-West Frontier Province","Carved out of Punjab."],
+ [1902,"c","Police Commission","Under Andrew Fraser."],
+ [1902,"c","Raleigh Commission","Under Thomas Raleigh, on universities."],
+ [1903,"e","Second Delhi Durbar","Held for King Edward VII."],
+ [1903,"o","Utkal Sammilani","Madhusudan Das formed it to bring all Odia-speaking areas under one government."],
+ ["1903–04","w","Tibet expedition","Francis Younghusband led a force to Lhasa."],
+ [1904,"a","Indian Universities Act","Gave the government more control over universities."],
+ [1904,"a","Ancient Monuments Preservation Act","To protect old buildings; the Archaeological Survey was revived."],
+ [1904,"a","Cooperative Credit Societies Act","Let farmers form credit societies."],
+ [1905,"r","Agricultural Research Institute, Pusa","The Imperial institute at Pusa in Bihar."],
+ [1905,"o","Sambalpur joins the Odisha division","Sambalpur moved from the Central Provinces to the Odisha division of Bengal: a win for the Odia movement."],
+ [1905,"e","Partition of Bengal","Announced in July, in force from 16 October 1905: ‘Eastern Bengal and Assam’ was cut away from Bengal. The Swadeshi and boycott movement began (7 August 1905, Calcutta Town Hall)."]],
+ tr:[["Curzon partitioned Bengal (1905); Hardinge II cancelled it (1911).","hardinge2"]]},
+
+{id:"minto2",era:"vic",n:"Lord Minto II",s:"Minto II",role:"Viceroy",sp:[[1905.9,1910.9]],yrs:"1905–1910",y1:"1905",y2:"1910",
+ aka:"Great-grandson of Minto I",
+ tag:"Morley–Minto Reforms; separate electorates",
+ story:"Lord Minto met the Swadeshi storm with both reform and repression. With John Morley, the Secretary of State, he enlarged the councils but gave Muslims separate electorates, a step many see as a seed of Partition.",
+ it:[[1906,"e","Simla Deputation","Muslim leaders led by the Aga Khan asked Minto for separate electorates."],
+ [1906,"e","First national flag","Hoisted at Parsi Bagan Square, Calcutta, on 7 August 1906.","2018 Q89"],
+ [1906,"e","Muslim League","Founded at Dhaka on 30 December 1906."],
+ [1907,"e","Surat Split","The Congress split into Moderates and Extremists."],
+ [1908,"a","Newspapers (Incitement to Offences) Act","Let the government seize presses that printed calls to violence."],
+ [1908,"e","Khudiram Bose hanged; Tilak to Mandalay","After the Muzaffarpur bomb, Khudiram was hanged; Tilak was jailed in Mandalay for six years."],
+ [1909,"a","Indian Councils Act 1909 (Morley–Minto)","Larger councils, more elected members, and separate electorates for Muslims (only Muslims voted for Muslim seats).","2018 Q28"],
+ [1909,"e","First Indian on the Viceroy’s council","Satyendra Prasanna Sinha became the Law Member."],
+ [1910,"a","Indian Press Act 1910","Papers had to deposit money that could be seized."]],
+ tr:[["Morley–Minto Reforms = 1909 Act; Montagu–Chelmsford Reforms = 1919 Act.","chelmsford"]]},
+
+{id:"hardinge2",era:"vic",n:"Lord Hardinge II",s:"Hardinge II",role:"Viceroy",sp:[[1910.9,1916.3]],yrs:"1910–1916",y1:"1910",y2:"1916",
+ aka:"Grandson of Hardinge I",
+ tag:"Partition cancelled; capital moved to Delhi",
+ story:"Lord Hardinge held the grandest Durbar of all, for King George V. There the Partition of Bengal was cancelled and the capital was moved from Calcutta to Delhi. A year later a bomb was thrown at him as he rode into Delhi. Bihar and Odisha became a province of their own.",
+ it:[[1911,"e","Third Delhi Durbar","On 12 December 1911, for George V and Queen Mary: the only time a reigning king came to India."],
+ [1911,"r","Partition cancelled; capital to Delhi","Both announced at the Durbar. The move to Delhi took effect in 1912."],
+ [1912,"o","Bihar and Orissa province","Bihar and Odisha were cut away from Bengal to form one new province (1 April 1912)."],
+ [1912,"e","Bomb at Delhi","Thrown at Hardinge on 23 December 1912. Rash Behari Bose planned it."],
+ [1913,"e","Ghadar Party","Founded at San Francisco by Indians in America; Lala Har Dayal was a leader.","2018 Q30"],
+ [1914,"e","Komagata Maru; First World War","The ship of Punjabi migrants was turned back from Canada; the war began in August."],
+ [1915,"e","Gandhi returns","Came back from South Africa on 9 January 1915 (now Pravasi Bharatiya Divas)."],
+ [1916,"e","Banaras Hindu University","Hardinge laid the foundation stone in February 1916; Madan Mohan Malaviya founded it."]],
+ tr:[]},
+
+{id:"chelmsford",era:"vic",n:"Lord Chelmsford",s:"Chelmsford",role:"Viceroy",sp:[[1916.3,1921.3]],yrs:"1916–1921",y1:"1916",y2:"1921",
+ tag:"Montagu–Chelmsford Reforms; Jallianwala Bagh",
+ story:"Chelmsford’s five years saw Gandhi rise from Champaran to the head of a national movement. Britain promised self-rule step by step, then passed the Rowlatt Act. Jallianwala Bagh followed, and then Non-Cooperation.",
+ it:[[1916,"e","Home Rule Leagues","Tilak’s (April) and Annie Besant’s (September)."],
+ [1916,"e","Lucknow Pact","The Congress and the Muslim League agreed on reforms; Moderates and Extremists came together again."],
+ [1917,"e","Champaran","Gandhi’s first satyagraha in India, for indigo farmers in Bihar."],
+ [1917,"e","August Declaration","Edwin Montagu promised ‘responsible government’ for India, step by step."],
+ [1917,"c","Sadler Commission","On Calcutta University.","2025 Q81"],
+ [1918,"e","Kheda and Ahmedabad","A farmers’ tax revolt in Kheda; the Ahmedabad mill strike, where Gandhi first fasted."],
+ [1919,"a","Rowlatt Act","Allowed arrest and jail without trial. Gandhi’s first all-India satyagraha was against it.","2018 Q87"],
+ [1919,"e","Jallianwala Bagh","13 April 1919, Amritsar: General Dyer fired on a peaceful crowd."],
+ [1919,"c","Hunter Committee","Inquired into the Punjab firing."],
+ [1919,"a","Government of India Act 1919 (Montagu–Chelmsford)","Diarchy in the provinces (some subjects with Indian ministers, others kept by the Governor) and a two-house central legislature."],
+ [1919,"w","Third Anglo-Afghan War","Afghanistan won full control of its foreign affairs."],
+ [1920,"e","Non-Cooperation and Khilafat","Approved at Calcutta (September) and Nagpur (December) 1920."],
+ [1921,"r","Chamber of Princes","A meeting place for the rulers of the princely states."]],
+ tr:[["Jallianwala Bagh (1919) was under Chelmsford; Chauri Chaura (1922) under Reading.","reading"]]},
+
+{id:"reading",era:"vic",n:"Lord Reading",s:"Reading",role:"Viceroy",sp:[[1921.3,1926.3]],yrs:"1921–1926",y1:"1921",y2:"1926",
+ aka:"Rufus Isaacs, once Lord Chief Justice of England",
+ tag:"Chauri Chaura; Swaraj Party",
+ story:"Lord Reading came as Non-Cooperation was at its height. After Chauri Chaura Gandhi called it off and was jailed. The Swarajists then fought elections to block the councils from inside, and new left and revolutionary groups appeared.",
+ it:[[1921,"e","Moplah Rebellion","Peasants of Malabar rose in August 1921."],
+ [1921,"e","Prince of Wales boycotted","His visit in November 1921 was met with strikes."],
+ [1922,"e","Chauri Chaura","On 5 February 1922 a crowd burned a police station; Gandhi withdrew Non-Cooperation."],
+ [1922,"a","Rowlatt Act and Press Act repealed","The 1919 and 1910 laws were taken off the books."],
+ [1922,"r","ICS exam in India","The civil service exam was held in India as well as London."],
+ [1923,"e","Swaraj Party","Formed by C. R. Das and Motilal Nehru."],
+ [1923,"c","Lee Commission","On the superior civil services. It led to the Public Service Commission (1926)."],
+ [1924,"e","Belgaum session","The only Congress session Gandhi presided over.","2018 Q88"],
+ [1925,"e","Kakori train robbery","By the Hindustan Republican Association (Ram Prasad Bismil, Ashfaqulla Khan)."],
+ [1925,"e","CPI, RSS and the Labour Swaraj Party","The Communist Party of India held its first conference at Kanpur; the RSS began at Nagpur; the Labour Swaraj Party was formed in Bengal (Qazi Nazrul Islam, Hemanta Kumar Sarkar).","2025 Q58, 2025 Q97"]],
+ tr:[]},
+
+{id:"irwin",era:"vic",n:"Lord Irwin",s:"Irwin",role:"Viceroy",sp:[[1926.3,1931.3]],yrs:"1926–1931",y1:"1926",y2:"1931",
+ aka:"Edward Wood, later Lord Halifax",
+ tag:"Simon Commission; Dandi March; Gandhi–Irwin Pact",
+ story:"Lord Irwin came to calm things, but the all-white Simon Commission united India against it. The Congress made Poorna Swaraj its goal, Gandhi marched to Dandi, and in 1931 Irwin signed a pact with him as an equal.",
+ it:[[1926,"c","Royal Commission on Agriculture","Chaired by Lord Linlithgow, the later Viceroy."],
+ [1927,"c","Butler Committee","On the ties between the princes and the Crown."],
+ [1927,"c","Simon Commission","Seven British MPs and no Indian, to review the 1919 Act. It landed in February 1928 to ‘Simon, go back’; Lala Lajpat Rai died after a lathi charge at Lahore.","2018 Q87"],
+ [1928,"e","Nehru Report","Motilal Nehru’s draft constitution, asking for dominion status."],
+ [1928,"e","Bardoli Satyagraha","Vallabhbhai Patel’s farmers’ campaign; he got the title ‘Sardar’."],
+ [1929,"e","Assembly bomb","Bhagat Singh and B. K. Dutt threw bombs in the Central Assembly on 8 April 1929."],
+ [1929,"a","Sarda Act","The Child Marriage Restraint Act: girls 14, boys 18."],
+ [1929,"c","Hartog Committee","On the growth of education.","2025 Q81"],
+ [1929,"c","Whitley Commission","The Royal Commission on Labour."],
+ [1929,"e","Deepavali Declaration","Irwin said dominion status was the goal (October 1929)."],
+ [1929,"e","Lahore session","Jawaharlal Nehru presided; the Poorna Swaraj resolution; 26 January 1930 was kept as Independence Day.","2025 Q54"],
+ [1930,"e","Dandi March","From 12 March to 6 April 1930: Gandhi broke the salt law at Dandi on 6 April, and Civil Disobedience began.","2018 Q32"],
+ [1930,"o","Inchudi salt satyagraha","Odisha’s salt march, to Inchudi near Balasore, in April 1930."],
+ [1930,"e","First Round Table Conference","In London; the Congress stayed away."],
+ [1931,"e","Gandhi–Irwin Pact","5 March 1931: Civil Disobedience called off, and Gandhi agreed to attend the Second Round Table."],
+ [1931,"e","Bhagat Singh, Sukhdev and Rajguru hanged","On 23 March 1931."],
+ [1931,"e","Karachi session","Vallabhbhai Patel presided; resolutions on Fundamental Rights and economic policy.","2025 Q31"]],
+ tr:[["Irwin: Gandhi–Irwin Pact and the First Round Table. Willingdon: the Second and Third Round Tables and the Poona Pact.","willingdon"]]},
+
+{id:"willingdon",era:"vic",n:"Lord Willingdon",s:"Willingdon",role:"Viceroy",sp:[[1931.3,1936.3]],yrs:"1931–1936",y1:"1931",y2:"1936",
+ tag:"Communal Award; Poona Pact; Act of 1935; Odisha province",
+ story:"Lord Willingdon took a hard line: the Congress was banned and Gandhi jailed soon after the Second Round Table failed. The Communal Award and the Poona Pact settled seats for the depressed classes, and the Government of India Act 1935 became the base of today’s Constitution. Odisha became a separate province in his last month.",
+ it:[[1931,"e","Second Round Table","Gandhi was the only Congress representative; it broke down over the minorities."],
+ [1932,"e","Communal Award","Ramsay MacDonald gave separate electorates to the depressed classes as well."],
+ [1932,"e","Poona Pact","24 September 1932, Gandhi and Ambedkar: a joint electorate with reserved seats in place of separate electorates."],
+ [1932,"e","Third Round Table","The Congress stayed away."],
+ [1934,"e","Congress Socialist Party","Jayaprakash Narayan and Acharya Narendra Dev."],
+ [1935,"a","Government of India Act 1935","Provincial autonomy (diarchy ended in the provinces), diarchy at the centre, a planned All-India Federation, and a Federal Court.","2025 Q38"],
+ [1935,"r","Reserve Bank of India","Started on 1 April 1935."],
+ [1936,"o","Odisha becomes a province","On 1 April 1936 (Utkal Divas), together with Sindh. Sir John Austin Hubback was the first Governor."]],
+ tr:[["Diarchy: in the provinces under the 1919 Act; at the centre under the 1935 Act.","chelmsford"]]},
+
+{id:"linlithgow",era:"vic",n:"Lord Linlithgow",s:"Linlithgow",role:"Viceroy",sp:[[1936.3,1943.75]],yrs:"1936–1943",y1:"1936",y2:"1943",dur:"Longest-serving Viceroy",
+ tag:"Longest-serving Viceroy; Quit India",
+ story:"Lord Linlithgow ruled for seven and a half years, longer than any other Viceroy. He saw the Congress win the 1937 elections, then declared India at war in 1939 without asking Indian leaders. The Cripps Mission failed, and Quit India was crushed.",
+ it:[[1937,"e","Provincial elections","The Congress formed ministries in most provinces (July 1937)."],
+ [1937,"r","Federal Court","Began work on 1 October 1937."],
+ [1937,"e","Wardha Scheme","Gandhi’s plan of basic education (Nai Talim)."],
+ [1938,"o","Prajamandal in Dhenkanal","Baji Rout, a boy boatman, was shot by the Dhenkanal ruler’s police in October 1938."],
+ [1939,"e","Tripuri and the Forward Bloc","Subhas Bose was re-elected Congress president, then resigned and formed the Forward Bloc."],
+ [1939,"e","India in the war","Congress ministries resigned; the League kept ‘Deliverance Day’ (22 December 1939)."],
+ [1940,"e","Lahore Resolution","The Muslim League asked for separate Muslim states (Pakistan), 23 March 1940."],
+ [1940,"e","August Offer","Dominion status after the war and more Indians in the council."],
+ [1940,"e","Individual Satyagraha","Vinoba Bhave was the first satyagrahi."],
+ [1942,"e","Cripps Mission","Offered dominion status after the war; Gandhi called it a ‘post-dated cheque’."],
+ [1942,"e","Quit India","8 August 1942, Bombay: ‘Do or die’.","2018 Q87"],
+ [1942,"o","Eram firing","Police fired on a Quit India meeting at Eram (Bhadrak) on 28 September 1942. It is called Odisha’s ‘Rakta Tirtha’."],
+ [1943,"o","Laxman Nayak hanged","The tribal leader of Koraput was hanged on 29 March 1943."],
+ [1943,"e","Bengal Famine","About three million died. Its worst months came just as Linlithgow left."]],
+ tr:[]},
+
+{id:"wavell",era:"vic",n:"Lord Wavell",s:"Wavell",role:"Viceroy",sp:[[1943.75,1947.2]],yrs:"1943–1947",y1:"1943",y2:"1947",
+ tag:"Simla Conference; Cabinet Mission",
+ story:"Field Marshal Wavell, a soldier, tried again and again to bring the Congress and the League together. Every plan broke on the question of Pakistan. In February 1947 Britain announced it would leave by June 1948 and replaced him with Mountbatten.",
+ it:[[1943,"e","Azad Hind Government","Subhas Bose set up the Provisional Government of Free India at Singapore on 21 October 1943.","2018 Q33"],
+ [1944,"e","INA at Imphal and Kohima","The INA fought alongside the Japanese on India’s north-east border."],
+ [1944,"e","C. R. Formula; Gandhi–Jinnah talks","Rajagopalachari’s plan for a vote on separation after the war; Gandhi met Jinnah, without result."],
+ [1944,"r","Sargent Plan","A national plan for education after the war."],
+ [1945,"e","Wavell Plan and Simla Conference","June–July 1945; it failed when Jinnah insisted that only the League could name Muslim members."],
+ [1945,"e","INA trials","At the Red Fort from November 1945; Bhulabhai Desai defended the officers."],
+ [1946,"e","Royal Indian Navy mutiny","Bombay, 18 February 1946."],
+ [1946,"c","Cabinet Mission","Pethick-Lawrence, Cripps and A. V. Alexander proposed a loose union and a Constituent Assembly."],
+ [1946,"e","Direct Action Day","16 August 1946: the Great Calcutta Killings."],
+ [1946,"e","Interim Government","2 September 1946, with Nehru as vice-president of the council."],
+ [1946,"e","Constituent Assembly meets","First sitting on 9 December 1946."],
+ [1947,"e","Attlee’s statement","20 February 1947: Britain would leave India by June 1948."]],
+ tr:[]},
+
+{id:"mountbatten",era:"vic",n:"Lord Mountbatten",s:"Mountbatten",role:"Last Viceroy; first Governor-General of free India",sp:[[1947.2,1948.5]],yrs:"1947–1948",y1:"1947",y2:"1948",dur:"Viceroy to 15 Aug 1947, then Governor-General",
+ tag:"The last Viceroy",
+ story:"Lord Mountbatten came with orders to hand over power, and moved fast: in ten weeks he had a plan for partition, and India became free on 15 August 1947, ten months early. He stayed on as Governor-General of the new Dominion until June 1948.",
+ it:[[1947,"e","3 June Plan (Mountbatten Plan)","Partition into India and Pakistan; Punjab and Bengal to be divided."],
+ [1947,"a","Indian Independence Act","Passed by the British Parliament on 18 July 1947."],
+ [1947,"e","Independence","15 August 1947."],
+ [1947,"e","Radcliffe Line","The boundary award was made public on 17 August 1947."],
+ [1947,"e","Kashmir accedes","Maharaja Hari Singh signed the Instrument of Accession on 26 October 1947."],
+ [1948,"o","Odisha’s princely states merge","Most of Odisha’s princely states joined the province on 1 January 1948; Mayurbhanj followed in 1949."],
+ [1948,"e","Gandhi assassinated","30 January 1948, in Delhi."]],
+ tr:[]},
+
+{id:"rajaji",era:"dom",n:"C. Rajagopalachari",s:"Rajaji",role:"Governor-General of the Dominion of India",sp:[[1948.5,1950.07]],yrs:"1948–1950",y1:"1948",y2:"1950",
+ tag:"The first and last Indian Governor-General",
+ story:"C. Rajagopalachari (Rajaji) took over from Mountbatten on 21 June 1948. He held the post until India became a republic on 26 January 1950, when the office ended and Rajendra Prasad became President.",
+ it:[[1948,"e","Hyderabad joins India","Operation Polo, September 1948."],
+ [1950,"e","Republic Day","26 January 1950: the Constitution came into force and the post of Governor-General ended."]],
+ tr:[]}
+];
+
+var FIRSTS=[
+ ["First Governor-General of Bengal (Fort William)","Warren Hastings","hastings","1773"],
+ ["First Governor-General of India","William Bentinck","bentinck","1833"],
+ ["First Viceroy","Lord Canning","canning","1858"],
+ ["Last Viceroy; first Governor-General of free India","Lord Mountbatten","mountbatten","1947"],
+ ["First and last Indian Governor-General","C. Rajagopalachari","rajaji","1948"],
+ ["Only Viceroy killed in office","Lord Mayo","mayo","1872"],
+ ["Longest-serving Viceroy","Lord Linlithgow","linlithgow","1936–43"],
+ ["First Law Member of the council","T. B. Macaulay (under Bentinck)","bentinck","1834"],
+ ["First Indian on the Viceroy’s council","S. P. Sinha (under Minto II)","minto2","1909"],
+ ["‘Father of Local Self-Government’","Lord Ripon","ripon","1882"],
+ ["‘Liberator of the Indian Press’","Charles Metcalfe","metcalfe","1835"],
+ ["‘Father of the Civil Services in India’","Lord Cornwallis","cornwallis","1786–93"]
+];
+</script>
+
+<script>
+(function(){
+"use strict";
+var Y0=1772, Y1=1950.2;
+function pct(y){return (y-Y0)/(Y1-Y0)*100}
+function yNum(y){return typeof y==="number"?y:parseInt(String(y),10)}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+function el(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e}
+var RULERS=R.filter(function(r){return r.sp});
+var byId={};R.forEach(function(r){byId[r.id]=r});
+var miniH=function(){return document.getElementById("mini").offsetHeight};
+
+/* ---- stats ---- */
+var nItems=0,nPyq=0,nOd=0,nAct=0,nCom=0;
+R.forEach(function(r){r.it.forEach(function(i){nItems++;if(i[4])nPyq++;if(i[1]==="o")nOd++;if(i[1]==="a")nAct++;if(i[1]==="c")nCom++})});
+document.getElementById("stats").innerHTML=[[RULERS.length,"rulers"],[nItems,"Acts, reforms and events"],[nAct,"Acts"],[nCom,"commissions"],[nOd,"Odisha links"],[nPyq,"asked in past papers"]]
+ .map(function(s){return "<li><b>"+s[0]+"</b><span>"+s[1]+"</span></li>"}).join("");
+
+/* ---- overview chart ---- */
+var chart=document.getElementById("chart");
+var bands=[["bengal",1773,"GG of Bengal","Bengal"],["india",1833,"GG of India","India"],["vic",1858,"Viceroys","Viceroys"],["dom",1947,"",""]];
+bands.forEach(function(b){var d=el("div","era-band");d.style.left="calc(var(--lab) + (100% - var(--lab)) * "+pct(b[1])/100+")";d.dataset.y=b[1];if(b[2])d.innerHTML="<b><span class=\"lg\">"+b[2]+"</span><span class=\"sm\">"+b[3]+"</span></b>";chart.appendChild(d)});
+var rl=el("div","lane rul");rl.innerHTML='<div class="lab">Rulers</div>';var rt=el("div","track");rl.appendChild(rt);chart.appendChild(rl);
+RULERS.forEach(function(r){r.sp.forEach(function(s){
+  var b=el("div","bar"+(r.era==="vic"||r.era==="dom"?" v":""));b.style.left=pct(s[0])+"%";b.style.width=Math.max(pct(s[1])-pct(s[0]),.35)+"%";
+  b.dataset.r=r.id;b.dataset.tip="<b>"+esc(r.n)+"</b><small>"+esc(r.yrs)+" · "+esc(r.role)+"</small>";
+  b.innerHTML="<span>"+esc(r.s)+"</span>";
+  rt.appendChild(b);
+})});
+LANES.forEach(function(L){
+  var ln=el("div","lane");ln.innerHTML='<div class="lab"><i style="background:var(--c-'+L[0]+')"></i>'+L[1]+'</div>';var tk=el("div","track");ln.appendChild(tk);chart.appendChild(ln);
+  R.forEach(function(r){r.it.forEach(function(i,k){if(i[1]!==L[0])return;var y=yNum(i[0]);if(y<Y0)return;
+    var d=el("div","dot");d.style.left=pct(y+.5)+"%";d.style.background="var(--c-"+L[0]+")";d.dataset.r=r.id;d.dataset.go=r.id+"-"+k;
+    d.dataset.tip="<b>"+esc(i[2])+"</b><small>"+esc(i[0])+" · "+esc(r.n)+"</small>";tk.appendChild(d)})});
+});
+function fitLabels(){rt.querySelectorAll('.bar').forEach(function(b){var sp=b.firstChild;b.classList.toggle('fit',!!sp&&sp.offsetWidth>0&&sp.offsetWidth+3<=b.clientWidth&&sp.offsetHeight+12<=b.clientHeight)})}
+fitLabels();addEventListener('resize',fitLabels);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitLabels);
+var ax=el("div","lane axis");ax.innerHTML='<div></div>';var at=el("div","track");ax.appendChild(at);chart.appendChild(ax);
+[1775,1800,1825,1850,1875,1900,1925,1947].forEach(function(y){var t=el("div","tick",y);t.style.left=pct(y)+"%";at.appendChild(t)});
+
+/* tooltip */
+var tip=document.getElementById("tip");
+function showTip(t,x,y){tip.innerHTML=t;tip.classList.add("on");var w=tip.offsetWidth,h=tip.offsetHeight;var L=Math.min(Math.max(8,x-w/2),innerWidth-w-8);var T=y-h-14;if(T<8)T=y+18;tip.style.left=L+"px";tip.style.top=T+"px"}
+function hideTip(){tip.classList.remove("on")}
+chart.addEventListener("pointermove",function(e){var t=e.target.closest("[data-tip]");if(!t){hideTip();chart.classList.remove("focus");clearHot();return}
+  showTip(t.dataset.tip,e.clientX,e.clientY);
+  if(t.classList.contains("bar"))focusRuler(t.dataset.r);else{chart.classList.remove("focus");clearHot()}});
+chart.addEventListener("pointerleave",function(){hideTip();chart.classList.remove("focus");clearHot()});
+function clearHot(){chart.querySelectorAll(".hot,.dot.on").forEach(function(x){x.classList.remove("hot","on")})}
+function focusRuler(id){clearHot();chart.classList.add("focus");chart.querySelectorAll('[data-r="'+id+'"]').forEach(function(x){x.classList.add(x.classList.contains("bar")?"hot":"on")})}
+chart.addEventListener("click",function(e){var t=e.target.closest("[data-r]");if(!t)return;hideTip();
+  if(t.dataset.go)jumpItem(t.dataset.go);else jumpRuler(t.dataset.r)});
+
+/* ---- firsts ---- */
+document.getElementById("firsts").innerHTML=FIRSTS.map(function(f){return '<li><span>'+esc(f[0])+' · '+esc(f[3])+'</span><b><a data-j="'+f[2]+'">'+esc(f[1])+'</a></b></li>'}).join("");
+
+/* ---- timeline body ---- */
+var tl=document.getElementById("tl"),lastEra=null,secs=[];
+R.forEach(function(r){
+  if(r.era!==lastEra){lastEra=r.era;var E=ERAS[r.era];
+    var es=el("section","era");es.innerHTML='<div class="num rv">'+E.num+'</div><div class="rv"><span class="eb">'+esc(E.eb)+'</span><h2>'+esc(E.h)+'</h2><p>'+esc(E.p)+'</p></div>';tl.appendChild(es)}
+  var s=el("section","blk");s.id=r.id;
+  var items=r.it.map(function(i,k){return {i:i,k:k}}).sort(function(a,b){return yNum(a.i[0])-yNum(b.i[0])||a.k-b.k});
+  var h='<span class="dot2"></span><div class="gut"><span class="y1">'+esc(r.y1)+'</span><span class="y2">'+(r.y2!==r.y1?"to "+esc(r.y2):"&nbsp;")+'</span>'+(r.dur?'<span class="dur">'+esc(r.dur)+'</span>':"")+'</div>';
+  h+='<div class="body"><div class="role rv">'+esc(r.role)+'<span class="mob"> · '+esc(r.yrs)+'</span></div><h3 class="rv">'+esc(r.n)+'</h3>'+(r.aka?'<p class="aka rv">'+esc(r.aka)+'</p>':"")+'<p class="tag rv">'+esc(r.tag)+'</p><p class="story rv">'+esc(r.story)+'</p><ul class="items">';
+  items.forEach(function(o){var i=o.i,asked=!!i[4];
+    h+='<li class="it rv" id="'+r.id+'-'+o.k+'"><div class="yr">'+esc(i[0])+'</div><div><span class="ty" style="color:var(--c-'+i[1]+')">'+TYPES[i[1]]+'</span><h4>'+(asked?'<span class="hl">'+esc(i[2])+'</span>':esc(i[2]))+'</h4>'
+     +(asked?String(i[4]).split(/,\s*/).map(function(q){return '<span class="chip">'+esc(q)+'</span>'}).join(""):"")+(i[5]?'<span class="chk">CHECK</span>':"")
+     +'<p>'+esc(i[3])+'</p></div></li>'});
+  h+='</ul>';
+  r.tr.forEach(function(t){h+='<p class="mix rv"><span class="ml">Mix-up</span>'+esc(t[0])+(t[1]&&byId[t[1]]?' <a class="go" data-j="'+t[1]+'">'+esc(byId[t[1]].n)+' →</a>':"")+'</p>'});
+  h+='</div>';
+  s.innerHTML=h;tl.appendChild(s);
+  if(r.sp)secs.push({r:r,el:s,a:r.sp[0][0],b:r.sp[0][1]});
+});
+
+/* ---- mix-ups list ---- */
+var seen={},mx=[];R.forEach(function(r){r.tr.forEach(function(t){if(!seen[t[0]]){seen[t[0]]=1;mx.push('<li>'+esc(t[0])+'</li>')}})});
+document.getElementById("mx").innerHTML=mx.join("");
+
+/* ---- index ---- */
+var ENT=[];R.forEach(function(r){r.it.forEach(function(i,k){ENT.push({t:i[2],w:r.n,y:String(i[0]),go:r.id+"-"+k,s:(i[2]+" "+i[3]+" "+r.n+" "+i[0]).toLowerCase()})})});
+function key(t){return t.replace(/^(The|A)\s+/,"").replace(/^[‘'“"]/,"")}
+ENT.sort(function(a,b){return key(a.t).localeCompare(key(b.t),"en",{sensitivity:"base"})});
+var idx=document.getElementById("idx"),qn=document.getElementById("qn");
+function drawIdx(q){q=(q||"").trim().toLowerCase();var h="",L="",n=0;
+  ENT.forEach(function(e){if(q&&e.s.indexOf(q)<0)return;n++;var c=key(e.t).charAt(0).toUpperCase();if(!/[A-Z]/.test(c))c="#";
+    if(c!==L){L=c;h+='<div class="L">'+c+'</div>'}
+    h+='<a data-go="'+e.go+'"><span class="t">'+esc(e.t)+'</span><span class="f"></span><span class="w">'+esc(e.w.replace(/^Lord /,""))+'<small>'+esc(e.y)+'</small></span></a>'});
+  idx.innerHTML=h||'<p style="color:var(--mute)">Nothing found.</p>';qn.textContent=n+" of "+ENT.length}
+drawIdx("");
+document.getElementById("q").addEventListener("input",function(){drawIdx(this.value)});
+
+/* ---- jumping ---- */
+function topOf(e){return e.getBoundingClientRect().top+scrollY}
+function jumpRuler(id){var e=document.getElementById(id);if(!e)return;scrollTo({top:topOf(e)-miniH()-4,behavior:"smooth"})}
+function jumpItem(id){var e=document.getElementById(id);if(!e)return;e.classList.add("in");scrollTo({top:topOf(e)-miniH()-30,behavior:"smooth"});
+  e.classList.remove("flash");void e.offsetWidth;e.classList.add("flash")}
+document.addEventListener("click",function(e){var a=e.target.closest("[data-j],a[data-go]");if(!a||chart.contains(a))return;e.preventDefault();
+  if(a.dataset.j)jumpRuler(a.dataset.j);else jumpItem(a.dataset.go)});
+
+/* ---- reveal on scroll ---- */
+var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+var rv=[].slice.call(document.querySelectorAll(".rv"));
+if(reduce||!("IntersectionObserver" in window)){rv.forEach(function(x){x.classList.add("in")})}
+else{
+  var io=new IntersectionObserver(function(es){var d=0;es.forEach(function(en){if(en.isIntersecting){var t=en.target;t.style.transitionDelay=Math.min(d,6)*45+"ms";d++;t.classList.add("in");io.unobserve(t);
+    setTimeout(function(){t.style.transitionDelay=""},900)}})},{rootMargin:"0px 0px -8% 0px"});
+  rv.forEach(function(x){io.observe(x)});
+}
+
+/* ---- mini scrubber ---- */
+var mini=document.getElementById("mini"),strip=document.getElementById("strip"),mk=document.getElementById("mk"),mkY=document.getElementById("mkY");
+var nowName=document.getElementById("nowName"),nowRole=document.getElementById("nowRole");
+var sbs={};
+RULERS.forEach(function(r){r.sp.forEach(function(s){var b=el("div","sb"+(r.era==="vic"||r.era==="dom"?" v":""));b.style.left=pct(s[0])+"%";b.style.width=Math.max(pct(s[1])-pct(s[0]),.3)+"%";(sbs[r.id]=sbs[r.id]||[]).push(b);strip.appendChild(b)})});
+[1800,1850,1900].forEach(function(y){var t=el("div","ey",y);t.style.left=pct(y)+"%";strip.appendChild(t)});
+var ov=document.querySelector(".ov");
+new IntersectionObserver(function(es){es.forEach(function(en){mini.classList.toggle("show",!en.isIntersecting&&en.boundingClientRect.top<0)})},{threshold:0}).observe(ov);
+
+var geo=[],dragging=false;
+function measure(){geo=secs.map(function(s){var t=topOf(s.el);return {s:s,t:t,h:s.el.offsetHeight}})}
+var cur=null;
+function setCur(s){if(cur===s)return;if(cur&&sbs[cur.r.id])sbs[cur.r.id].forEach(function(b){b.classList.remove("cur")});cur=s;
+  if(s){sbs[s.r.id].forEach(function(b){b.classList.add("cur")});nowName.textContent=s.r.n+" · "+s.r.yrs;nowRole.textContent=s.r.role}
+  else{nowName.textContent="The Company takes Bengal";nowRole.textContent="Before 1773"}}
+var spineFill=document.getElementById("spineFill");
+function onScroll(){
+  var y=scrollY+miniH()+60,g=null;
+  for(var i=0;i<geo.length;i++){if(geo[i].t<=y)g=geo[i];else break}
+  var yr;
+  if(g){var f=Math.min(Math.max((y-g.t)/g.h,0),1);yr=g.s.a+f*(g.s.b-g.s.a);setCur(g.s);
+    if(dragging){var nx=g.s.el.nextElementSibling;[g.s.el,nx].forEach(function(z){if(z)z.querySelectorAll('.rv:not(.in)').forEach(function(q){q.classList.add('in')})})}}
+  else{yr=Y0;setCur(null)}
+  if(!dragging){mk.style.left=pct(yr)+"%";mkY.textContent=Math.floor(yr)}
+  geo.forEach(function(x){x.s.el.classList.toggle("past",x.t<=y)});
+  var tr=tl.getBoundingClientRect(),p=(innerHeight*.45-tr.top)/tr.height;spineFill.style.transform="scaleY("+Math.min(Math.max(p,0),1)+")";
+}
+var ticking=false;
+function req(){if(!ticking){ticking=true;requestAnimationFrame(function(){ticking=false;onScroll()})}}
+addEventListener("scroll",req,{passive:true});
+addEventListener("resize",function(){measure();req()});
+if("ResizeObserver" in window)new ResizeObserver(function(){measure();req()}).observe(tl);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){measure();req()});
+measure();onScroll();
+
+/* scrub: drag the strip to travel through time */
+function yearAt(x){var r=strip.getBoundingClientRect();return Y0+Math.min(Math.max((x-r.left)/r.width,0),1)*(Y1-Y0)}
+function scrubTo(yr){
+  var g=null,best=1e9;
+  geo.forEach(function(x){var d=yr<x.s.a?x.s.a-yr:(yr>x.s.b?yr-x.s.b:0);if(d<best){best=d;g=x}});
+  if(!g)return;var f=Math.min(Math.max((yr-g.s.a)/(g.s.b-g.s.a),0),1);
+  if(!document.getElementById(g.s.r.id))return;
+  scrollTo({top:g.t+f*g.h-miniH()-60,behavior:"instant"});
+  mk.style.left=pct(yr)+"%";mkY.textContent=Math.floor(yr);onScroll();
+}
+strip.addEventListener("pointerdown",function(e){if(e.button!==0)return;e.preventDefault();dragging=true;strip.classList.add("drag");try{strip.setPointerCapture(e.pointerId)}catch(_){}scrubTo(yearAt(e.clientX))});
+strip.addEventListener("pointermove",function(e){if(dragging)scrubTo(yearAt(e.clientX))});
+function endDrag(){if(!dragging)return;dragging=false;strip.classList.remove("drag");req()}
+strip.addEventListener("pointerup",endDrag);strip.addEventListener("pointercancel",endDrag);strip.addEventListener("lostpointercapture",endDrag);
+})();
+</script>
+<script src="../../assets/pen-scroll.js?v=8" defer></script>
+</body>
+</html>
