@@ -1,11 +1,8 @@
 .DS_Store
 .claude/
 CLAUDE.md
+notes/page-log.md
 # sources stay on this computer; only the built pages are published
 src/pyq/
 # the iPhone apps stay on this computer; only their data files (app/) are published
 ios/
-# print copies (PDF) stay on this computer
-print/
-# old image prompts
-archive/ga-image-prompts.md

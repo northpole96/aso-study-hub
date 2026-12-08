@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Build ga/guides/map-guide.html (v1 was archive/map-guide-v1.html, from map_guide_content.py): a study guide on one world map with Indian states.
+"""Build ga/guides/map-guide.html (replaced the first version on 18 Nov 2026): a study guide on one world map with Indian states.
 Chapters and places: src/tools/map_guide2_*.py (full explanations, Nov 2026 rewrite). Page: src/tools/map_guide_template.html.
 Map data: src/tools/mapdata/ (same files as Map Test 01; the template fixes inside-out polygons).
-Run: python3 src/tools/build_map_guide.py"""
+Run: python3 src/tools/build_map_guide2.py"""
 import json, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
