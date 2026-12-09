@@ -1,6 +1,7 @@
 {
   "2015": [
     {
+      "no": 1,
       "question": "What kind of verb is the underlined word in the sentence 'His friends misunderstood him unnecessarily'?",
       "options": {
         "A": "Regular",
@@ -11,6 +12,7 @@
       "answer": "B"
     },
     {
+      "no": 2,
       "question": "What kind of verb is 'need' in the sentence: 'You need not worry about it, we will manage'?",
       "options": {
         "A": "Primary auxiliary",
@@ -21,6 +23,7 @@
       "answer": "B"
     },
     {
+      "no": 3,
       "question": "What is the word 'fight' called in the sentence: 'The Indian soldiers fought a brave fight'?",
       "options": {
         "A": "Complement",
@@ -31,6 +34,7 @@
       "answer": "C"
     },
     {
+      "no": 4,
       "question": "What is the word 'moving' in the sentence, 'It is dangerous to get into a moving train' called?",
       "options": {
         "A": "Participle",
@@ -41,6 +45,7 @@
       "answer": "A"
     },
     {
+      "no": 5,
       "question": "What is the word 'go' in the sentence, 'He made him go there' called?",
       "options": {
         "A": "Object",
@@ -51,6 +56,7 @@
       "answer": "D"
     },
     {
+      "no": 6,
       "question": "It's time the government (revisit) the issue in the larger interests of the people.",
       "options": {
         "A": "revisits",
@@ -61,6 +67,7 @@
       "answer": "B"
     },
     {
+      "no": 7,
       "question": "When it (stop) raining, we'll go out.",
       "options": {
         "A": "stops",
@@ -71,6 +78,7 @@
       "answer": "A"
     },
     {
+      "no": 8,
       "question": "It has been very cold lately, but it just (begin) to get warmer.",
       "options": {
         "A": "is ..... beginning",
@@ -81,6 +89,7 @@
       "answer": "A"
     },
     {
+      "no": 9,
       "question": "It is two years since he (leave) the country.",
       "options": {
         "A": "had left",
@@ -91,6 +100,7 @@
       "answer": "C"
     },
     {
+      "no": 10,
       "question": "He refused to go till he (finish) all his assignments.",
       "options": {
         "A": "finishes",
@@ -101,6 +111,7 @@
       "answer": "D"
     },
     {
+      "no": 11,
       "question": "She ran as if she (have) wings.",
       "options": {
         "A": "has",
@@ -111,6 +122,7 @@
       "answer": "D"
     },
     {
+      "no": 12,
       "question": "If they (report) in time, they would have succeeded.",
       "options": {
         "A": "reported",
@@ -121,6 +133,7 @@
       "answer": "D"
     },
     {
+      "no": 13,
       "question": "I wrote down his address in case I (forget) it.",
       "options": {
         "A": "would forget",
@@ -131,6 +144,7 @@
       "answer": "B"
     },
     {
+      "no": 14,
       "question": "If only I (know) what she wanted!",
       "options": {
         "A": "knew",
@@ -141,6 +155,7 @@
       "answer": "A"
     },
     {
+      "no": 15,
       "question": "If I (have) enough money, I would go to America.",
       "options": {
         "A": "had",
@@ -151,6 +166,7 @@
       "answer": "A"
     },
     {
+      "no": 16,
       "question": "I assured him ____ my support.",
       "options": {
         "A": "with",
@@ -161,6 +177,7 @@
       "answer": "C"
     },
     {
+      "no": 17,
       "question": "He refused to hear anything ____ her.",
       "options": {
         "A": "about",
@@ -171,6 +188,7 @@
       "answer": "C"
     },
     {
+      "no": 18,
       "question": "The government conceded ____ the demands of the union.",
       "options": {
         "A": "to",
@@ -181,6 +199,7 @@
       "answer": "A"
     },
     {
+      "no": 19,
       "question": "The food deficient ____ vitamins is of no value.",
       "options": {
         "A": "of",
@@ -191,6 +210,7 @@
       "answer": "B"
     },
     {
+      "no": 20,
       "question": "The mothers are usually quite blind ____ the faults of their children.",
       "options": {
         "A": "at",
@@ -201,6 +221,7 @@
       "answer": "D"
     },
     {
+      "no": 21,
       "question": "Vinay insisted ____ my coming here.",
       "options": {
         "A": "at",
@@ -211,6 +232,7 @@
       "answer": "C"
     },
     {
+      "no": 22,
       "question": "The office complied ____ the objections of the Treasury.",
       "options": {
         "A": "to",
@@ -221,6 +243,7 @@
       "answer": "B"
     },
     {
+      "no": 23,
       "question": "What is the time ____ your watch?",
       "options": {
         "A": "in",
@@ -231,6 +254,7 @@
       "answer": "D"
     },
     {
+      "no": 24,
       "question": "The dog sprang ____ the hen.",
       "options": {
         "A": "on",
@@ -241,6 +265,7 @@
       "answer": "D"
     },
     {
+      "no": 25,
       "question": "____ the mask of her stern appearance is there a soft heart.",
       "options": {
         "A": "Under",
@@ -251,6 +276,7 @@
       "answer": "C"
     },
     {
+      "no": 26,
       "question": "____, we have to arrange our lectures.",
       "options": {
         "A": "Month-wise",
@@ -261,6 +287,7 @@
       "answer": "A"
     },
     {
+      "no": 27,
       "question": "The students, ____, are unhappy with the present curriculum.",
       "options": {
         "A": "especially",
@@ -271,6 +298,7 @@
       "answer": "D"
     },
     {
+      "no": 28,
       "question": "He is ____ responsible for what has happened.",
       "options": {
         "A": "obviously",
@@ -281,6 +309,7 @@
       "answer": "A"
     },
     {
+      "no": 29,
       "question": "Ramesh is ____ the most effective amongst all.",
       "options": {
         "A": "totally",
@@ -291,6 +320,7 @@
       "answer": "D"
     },
     {
+      "no": 30,
       "question": "The CRP lathicharged the demonstrators ____.",
       "options": {
         "A": "a lot",
@@ -301,6 +331,7 @@
       "answer": "B"
     },
     {
+      "no": 31,
       "question": "One should always be sure of ____ facts.",
       "options": {
         "A": "his",
@@ -311,6 +342,7 @@
       "answer": "D"
     },
     {
+      "no": 32,
       "question": "Most of the work ____ remained unfinished.",
       "options": {
         "A": "has",
@@ -321,6 +353,7 @@
       "answer": "A"
     },
     {
+      "no": 33,
       "question": "More than one person ____ involved in this misappropriation.",
       "options": {
         "A": "are",
@@ -331,6 +364,7 @@
       "answer": "B"
     },
     {
+      "no": 34,
       "question": "The teacher rather than the students ____ to be congratulated.",
       "options": {
         "A": "are",
@@ -341,6 +375,7 @@
       "answer": "C"
     },
     {
+      "no": 35,
       "question": "The committee ____ divided on the issue.",
       "options": {
         "A": "has been",
@@ -351,6 +386,7 @@
       "answer": "B"
     },
     {
+      "no": 36,
       "question": "The cow kicked the boy that was grazing in the field.",
       "options": {
         "A": "Error in the relative pronoun",
@@ -361,6 +397,7 @@
       "answer": "C"
     },
     {
+      "no": 37,
       "question": "They could not come to a final conclusion.",
       "options": {
         "A": "Intrusion of adjective",
@@ -371,6 +408,7 @@
       "answer": "A"
     },
     {
+      "no": 38,
       "question": "You have to adapt with the changing circumstances.",
       "options": {
         "A": "Error in the word order",
@@ -381,6 +419,7 @@
       "answer": "D"
     },
     {
+      "no": 39,
       "question": "The doctor expected that the patient would die.",
       "options": {
         "A": "Error in the use of words",
@@ -391,6 +430,7 @@
       "answer": "A"
     },
     {
+      "no": 40,
       "question": "They robbed him his money.",
       "options": {
         "A": "Omission of a preposition",
@@ -401,6 +441,7 @@
       "answer": "A"
     },
     {
+      "no": 41,
       "question": "Find out which part of the sentence contains an error (parts A to D).",
       "options": {
         "A": "The Police",
@@ -411,6 +452,7 @@
       "answer": "D"
     },
     {
+      "no": 42,
       "question": "Find out which part of the sentence contains an error (parts A to D).",
       "options": {
         "A": "Now he",
@@ -421,6 +463,7 @@
       "answer": "A"
     },
     {
+      "no": 43,
       "question": "Find out which part of the sentence contains an error (parts A to D).",
       "options": {
         "A": "The girl continued",
@@ -431,6 +474,7 @@
       "answer": "C"
     },
     {
+      "no": 44,
       "question": "Find out which part of the sentence contains an error (parts A to D).",
       "options": {
         "A": "Scarcely he had",
@@ -441,6 +485,7 @@
       "answer": "A"
     },
     {
+      "no": 45,
       "question": "Find out which part of the sentence contains an error (parts A to D).",
       "options": {
         "A": "Supposing",
@@ -451,6 +496,7 @@
       "answer": "B"
     },
     {
+      "no": 46,
       "question": "You have read all the comedies of Shakespeare. Which ____ did you like the most?",
       "options": {
         "A": "comedy",
@@ -461,6 +507,7 @@
       "answer": "D"
     },
     {
+      "no": 47,
       "question": "The age limit to apply for the post is 26. ____ there is a relaxation of 3 years for SC/ST candidates.",
       "options": {
         "A": "And",
@@ -471,6 +518,7 @@
       "answer": "D"
     },
     {
+      "no": 48,
       "question": "He could not pay the tuition fees for months together. ____ his name was struck off.",
       "options": {
         "A": "As a result",
@@ -481,6 +529,7 @@
       "answer": "A"
     },
     {
+      "no": 49,
       "question": "She wanted to be posted in Delhi. ____, her boss sent her to Mumbai.",
       "options": {
         "A": "Yet",
@@ -491,6 +540,7 @@
       "answer": "A"
     },
     {
+      "no": 50,
       "question": "Bharat is trying to improve his English, ____ the skill of communication in the language.",
       "options": {
         "A": "specifically",
@@ -501,6 +551,7 @@
       "answer": "A"
     },
     {
+      "no": 51,
       "question": "I met ____ one-legged man while going to the post office.",
       "options": {
         "A": "a",
@@ -511,6 +562,7 @@
       "answer": "A"
     },
     {
+      "no": 52,
       "question": "Hari visited ____ hospital to meet his friend.",
       "options": {
         "A": "no article",
@@ -521,6 +573,7 @@
       "answer": "B"
     },
     {
+      "no": 53,
       "question": "The Chairman was not happy with ____ explanations.",
       "options": {
         "A": "unsatisfactory",
@@ -531,6 +584,7 @@
       "answer": "D"
     },
     {
+      "no": 54,
       "question": "The Japanese are ____ brave people.",
       "options": {
         "A": "no article",
@@ -541,6 +595,7 @@
       "answer": "C"
     },
     {
+      "no": 55,
       "question": "He hit him on ____ head.",
       "options": {
         "A": "his",
@@ -551,6 +606,7 @@
       "answer": "B"
     },
     {
+      "no": 56,
       "question": "What is the word 'science' in the expression 'the first few old science colleges of Odisha' called?",
       "options": {
         "A": "Adjective",
@@ -561,6 +617,7 @@
       "answer": "D"
     },
     {
+      "no": 57,
       "question": "What is the word 'half' in the sentence 'Half the population was in distress' called?",
       "options": {
         "A": "Fraction",
@@ -571,6 +628,7 @@
       "answer": "B"
     },
     {
+      "no": 58,
       "question": "What word class is 'some' in the following sentences? Are there any student in the class? Yes, there are some.",
       "options": {
         "A": "Quantifier",
@@ -581,6 +639,7 @@
       "answer": "B"
     },
     {
+      "no": 59,
       "question": "What is the word 'few' in the sentence 'Her few friends are not to be seen' called?",
       "options": {
         "A": "Quantifier",
@@ -591,6 +650,7 @@
       "answer": "C"
     },
     {
+      "no": 60,
       "question": "What is 'which' in the sentence 'Which colour do you like most'?",
       "options": {
         "A": "Adjective",
@@ -601,6 +661,7 @@
       "answer": "C"
     },
     {
+      "no": 61,
       "question": "His dismissal from the party started violent protests and other political complications.",
       "options": {
         "A": "Set off",
@@ -611,6 +672,7 @@
       "answer": "A"
     },
     {
+      "no": 62,
       "question": "You have to work very hard to compensate for your loss.",
       "options": {
         "A": "Get over",
@@ -621,6 +683,7 @@
       "answer": "D"
     },
     {
+      "no": 63,
       "question": "The commission is investigating the embezzlement of the public funds.",
       "options": {
         "A": "Looking on",
@@ -631,6 +694,7 @@
       "answer": "C"
     },
     {
+      "no": 64,
       "question": "He discarded his bad company and concentrated on his studies.",
       "options": {
         "A": "Threw down",
@@ -641,6 +705,7 @@
       "answer": "C"
     },
     {
+      "no": 65,
       "question": "The master dismissed the servant on charges of theft.",
       "options": {
         "A": "Drove out",
@@ -651,6 +716,7 @@
       "answer": "D"
     },
     {
+      "no": 66,
       "question": "A person falsely claiming a special knowledge or skill.",
       "options": {
         "A": "Hypocrite",
@@ -661,6 +727,7 @@
       "answer": "B"
     },
     {
+      "no": 67,
       "question": "In a state of moral or cultural deterioration.",
       "options": {
         "A": "Decadence",
@@ -671,6 +738,7 @@
       "answer": "A"
     },
     {
+      "no": 68,
       "question": "Favouritism shown to relatives or friends in conferring offices.",
       "options": {
         "A": "Unlawful",
@@ -681,6 +749,7 @@
       "answer": "C"
     },
     {
+      "no": 69,
       "question": "A strong dislike for something.",
       "options": {
         "A": "Disdain",
@@ -691,6 +760,7 @@
       "answer": "D"
     },
     {
+      "no": 70,
       "question": "Not showing enough care or enthusiasm.",
       "options": {
         "A": "Lack-lustre",
@@ -701,6 +771,7 @@
       "answer": "B"
     },
     {
+      "no": 71,
       "question": "Forecast of the probable course of disease.",
       "options": {
         "A": "Prognosis",
@@ -711,6 +782,7 @@
       "answer": "A"
     },
     {
+      "no": 72,
       "question": "One who deals in carpets, curtains, beds, etc.",
       "options": {
         "A": "Confectioner",
@@ -721,6 +793,7 @@
       "answer": "D"
     },
     {
+      "no": 73,
       "question": "An awkward person with rough and unpolished manners.",
       "options": {
         "A": "Stupid",
@@ -731,6 +804,7 @@
       "answer": "D"
     },
     {
+      "no": 74,
       "question": "A place for keeping bees.",
       "options": {
         "A": "Apiary",
@@ -741,6 +815,7 @@
       "answer": "A"
     },
     {
+      "no": 75,
       "question": "One who has a special skill in judging food, wine, etc.",
       "options": {
         "A": "V aletudinarian",
@@ -751,6 +826,7 @@
       "answer": "C"
     },
     {
+      "no": 76,
       "question": "Prodigal:",
       "options": {
         "A": "Thrifty",
@@ -761,6 +837,7 @@
       "answer": "A"
     },
     {
+      "no": 77,
       "question": "Shout:",
       "options": {
         "A": "Shriek",
@@ -771,6 +848,7 @@
       "answer": "D"
     },
     {
+      "no": 78,
       "question": "Opaque:",
       "options": {
         "A": "Labyrinth",
@@ -781,6 +859,7 @@
       "answer": "C"
     },
     {
+      "no": 79,
       "question": "Hostile:",
       "options": {
         "A": "Amiable",
@@ -791,6 +870,7 @@
       "answer": "B"
     },
     {
+      "no": 80,
       "question": "Dolorous:",
       "options": {
         "A": "Remorseful",
@@ -801,6 +881,7 @@
       "answer": "B"
     },
     {
+      "no": 81,
       "question": "Philanthropist:",
       "options": {
         "A": "Misogynist",
@@ -811,6 +892,7 @@
       "answer": "B"
     },
     {
+      "no": 82,
       "question": "Mandatory:",
       "options": {
         "A": "Optional",
@@ -821,6 +903,7 @@
       "answer": "A"
     },
     {
+      "no": 83,
       "question": "Frequent:",
       "options": {
         "A": "Casual",
@@ -831,6 +914,7 @@
       "answer": "D"
     },
     {
+      "no": 84,
       "question": "Heterodox:",
       "options": {
         "A": "Agnostic",
@@ -841,6 +925,7 @@
       "answer": "D"
     },
     {
+      "no": 85,
       "question": "Prostrate:",
       "options": {
         "A": "Supine",
@@ -851,6 +936,7 @@
       "answer": "A"
     },
     {
+      "no": 86,
       "question": "How do you characterize the author's attitude?",
       "passage": "Past generations, with their ambitions, tradi- tions and ideals, have brought misery and de- struction to the world; perhaps the coming gen- erations, with the right kind of education, can put an end to the chaos and build a happier so- cial order. If those who are young have the spirit of enquiry, if they are constantly searching out the truth of all things, political and religious, personal and environmental, then youth will have great significance and there is hope for a better world.",
       "options": {
@@ -862,6 +948,7 @@
       "answer": "D"
     },
     {
+      "no": 87,
       "question": "How can the coming generation change the world?",
       "passage": "Past generations, with their ambitions, tradi- tions and ideals, have brought misery and de- struction to the world; perhaps the coming gen- erations, with the right kind of education, can put an end to the chaos and build a happier so- cial order. If those who are young have the spirit of enquiry, if they are constantly searching out the truth of all things, political and religious, personal and environmental, then youth will have great significance and there is hope for a better world.",
       "options": {
@@ -873,6 +960,7 @@
       "answer": "B"
     },
     {
+      "no": 88,
       "question": "How can peace be achieved?",
       "passage": "Past generations, with their ambitions, tradi- tions and ideals, have brought misery and de- struction to the world; perhaps the coming gen- erations, with the right kind of education, can put an end to the chaos and build a happier so- cial order. If those who are young have the spirit of enquiry, if they are constantly searching out the truth of all things, political and religious, personal and environmental, then youth will have great significance and there is hope for a better world.",
       "options": {
@@ -884,6 +972,7 @@
       "answer": "C"
     },
     {
+      "no": 89,
       "question": "Does the author insist on:",
       "passage": "Peace is not achieved through any ideology, it does not depend on legislation; it comes only when we as individuals begin to understand our own psychological process. If we avoid the re- sponsibility of acting individually and wait for some new system to establish peace, we shall merely become the slaves of that system.",
       "options": {
@@ -895,6 +984,7 @@
       "answer": "B"
     },
     {
+      "no": 90,
       "question": "What kind of 'peace' does the author talk about?",
       "passage": "Peace is not achieved through any ideology, it does not depend on legislation; it comes only when we as individuals begin to understand our own psychological process. If we avoid the re- sponsibility of acting individually and wait for some new system to establish peace, we shall merely become the slaves of that system.",
       "options": {
@@ -906,6 +996,7 @@
       "answer": "B"
     },
     {
+      "no": 91,
       "question": "How will you describe the author's attitude?",
       "passage": "Order is not following a pattern of life, or fol- lowing certain systems blindly or openly, but to enquire into ourselves and discover for ourselves; not to be told, not to be guided, but to unfold in ourselves the real causes of this dis- order. So, what are the causes of this chaos, not only in the world outside of us, but also of our own inward psychological confusion which has produced disorder outwardly?",
       "options": {
@@ -917,6 +1008,7 @@
       "answer": "B"
     },
     {
+      "no": 92,
       "question": "What is the author more worried about?",
       "passage": "Order is not following a pattern of life, or fol- lowing certain systems blindly or openly, but to enquire into ourselves and discover for ourselves; not to be told, not to be guided, but to unfold in ourselves the real causes of this dis- order. So, what are the causes of this chaos, not only in the world outside of us, but also of our own inward psychological confusion which has produced disorder outwardly?",
       "options": {
@@ -928,6 +1020,7 @@
       "answer": "D"
     },
     {
+      "no": 93,
       "question": "A snake in the grass:",
       "options": {
         "A": "A favourable person",
@@ -938,6 +1031,7 @@
       "answer": "C"
     },
     {
+      "no": 94,
       "question": "A storm in a tea cup:",
       "options": {
         "A": "A trivial incident",
@@ -948,6 +1042,7 @@
       "answer": "C"
     },
     {
+      "no": 95,
       "question": "To make hay while the sun shines:",
       "options": {
         "A": "To swim with the current",
@@ -958,6 +1053,7 @@
       "answer": "D"
     },
     {
+      "no": 96,
       "question": "To smell a rat:",
       "options": {
         "A": "To suspect somebody",
@@ -968,6 +1064,7 @@
       "answer": "B"
     },
     {
+      "no": 97,
       "question": "Feed:",
       "options": {
         "A": "Fodder",
@@ -978,6 +1075,7 @@
       "answer": "D"
     },
     {
+      "no": 98,
       "question": "Hinder:",
       "options": {
         "A": "Hindrance",
@@ -988,6 +1086,7 @@
       "answer": "A"
     },
     {
+      "no": 99,
       "question": "Convert:",
       "options": {
         "A": "Convert",
@@ -998,6 +1097,7 @@
       "answer": "D"
     },
     {
+      "no": 100,
       "question": "Recalcitrant:",
       "options": {
         "A": "Racalcitration",
@@ -1010,6 +1110,7 @@
   ],
   "2018": [
     {
+      "no": 1,
       "question": "\"May you live happily and long!\" In very formal English, what does this express?",
       "options": {
         "A": "Desire",
@@ -1020,6 +1121,7 @@
       "answer": "D"
     },
     {
+      "no": 2,
       "question": "Which of the following is more polite as a request?",
       "options": {
         "A": "Will you lend me your scooter?",
@@ -1030,6 +1132,7 @@
       "answer": "B"
     },
     {
+      "no": 3,
       "question": "What does the following sentence really mean? He has been sleeping for five hours.",
       "options": {
         "A": "He is sleeping on for hours.",
@@ -1040,6 +1143,7 @@
       "answer": "C"
     },
     {
+      "no": 4,
       "question": "\"____ do you wish to see?\" \"____ wishes to see you?\" (Fill in the blanks)",
       "options": {
         "A": "Whom, Who",
@@ -1050,6 +1154,7 @@
       "answer": "A"
     },
     {
+      "no": 5,
       "question": "Only graduates are eligible ____ this post. You must apply ____ the Registrar for filing your application. The Registrar's office is adjacent ____ the Commissioner's. (Fill in the blanks)",
       "options": {
         "A": "to, for, with",
@@ -1060,6 +1165,7 @@
       "answer": "D"
     },
     {
+      "no": 6,
       "question": "In the sentence, The girls sang songs while the boys played hockey, \"while\" means:",
       "options": {
         "A": "At some other time",
@@ -1070,6 +1176,7 @@
       "answer": "B"
     },
     {
+      "no": 7,
       "question": "Determine the part of speech of \"fast\" in the following sentences: I kept the fast for a month. I cannot fast anymore. I ran fast. Still I could not catch the fast train to Bandra.",
       "options": {
         "A": "Verb, adverb, adjective, noun",
@@ -1080,6 +1187,7 @@
       "answer": "D"
     },
     {
+      "no": 8,
       "question": "(Active) Someone has picked my pocket. In passive voice, this will read:",
       "options": {
         "A": "My pocket was picked.",
@@ -1090,6 +1198,7 @@
       "answer": "D"
     },
     {
+      "no": 9,
       "question": "I have not met my brother lately. A phrase closest to \"lately\" would be:",
       "options": {
         "A": "in the recent years",
@@ -1100,6 +1209,7 @@
       "answer": "D"
     },
     {
+      "no": 10,
       "question": "Spot the incorrect sentence below:",
       "options": {
         "A": "Don't talk so loud.",
@@ -1110,6 +1220,7 @@
       "answer": "C"
     },
     {
+      "no": 11,
       "question": "What does \"ought to\" in the following sentence suggest? We ought to love our neighbours.",
       "options": {
         "A": "Compulsion and obligation",
@@ -1120,6 +1231,7 @@
       "answer": "B"
     },
     {
+      "no": 12,
       "question": "Combine the following simple sentences into one complex sentence: He will be late. That is certain.",
       "options": {
         "A": "That will be late for him certainly.",
@@ -1130,6 +1242,7 @@
       "answer": "D"
     },
     {
+      "no": 13,
       "question": "We derive nouns from some verbs. For example, from grieve we derive grief, from speak we derive speech, etc. Likewise, from weave we derive ____.",
       "options": {
         "A": "weaving",
@@ -1140,6 +1253,7 @@
       "answer": "C"
     },
     {
+      "no": 14,
       "question": "How long ____ for the bus? (Fill in the blank)",
       "options": {
         "A": "have you been waiting",
@@ -1150,6 +1264,7 @@
       "answer": "A"
     },
     {
+      "no": 15,
       "question": "I have been working in this office for two weeks. I ____ no trouble so far.",
       "options": {
         "A": "have had",
@@ -1160,6 +1275,7 @@
       "answer": "A"
     },
     {
+      "no": 16,
       "question": "I have had some trouble getting good stationery. I did shop at two places but I was disappointed. ____ was well-stocked.",
       "options": {
         "A": "Either",
@@ -1170,6 +1286,7 @@
       "answer": "C"
     },
     {
+      "no": 17,
       "question": "Rewrite the following sentence beginning with \"What…\": She is a very clever officer.",
       "options": {
         "A": "What very clever officer she is.",
@@ -1180,6 +1297,7 @@
       "answer": "D"
     },
     {
+      "no": 18,
       "question": "Spot the one correct sentence among the following:",
       "options": {
         "A": "Have I to come to office every day?",
@@ -1190,6 +1308,7 @@
       "answer": "C"
     },
     {
+      "no": 19,
       "question": "Rather than finding a ____ to a problem, some people delight in finding a problem to a ____. (Fill in the blanks)",
       "options": {
         "A": "solution",
@@ -1200,6 +1319,7 @@
       "answer": "A"
     },
     {
+      "no": 20,
       "question": "Spot the odd word in the following group:",
       "options": {
         "A": "Modernity",
@@ -1210,6 +1330,7 @@
       "answer": "B"
     },
     {
+      "no": 21,
       "question": "What do we understand from the following sentence? The areas of town near the river are liable to flooding.",
       "options": {
         "A": "These areas are often flooded.",
@@ -1220,6 +1341,7 @@
       "answer": "A"
     },
     {
+      "no": 22,
       "question": "In which of the following does \"just\" appear in the correct order?",
       "options": {
         "A": "I just have returned from a wedding in Balasore.",
@@ -1230,6 +1352,7 @@
       "answer": "D"
     },
     {
+      "no": 23,
       "question": "Their son went off and got married last week just like that. What does \"just like that\" mean in this context?",
       "options": {
         "A": "Just like his parents.",
@@ -1240,6 +1363,7 @@
       "answer": "C"
     },
     {
+      "no": 24,
       "question": "What idiomatic expression conveys the sense of the general truth of a statement by disagreeing with it?",
       "options": {
         "A": "The exception proves the rule.",
@@ -1250,6 +1374,7 @@
       "answer": "A"
     },
     {
+      "no": 25,
       "question": "Life is not measured by the number of breaths we take, but by the moments that take our breath ____.",
       "options": {
         "A": "away",
@@ -1260,6 +1385,7 @@
       "answer": "A"
     },
     {
+      "no": 26,
       "question": "What does this sentence really mean? A book we have not read is no more non-existent than a country we have not visited.",
       "options": {
         "A": "Both the book we have read and the country we have visited do not exist on earth.",
@@ -1270,6 +1396,7 @@
       "answer": "D"
     },
     {
+      "no": 27,
       "question": "I don't know Mr. Patel's age but he seems quite old. What does \"quite\" mean here?",
       "options": {
         "A": "Silently",
@@ -1280,6 +1407,7 @@
       "answer": "C"
     },
     {
+      "no": 28,
       "question": "English is different ____ German in that the latter is a highly inflected language.",
       "options": {
         "A": "from",
@@ -1290,6 +1418,7 @@
       "answer": "A"
     },
     {
+      "no": 29,
       "question": "When you cannot see the picture clearly, you say:",
       "options": {
         "A": "I unable to see the picture clearly.",
@@ -1300,6 +1429,7 @@
       "answer": "D"
     },
     {
+      "no": 30,
       "question": "Inflation is like sin; every government denounces it and every government practises it. Which of the following readings of this statement is more or less correct?",
       "options": {
         "A": "Inflation is a sin, but a government hardly knows this.",
@@ -1310,6 +1440,7 @@
       "answer": "C"
     },
     {
+      "no": 31,
       "question": "Which of the following is the correct word-formation?",
       "options": {
         "A": "Detest + ible = detestible",
@@ -1320,6 +1451,7 @@
       "answer": "D"
     },
     {
+      "no": 32,
       "question": "A swarm of insects, a flight of birds, a herd of cattle, a flock of sheep, a ____ of wolves.",
       "options": {
         "A": "litter",
@@ -1330,6 +1462,7 @@
       "answer": "D"
     },
     {
+      "no": 33,
       "question": "The report implies that there is severe scarcity of water and food. Pick out the word that suggests that the news is not quite explicit or direct.",
       "options": {
         "A": "Implies",
@@ -1340,6 +1473,7 @@
       "answer": "A"
     },
     {
+      "no": 34,
       "question": "The boys are tired. What would be the next logical and correct sentence?",
       "options": {
         "A": "They are playing for almost two hours.",
@@ -1350,6 +1484,7 @@
       "answer": "C"
     },
     {
+      "no": 35,
       "question": "Democratic nations naturally stand more in need of forms than other nations, and they naturally respect them less. What do \"they\" and \"them\" refer to?",
       "options": {
         "A": "Forms, democratic nations",
@@ -1360,6 +1495,7 @@
       "answer": "C"
     },
     {
+      "no": 36,
       "question": "I am very tired. I'd rather ____.",
       "options": {
         "A": "work more",
@@ -1370,6 +1506,7 @@
       "answer": "D"
     },
     {
+      "no": 37,
       "question": "I think I'll wait ____ Saturday before I decide what to do.",
       "options": {
         "A": "till",
@@ -1380,6 +1517,7 @@
       "answer": "A"
     },
     {
+      "no": 38,
       "question": "There was ____ concern about frequent power failure in the city.",
       "options": {
         "A": "lots of",
@@ -1390,6 +1528,7 @@
       "answer": "C"
     },
     {
+      "no": 39,
       "question": "____ the enquiry, the official maintained that nothing illegal had been done.",
       "options": {
         "A": "In",
@@ -1400,6 +1539,7 @@
       "answer": "C"
     },
     {
+      "no": 40,
       "question": "I shall look through your report when I have a spare ____.",
       "options": {
         "A": "time",
@@ -1410,6 +1550,7 @@
       "answer": "B"
     },
     {
+      "no": 41,
       "question": "What ____ does it make if you don't buy a car?",
       "options": {
         "A": "difference",
@@ -1420,6 +1561,7 @@
       "answer": "A"
     },
     {
+      "no": 42,
       "question": "Spot the word below that has no plural form in English.",
       "options": {
         "A": "Bird",
@@ -1430,6 +1572,7 @@
       "answer": "D"
     },
     {
+      "no": 43,
       "question": "Put this in direct speech: He asked me whether I would attend that day's meeting.",
       "options": {
         "A": "\"Will I attend that day's meeting?\" he said to me.",
@@ -1440,6 +1583,7 @@
       "answer": "B"
     },
     {
+      "no": 44,
       "question": "Which of the following is an incorrect sentence?",
       "options": {
         "A": "Hari is not used to the English weather.",
@@ -1450,6 +1594,7 @@
       "answer": "C"
     },
     {
+      "no": 45,
       "question": "Danny, you're late! You are going to miss your train, you ____.",
       "options": {
         "A": "better hurry up",
@@ -1460,6 +1605,7 @@
       "answer": "C"
     },
     {
+      "no": 46,
       "question": "Are we going to the mall if we are wed better be prepared they dont take cash we need to pay by card or paytm in any case we are not making any big purchases are we (Punctuate this utterance correctly)\n(A)–(D) four punctuated versions.",
       "options": {
         "A": "“Are we going to the mall?” “If we are we'd better be prepared they don't take cash.” We to need to pay by card or Paytm in any case we are not making any big purchases. Are we?”",
@@ -1470,6 +1616,7 @@
       "answer": "C"
     },
     {
+      "no": 47,
       "question": "Which numerical code arranges the bits of this sentence coherently? (i) To do anything (ii) The Government (iii) I do not expect (iv) In this matter",
       "options": {
         "A": "(iii), (iv), (ii), (i)",
@@ -1480,6 +1627,7 @@
       "answer": "B"
     },
     {
+      "no": 48,
       "question": "Fill in the gaps appropriately with after, with, in, among, for: ____ the 1960's Mohammed Rafi was a superstar ____ popular singers in South Asia. He was born ____ 1924 ____ Kotla Sultan Singh Village ____ Punjab. ____ almost twenty years, Rafi was the most sought ____ singer ____ the Hindi film industry. ____ his illustrious career, he received six Filmfare Awards and was honoured ____ the National Film Award once.",
       "options": {
         "A": "In, among, in, in, in, For, after, in, In, with",
@@ -1490,6 +1638,7 @@
       "answer": "A"
     },
     {
+      "no": 49,
       "question": "To which question would this be an appropriate answer? \"No, I won't be available on Mondays and Thursdays.\"",
       "options": {
         "A": "Are you coming to office on Mondays and Thursdays?",
@@ -1500,6 +1649,7 @@
       "answer": "B"
     },
     {
+      "no": 50,
       "question": "Rewrite this sentence beginning with the phrase, \"The young man…\": The mob lynched the young man who accompanied the young child to school.",
       "options": {
         "A": "The young man who accompanied the young child to school the mob was lynched.",
@@ -1510,6 +1660,7 @@
       "answer": "C"
     },
     {
+      "no": 51,
       "question": "It takes ____ cars than ten boats to ferry them to the destination. (Fill in the blank)",
       "options": {
         "A": "few",
@@ -1520,6 +1671,7 @@
       "answer": "B"
     },
     {
+      "no": 52,
       "question": "Ajit and Anil have failed the Examinations. Neither ____ a good student at school.",
       "options": {
         "A": "was",
@@ -1530,6 +1682,7 @@
       "answer": "A"
     },
     {
+      "no": 53,
       "question": "Rewrite this sentence using \"let\": Most schools do not allow their students to leave before 4 P.M.",
       "options": {
         "A": "Most schools do not let their students leave before 4 P.M.",
@@ -1540,6 +1693,7 @@
       "answer": "A"
     },
     {
+      "no": 54,
       "question": "Complete the sentence using the right form of the verb within brackets: Mahesh wishes he (live) with his parents in his own flat.",
       "options": {
         "A": "Mahesh wishes that his parents lived with him in his own flat.",
@@ -1550,6 +1704,7 @@
       "answer": "D"
     },
     {
+      "no": 55,
       "question": "Identify the sentence that carries the incorrect phrase:",
       "options": {
         "A": "Harish's two sons take after him.",
@@ -1560,6 +1715,7 @@
       "answer": "C"
     },
     {
+      "no": 56,
       "question": "\"I beg your pardon.\" When someone says so, what is meant is that:",
       "options": {
         "A": "the speaker hasn't quite heard what you said",
@@ -1570,6 +1726,7 @@
       "answer": "A"
     },
     {
+      "no": 57,
       "question": "\"I have very little time,\" said my boss. \"Please come to the point.\" My boss wants me:",
       "options": {
         "A": "to be brief and start talking about the matter right away",
@@ -1580,6 +1737,7 @@
       "answer": "A"
     },
     {
+      "no": 58,
       "question": "Satya has been behaving in such a way that someday he will get into trouble. He is, in other words, ____.",
       "options": {
         "A": "asking trouble to come",
@@ -1590,6 +1748,7 @@
       "answer": "B"
     },
     {
+      "no": 59,
       "question": "The sign VALET PARKING in front of a building suggests that:",
       "options": {
         "A": "you could expect an attendant to show you a parking lot",
@@ -1600,6 +1759,7 @@
       "answer": "B"
     },
     {
+      "no": 60,
       "question": "No, I have never been to Sambalpur. (What appropriate question would give you this answer?)",
       "options": {
         "A": "Have you ever been to Sambalpur?",
@@ -1610,6 +1770,7 @@
       "answer": "A"
     },
     {
+      "no": 61,
       "question": "I haven't seen you in a long time. Where ____?",
       "options": {
         "A": "are you",
@@ -1620,6 +1781,7 @@
       "answer": "D"
     },
     {
+      "no": 62,
       "question": "We were not alone in the room. He sat ____ me; ____ us, there were two others there.",
       "options": {
         "A": "beside, besides",
@@ -1630,6 +1792,7 @@
       "answer": "A"
     },
     {
+      "no": 63,
       "question": "I am not aware of anyone applying for leave today. If I get to know, I will inform you at once. (Write this in the simple past tense.)",
       "options": {
         "A": "I was not aware of anyone applying for leave yesterday. If I got to know, I would inform you at once.",
@@ -1640,6 +1803,7 @@
       "answer": "A"
     },
     {
+      "no": 64,
       "question": "One rolls up one's sleeve ____. (Fill in the blank)",
       "options": {
         "A": "to sleep",
@@ -1650,6 +1814,7 @@
       "answer": "D"
     },
     {
+      "no": 65,
       "question": "What is the correct meaning of \"irrefutable\" in the following passage? The car was parked on the right side of the road. The bus hit the man on the road who was walking on the left side. The driver of the car had nothing to do with this accident. That is irrefutable.",
       "options": {
         "A": "That which cannot be reversed",
@@ -1660,6 +1825,7 @@
       "answer": "B"
     },
     {
+      "no": 66,
       "question": "Which of the following is not a meaning of the word \"bar\"?",
       "options": {
         "A": "A barrier or restriction to action or advance.",
@@ -1670,6 +1836,7 @@
       "answer": "C"
     },
     {
+      "no": 67,
       "question": "What evidence do we have for the country's apathy towards the poor?",
       "passage": "Koshish (meaning \"making an effort\") started as a student initiative, a project on homelessness and destitution. It was trying hard to decriminalize begging. It is shameful that we have a law that punishes the poor for being poor, with detention up to 10 years. It is the best evidence of apathy that we, as a society, have towards the poor. Huge numbers of people with mental illness or disability, victims of violence or displacement, de-notified tribes, abandoned elders, daily-wage workers, lepers and others are punished every day. Recently, Delhi struck down the anti-begging law. After Delhi, it is now the legal responsibility of all states to repeal their anti-beggary law. People should not be punished for the state's failure. That is injustice.",
       "options": {
@@ -1681,6 +1848,7 @@
       "answer": "B"
     },
     {
+      "no": 68,
       "question": "How are the ill and the poor punished every day?",
       "passage": "Koshish (meaning \"making an effort\") started as a student initiative, a project on homelessness and destitution. It was trying hard to decriminalize begging. It is shameful that we have a law that punishes the poor for being poor, with detention up to 10 years. It is the best evidence of apathy that we, as a society, have towards the poor. Huge numbers of people with mental illness or disability, victims of violence or displacement, de-notified tribes, abandoned elders, daily-wage workers, lepers and others are punished every day. Recently, Delhi struck down the anti-begging law. After Delhi, it is now the legal responsibility of all states to repeal their anti-beggary law. People should not be punished for the state's failure. That is injustice.",
       "options": {
@@ -1692,6 +1860,7 @@
       "answer": "A"
     },
     {
+      "no": 69,
       "question": "What has Delhi done recently?",
       "passage": "Koshish (meaning \"making an effort\") started as a student initiative, a project on homelessness and destitution. It was trying hard to decriminalize begging. It is shameful that we have a law that punishes the poor for being poor, with detention up to 10 years. It is the best evidence of apathy that we, as a society, have towards the poor. Huge numbers of people with mental illness or disability, victims of violence or displacement, de-notified tribes, abandoned elders, daily-wage workers, lepers and others are punished every day. Recently, Delhi struck down the anti-begging law. After Delhi, it is now the legal responsibility of all states to repeal their anti-beggary law. People should not be punished for the state's failure. That is injustice.",
       "options": {
@@ -1703,6 +1872,7 @@
       "answer": "A"
     },
     {
+      "no": 70,
       "question": "What is the state's failure according to the author?",
       "passage": "Koshish (meaning \"making an effort\") started as a student initiative, a project on homelessness and destitution. It was trying hard to decriminalize begging. It is shameful that we have a law that punishes the poor for being poor, with detention up to 10 years. It is the best evidence of apathy that we, as a society, have towards the poor. Huge numbers of people with mental illness or disability, victims of violence or displacement, de-notified tribes, abandoned elders, daily-wage workers, lepers and others are punished every day. Recently, Delhi struck down the anti-begging law. After Delhi, it is now the legal responsibility of all states to repeal their anti-beggary law. People should not be punished for the state's failure. That is injustice.",
       "options": {
@@ -1714,6 +1884,7 @@
       "answer": "B"
     },
     {
+      "no": 71,
       "question": "What distinguishes \"the largest room\" in the first sentence from its use in the second? The largest room in this building can take ten dining tables and some forty-odd chairs. Of course the largest room in the world is the room for improvement.",
       "options": {
         "A": "The first refers to physical space while the second refers to the metaphorical.",
@@ -1724,6 +1895,7 @@
       "answer": "A"
     },
     {
+      "no": 72,
       "question": "Let's go for a walk, ____? (Add the right question tag)",
       "options": {
         "A": "shall we",
@@ -1734,6 +1906,7 @@
       "answer": "A"
     },
     {
+      "no": 73,
       "question": "John and Jane are two neighbours who know each other very well. They live in the same town. (Put this in the past tense)",
       "options": {
         "A": "John and Jane were two neighbours who have known each other very well. They lived in the same town.",
@@ -1744,6 +1917,7 @@
       "answer": "C"
     },
     {
+      "no": 74,
       "question": "It's raining heavily. I wish ____ an umbrella with me. (Fill in the blank)",
       "options": {
         "A": "take away",
@@ -1754,6 +1928,7 @@
       "answer": "C"
     },
     {
+      "no": 75,
       "question": "\"Is it too early to call up someone on the phone? It's already eight o'clock in the morning,\" said my brother. (In indirect speech, what would be the most appropriate reporting verb?)",
       "options": {
         "A": "Called",
@@ -1764,6 +1939,7 @@
       "answer": "D"
     },
     {
+      "no": 76,
       "question": "To the question, \"Why are your clothes wet?\", what would be the most appropriate answer from among the following?",
       "options": {
         "A": "My sister has watered the garden.",
@@ -1774,6 +1950,7 @@
       "answer": "B"
     },
     {
+      "no": 77,
       "question": "\"A Canteen for Students\" can also be written as:",
       "options": {
         "A": "Student's Canteen",
@@ -1784,6 +1961,7 @@
       "answer": "D"
     },
     {
+      "no": 78,
       "question": "They organized a party ____ his honour. That Ajita was not invited ____ it was a shame. She admired him most and it seems unlikely that she would forgive the organizers ____ their omission. (Fill in the blanks)",
       "options": {
         "A": "at, for, towards",
@@ -1794,6 +1972,7 @@
       "answer": "C"
     },
     {
+      "no": 79,
       "question": "I'm done for the day. I'd now ____. (Fill in the blank)",
       "options": {
         "A": "go home",
@@ -1804,6 +1983,7 @@
       "answer": "A"
     },
     {
+      "no": 80,
       "question": "While \"He hit the dog\" is a sentence that makes perfect sense, \"The dog he hit\" makes incomplete sense, unless we add:",
       "options": {
         "A": "Today",
@@ -1814,6 +1994,7 @@
       "answer": "B"
     },
     {
+      "no": 81,
       "question": "During the summer of 2010 I was in Kolkata. What would this sentence be if you changed the year to 2019?",
       "options": {
         "A": "During the summer of 2019 I will be in Kolkata.",
@@ -1824,6 +2005,7 @@
       "answer": "A"
     },
     {
+      "no": 82,
       "question": "Fat, fatter, fattest; fastidious, more fastidious, most fastidious; fast, ____.",
       "options": {
         "A": "farther, farthest",
@@ -1834,6 +2016,7 @@
       "answer": "C"
     },
     {
+      "no": 83,
       "question": "The District Collector did not ____ the office bearers of the Union his approval for holding their meeting during office hours. (Fill in the blank)",
       "options": {
         "A": "allow",
@@ -1844,6 +2027,7 @@
       "answer": "B"
     },
     {
+      "no": 84,
       "question": "What is a headline?",
       "options": {
         "A": "The top line of a page in a printed book.",
@@ -1854,6 +2038,7 @@
       "answer": "D"
     },
     {
+      "no": 85,
       "question": "The benefits of demonitization are moot. What does this statement mean?",
       "options": {
         "A": "We do not understand what its benefits are.",
@@ -1864,6 +2049,7 @@
       "answer": "D"
     },
     {
+      "no": 86,
       "question": "Local authorities should submit schemes ____ the Minister concerned ____ approval; ____ no circumstance will direct application regarding schemes be entertained. (Fill in the blanks)",
       "options": {
         "A": "to, for, under",
@@ -1874,6 +2060,7 @@
       "answer": "A"
     },
     {
+      "no": 87,
       "question": "Choose matching prepositions to complete the following phrases: (I) According ___ the source (II) Different ___ the first draft (III) Based ___ this information (IV) Bored ___ the turn of events (V) Consisting ___ cards and letters. Prepositions: (i) of (ii) to (iii) by (iv) from (v) on",
       "options": {
         "A": "I-ii; II-iv; III-v; IV-iii; V-i",
@@ -1884,6 +2071,7 @@
       "answer": "A"
     },
     {
+      "no": 88,
       "question": "By this time in 2019, Susan ____ finished her first degree in Medicine.",
       "options": {
         "A": "will be",
@@ -1894,6 +2082,7 @@
       "answer": "B"
     },
     {
+      "no": 89,
       "question": "We are in awe of this leader. We cannot approach him easily. Use the adjectival form of \"approach\" and rewrite the second sentence.",
       "options": {
         "A": "He is hard to be approachable.",
@@ -1904,6 +2093,7 @@
       "answer": "B"
     },
     {
+      "no": 90,
       "question": "The politician made false claims and called his honest colleagues corrupt, but when the facts became public, he had to eat his words. What does the last phrase mean?",
       "options": {
         "A": "To say sorry for his mistake",
@@ -1914,6 +2104,7 @@
       "answer": "C"
     },
     {
+      "no": 91,
       "question": "None of us ____ to change the schedule unless some of you ____ it inconvenient for some reason. (Fill in the blanks)",
       "options": {
         "A": "wants, find",
@@ -1924,6 +2115,7 @@
       "answer": "A"
     },
     {
+      "no": 92,
       "question": "Identify the one word here that you cannot use before LITTLE to indicate that there is only a very small amount of something:",
       "options": {
         "A": "So",
@@ -1934,6 +2126,7 @@
       "answer": "D"
     },
     {
+      "no": 93,
       "question": "If I do not leave now, ____. (Complete the sentence in the most sensible way)",
       "options": {
         "A": "my last bus will not go",
@@ -1944,6 +2137,7 @@
       "answer": "B"
     },
     {
+      "no": 94,
       "question": "Only ____ cynic would argue with ____ statement that most people learn their native language with ____ fair degree of success. (Supply articles where necessary)",
       "options": {
         "A": "the, the, a",
@@ -1954,6 +2148,7 @@
       "answer": "D"
     },
     {
+      "no": 95,
       "question": "The clerical staff in banks and finance departments are supposed to have considerable skill with numbers. In one word, their ability is ____.",
       "options": {
         "A": "numerous",
@@ -1964,6 +2159,7 @@
       "answer": "D"
     },
     {
+      "no": 96,
       "question": "What is the meaning of \"hoard\"?",
       "options": {
         "A": "To store secretly",
@@ -1974,6 +2170,7 @@
       "answer": "A"
     },
     {
+      "no": 97,
       "question": "There are reports of arson and looting in the city. We'd better be careful. The news is quite ____.",
       "options": {
         "A": "distrusting",
@@ -1984,6 +2181,7 @@
       "answer": "B"
     },
     {
+      "no": 98,
       "question": "Pick out the one correct sentence from the following:",
       "options": {
         "A": "They considered him a fool.",
@@ -1994,6 +2192,7 @@
       "answer": "A"
     },
     {
+      "no": 99,
       "question": "When I reached the cathedral, the wedding ceremony ____ already begun. (Fill in the blank)",
       "options": {
         "A": "has",
@@ -2004,6 +2203,7 @@
       "answer": "C"
     },
     {
+      "no": 100,
       "question": "In reported speech, how will this read? \"I do not want to be forced into believing that God exists,\" said the girl. \"If God indeed exists as you assert, show me, at least once, where I shall see Him like I see you now.\"",
       "options": {
         "A": "The girl told me that she wanted not to be forced into believing God existed, and if indeed He did not, as I asserted, she asked to be shown God, at least once, where she saw Him like she was seeing me now.",
@@ -2016,6 +2216,7 @@
   ],
   "2021": [
     {
+      "no": 1,
       "question": "Change the active voice into passive voice: I will clean the house every Saturday. The house ____ by me every Saturday.",
       "options": {
         "A": "cleaned",
@@ -2026,6 +2227,7 @@
       "answer": "C"
     },
     {
+      "no": 2,
       "question": "People ____ walk on grass.",
       "options": {
         "A": "couldn't",
@@ -2036,6 +2238,7 @@
       "answer": "C"
     },
     {
+      "no": 3,
       "question": "Choose the correct word order:",
       "options": {
         "A": "Why she did leave so early?",
@@ -2046,6 +2249,7 @@
       "answer": "B"
     },
     {
+      "no": 4,
       "question": "Select the same meaning of the underlined word: Take care not to get hurt with the steam from the kettle.",
       "options": {
         "A": "Burnt",
@@ -2056,6 +2260,7 @@
       "answer": "C"
     },
     {
+      "no": 5,
       "question": "____ his principles, he has to be very careful.",
       "options": {
         "A": "With regard of",
@@ -2066,6 +2271,7 @@
       "answer": "C"
     },
     {
+      "no": 6,
       "question": "He was seen ____ to the school.",
       "options": {
         "A": "went",
@@ -2076,6 +2282,7 @@
       "answer": "B"
     },
     {
+      "no": 7,
       "question": "They organized a party ____ his honour. That Ajita was not invited ____ it, was a shame. She admired him most and it seems unlikely that she would forgive the organizers ____ their omission.",
       "options": {
         "A": "at, for, towards",
@@ -2086,6 +2293,7 @@
       "answer": "C"
     },
     {
+      "no": 8,
       "question": "When I say that the benefits of demonetization are moot, what do I mean?",
       "options": {
         "A": "That I do not understand what the benefits are.",
@@ -2096,6 +2304,7 @@
       "answer": "D"
     },
     {
+      "no": 9,
       "question": "Choose matching prepositions to complete the following phrases: (I) According ___ the source (II) Different ___ the first draft (III) Based ___ this information (IV) Bored ___ the events (V) Consisting ___ cards. Prepositions: (i) of (ii) to (iii) by (iv) from (v) on",
       "options": {
         "A": "I-(ii), II-(iv), III-(v), IV-(iii), V-(i)",
@@ -2106,6 +2315,7 @@
       "answer": "A"
     },
     {
+      "no": 10,
       "question": "He had earned his well-paid job after a long struggle, but when he laughed at the most inopportune time, it cost him the job. List the verbs in this sentence:",
       "options": {
         "A": "earned, struggle, laughed",
@@ -2116,6 +2326,7 @@
       "answer": "B"
     },
     {
+      "no": 11,
       "question": "Which of the statements about the following sentence is TRUE? The Raos had been living so frugally all year that they saved enough money for a Mercedes.",
       "options": {
         "A": "The present perfect continuous tense used here indicates a state that continues into the present.",
@@ -2126,6 +2337,7 @@
       "answer": "B"
     },
     {
+      "no": 12,
       "question": "Choose from the options how the sentence can be improved: They could not admire his bright performance because of they dislike him.",
       "options": {
         "A": "because of their disliking of him",
@@ -2136,6 +2348,7 @@
       "answer": "C"
     },
     {
+      "no": 13,
       "question": "Choose how the sentence can be improved: She was uneasy because she never be on a plane before.",
       "options": {
         "A": "had never been",
@@ -2146,6 +2359,7 @@
       "answer": "A"
     },
     {
+      "no": 14,
       "question": "Choose how the sentence can be improved: They only work when they have no money.",
       "options": {
         "A": "When they have no money, they only work",
@@ -2156,6 +2370,7 @@
       "answer": "C"
     },
     {
+      "no": 15,
       "question": "Choose how the sentence can be improved: I.T. experts may have to stop hunting for better job opportunities as these are not so easily available now.",
       "options": {
         "A": "No correction required",
@@ -2166,6 +2381,7 @@
       "answer": "A"
     },
     {
+      "no": 16,
       "question": "Choose how the sentence can be improved: The NYC building at New York City is as high as every other building in the United States of America.",
       "options": {
         "A": "high than every other building",
@@ -2176,6 +2392,7 @@
       "answer": "C"
     },
     {
+      "no": 17,
       "question": "Choose the correct part of speech for the words in bracket: She (as well as) her sister is engaged.",
       "options": {
         "A": "Conjunction",
@@ -2186,6 +2403,7 @@
       "answer": "A"
     },
     {
+      "no": 18,
       "question": "Choose the correct part of speech: This politician is notorious (for) corruption.",
       "options": {
         "A": "Conjunction",
@@ -2196,6 +2414,7 @@
       "answer": "B"
     },
     {
+      "no": 19,
       "question": "Choose the correct part of speech: This golden ring is too (costly) to purchase.",
       "options": {
         "A": "Conjunction",
@@ -2206,6 +2425,7 @@
       "answer": "C"
     },
     {
+      "no": 20,
       "question": "Choose the correct part of speech: A (drowning) man catches at a straw.",
       "options": {
         "A": "Complement",
@@ -2216,6 +2436,7 @@
       "answer": "D"
     },
     {
+      "no": 21,
       "question": "Choose the correct part of speech: A great talker is a great (liar).",
       "options": {
         "A": "Article",
@@ -2226,6 +2447,7 @@
       "answer": "D"
     },
     {
+      "no": 22,
       "question": "Choose the correct part of speech: Eat (to live), but do not live to eat.",
       "options": {
         "A": "Complement",
@@ -2236,6 +2458,7 @@
       "answer": "B"
     },
     {
+      "no": 23,
       "question": "Anita ____ for the charitable cause.",
       "options": {
         "A": "come to contributed",
@@ -2246,6 +2469,7 @@
       "answer": "C"
     },
     {
+      "no": 24,
       "question": "Everyone at the party ____ amazed by his performance.",
       "options": {
         "A": "was",
@@ -2256,6 +2480,7 @@
       "answer": "A"
     },
     {
+      "no": 25,
       "question": "Alice is not at home at the moment. She ____ work.",
       "options": {
         "A": "was on",
@@ -2266,6 +2491,7 @@
       "answer": "D"
     },
     {
+      "no": 26,
       "question": "French people love cooking, ____ the English don't seem very interested.",
       "options": {
         "A": "when",
@@ -2276,6 +2502,7 @@
       "answer": "D"
     },
     {
+      "no": 27,
       "question": "Choose the correct statement:",
       "options": {
         "A": "My aunt who lives in Mumbai is a doctor.",
@@ -2286,6 +2513,7 @@
       "answer": "B"
     },
     {
+      "no": 28,
       "question": "Wait a minute, I ____ this box for you.",
       "options": {
         "A": "carry",
@@ -2296,6 +2524,7 @@
       "answer": "B"
     },
     {
+      "no": 29,
       "question": "It's wet and rainy outside today. You ____ go out without an umbrella.",
       "options": {
         "A": "shouldn't",
@@ -2306,6 +2535,7 @@
       "answer": "A"
     },
     {
+      "no": 30,
       "question": "Change into passive: The salt-water corroded the metal beams. The metal beams ____ by the salt-water.",
       "options": {
         "A": "was corroded",
@@ -2316,6 +2546,7 @@
       "answer": "D"
     },
     {
+      "no": 31,
       "question": "The headmaster ____ to talk to you.",
       "options": {
         "A": "want",
@@ -2326,6 +2557,7 @@
       "answer": "B"
     },
     {
+      "no": 32,
       "question": "A bomb scare ____ a delay of the flight.",
       "options": {
         "A": "causing",
@@ -2336,6 +2568,7 @@
       "answer": "D"
     },
     {
+      "no": 33,
       "question": "Change into passive: Everyone understands English. English ____ by everyone.",
       "options": {
         "A": "is understood",
@@ -2346,6 +2579,7 @@
       "answer": "A"
     },
     {
+      "no": 34,
       "question": "The diamond ring that her husband bought for her turned ____ to be a fake one.",
       "options": {
         "A": "in",
@@ -2356,6 +2590,7 @@
       "answer": "C"
     },
     {
+      "no": 35,
       "question": "Tom ____ to call Susan yesterday but he has forgotten.",
       "options": {
         "A": "is supposed",
@@ -2366,6 +2601,7 @@
       "answer": "D"
     },
     {
+      "no": 36,
       "question": "Choose the correct statement:",
       "options": {
         "A": "She is senior than me.",
@@ -2376,6 +2612,7 @@
       "answer": "B"
     },
     {
+      "no": 37,
       "question": "Choose the correct statement:",
       "options": {
         "A": "I will inform this them.",
@@ -2386,6 +2623,7 @@
       "answer": "B"
     },
     {
+      "no": 38,
       "question": "Which sentence is correct?",
       "options": {
         "A": "She lives in an apartment.",
@@ -2396,6 +2634,7 @@
       "answer": "A"
     },
     {
+      "no": 39,
       "question": "Which sentence is correct?",
       "options": {
         "A": "We'll go shopping soon.",
@@ -2406,6 +2645,7 @@
       "answer": "A"
     },
     {
+      "no": 40,
       "question": "Which sentence is correct?",
       "options": {
         "A": "I'm tired of working.",
@@ -2416,6 +2656,7 @@
       "answer": "A"
     },
     {
+      "no": 41,
       "question": "Doesn't it (intrigue) you? The word in the bracket means:",
       "options": {
         "A": "Arouse interest",
@@ -2426,6 +2667,7 @@
       "answer": "A"
     },
     {
+      "no": 42,
       "question": "The branches of trees were (fondling) the sky. The word in bracket means:",
       "options": {
         "A": "Moving",
@@ -2436,6 +2678,7 @@
       "answer": "C"
     },
     {
+      "no": 43,
       "question": "What is the synonym of \"veracity\"?",
       "options": {
         "A": "Inaccuracy",
@@ -2446,6 +2689,7 @@
       "answer": "B"
     },
     {
+      "no": 44,
       "question": "Give the antonym of MILITARY:",
       "options": {
         "A": "Civil",
@@ -2456,6 +2700,7 @@
       "answer": "A"
     },
     {
+      "no": 45,
       "question": "Choose the word most opposite in meaning to EMBRACE:",
       "options": {
         "A": "Disobey",
@@ -2466,6 +2711,7 @@
       "answer": "C"
     },
     {
+      "no": 46,
       "question": "Choose the word most opposite in meaning to SUBVERSION:",
       "options": {
         "A": "Destabilisation",
@@ -2476,6 +2722,7 @@
       "answer": "C"
     },
     {
+      "no": 47,
       "question": "Choose the word most opposite in meaning to SINISTER:",
       "options": {
         "A": "Good",
@@ -2486,6 +2733,7 @@
       "answer": "A"
     },
     {
+      "no": 48,
       "question": "She wasn't feeling well, so she was ____ to go to the evening party.",
       "options": {
         "A": "reliant",
@@ -2496,6 +2744,7 @@
       "answer": "B"
     },
     {
+      "no": 49,
       "question": "He fired his assistant for accessing his files without his ____.",
       "options": {
         "A": "Consensus",
@@ -2506,6 +2755,7 @@
       "answer": "C"
     },
     {
+      "no": 50,
       "question": "(I) Withstand (II) Climate (III) Hot (IV) Surrender",
       "options": {
         "A": "(II)–(III)",
@@ -2516,6 +2766,7 @@
       "answer": "B"
     },
     {
+      "no": 51,
       "question": "(I) Gregarious (II) Quixotic (III) Sociable (IV) Discernible",
       "options": {
         "A": "(I)–(III)",
@@ -2526,6 +2777,7 @@
       "answer": "A"
     },
     {
+      "no": 52,
       "question": "(I) Jeopardise (II) Repudiate (III) Confuse (IV) Disown",
       "options": {
         "A": "(I)–(III)",
@@ -2536,6 +2788,7 @@
       "answer": "C"
     },
     {
+      "no": 53,
       "question": "Nafeesa is afraid ____ spiders.",
       "options": {
         "A": "from",
@@ -2546,6 +2799,7 @@
       "answer": "D"
     },
     {
+      "no": 54,
       "question": "I am worried ____ the exam.",
       "options": {
         "A": "in",
@@ -2556,6 +2810,7 @@
       "answer": "B"
     },
     {
+      "no": 55,
       "question": "He looks upset; I think he took the criticism ____ heart.",
       "options": {
         "A": "to",
@@ -2566,6 +2821,7 @@
       "answer": "A"
     },
     {
+      "no": 56,
       "question": "I am envious ____ them.",
       "options": {
         "A": "of",
@@ -2576,6 +2832,7 @@
       "answer": "A"
     },
     {
+      "no": 57,
       "question": "He confided ____ me.",
       "options": {
         "A": "about",
@@ -2586,6 +2843,7 @@
       "answer": "B"
     },
     {
+      "no": 58,
       "question": "They decided ____ the grey sofa.",
       "options": {
         "A": "about",
@@ -2596,6 +2854,7 @@
       "answer": "B"
     },
     {
+      "no": 59,
       "question": "She suffers ____ a heart disease.",
       "options": {
         "A": "about",
@@ -2606,6 +2865,7 @@
       "answer": "C"
     },
     {
+      "no": 60,
       "question": "The teacher set some homework ____ the end of the lesson.",
       "options": {
         "A": "about",
@@ -2616,6 +2876,7 @@
       "answer": "D"
     },
     {
+      "no": 61,
       "question": "I am good ____ tennis.",
       "options": {
         "A": "about",
@@ -2626,6 +2887,7 @@
       "answer": "C"
     },
     {
+      "no": 62,
       "question": "We arrived ____ an hour late.",
       "options": {
         "A": "about",
@@ -2636,6 +2898,7 @@
       "answer": "A"
     },
     {
+      "no": 63,
       "question": "They usually spend their holidays in ____ mountains.",
       "options": {
         "A": "the",
@@ -2646,6 +2909,7 @@
       "answer": "A"
     },
     {
+      "no": 64,
       "question": "Los Angeles has ____ ideal climate.",
       "options": {
         "A": "the",
@@ -2656,6 +2920,7 @@
       "answer": "D"
     },
     {
+      "no": 65,
       "question": "This is ____ worst Mexican restaurant in the country.",
       "options": {
         "A": "the",
@@ -2666,6 +2931,7 @@
       "answer": "A"
     },
     {
+      "no": 66,
       "question": "I can't live on ____ 500 dollars a month.",
       "options": {
         "A": "the",
@@ -2676,6 +2942,7 @@
       "answer": "B"
     },
     {
+      "no": 67,
       "question": "Someone call ____ policeman!",
       "options": {
         "A": "the",
@@ -2686,6 +2953,7 @@
       "answer": "C"
     },
     {
+      "no": 68,
       "question": "Someone call ____ police!",
       "options": {
         "A": "the",
@@ -2696,6 +2964,7 @@
       "answer": "A"
     },
     {
+      "no": 69,
       "question": "He is ____ real American hero.",
       "options": {
         "A": "the",
@@ -2706,6 +2975,7 @@
       "answer": "C"
     },
     {
+      "no": 70,
       "question": "I don't like ____ dogs, but I like my brother's dog.",
       "options": {
         "A": "the",
@@ -2716,6 +2986,7 @@
       "answer": "B"
     },
     {
+      "no": 71,
       "question": "I haven't seen him in ____ five years.",
       "options": {
         "A": "the",
@@ -2726,6 +2997,7 @@
       "answer": "B"
     },
     {
+      "no": 72,
       "question": "Kobe Bryant is ____ basketball player.",
       "options": {
         "A": "the",
@@ -2736,6 +3008,7 @@
       "answer": "C"
     },
     {
+      "no": 73,
       "question": "The fire ____ the huts before the fire brigade came.",
       "options": {
         "A": "had burnt",
@@ -2746,6 +3019,7 @@
       "answer": "A"
     },
     {
+      "no": 74,
       "question": "I have ____ my work.",
       "options": {
         "A": "do",
@@ -2756,6 +3030,7 @@
       "answer": "D"
     },
     {
+      "no": 75,
       "question": "Don't make a noise; she ____.",
       "options": {
         "A": "sleep",
@@ -2766,6 +3041,7 @@
       "answer": "C"
     },
     {
+      "no": 76,
       "question": "Will you go ____ a movie?",
       "options": {
         "A": "to see",
@@ -2776,6 +3052,7 @@
       "answer": "A"
     },
     {
+      "no": 77,
       "question": "Rearrange: (P) for thousands of years (Q) famous symbols of ancient civilizations (R) Monuments have been created (S) and they are often the most durable and",
       "options": {
         "A": "SRQP",
@@ -2786,6 +3063,7 @@
       "answer": "D"
     },
     {
+      "no": 78,
       "question": "Rearrange: (P) is one of the most widely used indicators (Q) of ecosystems and their biodiversity (R) for assessing the condition (S) The conservation status of plants and animals",
       "options": {
         "A": "SPRQ",
@@ -2796,6 +3074,7 @@
       "answer": "A"
     },
     {
+      "no": 79,
       "question": "Rearrange: (P) for a short time where a new, innovative, or much-improved product (Q) The practice of price skimming (R) is launched onto a market (S) involves charging a relatively high price",
       "options": {
         "A": "QSPR",
@@ -2806,6 +3085,7 @@
       "answer": "A"
     },
     {
+      "no": 80,
       "question": "Rearrange: (P) by an emperor named Shah Jahan (Q) The Taj Mahal is a (R) in memory of his wife Mumtaz Mahal (S) beautiful monument built in 1631",
       "options": {
         "A": "QPRS",
@@ -2816,6 +3096,7 @@
       "answer": "D"
     },
     {
+      "no": 81,
       "question": "Rearrange: (P) was designed by the British architect George Wittet and (Q) The Gateway of India (R) in the year 1924 (S) was opened for general public",
       "options": {
         "A": "QSPR",
@@ -2826,6 +3107,7 @@
       "answer": "B"
     },
     {
+      "no": 82,
       "question": "Do you ____ these events?",
       "options": {
         "A": "likes",
@@ -2836,6 +3118,7 @@
       "answer": "B"
     },
     {
+      "no": 83,
       "question": "The dog and the cat ____ fed.",
       "options": {
         "A": "has",
@@ -2846,6 +3129,7 @@
       "answer": "B"
     },
     {
+      "no": 84,
       "question": "His works ____ appreciable.",
       "options": {
         "A": "are",
@@ -2856,6 +3140,7 @@
       "answer": "A"
     },
     {
+      "no": 85,
       "question": "Many a man ____ suffered during partition.",
       "options": {
         "A": "have",
@@ -2866,6 +3151,7 @@
       "answer": "B"
     },
     {
+      "no": 86,
       "question": "The chief along with his family ____ involved.",
       "options": {
         "A": "are",
@@ -2876,6 +3162,7 @@
       "answer": "C"
     },
     {
+      "no": 87,
       "question": "She shall ____ soon.",
       "options": {
         "A": "come",
@@ -2886,6 +3173,7 @@
       "answer": "A"
     },
     {
+      "no": 88,
       "question": "Measles ____ a common disease among children.",
       "options": {
         "A": "are",
@@ -2896,6 +3184,7 @@
       "answer": "B"
     },
     {
+      "no": 89,
       "question": "The board of directors ____ anxious.",
       "options": {
         "A": "are",
@@ -2906,6 +3195,7 @@
       "answer": "A"
     },
     {
+      "no": 90,
       "question": "Few applicants ____ backed out.",
       "options": {
         "A": "have",
@@ -2916,6 +3206,7 @@
       "answer": "A"
     },
     {
+      "no": 91,
       "question": "Some of the rice ____ still left.",
       "options": {
         "A": "is",
@@ -2926,6 +3217,7 @@
       "answer": "A"
     },
     {
+      "no": 92,
       "question": "Public speaking ____ a skill.",
       "options": {
         "A": "are",
@@ -2936,6 +3228,7 @@
       "answer": "D"
     },
     {
+      "no": 93,
       "question": "Which of the following would be the most appropriate title for the passage?",
       "passage": "A man is known by the book he reads as well as by the company he keeps; for there is a companionship of books as well as of men and one should always live in the best company, whether it be of books or of man. A good book may be among the best of friends. It is the same today that it always was, and it will never change. It is the most patient and cheerful of companions. It does not turn its back upon in times of adversity or distress. It always receives us with the same kindness; amusing and interesting us in youth, comforting and consoling us in age.",
       "options": {
@@ -2947,6 +3240,7 @@
       "answer": "B"
     },
     {
+      "no": 94,
       "question": "Which of the following is opposite in meaning to the word \"adversity\" occurring in the passage?",
       "passage": "A man is known by the book he reads as well as by the company he keeps; for there is a companionship of books as well as of men and one should always live in the best company, whether it be of books or of man. A good book may be among the best of friends. It is the same today that it always was, and it will never change. It is the most patient and cheerful of companions. It does not turn its back upon in times of adversity or distress. It always receives us with the same kindness; amusing and interesting us in youth, comforting and consoling us in age.",
       "options": {
@@ -2958,6 +3252,7 @@
       "answer": "B"
     },
     {
+      "no": 95,
       "question": "The statement \"a good book may be among the best of friends\" means that:",
       "passage": "A man is known by the book he reads as well as by the company he keeps; for there is a companionship of books as well as of men and one should always live in the best company, whether it be of books or of man. A good book may be among the best of friends. It is the same today that it always was, and it will never change. It is the most patient and cheerful of companions. It does not turn its back upon in times of adversity or distress. It always receives us with the same kindness; amusing and interesting us in youth, comforting and consoling us in age.",
       "options": {
@@ -2969,6 +3264,7 @@
       "answer": "C"
     },
     {
+      "no": 96,
       "question": "According to the passage, which of the following statements is not true?",
       "passage": "A man is known by the book he reads as well as by the company he keeps; for there is a companionship of books as well as of men and one should always live in the best company, whether it be of books or of man. A good book may be among the best of friends. It is the same today that it always was, and it will never change. It is the most patient and cheerful of companions. It does not turn its back upon in times of adversity or distress. It always receives us with the same kindness; amusing and interesting us in youth, comforting and consoling us in age.",
       "options": {
@@ -2980,6 +3276,7 @@
       "answer": "C"
     },
     {
+      "no": 97,
       "question": "According to the passage, a man may usually be known by the books he reads because:",
       "passage": "A man is known by the book he reads as well as by the company he keeps; for there is a companionship of books as well as of men and one should always live in the best company, whether it be of books or of man. A good book may be among the best of friends. It is the same today that it always was, and it will never change. It is the most patient and cheerful of companions. It does not turn its back upon in times of adversity or distress. It always receives us with the same kindness; amusing and interesting us in youth, comforting and consoling us in age.",
       "options": {
@@ -2991,6 +3288,7 @@
       "answer": "D"
     },
     {
+      "no": 98,
       "question": "Glutton is related to Eat as Garrulous is related to:",
       "options": {
         "A": "Walk",
@@ -3001,6 +3299,7 @@
       "answer": "B"
     },
     {
+      "no": 99,
       "question": "Dwell is related to Denizen as Inherit is related to:",
       "options": {
         "A": "Acquire",
@@ -3011,6 +3310,7 @@
       "answer": "D"
     },
     {
+      "no": 100,
       "question": "Writer is related to Reader as Producer is related to:",
       "options": {
         "A": "Seller",
@@ -3023,6 +3323,7 @@
   ],
   "2025": [
     {
+      "no": 1,
       "question": "In retrospect, I wish I ____ more time for this project.",
       "options": {
         "A": "have",
@@ -3033,6 +3334,7 @@
       "answer": "B"
     },
     {
+      "no": 2,
       "question": "His explanation was so ____ that everyone understood the difficult concept.",
       "options": {
         "A": "complicated",
@@ -3043,6 +3345,7 @@
       "answer": "B"
     },
     {
+      "no": 3,
       "question": "His ____ nature always brings laughter to the group.",
       "options": {
         "A": "indifferent",
@@ -3053,6 +3356,7 @@
       "answer": "B"
     },
     {
+      "no": 4,
       "question": "Although Mala is the oldest child in her group, she is the ____ of all.",
       "options": {
         "A": "innocent",
@@ -3063,6 +3367,7 @@
       "answer": "C"
     },
     {
+      "no": 5,
       "question": "His ____ outlook on life is refreshing, unlike the pessimism of his brothers.",
       "options": {
         "A": "dark",
@@ -3073,6 +3378,7 @@
       "answer": "B"
     },
     {
+      "no": 6,
       "question": "This will prevent companies ____ hazardous waste improperly.",
       "options": {
         "A": "disposed",
@@ -3083,6 +3389,7 @@
       "answer": "C"
     },
     {
+      "no": 7,
       "question": "We meet ____, in June and in December, to review the progress.",
       "options": {
         "A": "annually",
@@ -3093,6 +3400,7 @@
       "answer": "B"
     },
     {
+      "no": 8,
       "question": "____ did the child touch the tree than it broke out into blossoms.",
       "options": {
         "A": "No sooner",
@@ -3103,6 +3411,7 @@
       "answer": "A"
     },
     {
+      "no": 9,
       "question": "The team, as well as their coach, ____ optimistic about the season ahead.",
       "options": {
         "A": "are",
@@ -3113,6 +3422,7 @@
       "answer": "B"
     },
     {
+      "no": 10,
       "question": "The train ____ before she started from home.",
       "options": {
         "A": "left",
@@ -3123,6 +3433,7 @@
       "answer": "C"
     },
     {
+      "no": 11,
       "question": "____ does one encounter such six-hitting feat by an Indian batsman.",
       "options": {
         "A": "Infrequent",
@@ -3133,6 +3444,7 @@
       "answer": "D"
     },
     {
+      "no": 12,
       "question": "Very few students in the class have performed ____ well.",
       "options": {
         "A": "vary",
@@ -3143,6 +3455,7 @@
       "answer": "B"
     },
     {
+      "no": 13,
       "question": "Had she known about the meeting, she ____ there on time.",
       "options": {
         "A": "would be",
@@ -3153,6 +3466,7 @@
       "answer": "B"
     },
     {
+      "no": 14,
       "question": "His expertise lies ____ the development of renewable energy technologies.",
       "options": {
         "A": "on",
@@ -3163,6 +3477,7 @@
       "answer": "B"
     },
     {
+      "no": 15,
       "question": "The ____ findings of the research were welcomed by the academic community.",
       "options": {
         "A": "mundane",
@@ -3173,6 +3488,7 @@
       "answer": "B"
     },
     {
+      "no": 16,
       "question": "His actions were seen as ____, while most expected him to be more considerate.",
       "options": {
         "A": "compassionate",
@@ -3183,6 +3499,7 @@
       "answer": "C"
     },
     {
+      "no": 17,
       "question": "The house looked ____ as it had an unwelcoming and unattractive air about it.",
       "options": {
         "A": "bleak",
@@ -3193,6 +3510,7 @@
       "answer": "A"
     },
     {
+      "no": 18,
       "question": "The committee finally ____ at a decision after hours of debate.",
       "options": {
         "A": "arrived",
@@ -3203,6 +3521,7 @@
       "answer": "A"
     },
     {
+      "no": 19,
       "question": "The scientists scrutinised the data ____ to ensure accuracy.",
       "options": {
         "A": "thorough",
@@ -3213,6 +3532,7 @@
       "answer": "C"
     },
     {
+      "no": 20,
       "question": "A number of factors ____ influenced the outcome of the project.",
       "options": {
         "A": "was",
@@ -3223,6 +3543,7 @@
       "answer": "B"
     },
     {
+      "no": 21,
       "question": "____ did she articulate her views that the audience sat in stunned silence.",
       "options": {
         "A": "So compellingly",
@@ -3233,6 +3554,7 @@
       "answer": "A"
     },
     {
+      "no": 22,
       "question": "The solution ____ remains controversial, despite earnest efforts.",
       "options": {
         "A": "still",
@@ -3243,6 +3565,7 @@
       "answer": "A"
     },
     {
+      "no": 23,
       "question": "She ____ in New York for five years now.",
       "options": {
         "A": "living",
@@ -3253,6 +3576,7 @@
       "answer": "C"
     },
     {
+      "no": 24,
       "question": "I will be visiting ____ Amazon rainforest next year.",
       "options": {
         "A": "a",
@@ -3263,6 +3587,7 @@
       "answer": "C"
     },
     {
+      "no": 25,
       "question": "If it rains tomorrow, I ____ my umbrella.",
       "options": {
         "A": "will bring",
@@ -3273,6 +3598,7 @@
       "answer": "A"
     },
     {
+      "no": 26,
       "question": "He has a ____ attitude towards his colleagues, making the workplace enjoyable.",
       "options": {
         "A": "negative",
@@ -3283,6 +3609,7 @@
       "answer": "C"
     },
     {
+      "no": 27,
       "question": "They ____ each other for over a decade when they finally met.",
       "options": {
         "A": "have known",
@@ -3293,6 +3620,7 @@
       "answer": "B"
     },
     {
+      "no": 28,
       "question": "The weather was ____ yesterday, but today it feels quite chilly.",
       "options": {
         "A": "warm",
@@ -3303,6 +3631,7 @@
       "answer": "A"
     },
     {
+      "no": 29,
       "question": "She has a ____ interest in classical literature and often discusses it passionately.",
       "options": {
         "A": "profound",
@@ -3313,6 +3642,7 @@
       "answer": "A"
     },
     {
+      "no": 30,
       "question": "The author's style is considered quite ____, often leaving readers enthralled.",
       "options": {
         "A": "challenging",
@@ -3323,6 +3653,7 @@
       "answer": "B"
     },
     {
+      "no": 31,
       "question": "She has ____ unique perspective on the issue.",
       "options": {
         "A": "a",
@@ -3333,6 +3664,7 @@
       "answer": "A"
     },
     {
+      "no": 32,
       "question": "The hypothesis was ____ untenable, collapsing under peer review.",
       "options": {
         "A": "utterly",
@@ -3343,6 +3675,7 @@
       "answer": "A"
     },
     {
+      "no": 33,
       "question": "The initial experiment failed. ____, the team learned valuable lessons.",
       "options": {
         "A": "However",
@@ -3353,6 +3686,7 @@
       "answer": "A"
     },
     {
+      "no": 34,
       "question": "The witness ____ having been near the scene that night.",
       "options": {
         "A": "relied",
@@ -3363,6 +3697,7 @@
       "answer": "B"
     },
     {
+      "no": 35,
       "question": "A group of students ____ planning to go to the beach now.",
       "options": {
         "A": "be",
@@ -3373,6 +3708,7 @@
       "answer": "D"
     },
     {
+      "no": 36,
       "question": "He deeply ____ for not visiting his grandfather before he passed away.",
       "options": {
         "A": "avoided",
@@ -3383,6 +3719,7 @@
       "answer": "B"
     },
     {
+      "no": 37,
       "question": "She usually ____ breakfast at 7 AM.",
       "options": {
         "A": "eat",
@@ -3393,6 +3730,7 @@
       "answer": "B"
     },
     {
+      "no": 38,
       "question": "If I ____ you, I would have seized that opportunity immediately.",
       "options": {
         "A": "am",
@@ -3403,6 +3741,7 @@
       "answer": "B"
     },
     {
+      "no": 39,
       "question": "Neither of the candidates ____ very experienced in this field.",
       "options": {
         "A": "is",
@@ -3413,6 +3752,7 @@
       "answer": "A"
     },
     {
+      "no": 40,
       "question": "____ had such data been accessible to researchers outside elite institutions.",
       "options": {
         "A": "Never before",
@@ -3423,6 +3763,7 @@
       "answer": "A"
     },
     {
+      "no": 41,
       "question": "The data was analysed ____, yielding insights that revolutionized the field.",
       "options": {
         "A": "exhaustively",
@@ -3433,6 +3774,7 @@
       "answer": "A"
     },
     {
+      "no": 42,
       "question": "The study focuses ____ the relationship between diet and mental health.",
       "options": {
         "A": "in",
@@ -3443,6 +3785,7 @@
       "answer": "C"
     },
     {
+      "no": 43,
       "question": "She was feeling quite ____ after working late into the night.",
       "options": {
         "A": "content",
@@ -3453,6 +3796,7 @@
       "answer": "B"
     },
     {
+      "no": 44,
       "question": "The youngest runner finished the race ____, surprising all the coaches.",
       "options": {
         "A": "quick",
@@ -3463,6 +3807,7 @@
       "answer": "C"
     },
     {
+      "no": 45,
       "question": "After the bitter quarrel, he felt a sense of ____ for losing temper.",
       "options": {
         "A": "lethargy",
@@ -3473,6 +3818,7 @@
       "answer": "B"
     },
     {
+      "no": 46,
       "question": "His performance was considered ____ compared to the others, who excelled.",
       "options": {
         "A": "brilliant",
@@ -3483,6 +3829,7 @@
       "answer": "D"
     },
     {
+      "no": 47,
       "question": "Despite the harsh weather, the team remained ____ in their effort to complete the project.",
       "options": {
         "A": "fearful",
@@ -3493,6 +3840,7 @@
       "answer": "D"
     },
     {
+      "no": 48,
       "question": "She had asked them ____ interrupt her during the presentation.",
       "options": {
         "A": "not",
@@ -3503,6 +3851,7 @@
       "answer": "C"
     },
     {
+      "no": 49,
       "question": "He spoke ____, avoiding any terminology that might escalate tensions.",
       "options": {
         "A": "measured",
@@ -3513,6 +3862,7 @@
       "answer": "B"
     },
     {
+      "no": 50,
       "question": "The team's ____ was evident in the way they played together and won.",
       "options": {
         "A": "difference",
@@ -3523,6 +3873,7 @@
       "answer": "B"
     },
     {
+      "no": 51,
       "question": "We are unhappy because the results of the experiment are ____ to our expectations.",
       "options": {
         "A": "contrary",
@@ -3533,6 +3884,7 @@
       "answer": "A"
     },
     {
+      "no": 52,
       "question": "____, the data strongly contradicts the initial hypothesis.",
       "options": {
         "A": "No sooner does",
@@ -3543,6 +3895,7 @@
       "answer": "D"
     },
     {
+      "no": 53,
       "question": "The collection of rare manuscripts ____ housed in the climate-controlled archive.",
       "options": {
         "A": "are",
@@ -3553,6 +3906,7 @@
       "answer": "D"
     },
     {
+      "no": 54,
       "question": "The intricate design ____ meticulous attention during manufacturing.",
       "options": {
         "A": "calls for",
@@ -3563,6 +3917,7 @@
       "answer": "A"
     },
     {
+      "no": 55,
       "question": "Each of the buildings ____ unique design.",
       "options": {
         "A": "have",
@@ -3573,6 +3928,7 @@
       "answer": "B"
     },
     {
+      "no": 56,
       "question": "The mineral deposits lie ____, beyond the reach of conventional mining.",
       "options": {
         "A": "subterranean",
@@ -3583,6 +3939,7 @@
       "answer": "A"
     },
     {
+      "no": 57,
       "question": "It was ____ honour to meet the author.",
       "options": {
         "A": "a",
@@ -3593,6 +3950,7 @@
       "answer": "B"
     },
     {
+      "no": 58,
       "question": "The concert was so ____ that many people were moved to tears.",
       "options": {
         "A": "chaotic",
@@ -3603,6 +3961,7 @@
       "answer": "B"
     },
     {
+      "no": 59,
       "question": "The novel is known for its ____ style, which contrasts sharply with the author's earlier complex work.",
       "options": {
         "A": "simple",
@@ -3613,6 +3972,7 @@
       "answer": "A"
     },
     {
+      "no": 60,
       "question": "She ____ her initial enthusiasm, giving her team a positive outlook.",
       "options": {
         "A": "gave up",
@@ -3623,6 +3983,7 @@
       "answer": "B"
     },
     {
+      "no": 61,
       "question": "Her final exam results were ____ surprising, even to her parents.",
       "options": {
         "A": "meticulously",
@@ -3633,6 +3994,7 @@
       "answer": "D"
     },
     {
+      "no": 62,
       "question": "The pair of shoes ____ on sale at the store.",
       "options": {
         "A": "is",
@@ -3643,6 +4005,7 @@
       "answer": "A"
     },
     {
+      "no": 63,
       "question": "They ____ the Asia Cup trophy in 1993.",
       "options": {
         "A": "win",
@@ -3653,6 +4016,7 @@
       "answer": "C"
     },
     {
+      "no": 64,
       "question": "The researchers conducted an experiment ____ the effects of climate change.",
       "options": {
         "A": "in",
@@ -3663,6 +4027,7 @@
       "answer": "B"
     },
     {
+      "no": 65,
       "question": "Neither the manager [nor] his assistant [were] aware of the new regulations, and this [caused] significant confusion [among] the staff.",
       "options": {
         "A": "nor",
@@ -3673,6 +4038,7 @@
       "answer": "B"
     },
     {
+      "no": 66,
       "question": "[If] I had [been] rich in my youth, I [will] have [bought] a car.",
       "options": {
         "A": "If",
@@ -3683,6 +4049,7 @@
       "answer": "C"
     },
     {
+      "no": 67,
       "question": "Everyone [feel] a great [sense of] elation [when] one [gets] a dream job.",
       "options": {
         "A": "feel",
@@ -3693,6 +4060,7 @@
       "answer": "A"
     },
     {
+      "no": 68,
       "question": "Immigration rules [has become] so stringent [that] visa verification [happens] at multiple levels before a passenger [is given] entry.",
       "options": {
         "A": "has become",
@@ -3703,6 +4071,7 @@
       "answer": "A"
     },
     {
+      "no": 69,
       "question": "The committee, which [has reached] a decision, [are] now preparing [their] official report [for publication].",
       "options": {
         "A": "which",
@@ -3713,6 +4082,7 @@
       "answer": "C"
     },
     {
+      "no": 70,
       "question": "Not only [does] the rain ruin the picnic, [but also] the wind made [it impossible] to set up the tent [in the slope].",
       "options": {
         "A": "does",
@@ -3723,6 +4093,7 @@
       "answer": "A"
     },
     {
+      "no": 71,
       "question": "(P) in her writing (Q) significant improvements (R) over the years (S) she has made",
       "options": {
         "A": "SQPR",
@@ -3733,6 +4104,7 @@
       "answer": "A"
     },
     {
+      "no": 72,
       "question": "(P) has been (Q) reading romantic novels (R) and going to sleep (S) her habit",
       "options": {
         "A": "SPRQ",
@@ -3743,6 +4115,7 @@
       "answer": "C"
     },
     {
+      "no": 73,
       "question": "(P) my sister (Q) likes to bake (R) on weekends (S) cookies",
       "options": {
         "A": "PQSR",
@@ -3753,6 +4126,7 @@
       "answer": "A"
     },
     {
+      "no": 74,
       "question": "(P) the team (Q) won the championship (R) when they (S) was ecstatic",
       "options": {
         "A": "PSRQ",
@@ -3763,6 +4137,7 @@
       "answer": "A"
     },
     {
+      "no": 75,
       "question": "(P) she (Q) enjoys hiking (R) with her friends (S) and partying",
       "options": {
         "A": "PSQR",
@@ -3773,6 +4148,7 @@
       "answer": "B"
     },
     {
+      "no": 76,
       "question": "(P) last semester (Q) I took (R) a course (S) on environmental science",
       "options": {
         "A": "QPSR",
@@ -3783,6 +4159,7 @@
       "answer": "C"
     },
     {
+      "no": 77,
       "question": "(P) modern technology (Q) the complexities of (R) understands (S) not everyone",
       "options": {
         "A": "SRQP",
@@ -3793,6 +4170,7 @@
       "answer": "A"
     },
     {
+      "no": 78,
       "question": "(P) their dinner (Q) went to the park (R) after finishing (S) her friends",
       "options": {
         "A": "RSQP",
@@ -3803,6 +4181,7 @@
       "answer": "C"
     },
     {
+      "no": 79,
       "question": "(P) after five years of research (Q) by her (R) was discovered (S) the cure",
       "options": {
         "A": "SPQR",
@@ -3813,6 +4192,7 @@
       "answer": "D"
     },
     {
+      "no": 80,
       "question": "(P) motivated the team (Q) to enhance their performance (R) by their coach (S) the talk",
       "options": {
         "A": "PRQS",
@@ -3823,6 +4203,7 @@
       "answer": "B"
     },
     {
+      "no": 81,
       "question": "(P) a vivid description (Q) painted (R) the author (S) of the scene",
       "options": {
         "A": "RSQP",
@@ -3833,6 +4214,7 @@
       "answer": "B"
     },
     {
+      "no": 82,
       "question": "(P) at the conference (Q) experts will discuss (R) the recent findings (S) on climate change",
       "options": {
         "A": "QRSP",
@@ -3843,6 +4225,7 @@
       "answer": "A"
     },
     {
+      "no": 83,
       "question": "(P) to travel abroad (Q) he decided (R) for the treatment (S) of his son",
       "options": {
         "A": "PSQR",
@@ -3853,6 +4236,7 @@
       "answer": "C"
     },
     {
+      "no": 84,
       "question": "(P) a new laptop (Q) for his school (R) the teacher bought (S) yesterday",
       "options": {
         "A": "RSQP",
@@ -3863,6 +4247,7 @@
       "answer": "B"
     },
     {
+      "no": 85,
       "question": "(P) However, the new policy is designed to benefit everyone in the long run. (Q) It is aimed to increase efficiency in the office. (R) Recently, the company announced a new incentive policy. (S) Initially, the clerks are likely to face a few challenges.",
       "options": {
         "A": "RPQS",
@@ -3873,6 +4258,7 @@
       "answer": "B"
     },
     {
+      "no": 86,
       "question": "(P) However, critics argue it stifles artistic freedom and innovation. (Q) The film industry relies heavily on established franchises and sequels. (R) This strategy minimizes financial risk for studios. (S) Audiences often show strong loyalty to familiar characters and stories.",
       "options": {
         "A": "PRQS",
@@ -3883,6 +4269,7 @@
       "answer": "D"
     },
     {
+      "no": 87,
       "question": "(P) The strategy was promising and showed significant results. (Q) So, the management decided to expand the trial to more regions. (R) A new marketing strategy was piloted in select regions. (S) Customer feedback during the pilot was overwhelmingly positive.",
       "options": {
         "A": "QRPS",
@@ -3893,6 +4280,7 @@
       "answer": "C"
     },
     {
+      "no": 88,
       "question": "(P) This influx strained local infrastructure and resources. (Q) The scenic valley became a major tourist destination. (R) Consequently, authorities implemented visitor quotas. (S) Its popularity surged after a viral social media campaign.",
       "options": {
         "A": "PRQS",
@@ -3903,6 +4291,7 @@
       "answer": "D"
     },
     {
+      "no": 89,
       "question": "(P) This lack of evidence led to the case being dismissed. (Q) The investigation uncovered several inconsistencies in the testimony. (R) Some people raised serious allegations against the official. (S) Forensic analysis also failed to corroborate the claims.",
       "options": {
         "A": "RQSP",
@@ -3913,6 +4302,7 @@
       "answer": "A"
     },
     {
+      "no": 90,
       "question": "(P) This decentralization enhances security and transparency. (Q) Blockchain technology operates on a distributed ledger system. (R) Each participant in the network holds a copy of the ledger. (S) Transactions are recorded simultaneously across multiple nodes.",
       "options": {
         "A": "SPQR",
@@ -3923,6 +4313,7 @@
       "answer": "C"
     },
     {
+      "no": 91,
       "question": "What international curriculum is mentioned as being promoted by globalization?",
       "passage": "Globalization has reshaped education by enabling access to a vast array of resources and facilitating communication among students worldwide. Students can now interact with peers and educators across the globe, learning from diverse perspectives. This connection fosters a greater understanding of global issues and cultural differences. Additionally, globalization promotes the adoption of international curriculums, such as the International Baccalaureate (IB), which are designed to cultivate skills needed in a global workforce. However, this shift can also lead to a neglect of local educational values and content, potentially diluting cultural identities. The increasing reliance on technology further complicates this landscape, as students must navigate online learning environments while developing critical thinking skills. Overall, while globalization enhances educational opportunities and cross-cultural exchanges, it also poses challenges that stakeholders must address to preserve local cultures and maintain educational integrity.",
       "options": {
@@ -3934,6 +4325,7 @@
       "answer": "C"
     },
     {
+      "no": 92,
       "question": "What challenge does globalization pose to local education according to the passage?",
       "passage": "Globalization has reshaped education by enabling access to a vast array of resources and facilitating communication among students worldwide. Students can now interact with peers and educators across the globe, learning from diverse perspectives. This connection fosters a greater understanding of global issues and cultural differences. Additionally, globalization promotes the adoption of international curriculums, such as the International Baccalaureate (IB), which are designed to cultivate skills needed in a global workforce. However, this shift can also lead to a neglect of local educational values and content, potentially diluting cultural identities. The increasing reliance on technology further complicates this landscape, as students must navigate online learning environments while developing critical thinking skills. Overall, while globalization enhances educational opportunities and cross-cultural exchanges, it also poses challenges that stakeholders must address to preserve local cultures and maintain educational integrity.",
       "options": {
@@ -3945,6 +4337,7 @@
       "answer": "D"
     },
     {
+      "no": 93,
       "question": "What critical skill must students develop while navigating online learning environments?",
       "passage": "Globalization has reshaped education by enabling access to a vast array of resources and facilitating communication among students worldwide. Students can now interact with peers and educators across the globe, learning from diverse perspectives. This connection fosters a greater understanding of global issues and cultural differences. Additionally, globalization promotes the adoption of international curriculums, such as the International Baccalaureate (IB), which are designed to cultivate skills needed in a global workforce. However, this shift can also lead to a neglect of local educational values and content, potentially diluting cultural identities. The increasing reliance on technology further complicates this landscape, as students must navigate online learning environments while developing critical thinking skills. Overall, while globalization enhances educational opportunities and cross-cultural exchanges, it also poses challenges that stakeholders must address to preserve local cultures and maintain educational integrity.",
       "options": {
@@ -3956,6 +4349,7 @@
       "answer": "A"
     },
     {
+      "no": 94,
       "question": "The overall effect the passage suggests globalization has on education is that it:",
       "passage": "Globalization has reshaped education by enabling access to a vast array of resources and facilitating communication among students worldwide. Students can now interact with peers and educators across the globe, learning from diverse perspectives. This connection fosters a greater understanding of global issues and cultural differences. Additionally, globalization promotes the adoption of international curriculums, such as the International Baccalaureate (IB), which are designed to cultivate skills needed in a global workforce. However, this shift can also lead to a neglect of local educational values and content, potentially diluting cultural identities. The increasing reliance on technology further complicates this landscape, as students must navigate online learning environments while developing critical thinking skills. Overall, while globalization enhances educational opportunities and cross-cultural exchanges, it also poses challenges that stakeholders must address to preserve local cultures and maintain educational integrity.",
       "options": {
@@ -3967,6 +4361,7 @@
       "answer": "C"
     },
     {
+      "no": 95,
       "question": "Globalization affected student interactions in education by:",
       "passage": "Globalization has reshaped education by enabling access to a vast array of resources and facilitating communication among students worldwide. Students can now interact with peers and educators across the globe, learning from diverse perspectives. This connection fosters a greater understanding of global issues and cultural differences. Additionally, globalization promotes the adoption of international curriculums, such as the International Baccalaureate (IB), which are designed to cultivate skills needed in a global workforce. However, this shift can also lead to a neglect of local educational values and content, potentially diluting cultural identities. The increasing reliance on technology further complicates this landscape, as students must navigate online learning environments while developing critical thinking skills. Overall, while globalization enhances educational opportunities and cross-cultural exchanges, it also poses challenges that stakeholders must address to preserve local cultures and maintain educational integrity.",
       "options": {
@@ -3978,6 +4373,7 @@
       "answer": "B"
     },
     {
+      "no": 96,
       "question": "What unique demographic focus is cited in Odisha's grassroots sports strategy?",
       "passage": "The State of Odisha has emerged as a pivotal force in Indian sports, primarily through its transformative investments in hockey. Hosting the 2018 Men's Hockey World Cup in Bhubaneswar and Rourkela—the latter featuring the world's largest hockey stadium—signalled its infrastructural ambition. The state government's corporate patronage, notably via PSUs like Odisha Mining Corporation, funds elite athlete development, including Olympic medallists in hockey and athletics. Beyond infrastructure, Odisha pioneered grassroots talent identification in tribal regions, focusing on hockey, rugby, and weightlifting. Its holistic development model integrates sports science, education, and international coaching partnerships. However, critics note disproportionate hockey funding overshadows emerging disciplines like gymnastics. Odisha's sustained commitment positions it as an indispensable catalyst for India's sporting ascendancy.",
       "options": {
@@ -3989,6 +4385,7 @@
       "answer": "C"
     },
     {
+      "no": 97,
       "question": "The hosting of the 2018 Men's Hockey World Cup specifically highlighted Odisha's advancement in which area?",
       "passage": "The State of Odisha has emerged as a pivotal force in Indian sports, primarily through its transformative investments in hockey. Hosting the 2018 Men's Hockey World Cup in Bhubaneswar and Rourkela—the latter featuring the world's largest hockey stadium—signalled its infrastructural ambition. The state government's corporate patronage, notably via PSUs like Odisha Mining Corporation, funds elite athlete development, including Olympic medallists in hockey and athletics. Beyond infrastructure, Odisha pioneered grassroots talent identification in tribal regions, focusing on hockey, rugby, and weightlifting. Its holistic development model integrates sports science, education, and international coaching partnerships. However, critics note disproportionate hockey funding overshadows emerging disciplines like gymnastics. Odisha's sustained commitment positions it as an indispensable catalyst for India's sporting ascendancy.",
       "options": {
@@ -4000,6 +4397,7 @@
       "answer": "A"
     },
     {
+      "no": 98,
       "question": "What sporting discipline is emphasized as receiving more investment compared to emerging fields like gymnastics?",
       "passage": "The State of Odisha has emerged as a pivotal force in Indian sports, primarily through its transformative investments in hockey. Hosting the 2018 Men's Hockey World Cup in Bhubaneswar and Rourkela—the latter featuring the world's largest hockey stadium—signalled its infrastructural ambition. The state government's corporate patronage, notably via PSUs like Odisha Mining Corporation, funds elite athlete development, including Olympic medallists in hockey and athletics. Beyond infrastructure, Odisha pioneered grassroots talent identification in tribal regions, focusing on hockey, rugby, and weightlifting. Its holistic development model integrates sports science, education, and international coaching partnerships. However, critics note disproportionate hockey funding overshadows emerging disciplines like gymnastics. Odisha's sustained commitment positions it as an indispensable catalyst for India's sporting ascendancy.",
       "options": {
@@ -4011,6 +4409,7 @@
       "answer": "B"
     },
     {
+      "no": 99,
       "question": "How does the passage characterize the state government's role in funding elite athletes?",
       "passage": "The State of Odisha has emerged as a pivotal force in Indian sports, primarily through its transformative investments in hockey. Hosting the 2018 Men's Hockey World Cup in Bhubaneswar and Rourkela—the latter featuring the world's largest hockey stadium—signalled its infrastructural ambition. The state government's corporate patronage, notably via PSUs like Odisha Mining Corporation, funds elite athlete development, including Olympic medallists in hockey and athletics. Beyond infrastructure, Odisha pioneered grassroots talent identification in tribal regions, focusing on hockey, rugby, and weightlifting. Its holistic development model integrates sports science, education, and international coaching partnerships. However, critics note disproportionate hockey funding overshadows emerging disciplines like gymnastics. Odisha's sustained commitment positions it as an indispensable catalyst for India's sporting ascendancy.",
       "options": {
@@ -4022,6 +4421,7 @@
       "answer": "D"
     },
     {
+      "no": 100,
       "question": "Which aspect of Odisha's sports model is explicitly described as \"holistic\"?",
       "passage": "The State of Odisha has emerged as a pivotal force in Indian sports, primarily through its transformative investments in hockey. Hosting the 2018 Men's Hockey World Cup in Bhubaneswar and Rourkela—the latter featuring the world's largest hockey stadium—signalled its infrastructural ambition. The state government's corporate patronage, notably via PSUs like Odisha Mining Corporation, funds elite athlete development, including Olympic medallists in hockey and athletics. Beyond infrastructure, Odisha pioneered grassroots talent identification in tribal regions, focusing on hockey, rugby, and weightlifting. Its holistic development model integrates sports science, education, and international coaching partnerships. However, critics note disproportionate hockey funding overshadows emerging disciplines like gymnastics. Odisha's sustained commitment positions it as an indispensable catalyst for India's sporting ascendancy.",
       "options": {

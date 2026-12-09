@@ -1,8 +1,8 @@
 """Export every past question of every paper as plain JSON into pyq-json/.
 
 One file per paper: ga.json, reasoning.json, maths.json, english.json, odia.json.
-Shape: {"2018": [{"question": ..., "options": {"A".."D"}, "answer": "A"}, ...], ...}
-Questions are in paper order. Maths is numbered 51-100 in the paper (Paper II, part B).
+Shape: {"2018": [{"no": 1, "question": ..., "options": {"A".."D"}, "answer": "A"}, ...], ...}
+"no" is the question number printed in the paper (Maths runs 51-100: Paper II, part B).
 Only where a question cannot be answered without it:
   "passage": the reading passage (English, Odia)
   "figure":  picture file(s) in pyq-json/figures/ (Reasoning)
@@ -97,7 +97,7 @@ for d in sorted(D, key=lambda d: (d["p"], d["y"], d["q"])):
     s = fix.get("question", s)
     opts = [fix.get(k, o) for k, o in zip("ABCD", opts)]
     ans = fix.get("answer", ans)
-    q = {"question": s}
+    q = {"no": n, "question": s}
     if "g" in d:
         q["passage"] = PG[d["g"]]
     if "i" in d:
