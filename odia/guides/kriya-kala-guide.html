@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="or"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>କ୍ରିୟା ଓ କାଳ · ଓଡ଼ିଆ ବ୍ୟାକରଣ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&family=Noto+Sans:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#fff;--side:#f8f7f4;--fg:#1d1c1a;--muted:#6f6b64;--line:#e7e4de;--soft:#f3f1ec;
+  --accent:#b4501c;--accent-soft:#fbefe7;--ok:#17804a;--ok-soft:#e9f6ee;--warn:#a26106;--warn-soft:#fdf5e4;
+  --red:#b42318;--tip:#1e6b5c;--tip-soft:#e8f4f1;
+  --f:"Noto Sans Oriya","Noto Sans",system-ui,sans-serif;--f-mono:ui-monospace,"SF Mono",Menlo,monospace;
+  /* names the draw-mode rail (ink_draw.css) expects */
+  --blue:var(--accent);--blue-soft:var(--accent-soft);--paper:#fff;--grid:#f1eee8;--rule:var(--line);--f-pixel:var(--f-mono)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16.5px/1.8 var(--f);overflow-x:hidden}
+a{color:var(--accent);text-decoration:none}
+.top{position:sticky;top:0;z-index:30;height:52px;display:flex;align-items:center;gap:12px;padding:0 20px;
+  background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+.brand{font-weight:700;font-size:16px}
+.brand i{font-style:normal;color:var(--accent)}
+.top .sub{color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#navbtn{display:none;font:600 14px var(--f);border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 12px;color:var(--fg);cursor:pointer}
+.wrap{display:flex;align-items:flex-start;max-width:1180px;margin:0 auto}
+#nav{position:sticky;top:52px;flex:0 0 270px;height:calc(100vh - 52px);overflow-y:auto;padding:22px 14px 40px 20px;
+  border-right:1px solid var(--line);background:var(--side)}
+#nav .nh{font-size:12px;color:var(--muted);font-weight:600;padding:0 10px 8px}
+#nav a{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 10px;border-radius:7px;
+  color:var(--fg);font-size:14.5px;line-height:1.5}
+#nav a:hover{background:var(--soft)}
+#nav a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.nc{flex:none;font-size:12px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:20px;padding:0 8px;line-height:1.6}
+#nav a.on .nc{border-color:transparent}
+main{flex:1;min-width:0}
+.col{max-width:780px;margin:0 auto;padding:28px 40px 80px}
+section{padding-top:18px;scroll-margin-top:60px}
+section + section{border-top:1px solid var(--line);margin-top:44px;padding-top:40px}
+.crumb{font-size:13px;color:var(--muted)}
+h1{font-size:38px;line-height:1.3;margin:6px 0 4px;letter-spacing:-.01em}
+.meta{color:var(--muted);font-size:14px;margin:0 0 26px}
+.eb{font-size:13px;color:var(--accent);font-weight:600}
+h2{font-size:28px;line-height:1.35;margin:2px 0 14px}
+h3{font-size:20px;line-height:1.4;margin:34px 0 8px}
+p{margin:0 0 14px}
+ul{margin:0 0 16px;padding-left:22px}
+li{margin:4px 0}
+strong{font-weight:700}
+code{font-family:var(--f);font-size:.95em;background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:1px 6px;white-space:normal}
+.fx{margin:8px 0 12px}
+.fx code{display:inline-block;font-size:1.02em;padding:4px 12px;background:#fff;border-color:#d9d4ca;box-shadow:0 1px 0 var(--line)}
+.small{font-size:13.5px;color:var(--muted)}
+.pyq{display:inline-block;font-size:12px;line-height:1.5;font-weight:600;color:var(--accent);background:var(--accent-soft);
+  border-radius:20px;padding:0 8px;margin:0 2px;white-space:nowrap;vertical-align:1px}
+.chk{display:inline-block;font:700 10.5px/1.6 var(--f-mono);letter-spacing:.06em;color:#fff;background:var(--red);border-radius:4px;padding:0 5px;margin:0 4px;vertical-align:1px}
+.chkn{color:var(--red);font-size:.92em}
+.tw{margin:12px 0 18px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.6}
+th{background:var(--soft);text-align:left;font-weight:600;color:#3d3a35}
+th,td{padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:break-word}
+tr:last-child td{border-bottom:0}
+td.n,th.n{text-align:right;white-space:nowrap}
+.co{margin:16px 0 20px;border:1px solid var(--line);border-left:4px solid var(--muted);border-radius:8px;padding:12px 16px 2px;background:var(--soft)}
+.co.warn{border-left-color:var(--warn);background:var(--warn-soft);border-color:#f2e2bd}
+.co.tip{border-left-color:var(--tip);background:var(--tip-soft);border-color:#cfe6e0}
+.co.key{border-left-color:var(--accent);background:var(--accent-soft);border-color:#f2d9c9}
+.coh{font-weight:700;margin-bottom:4px}
+.cok{display:inline-block;font-size:12px;font-weight:600;color:var(--muted);margin-right:8px}
+.co.warn .cok{color:var(--warn)}.co.tip .cok{color:var(--tip)}.co.key .cok{color:var(--accent)}
+.co p{margin:0 0 10px}
+.pq{margin:16px 0 20px;border:1px solid var(--line);border-radius:10px;background:var(--side);padding:12px 16px 12px}
+.pqh{display:flex;gap:8px;align-items:center;margin-bottom:4px}
+.pqy{font-size:12.5px;font-weight:600;color:var(--muted)}
+.pqnv{font-size:12px;font-weight:600;color:var(--red);border:1px solid var(--red);border-radius:20px;padding:0 7px}
+.pqs{font-weight:600;margin:0 0 8px}
+.pqo{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.pqo li{margin:0;display:flex;gap:8px;align-items:baseline;background:#fff;border:1px solid var(--line);border-radius:7px;padding:4px 10px;font-size:15px;line-height:1.55}
+.pql{flex:none;font-size:12.5px;color:var(--muted);font-weight:600}
+.pqo li.ok{border-color:#9fd3b4;background:var(--ok-soft)}
+.pqo li.ok::after{content:"✓";margin-left:auto;padding-left:6px;color:var(--ok);font-weight:700}
+.checks{margin:26px 0 8px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.checksh{background:var(--soft);font-weight:700;font-size:15px;padding:8px 16px;border-bottom:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+details:last-child{border-bottom:0}
+summary{cursor:pointer;padding:9px 16px 9px 38px;position:relative;list-style:none;font-size:15.5px}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";position:absolute;left:16px;top:18px;width:7px;height:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(-45deg);transition:transform .15s}
+details[open] summary::before{transform:rotate(45deg);top:15px}
+details p{margin:0;padding:0 16px 12px 38px;color:#2f5b3f}
+.likely{display:inline-block;font-size:11.5px;font-weight:600;color:var(--tip);background:var(--tip-soft);border-radius:20px;padding:0 8px;margin-right:8px;vertical-align:1px}
+.pn{display:flex;gap:12px;margin-top:34px}
+.pn a{flex:1;border:1px solid var(--line);border-radius:10px;padding:10px 14px;color:var(--fg);font-weight:600;font-size:15px;line-height:1.5}
+.pn a:hover{border-color:var(--accent)}
+.pn span{display:block;font-size:12px;color:var(--muted);font-weight:400}
+.pn .nx{text-align:right}
+.pn .pv:only-child{flex:0 1 50%}
+.pn .nx:only-child{margin-left:auto;flex:0 1 50%}
+footer{margin-top:50px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+@media (max-width:900px){
+  #navbtn{display:block}
+  #nav{position:fixed;left:0;top:52px;z-index:29;width:min(300px,86vw);transform:translateX(-105%);transition:transform .2s;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+  #nav.open{transform:none}
+  .col{padding:20px 18px 70px}
+  h1{font-size:31px}h2{font-size:24px}h3{font-size:18.5px}
+}
+@media (max-width:520px){
+  body{font-size:16px}
+  .top{padding:0 12px;gap:10px}
+  .top .sub{display:none}
+  .pqo{grid-template-columns:1fr}
+  th,td{padding:7px 8px}
+  table{font-size:14px}
+  .pn{flex-direction:column}
+  .pn .pv:only-child,.pn .nx:only-child{flex:1}
+}
+
+/* ---------- pen-tablet drawing mode (tools/ink_draw.js) ---------- */
+#inkl{position:absolute;left:0;top:0;width:0;height:0;z-index:25;pointer-events:none;mix-blend-mode:multiply}
+.inkt{position:absolute;left:0;pointer-events:none}
+#inki{position:fixed;inset:0;z-index:26;pointer-events:none}
+body.drawing main{-webkit-user-select:none;user-select:none}
+
+/* the rail, snapped to the right edge */
+#ink{position:fixed;z-index:40;right:env(safe-area-inset-right,0px);top:50%;transform:translateY(-50%);
+  font-family:var(--f-mono);color:var(--muted)}
+#ink button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#ink svg{width:18px;height:18px;fill:none;stroke:var(--blue);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;display:block}
+.igrid{background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+
+/* closed: a slim tab with a vertical label, like the FIG_ labels */
+#ink .itab{display:flex;flex-direction:column;align-items:center;gap:10px;width:34px;padding:12px 0 14px;
+  border:1px dashed var(--blue);border-right:0;background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+#ink .itab:hover{background-color:var(--blue-soft)}
+.iv{writing-mode:vertical-rl;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+#ink.open .itab{display:none}
+
+/* open: the tool panel */
+.ipanel{display:none;width:62px;max-height:calc(100vh - 24px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;
+  border:1px solid var(--fg);border-right:0;background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.ipanel::-webkit-scrollbar{display:none}
+#ink.open .ipanel{display:block}
+.ihead{display:flex;align-items:center;justify-content:space-between;padding:7px 6px 6px 9px;background:var(--fg)}
+.ihead .ik{color:#fff;font-family:var(--f-pixel);font-size:11px;letter-spacing:.04em;padding:0}
+#ink .ix svg{stroke:#fff;width:14px;height:14px}
+#ink .ix{padding:2px}
+.ig{padding:8px 0 9px;border-top:1px dotted var(--muted);display:flex;flex-direction:column;align-items:center;gap:6px}
+.ihead + .ig{border-top:0}
+.ik{font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.isws{display:flex;flex-direction:column;align-items:center;gap:7px}
+#ink .isw{width:20px;height:20px;border-radius:50%;background:var(--sw);box-shadow:0 0 0 1px var(--paper),0 0 0 2px var(--rule)}
+#ink .isw.hi{width:30px;height:11px;border-radius:0;opacity:.8}
+#ink .isw[aria-pressed="true"]{box-shadow:0 0 0 2px var(--paper),0 0 0 3px var(--blue)}
+.itools{gap:2px}
+#ink .itool{display:flex;flex-direction:column;align-items:center;gap:3px;width:52px;padding:6px 0 5px;border:1px solid transparent}
+#ink .itool:hover{border-color:var(--rule);background:var(--paper)}
+#ink .itool[aria-pressed="true"]{border-color:var(--blue);background:var(--blue-soft);color:var(--blue)}
+.il{font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+@media (max-height:520px){.ig{padding:5px 0 6px;gap:4px}.isws{gap:5px}#ink .itool{padding:4px 0 3px}}
+@media print{#ink,#inkl,#inki{display:none}}
+</style></head>
+<body>
+<header class="top"><button id="navbtn" aria-expanded="false" aria-controls="nav">ସୂଚୀ</button><div class="brand">କ୍ରିୟା <i>ଓ</i> କାଳ</div><span class="sub">ଓଡ଼ିଆ ବ୍ୟାକରଣ · ପୂର୍ବ ପ୍ରଶ୍ନ ୨୦୧୮–୨୦୨୫</span></header>
+<div class="wrap">
+<nav id="nav"><div class="nh">ସୂଚୀପତ୍ର</div><a href="#start">ଆରମ୍ଭ</a><a href="#gathana">୧. କ୍ରିୟାପଦର ଗଠନ<span class="nc">୭</span></a><a href="#dhatu">୨. ଧାତୁର ପ୍ରକାର<span class="nc">୧୧</span></a><a href="#bibhakti">୩. ବିଭକ୍ତି: ପୁରୁଷ ଓ ବଚନ<span class="nc">୬</span></a><a href="#samapika">୪. ସମାପିକା ଓ ଅସମାପିକା<span class="nc">୧୪</span></a><a href="#prakara">୫. ଗଠନ ଅନୁସାରେ କ୍ରିୟା<span class="nc">୧୮</span></a><a href="#namadhatu">୬. ନାମଧାତୁ<span class="nc">୮</span></a><a href="#prerana">୭. ପ୍ରେରଣାର୍ଥକ କ୍ରିୟା<span class="nc">୬</span></a><a href="#karma">୮. ସକର୍ମକ, ଅକର୍ମକ, ଦ୍ୱିକର୍ମକ<span class="nc">୭</span></a><a href="#nasti">୯. ନାସ୍ତ୍ୟର୍ଥକ କ୍ରିୟା<span class="nc">୭</span></a><a href="#kala">୧୦. କାଳ<span class="nc">୨୪</span></a><a href="#sesa">୧୧. ଶେଷ ସପ୍ତାହ</a></nav>
+<main><div class="col">
+<section id="start"><div class="crumb">ଓଡ଼ିଆ ପତ୍ର / ବ୍ୟାକରଣ / କ୍ରିୟା</div><h1>କ୍ରିୟା ଓ କାଳ</h1><p class="meta">ପୂର୍ବ ପ୍ରଶ୍ନ ୧୦୮ · ଅଧ୍ୟାୟ ୧୧ · ପଢ଼ିବା ପ୍ରାୟ ୩୦ ମିନିଟ୍</p><div class="eb">ଏହି ମାର୍ଗଦର୍ଶିକା ବିଷୟରେ</div><h2>ଆରମ୍ଭ</h2><p><strong>କ୍ରିୟା</strong> ହେଉଛି ଓଡ଼ିଆ ପତ୍ରର ସବୁଠୁ ବଡ଼ ବ୍ୟାକରଣ ବିଷୟ। ୨୦୧୮, ୨୦୨୧ ଓ ୨୦୨୫ର ତିନି ପତ୍ରରେ କ୍ରିୟା ଉପରେ <strong>୮୬ଟି</strong> ଏବଂ କାଳ ଉପରେ <strong>୨୨ଟି</strong> ପ୍ରଶ୍ନ ଆସିଛି। ମୋଟ <strong>୧୦୮ଟି</strong> ପ୍ରଶ୍ନ। ତିନି ପତ୍ରର ୩୦୦ ପ୍ରଶ୍ନ ମଧ୍ୟରୁ ପ୍ରତି ତିନିଟିରେ ଗୋଟିଏରୁ ଅଧିକ ପ୍ରଶ୍ନ ଏହି ଦୁଇ ବିଷୟରୁ।</p><p>କାଳ (ସମୟ) କ୍ରିୟାର ହିଁ ଏକ ଅଂଶ। ତେଣୁ ଏଠାରେ ଦୁହେଁ ଏକାଠି ଅଛନ୍ତି। ପ୍ରଶ୍ନଗୁଡ଼ିକ ଲମ୍ବା ଉତ୍ତର ଚାହାନ୍ତି ନାହିଁ। ସେମାନେ ଚାହାନ୍ତି <strong>ଠିକ୍ ନାମ, ଛୋଟ ନିୟମ ଓ ଗୋଟିଏ ଉଦାହରଣ</strong>। ତେଣୁ ପ୍ରତି ଅଧ୍ୟାୟରେ ନିୟମଟି ସରଳ ଭାଷାରେ, ତା’ପରେ ପରୀକ୍ଷାରେ ଆସିଥିବା ପ୍ରଶ୍ନ, ଶେଷରେ ନିଜକୁ ପରଖିବା ପାଇଁ ଛୋଟ ପ୍ରଶ୍ନ ଅଛି।</p><h3>ଅଧ୍ୟାୟ ଓ ପ୍ରଶ୍ନ ସଂଖ୍ୟା</h3><div class="tw"><table class="ov"><thead><tr><th>ଅଧ୍ୟାୟ</th><th class="n">ପ୍ରଶ୍ନ</th><th class="n">୨୦୧୮ / ୨୦୨୧ / ୨୦୨୫</th></tr></thead><tbody><tr><td><a href="#gathana">୧. କ୍ରିୟାପଦର ଗଠନ</a></td><td class="n">୭</td><td class="n">୨ / ୩ / ୨</td></tr><tr><td><a href="#dhatu">୨. ଧାତୁର ପ୍ରକାର</a></td><td class="n">୧୧</td><td class="n">୧ / ୪ / ୬</td></tr><tr><td><a href="#bibhakti">୩. ବିଭକ୍ତି: ପୁରୁଷ ଓ ବଚନ</a></td><td class="n">୬</td><td class="n">୨ / ୧ / ୩</td></tr><tr><td><a href="#samapika">୪. ସମାପିକା ଓ ଅସମାପିକା</a></td><td class="n">୧୪</td><td class="n">୯ / ୩ / ୨</td></tr><tr><td><a href="#prakara">୫. ଗଠନ ଅନୁସାରେ କ୍ରିୟା</a></td><td class="n">୧୮</td><td class="n">୧୦ / ୨ / ୬</td></tr><tr><td><a href="#namadhatu">୬. ନାମଧାତୁ</a></td><td class="n">୮</td><td class="n">୨ / ୩ / ୩</td></tr><tr><td><a href="#prerana">୭. ପ୍ରେରଣାର୍ଥକ କ୍ରିୟା</a></td><td class="n">୬</td><td class="n">୩ / ୧ / ୨</td></tr><tr><td><a href="#karma">୮. ସକର୍ମକ, ଅକର୍ମକ, ଦ୍ୱିକର୍ମକ</a></td><td class="n">୭</td><td class="n">୨ / ୪ / ୧</td></tr><tr><td><a href="#nasti">୯. ନାସ୍ତ୍ୟର୍ଥକ କ୍ରିୟା</a></td><td class="n">୭</td><td class="n">୫ / ୦ / ୨</td></tr><tr><td><a href="#kala">୧୦. କାଳ</a></td><td class="n">୨୪</td><td class="n">୧୪ / ୩ / ୭</td></tr></tbody></table></div><p class="small">କେତେକ ପ୍ରଶ୍ନ ଦୁଇ ଅଧ୍ୟାୟରେ ଆସିଛି, ତେଣୁ ଯୋଗଫଳ ୧୦୮ରୁ ଅଧିକ।</p><h3>ଏହାକୁ କିପରି ପଢ଼ିବେ</h3><ul><li><span class="pyq">୨୦୧୮ · ୩୮</span> ଭଳି ଚିହ୍ନର ଅର୍ଥ: ଏହି କଥା ୨୦୧୮ ପତ୍ରର ୩୮ ନମ୍ବର ପ୍ରଶ୍ନରେ ପଚରାଯାଇଥିଲା।</li><li>ଧୂସର ବାକ୍ସରେ ପୂରା ପ୍ରଶ୍ନ ଓ ଚାରିଟି ବିକଳ୍ପ ଦିଆଯାଇଛି। ସବୁଜ ଚିହ୍ନ ଥିବା ବିକଳ୍ପଟି ଉତ୍ତର।</li><li><span class="chk">CHECK</span><span class="chkn">ଉଦାହରଣ</span> ଚିହ୍ନ ଥିଲେ ସେହି ଉତ୍ତର ନିଶ୍ଚିତ ନୁହେଁ। ତାହାକୁ ପକ୍କା ତଥ୍ୟ ଭାବି ମନେ ରଖନ୍ତୁ ନାହିଁ।</li><li>ପ୍ରତି ଅଧ୍ୟାୟ ଶେଷରେ <strong>ନିଜକୁ ପରଖ</strong> ଅଛି। ପ୍ରଶ୍ନ ଉପରେ ଟିପିଲେ ଉତ୍ତର ଖୋଲିବ। <strong>ସମ୍ଭାବ୍ୟ</strong> ଲେଖାଥିବା ପ୍ରଶ୍ନ ଆଗକୁ ଆସିପାରେ ବୋଲି ଆମର ଅନୁମାନ।</li></ul><aside class="co note"><div class="coh"><span class="cok">ଟିପ୍ପଣୀ</span>ଉତ୍ତର କାହାର</div><p>ଏଠାରେ ଦିଆଯାଇଥିବା ସମସ୍ତ ଉତ୍ତର ଉଦ୍ୟମ IAS ପୁସ୍ତକର। ପୁସ୍ତକଟି ଅଧିକାଂଶ ସ୍ଥାନରେ OPSCର ସରକାରୀ ଉତ୍ତରମାଳା ଅନୁସରଣ କରିଛି। ଚାରିଟି ପ୍ରଶ୍ନକୁ OPSC <strong>ବାଦ୍</strong> (Not valued) କରିଛି। ସେଗୁଡ଼ିକର ଉତ୍ତର ପାଇଁ ସମୟ ନଷ୍ଟ କରନ୍ତୁ ନାହିଁ।</p></aside><aside class="co tip"><div class="coh"><span class="cok">ପରାମର୍ଶ</span>କେଉଁ କ୍ରମରେ ପଢ଼ିବେ</div><p>ପ୍ରଥମେ ଅଧ୍ୟାୟ ୧ (ଗଠନ), ତା’ପରେ ୫ (କ୍ରିୟାର ପ୍ରକାର) ଓ ୧୦ (କାଳ)। ଏହି ତିନିଟିରେ ସବୁଠୁ ଅଧିକ ପ୍ରଶ୍ନ। ତା’ପରେ ୨, ୩, ୪, ୬, ୭, ୮, ୯। ପରୀକ୍ଷା ପୂର୍ବ ସପ୍ତାହରେ କେବଳ ଅଧ୍ୟାୟ ୧୧।</p></aside><nav class="pn"><a class="nx" href="#gathana"><span>ପରବର୍ତ୍ତୀ</span>୧. କ୍ରିୟାପଦର ଗଠନ</a></nav></section>
+<section id="gathana"><div class="eb">ଧାତୁ · ବିକରଣ · ବିଭକ୍ତି</div><h2>୧. କ୍ରିୟାପଦର ଗଠନ</h2><p>ପ୍ରାୟ ସବୁ ପ୍ରଶ୍ନରେ ତିନିଟି ଛୋଟ ଶବ୍ଦ ବାରମ୍ବାର ଆସେ: <strong>ଧାତୁ</strong>, <strong>ବିକରଣ</strong> ଓ <strong>ବିଭକ୍ତି</strong>। ଏହି ତିନିଟି ବୁଝିଗଲେ ବାକି ଅଧ୍ୟାୟ ସହଜ ହୋଇଯିବ।</p><h3>ଧାତୁ: କ୍ରିୟାର ମୂଳ</h3><p>‘କରିଲା’, ‘ଖାଉଛି’, ‘ଦେଖିବ’ — ଏହି କ୍ରିୟାଗୁଡ଼ିକର ଶେଷ ଅଂଶ କାଢ଼ିଦେଲେ ଯାହା ବାକି ରହେ, ତାହା <strong>ଧାତୁ</strong>: <code>କର୍</code>, <code>ଖା</code>, <code>ଦେଖ୍</code>। ପାରମ୍ପରିକ ବ୍ୟାକରଣରେ କ୍ରିୟାପଦର ମୂଳ ରୂପକୁ ଧାତୁ କୁହାଯାଏ <span class="pyq">୨୦୨୫ · ୫୭</span>⁠। ‘ପ୍ରାତିପଦିକ’ ଶବ୍ଦଟି ବିଶେଷ୍ୟ ଭଳି ନାମପଦର ମୂଳ ପାଇଁ, କ୍ରିୟା ପାଇଁ ନୁହେଁ।</p><p>ଧାତୁର ଶେଷ ଅକ୍ଷରରେ ଥିବା ଛୋଟ ଚିହ୍ନ (୍) ହେଉଛି <strong>ହସନ୍ତ</strong>। ଏହାର ଅର୍ଥ ଶେଷ ଅକ୍ଷରଟି ସ୍ୱରହୀନ। ଅଭିଧାନରେ ଧାତୁ ଏହିପରି ଲେଖାଯାଏ: <code>ପଢ଼୍</code>, <code>କର୍</code>।</p><h3>ବିଭକ୍ତି: ଶେଷରେ ଲାଗୁଥିବା ଅଂଶ</h3><p>ଧାତୁ ସହିତ ଯେଉଁ ଅଂଶ ଯୋଗ ହୋଇ କ୍ରିୟାପଦ ତିଆରି ହୁଏ, ତାହା <strong>କ୍ରିୟା ବିଭକ୍ତି</strong> <span class="pyq">୨୦୧୮ · ୪୪</span>⁠। ‘କୃଦନ୍ତ’ ଓ ‘ତଦ୍ଧିତ’ ଅନ୍ୟ ଶବ୍ଦଗଠନର ନାମ, ସେଗୁଡ଼ିକ ଭୁଲ ବିକଳ୍ପ।</p><p class="fx"><code>ଧାତୁ + ବିଭକ୍ତି = କ୍ରିୟାପଦ</code></p><p>ପ୍ରତି କ୍ରିୟାପଦରେ <strong>ଅନ୍ୟୂନ ଗୋଟିଏ</strong> ବିଭକ୍ତି ଥାଏ <span class="pyq">୨୦୨୧ · ୮୨</span>⁠। ‘ଅନ୍ୟୂନ’ ଅର୍ଥ ସର୍ବନିମ୍ନ। ଯେପରି <code>ପଢ଼୍ + ଏ = ପଢ଼େ</code>।</p><h3>ବିକରଣ: ମଝିରେ ଥିବା ସମୟ ଚିହ୍ନ</h3><p>ଅନେକ କ୍ରିୟାପଦରେ ଧାତୁ ଓ ବିଭକ୍ତି ମଝିରେ ଆଉ ଏକ ଛୋଟ ଅଂଶ ବସେ। ଏହା <strong>କାଳ</strong> (ସମୟ) ଦେଖାଏ। ଏହାର ନାମ <strong>ବିକରଣ</strong>।</p><p class="fx"><code>ଖେଳିବେ = ଖେଳ୍ (ଧାତୁ) + ଇବ୍ (ବିକରଣ) + ଏ (ବିଭକ୍ତି)</code></p><p class="fx"><code>ନାଚିଲା = ନାଚ୍ (ଧାତୁ) + ଇଲ୍ (ବିକରଣ) + ଆ (ବିଭକ୍ତି)</code></p><p>‘ଇବ୍’ ଭବିଷ୍ୟତର ଚିହ୍ନ, ‘ଇଲ୍’ ଅତୀତର ଚିହ୍ନ।</p><figure class="pq"><div class="pqh"><span class="pqy">୨୦୨୧ · ପ୍ରଶ୍ନ ୭୧</span></div><p class="pqs">‘ଖେଳିବେ’ କ୍ରିୟାପଦର ବିକରଣ ଚିହ୍ନିତ କର :</p><ol class="pqo"><li class=""><span class="pql">କ</span>ଖେଳ</li><li class=""><span class="pql">ଖ</span>ଖେଳ୍</li><li class="ok"><span class="pql">ଗ</span>ଇବ୍</li><li class=""><span class="pql">ଘ</span>ଏ</li></ol></figure><p>ଯେଉଁ କ୍ରିୟାପଦରେ ବିକରଣ ଥାଏ, ତାହାକୁ <strong>ସବିକରଣ</strong> କୁହାଯାଏ। ସେଥିରେ <strong>ଗୋଟିଏ</strong> ବିକରଣ ଥାଏ <span class="pyq">୨୦୧୮ · ୩୧</span>⁠।</p><aside class="co key"><div class="coh"><span class="cok">ମନେ ରଖନ୍ତୁ</span>ଗୋଟିଏ ଚିତ୍ର ମନେ ରଖନ୍ତୁ</div><p class='fx'><code>ଧାତୁ + ବିକରଣ + ବିଭକ୍ତି</code></p><p>ଧାତୁ = କାମଟି କ’ଣ। ବିକରଣ = କେବେ (କାଳ)। ବିଭକ୍ତି = କିଏ ଓ କେତେଜଣ (ପୁରୁଷ ଓ ବଚନ)।</p></aside><h3>ସିଦ୍ଧ କ୍ରିୟା ଓ ସାଧ୍ୟ କ୍ରିୟା</h3><p>ପାରମ୍ପରିକ ବ୍ୟାକରଣରେ ଦୁଇଟି ପୁରୁଣା ନାମ ଅଛି। ଦୁହେଁ ଦେଖିବାକୁ ପାଖାପାଖି, କିନ୍ତୁ ଅର୍ଥ ଓଲଟା।</p><div class="tw"><table><thead><tr><th>ନାମ</th><th>କ’ଣ ଦେଖାଏ</th><th>ଉଦାହରଣ</th></tr></thead><tbody><tr><td><strong>ସିଦ୍ଧ କ୍ରିୟା</strong></td><td>କେବଳ କାମର ନାମ। କାଳ, ପୁରୁଷ, ବଚନ <strong>କିଛି ନାହିଁ</strong></td><td>ହସିବା, କରିବା, ପଠନ</td></tr><tr><td><strong>ସାଧ୍ୟ କ୍ରିୟା</strong></td><td>କାଳ, ପୁରୁଷ ଓ ବଚନ <strong>ସବୁ ଅଛି</strong></td><td>ହସୁଛି, କଲେ, କରେ</td></tr></tbody></table></div><p>ସିଦ୍ଧ କ୍ରିୟାକୁ <strong>କ୍ରିୟାବାଚକ ବିଶେଷ୍ୟ</strong> ମଧ୍ୟ କୁହାଯାଏ, କାରଣ ଏହା ବିଶେଷ୍ୟ ପରି କାମ କରେ <span class="pyq">୨୦୨୧ · ୪୬</span>⁠। ଯେଉଁ କ୍ରିୟାପଦରୁ କାଳ, ପୁରୁଷ ଓ ବଚନ ଜଣାପଡ଼େ, ତାହା ସାଧ୍ୟ <span class="pyq">୨୦୨୫ · ୩୧</span>⁠।</p><aside class="co warn"><div class="coh"><span class="cok">ସାବଧାନ</span>ସାଧ୍ୟ ବନାମ ସମାପିକା</div><p>୨୦୨୫ର ପ୍ରଶ୍ନରେ ‘ସାଧ୍ୟ’ ଓ ‘ସମାପିକା’ ଦୁହେଁ ବିକଳ୍ପ ଥିଲେ। ଉତ୍ତର <strong>ସାଧ୍ୟ</strong>। ‘ସମାପିକା’ ଅନ୍ୟ ଏକ ବିଭାଗର ନାମ (ଅଧ୍ୟାୟ ୪): ତାହା ବାକ୍ୟ ଶେଷ କରେ କି ନାହିଁ, ସେହି କଥା କହେ।</p></aside><div class="checks"><div class="checksh">ନିଜକୁ ପରଖ</div><details><summary>‘ଖେଳିବେ’ରେ ବିକରଣ କେଉଁଟି?</summary><p><code>ଇବ୍</code>। ଏହା ଭବିଷ୍ୟତ ଦେଖାଏ।</p></details><details><summary>‘ହସିବା’ ସିଦ୍ଧ ନା ସାଧ୍ୟ?</summary><p>ସିଦ୍ଧ। ଏଥିରୁ କିଏ, କେବେ ହସୁଛି ଜଣାପଡ଼େ ନାହିଁ।</p></details><details><summary>କ୍ରିୟାପଦରେ ଅନ୍ୟୂନ କେତୋଟି ବିଭକ୍ତି ଥାଏ?</summary><p>ଗୋଟିଏ।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>‘ପଢ଼ିଲି’କୁ ତିନି ଭାଗ କର।</summary><p><code>ପଢ଼୍ + ଇଲ୍ + ଇ</code>। ଧାତୁ, ଅତୀତ ବିକରଣ, ବିଭକ୍ତି (ମୁଁ)।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>ବିଭକ୍ତି ବିନା କ୍ରିୟାପଦ ହୋଇପାରେ କି?</summary><p>ନାହିଁ। ଅନ୍ୟୂନ ଗୋଟିଏ ବିଭକ୍ତି ଲାଗେ।</p></details></div><nav class="pn"><a class="pv" href="#start"><span>ପୂର୍ବ</span>ଆରମ୍ଭ</a><a class="nx" href="#dhatu"><span>ପରବର୍ତ୍ତୀ</span>୨. ଧାତୁର ପ୍ରକାର</a></nav></section>
+<section id="dhatu"><div class="eb">ଅପୂର୍ଣ୍ଣରୂପ · ଉତ୍ପତ୍ତି</div><h2>୨. ଧାତୁର ପ୍ରକାର</h2><p>ଧାତୁରୁ ଦୁଇ ପ୍ରକାର ପ୍ରଶ୍ନ ଆସେ। ପ୍ରଥମ: ଧାତୁଟି <strong>ପୂର୍ଣ୍ଣରୂପ</strong> ନା <strong>ଅପୂର୍ଣ୍ଣରୂପ</strong>? ଦ୍ୱିତୀୟ: ଧାତୁଟି <strong>କେଉଁଠାରୁ ଆସିଛି</strong>? ୨୦୨୫ ପତ୍ରରେ ଏହି ଅଧ୍ୟାୟରୁ ସାତଟି ପ୍ରଶ୍ନ ଥିଲା।</p><h3>ଅପୂର୍ଣ୍ଣରୂପ ଧାତୁ: ‘ଯା’</h3><p>ଅଧିକାଂଶ ଧାତୁ ସବୁ କାଳରେ ଏକା ମୂଳ ରଖେ: <code>ପଢ଼୍</code> → ପଢ଼ୁଛି, ପଢ଼ିଲା, ପଢ଼ିବ। କିନ୍ତୁ ‘ଯା’ ଧାତୁ ଅତୀତରେ ‘ଯାଇଲା’ ହୁଏ ନାହିଁ, <strong>‘ଗଲା’</strong> ହୁଏ। ଏହାର ରୂପ ସମ୍ପୂର୍ଣ୍ଣ ନୁହେଁ, ଅନ୍ୟ ଏକ ମୂଳରୁ ଧାର କରେ। ସେଥିପାଇଁ ‘ଯା’କୁ <strong>ଅପୂର୍ଣ୍ଣରୂପ</strong> ଧାତୁ କୁହାଯାଏ।</p><p>ଏହି ପ୍ରଶ୍ନ ଦୁଇଥର ଆସିଛି, ସାତ ବର୍ଷ ବ୍ୟବଧାନରେ <span class="pyq">୨୦୧୮ · ୩୮</span> <span class="pyq">୨୦୨୫ · ୩୯</span>⁠। ପୁଣି ଆସିପାରେ।</p><figure class="pq"><div class="pqh"><span class="pqy">୨୦୨୫ · ପ୍ରଶ୍ନ ୩୯</span></div><p class="pqs">‘ଯା’ ଏକ ______ ଧାତୁ ।</p><ol class="pqo"><li class="ok"><span class="pql">କ</span>ଅପୂର୍ଣ୍ଣରୂପ</li><li class=""><span class="pql">ଖ</span>ପୂର୍ଣ୍ଣରୂପ</li><li class=""><span class="pql">ଗ</span>ମିଶ୍ର</li><li class=""><span class="pql">ଘ</span>ଅମିଶ୍ର</li></ol></figure><h3>ଉତ୍ପତ୍ତି ଅନୁସାରେ ଚାରି ପ୍ରକାର ଧାତୁ</h3><div class="tw"><table><thead><tr><th>ପ୍ରକାର</th><th>ଅର୍ଥ</th><th>ଉଦାହରଣ</th></tr></thead><tbody><tr><td><strong>ତତ୍ସମ</strong></td><td>ସଂସ୍କୃତରୁ <strong>ଅବିକଳ</strong> ଆସିଛି</td><td>ଭଜ୍, ବନ୍ଧ୍, ଭିଦ୍, କୁଟ୍</td></tr><tr><td><strong>ତଦ୍ଭବ</strong></td><td>ସଂସ୍କୃତରୁ ଆସି <strong>ଉଚ୍ଚାରଣ ବଦଳିଛି</strong></td><td>ଦେଖ୍ (ଦୃଶ୍), ହୋ (ଭୂ)</td></tr><tr><td><strong>ଦେଶଜ</strong></td><td>ଏହି ଦେଶର ନିଜସ୍ୱ, ସଂସ୍କୃତ ମୂଳ ନାହିଁ</td><td>ଭୁଲ୍, ଚାହ୍</td></tr><tr><td><strong>ବୈଦେଶିକ</strong></td><td>ବିଦେଶୀ ଭାଷାରୁ ଆସିଛି</td><td>ବଦଳ୍ <span class="chk">CHECK</span><span class="chkn">ଆମ ଉଦାହରଣ, ପତ୍ରରେ ପଚରାଯାଇନାହିଁ</span></td></tr></tbody></table></div><p>ମନେ ରଖିବାର ଉପାୟ: <strong>ତତ୍ସମ</strong> = ‘ତାହା ସହିତ ସମାନ’ (ସଂସ୍କୃତ ପରି)। <strong>ତଦ୍ଭବ</strong> = ‘ତାହାରୁ ଜନ୍ମ’। <strong>ଦେଶଜ</strong> = ‘ଦେଶରେ ଜନ୍ମ’।</p><ul><li>ଭଜ୍, ବନ୍ଧ୍, ଭିଦ୍, ଭୁଲ୍ ମଧ୍ୟରୁ ଦେଶଜ <strong>ଭୁଲ୍</strong> <span class="pyq">୨୦୨୧ · ୪୫</span>⁠। ବାକି ତିନିଟି ସଂସ୍କୃତ ଧାତୁ।</li><li>‘କୁଟିବା’ର ମୂଳ ‘କୁଟ୍’ ସଂସ୍କୃତରୁ ଅବିକଳ ଆସିଛି, ତେଣୁ <strong>ତତ୍ସମ</strong> <span class="pyq">୨୦୨୫ · ୭୦</span>⁠। ପ୍ରଶ୍ନ ମୂଳ ଧାତୁର ପ୍ରକାର ପଚାରୁଛି, ପୂରା କ୍ରିୟାର ନୁହେଁ।</li><li>କିଣିବା, ଚାହିଁବା, ଭାଳିବା, ମାଜିବା ମଧ୍ୟରୁ ଦେଶଜ କେଉଁଟି, ଏହି ପ୍ରଶ୍ନକୁ OPSC <strong>ବାଦ୍</strong> କରିଛି <span class="pyq">୨୦୨୫ · ୩୮</span>⁠। ସାରସ୍ୱତ ବ୍ୟାକରଣର ଦେଶଜ ତାଲିକାରେ ‘ଚାହ୍’ ଅଛି।</li></ul><h3>ସଂସ୍କୃତ ମୂଳ: ପଚରାଯାଇଥିବା ଯୋଡ଼ି</h3><p>ଏହି ଯୋଡ଼ିଗୁଡ଼ିକ ପ୍ରତ୍ୟେକ ଥରେ ପଚରାଯାଇଛି। ଓଡ଼ିଆ ଧାତୁ ଓ ତାହାର ସଂସ୍କୃତ ମୂଳ ଯୋଡ଼ି କରି ମନେ ରଖନ୍ତୁ।</p><div class="tw"><table><thead><tr><th>ଓଡ଼ିଆ</th><th>ସଂସ୍କୃତ ମୂଳ</th><th>ପ୍ରଶ୍ନ</th></tr></thead><tbody><tr><td>ଦେଖ୍ (ଦେଖିବା)</td><td><strong>ଦୃଶ୍</strong></td><td><span class="pyq">୨୦୨୧ · ୪୩</span></td></tr><tr><td>ପଚାରିବା</td><td><strong>ପ୍ରଚ୍ଛ୍</strong></td><td><span class="pyq">୨୦୨୫ · ୩୬</span></td></tr><tr><td>ଲିପିବା</td><td><strong>ଲିମ୍ପ୍</strong></td><td><span class="pyq">୨୦୨୫ · ୩୭</span></td></tr><tr><td>ହେବା</td><td><strong>ଭୂ</strong></td><td><span class="pyq">୨୦୨୫ · ୬୩</span></td></tr></tbody></table></div><ul><li>‘ପଚାରିବା’ର ପ୍ରଶ୍ନରେ ଚାରିଟି ବିକଳ୍ପ ପ୍ରାୟ ସମାନ ଦିଶେ: ପ୍ରଚ୍, ପୃଚ୍ଛ୍, ପୃଚ୍, ପ୍ରଚ୍ଛ୍। ଉତ୍ତର <strong>ପ୍ରଚ୍ଛ୍</strong>: ‘ପ୍ର’ରେ ର-ଫଳା ଓ ଶେଷରେ ‘ଚ୍ଛ୍’।</li><li>‘ଲିମ୍ପ୍’ରୁ <strong>ଲିପିବା</strong> (ଲେପ ଦେବା)। ‘ଲେଖିବା’ ଦେଖିବାକୁ ପାଖାପାଖି, କିନ୍ତୁ ତାହା ‘ଲିଖ୍’ରୁ ଆସିଛି।</li><li>‘ଭୂ’ରୁ <strong>ହେବା</strong>। ‘ଭାବିବା’ର ଆରମ୍ଭ ସମାନ ବୋଲି ଫାନ୍ଦରେ ପଡ଼ନ୍ତୁ ନାହିଁ।</li></ul><h3>ସଂସ୍କୃତର ବିଶେଷ ଧାତୁ: ଣିଜନ୍ତ ଓ ଅତିଶୟାର୍ଥକ</h3><ul><li><strong>ଣିଜନ୍ତ</strong> ଧାତୁ = ସଂସ୍କୃତର ‘କରାଇବା’ ଅର୍ଥର ଧାତୁ। ‘ଧାରି’ର ମୂଳ ଧାତୁ <strong>ଧୃ</strong> <span class="pyq">୨୦୨୧ · ୯୪</span>⁠। ‘ଧୃ’ରେ ଋ-କାର ଅଛି, ଏହା ‘ଧ୍ର’ ନୁହେଁ।</li><li><strong>ଅତିଶୟାର୍ଥକ</strong> ଧାତୁ = କାମଟି ବହୁତ ବା ବାରମ୍ବାର ହେବା ବୁଝାଏ। ‘ଜ୍ୱଲ୍’ରୁ <strong>ଜାଜ୍ୱଲ୍ୟ</strong> (ଖୁବ୍ ଜଳୁଥିବା) <span class="pyq">୨୦୨୧ · ୫୬</span>⁠।</li></ul><aside class="co key"><div class="coh"><span class="cok">ମନେ ରଖନ୍ତୁ</span>ଉତ୍ପତ୍ତି ପ୍ରଶ୍ନର ସହଜ ଉପାୟ</div><p>ଶବ୍ଦଟି ସଂସ୍କୃତ ପରି ଅବିକଳ ହେଲେ: ତତ୍ସମ। ସଂସ୍କୃତ ମୂଳ ଚିହ୍ନି ହେଉଛି କିନ୍ତୁ ଉଚ୍ଚାରଣ ବଦଳିଛି (ଦୃଶ୍ → ଦେଖ୍): ତଦ୍ଭବ। କୌଣସି ସଂସ୍କୃତ ମୂଳ ମିଳୁନାହିଁ, ଗାଁ ଭାଷାର ଶବ୍ଦ: ଦେଶଜ।</p></aside><div class="checks"><div class="checksh">ନିଜକୁ ପରଖ</div><details><summary>‘ଯା’ ଧାତୁକୁ ଅପୂର୍ଣ୍ଣରୂପ କାହିଁକି କୁହାଯାଏ?</summary><p>ଅତୀତରେ ଏହାର ରୂପ ‘ଗଲା’, ଅନ୍ୟ ମୂଳରୁ ଆସେ।</p></details><details><summary>‘ହେବା’ର ସଂସ୍କୃତ ମୂଳ?</summary><p>ଭୂ।</p></details><details><summary>ଭୁଲ୍, ଭଜ୍, ବନ୍ଧ୍: ଦେଶଜ କେଉଁଟି?</summary><p>ଭୁଲ୍।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>‘ଦେ’ (ଦେବା)ର ସଂସ୍କୃତ ମୂଳ?</summary><p>ଦା। (୨୦୨୧ ପ୍ରଶ୍ନରେ ଏହା ଏକ ବିକଳ୍ପ ଥିଲା।)</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>‘ଖା’ (ଖାଇବା)ର ସଂସ୍କୃତ ମୂଳ?</summary><p>ଖାଦ୍।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>‘ଲେଖିବା’ର ସଂସ୍କୃତ ମୂଳ?</summary><p>ଲିଖ୍।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>‘ଜିଜ୍ଞାସା’ (ଜାଣିବାର ଇଚ୍ଛା) କେଉଁ ପ୍ରକାର ଧାତୁରୁ?</summary><p>ସନନ୍ତ (ଇଚ୍ଛାର୍ଥକ), ମୂଳ ‘ଜ୍ଞା’। ‘ସନନ୍ତ’ ୨୦୨୧ରେ ଏକ ବିକଳ୍ପ ଥିଲା।</p></details></div><nav class="pn"><a class="pv" href="#gathana"><span>ପୂର୍ବ</span>୧. କ୍ରିୟାପଦର ଗଠନ</a><a class="nx" href="#bibhakti"><span>ପରବର୍ତ୍ତୀ</span>୩. ବିଭକ୍ତି: ପୁରୁଷ ଓ ବଚନ</a></nav></section>
+<section id="bibhakti"><div class="eb">ଶେଷ ଅଂଶ କ’ଣ କହେ</div><h2>୩. ବିଭକ୍ତି: ପୁରୁଷ ଓ ବଚନ</h2><h3>ନିୟମଟି ଗୋଟିଏ</h3><p>କ୍ରିୟାର ଶେଷ ଅଂଶ (ବିଭକ୍ତି) ଦୁଇଟି କଥା କହେ: <strong>ପୁରୁଷ</strong> (କିଏ: ମୁଁ, ତୁମେ, ସେ) ଓ <strong>ବଚନ</strong> (ଜଣେ ନା ଅନେକ)। ଏହା <strong>ଲିଙ୍ଗ</strong> କହେ ନାହିଁ: ‘ସେ ଯାଏ’ ପୁଅ ଓ ଝିଅ ଦୁହିଁଙ୍କ ପାଇଁ ସମାନ।</p><p>ଏହି ଗୋଟିଏ ନିୟମରୁ ଚାରିଟି ପ୍ରଶ୍ନ ଆସିଛି:</p><ul><li>କ୍ରିୟା ବିଭକ୍ତି କହିଲେ ବୁଝାଏ: <strong>କ୍ରିୟାପଦ କେଉଁ ପୁରୁଷ ଓ ବଚନରେ ରହିଛି</strong> <span class="pyq">୨୦୨୫ · ୪୦</span>⁠।</li><li>ବିଭକ୍ତିରୁ କ୍ରିୟାପଦର ପୁରୁଷ ଓ ବଚନ ଜଣାପଡ଼େ <span class="pyq">୨୦୨୧ · ୭୩</span>⁠।</li><li>‘ଖାଉଛି’ର ‘ଇ’ ସୂଚାଏ: <strong>ପୁରୁଷ ଓ ବଚନ</strong> <span class="pyq">୨୦୨୫ · ୪୧</span>⁠।</li><li>‘ଦେଖୁଥିଲା’ର ‘ଆ’ ସୂଚାଏ: <strong>ପୁରୁଷ ଓ ବଚନ</strong> <span class="pyq">୨୦୧୮ · ୨୪</span>⁠।</li></ul><aside class="co warn"><div class="coh"><span class="cok">ସାବଧାନ</span>ବିଭକ୍ତି ବନାମ ପୂରା କ୍ରିୟାପଦ</div><p><strong>ବିଭକ୍ତି</strong> ଏକା ପୁରୁଷ ଓ ବଚନ ଦେଖାଏ। କିନ୍ତୁ <strong>ପୂରା କ୍ରିୟାପଦ</strong> ତିନିଟି ଦେଖାଏ: କାଳ, ପୁରୁଷ ଓ ବଚନ। ‘ପଢ଼ୁଥିଲି’ରୁ କାଳ, ପୁରୁଷ ଓ ବଚନ ତିନିଟିର ଧାରଣା ମିଳେ <span class="pyq">୨୦୧୮ · ୧୯</span>⁠। ପ୍ରଶ୍ନରେ ‘ବିଭକ୍ତି’ ଲେଖା ଅଛି ନା ‘କ୍ରିୟାପଦ’, ପ୍ରଥମେ ଦେଖନ୍ତୁ।</p></aside><h3>ପୁରୁଷର ନାମ</h3><p>ଓଡ଼ିଆ ବ୍ୟାକରଣରେ ପୁରୁଷ ଗଣନା ଏହିପରି:</p><div class="tw"><table><thead><tr><th>ପୁରୁଷ</th><th>ଏକବଚନ</th><th>ବହୁବଚନ</th></tr></thead><tbody><tr><td>ପ୍ରଥମ (କହୁଥିବା ଲୋକ)</td><td>ମୁଁ</td><td>ଆମେ</td></tr><tr><td>ଦ୍ୱିତୀୟ (ଶୁଣୁଥିବା ଲୋକ)</td><td>ତୁ</td><td>ତୁମେ</td></tr><tr><td>ତୃତୀୟ (ଅନ୍ୟ ଲୋକ)</td><td>ସେ</td><td>ସେମାନେ</td></tr></tbody></table></div><p>ସମ୍ମାନ ପାଇଁ ଜଣେ ଲୋକଙ୍କ ପାଇଁ ମଧ୍ୟ ବହୁବଚନ ରୂପ ଲାଗେ: ‘ଆପଣ ଯାଆନ୍ତି’, ‘ଗୁରୁଜୀ ପଢ଼ାନ୍ତି’।</p><h3>ଗୋଟିଏ କ୍ରିୟାର ସବୁ ରୂପ</h3><p>‘ଖେଳ୍’ ଧାତୁର ତିନି ସାଧାରଣ କାଳ। ଏହି ସାରଣୀଟି ଅଧ୍ୟାୟର ମୂଳ।</p><div class="tw"><table><thead><tr><th>କର୍ତ୍ତା</th><th>ବର୍ତ୍ତମାନ</th><th>ଅତୀତ</th><th>ଭବିଷ୍ୟତ</th></tr></thead><tbody><tr><td>ମୁଁ</td><td>ଖେଳେଁ</td><td>ଖେଳିଲି</td><td>ଖେଳିବି</td></tr><tr><td>ଆମେ</td><td>ଖେଳୁ</td><td>ଖେଳିଲୁ</td><td>ଖେଳିବୁ</td></tr><tr><td>ତୁ</td><td>ଖେଳୁ</td><td>ଖେଳିଲୁ</td><td>ଖେଳିବୁ</td></tr><tr><td>ତୁମେ</td><td>ଖେଳ</td><td>ଖେଳିଲ</td><td>ଖେଳିବ</td></tr><tr><td>ସେ</td><td>ଖେଳେ</td><td>ଖେଳିଲା</td><td>ଖେଳିବ</td></tr><tr><td>ସେମାନେ, ଆପଣ</td><td>ଖେଳନ୍ତି</td><td>ଖେଳିଲେ</td><td>ଖେଳିବେ</td></tr></tbody></table></div><ul><li>‘<strong>ଅନ୍ତି</strong>’ ବିଭକ୍ତି = <strong>ତୃତୀୟ ପୁରୁଷ ବହୁବଚନ</strong> (ସେମାନେ ଖେଳନ୍ତି) <span class="pyq">୨୦୨୫ · ୫୦</span>⁠।</li><li>‘ମୁଁ ଖେଳେଁ’ (ଚନ୍ଦ୍ରବିନ୍ଦୁ ସହିତ) ଓ ‘ସେ ଖେଳେ’ ଅଲଗା। ସାଧାରଣ ବର୍ତ୍ତମାନ, ପ୍ରଥମ ପୁରୁଷ ଏକବଚନ = <strong>ଖେଳେଁ</strong>। ଏହା ଅଧ୍ୟାୟ ୧୦ର ଏକ ପ୍ରଶ୍ନ।</li><li>କେତେକ ରୂପ ଦୁଇ ପୁରୁଷରେ ସମାନ: ‘ମୁଁ ଖାଉଛି’ ଓ ‘ସେ ଖାଉଛି’। ସେତେବେଳେ କର୍ତ୍ତା ଦେଖି ପୁରୁଷ ଠିକ୍ କରନ୍ତୁ।</li></ul><div class="checks"><div class="checksh">ନିଜକୁ ପରଖ</div><details><summary>‘ଲେଖୁଛି’ର ଶେଷ ‘ଇ’ କ’ଣ ସୂଚାଏ?</summary><p>ପୁରୁଷ ଓ ବଚନ।</p></details><details><summary>‘ସେମାନେ ଯାଆନ୍ତି’ରେ କେଉଁ ଅଂଶ ବହୁବଚନ ଦେଖାଏ?</summary><p>‘ଅନ୍ତି’।</p></details><details><summary>ଓଡ଼ିଆ କ୍ରିୟା କର୍ତ୍ତାର ଲିଙ୍ଗ ଅନୁସାରେ ବଦଳେ କି?</summary><p>ନାହିଁ। ‘ସେ ଯାଏ’ ଉଭୟଙ୍କ ପାଇଁ।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>‘ତୁମେ ଖେଳିଲ’ କେଉଁ ପୁରୁଷ?</summary><p>ଦ୍ୱିତୀୟ ପୁରୁଷ।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>‘ପଢ଼ୁଥିଲା’ରୁ କ’ଣ କ’ଣ ଜଣାପଡ଼େ?</summary><p>କାଳ (ଅତୀତ), ପୁରୁଷ (ତୃତୀୟ) ଓ ବଚନ (ଏକ)।</p></details></div><nav class="pn"><a class="pv" href="#dhatu"><span>ପୂର୍ବ</span>୨. ଧାତୁର ପ୍ରକାର</a><a class="nx" href="#samapika"><span>ପରବର୍ତ୍ତୀ</span>୪. ସମାପିକା ଓ ଅସମାପିକା</a></nav></section>
+<section id="samapika"><div class="eb">ବାକ୍ୟ ଶେଷ କରେ କି ନାହିଁ</div><h2>୪. ସମାପିକା ଓ ଅସମାପିକା</h2><h3>ଦୁଇ ପ୍ରକାର</h3><ul><li><strong>ସମାପିକା</strong> କ୍ରିୟା ବାକ୍ୟକୁ <strong>ଶେଷ</strong> କରେ। ‘ସେ ବହି ପଢ଼ିଲା।’ ଏଠାରେ ‘ପଢ଼ିଲା’ ପରେ ଆଉ କିଛି ଦରକାର ନାହିଁ।</li><li><strong>ଅସମାପିକା</strong> କ୍ରିୟା ବାକ୍ୟ ଶେଷ କରେ <strong>ନାହିଁ</strong>। ତା’ ପରେ ଗୋଟିଏ ସମାପିକା ଅପେକ୍ଷା କରେ। ‘ସେ ବହି <strong>ପଢ଼ି</strong> ଶୋଇଲା।’ ଏଠାରେ ‘ପଢ଼ି’ ଅସମାପିକା, ‘ଶୋଇଲା’ ସମାପିକା।</li></ul><p>ସହଜ ପରୀକ୍ଷା: <strong>ପ୍ରତି ବାକ୍ୟରେ ଗୋଟିଏ ସମାପିକା ଥାଏ।</strong> ଅସମାପିକା ଅନେକ ଥାଇପାରେ।</p><ul><li>‘ସୈନ୍ୟମାନେ ଅସ୍ତ୍ର <strong>ଧରି</strong> ଯୁଦ୍ଧକୁ ଗଲେ’ରେ ‘ଧରି’ ଅସମାପିକା <span class="pyq">୨୦୨୧ · ୬୭</span>⁠।</li><li>‘ସେ <strong>କହନ୍ତେ</strong> ପିଲାଟି ଦୌଡ଼ିଲା’ରେ ‘କହନ୍ତେ’ ଅସମାପିକା <span class="pyq">୨୦୧୮ · ୩୯</span>⁠। ବିକଳ୍ପ ‘ଅନ୍ତେ’ କେବଳ ଏକ ଅଂଶ, ପୂରା କ୍ରିୟାପଦ ନୁହେଁ।</li><li>‘ଗଙ୍ଗା ନଦୀର ପାଣି ପବିତ୍ର <strong>ଅଟେ</strong>’ରେ କ୍ରିୟାପଦ ‘ଅଟେ’ <span class="pyq">୨୦୧୮ · ୫୨</span>⁠। ‘ପବିତ୍ର’ ବିଶେଷଣ। ଅବସ୍ଥା ବୁଝାଉଥିବା ‘ଅଟେ’, ‘ହେଲା’ ମଧ୍ୟ କ୍ରିୟା।</li></ul><h3>ଅସମାପିକା ଚିହ୍ନିବାର ଉପାୟ: ଶେଷ ଅକ୍ଷର</h3><div class="tw"><table><thead><tr><th>ଶେଷରେ</th><th>ଉଦାହରଣ</th><th>ଅର୍ଥ</th></tr></thead><tbody><tr><td><strong>‑ଇ</strong></td><td>ଦେଖି, ଧରି, ଖାଇ</td><td>କାମଟି <strong>ସରିଛି</strong> (ସଂପନ୍ନ)</td></tr><tr><td><strong>‑ଉ</strong> (ଦୁଇଥର)</td><td>ଯାଉଯାଉ, ବସୁବସୁ</td><td>କାମଟି <strong>ଚାଲିଛି</strong> (ଅସଂପନ୍ନ)</td></tr><tr><td><strong>‑ଅନ୍ତେ, ‑ଲେ</strong></td><td>କହନ୍ତେ, ଗଲେ</td><td>ସମୟ ବା ସର୍ତ୍ତ (ଯେତେବେଳେ, ଯଦି)</td></tr></tbody></table></div><figure class="pq"><div class="pqh"><span class="pqy">୨୦୧୮ · ପ୍ରଶ୍ନ ୪୫</span></div><p class="pqs">ସେ କ୍ରିକେଟ ଦେଖି ଫେରୁଛି । ରେଖାଙ୍କିତ ପଦଟି ______ ।</p><ol class="pqo"><li class="ok"><span class="pql">କ</span>ସଂପନ୍ନ ସୂଚକ ଅସମାପିକା କ୍ରିୟା</li><li class=""><span class="pql">ଖ</span>ସଂପନ୍ନ ସୂଚକ ସମାପିକା କ୍ରିୟା</li><li class=""><span class="pql">ଗ</span>ଅସଂପନ୍ନ ସୂଚକ ଅସମାପିକା କ୍ରିୟା</li><li class=""><span class="pql">ଘ</span>ଅସଂପନ୍ନ ସୂଚକ ସମାପିକା କ୍ରିୟା</li></ol></figure><ul><li>ଅସମାପିକାରେ ଲାଗୁଥିବା ପ୍ରତ୍ୟୟ: <strong>ଇ</strong> <span class="pyq">୨୦୨୫ · ୪୬</span>⁠। ବାକି ବିକଳ୍ପ (ଅନ୍ତି, ଅ, ଉଛି) ସମାପିକାର ଶେଷ।</li><li>ଧାତୁ ସହ କେଉଁ ବିଭକ୍ତି ଲାଗିଲେ ଅସମାପିକା ହୁଏ: <strong>ଉ</strong> <span class="pyq">୨୦୨୧ · ୮୫</span> (ଯାଉଯାଉ)।</li><li>ଧାତୁରେ ଅସମାପିକା ବିଭକ୍ତି <strong>ଯୁକ୍ତ ହୋଇପାରେ</strong> <span class="pyq">୨୦୨୧ · ୪୯</span>⁠। ‘ସର୍ବଦା’ ବା ‘ଆଦୌ ନୁହେଁ’ ଭଳି ଚରମ ବିକଳ୍ପ ଭୁଲ।</li><li>ଇକାରାନ୍ତ (‘ଇ’ରେ ଶେଷ) ଅସମାପିକା ସହ <strong>କରି</strong> ମଧ୍ୟ ଯୋଡ଼ିହୁଏ <span class="pyq">୨୦୨୫ · ୪୯</span>⁠: ଖାଇକରି, ଧରିକରି।</li><li>‘ପିଟୁଥିଲା’ରେ ‘ପିଟୁ’ ଅଂଶ <strong>ଅସମାପିକା</strong> ରୂପରେ ଅଛି <span class="pyq">୨୦୧୮ · ୨୦</span>⁠। ପୂରା ‘ପିଟୁଥିଲା’ ସମାପିକା।</li></ul><aside class="co note"><div class="coh"><span class="cok">ଟିପ୍ପଣୀ</span>‘ଇ’ ନା ‘ଉ’?</div><p>୨୦୨୫ର ଉତ୍ତର ‘ଇ’, ୨୦୨୧ର ଉତ୍ତର ‘ଉ’। ଦୁହେଁ ଠିକ୍: ଦୁହେଁ ଅସମାପିକାର ଶେଷ। ପ୍ରତି ପ୍ରଶ୍ନର ବିକଳ୍ପରେ ଏମାନଙ୍କ ମଧ୍ୟରୁ କେବଳ ଗୋଟିଏ ଥିଲା। ବିକଳ୍ପ ପଢ଼ି ଉତ୍ତର ବାଛନ୍ତୁ।</p></aside><h3>ଦ୍ୱିରୁକ୍ତି: ଅସମାପିକାକୁ ଦୁଇଥର କହିବା</h3><p>ଏହି ପାଞ୍ଚଟି ପ୍ରଶ୍ନ କେବଳ ୨୦୧୮ରେ ଆସିଥିଲା। ଛୋଟ ପରିବାର, କିନ୍ତୁ ପୁରୁଣା ପ୍ରଶ୍ନ ଅବିକଳ ଫେରି ଆସେ।</p><ul><li>‘ଉ’ ଲଗାଇ ଦ୍ୱିତ୍ୱ କଲେ (ଯାଉଯାଉ, ବସୁବସୁ) <strong>ଅସମାପିକା</strong> କ୍ରିୟା ହୁଏ <span class="pyq">୨୦୧୮ · ୨୩</span> <span class="pyq">୨୦୧୮ · ୬୪</span>⁠।</li><li>‘ଇ’ ରୂପର ଦ୍ୱିତ୍ୱ <strong>ବସି ବସି</strong> ହେଉଛି <strong>ସଂପନ୍ନତା ସୂଚକ</strong> ଅସମାପିକା <span class="pyq">୨୦୧୮ · ୩୫</span>⁠। ‘ବସୁବସୁ’ ‘ଉ’ ରୂପ, ‘ବସିଲା’ ଓ ‘ବସିଥିଲା’ ସମାପିକା।</li><li>ଅସମାପିକାର ଦ୍ୱିରୁକ୍ତି <strong>କ୍ରିୟା ବିଶେଷଣ</strong> ପରି କାମ କରେ <span class="pyq">୨୦୧୮ · ୩୬</span>⁠: ‘ଶିକ୍ଷକ <strong>ହସିହସି</strong> ପଢ଼ାଇଲେ’ରେ ‘ହସିହସି’ କିପରି ପଢ଼ାଇଲେ ତାହା କହୁଛି।</li><li>‘<strong>ମରାମରି</strong>’ ଏକ <strong>ଅସମାପିକା</strong> କ୍ରିୟାପଦ <span class="pyq">୨୦୧୮ · ୩୭</span>⁠। ଏଥିରେ କାଳ, ପୁରୁଷ, ବଚନ ନାହିଁ। ଗଡ଼ାଗଡ଼ି, ଧରାଧରି ଏହି ଢାଞ୍ଚାର।</li></ul><aside class="co note"><div class="coh"><span class="cok">ଟିପ୍ପଣୀ</span>ରୂପ ଓ କାମ</div><p>ଦ୍ୱିରୁକ୍ତ ଶବ୍ଦର <strong>ରୂପ</strong> ଅସମାପିକା, କିନ୍ତୁ ବାକ୍ୟରେ ତାହାର <strong>କାମ</strong> କ୍ରିୟା ବିଶେଷଣର। ତେଣୁ ୨୦୧୮ରେ ଦୁଇ ଭିନ୍ନ ଉତ୍ତର ଆସିଛି। ପ୍ରଶ୍ନ ‘କି ପଦ ହୁଏ’ ପଚାରିଲେ ଅସମାପିକା; ‘କ’ଣ ନିଷ୍ପନ୍ନ ହୁଏ’ ପଚାରି ବିକଳ୍ପରେ କ୍ରିୟା ବିଶେଷଣ ଥିଲେ ସେଇଟି।</p></aside><div class="checks"><div class="checksh">ନିଜକୁ ପରଖ</div><details><summary>‘ସେ ଭାତ ଖାଇ ସ୍କୁଲ ଗଲା’: ସମାପିକା ଓ ଅସମାପିକା?</summary><p>ସମାପିକା ‘ଗଲା’, ଅସମାପିକା ‘ଖାଇ’।</p></details><details><summary>ଅସମାପିକା କ୍ରିୟା କାଳ ଦେଖାଏ କି?</summary><p>ନାହିଁ। କାଳ, ପୁରୁଷ, ବଚନ କିଛି ନାହିଁ।</p></details><details><summary>‘ବସୁବସୁ’ ସଂପନ୍ନ ନା ଅସଂପନ୍ନ?</summary><p>ଅସଂପନ୍ନ: କାମ ଚାଲିଛି।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>‘ବର୍ଷା ହେଲେ ମେଳା ବନ୍ଦ ହେବ’ରେ ଅସମାପିକା?</summary><p>‘ହେଲେ’ (ସର୍ତ୍ତ: ଯଦି)।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>‘ହସିହସି’ ବାକ୍ୟରେ କେଉଁ ପଦର କାମ କରେ?</summary><p>କ୍ରିୟା ବିଶେଷଣ।</p></details></div><nav class="pn"><a class="pv" href="#bibhakti"><span>ପୂର୍ବ</span>୩. ବିଭକ୍ତି: ପୁରୁଷ ଓ ବଚନ</a><a class="nx" href="#prakara"><span>ପରବର୍ତ୍ତୀ</span>୫. ଗଠନ ଅନୁସାରେ କ୍ରିୟା</a></nav></section>
+<section id="prakara"><div class="eb">ସବୁଠୁ ବଡ଼ ପରିବାର</div><h2>୫. ଗଠନ ଅନୁସାରେ କ୍ରିୟା</h2><p>ଏହି ପରିବାରରୁ ୨୧ଟି ପ୍ରଶ୍ନ ଆସିଛି, ୨୦୧୮ରେ ଏକାକୀ ଏଗାରଟି। ଗୋଟିଏ କ୍ରିୟାକୁ ଦୁଇ ଭିନ୍ନ ପ୍ରଶ୍ନରେ ମାପାଯାଏ। ଏହି ଦୁଇ ପ୍ରଶ୍ନକୁ ଅଲଗା ରଖିଲେ ଅଧ୍ୟାୟଟି ସହଜ।</p><div class="tw"><table><thead><tr><th>ମାପ</th><th>ପ୍ରଶ୍ନ</th><th>ଦୁଇ ନାମ</th></tr></thead><tbody><tr><td><strong>ପଦ</strong> ଗଣନା</td><td>କେତୋଟି ଶବ୍ଦରେ କ୍ରିୟାଟି ଲେଖା?</td><td>ଅମିଶ୍ର (ଗୋଟିଏ) · ମିଶ୍ର (ଏକାଧିକ)</td></tr><tr><td><strong>ଧାତୁ</strong> ଗଣନା</td><td>କେତୋଟି ଧାତୁ ଅଛି?</td><td>ଏକକ (ଗୋଟିଏ) · ଯୌଗିକ (ଦୁଇ ବା ଅଧିକ)</td></tr></tbody></table></div><h3>ଏକକ ଓ ଅମିଶ୍ର: ସରଳ କ୍ରିୟା</h3><p>ଗୋଟିଏ ଧାତୁ ଓ ଗୋଟିଏ ବିଭକ୍ତିରୁ ତିଆରି କ୍ରିୟା <strong>ଏକକ</strong> <span class="pyq">୨୦୧୮ · ୫୫</span>⁠: <code>ପଢ଼େ = ପଢ଼୍ + ଏ</code>।</p><p>ଗୋଟିଏ ପଦରେ ପ୍ରକାଶିତ କ୍ରିୟା <strong>ଅମିଶ୍ର</strong>: ‘ସେ ଆମ ଘରେ <strong>ଖାଇଲେ</strong>’ <span class="pyq">୨୦୧୮ · ୪୦</span>⁠। ଏହାକୁ ସରଳ କ୍ରିୟା ମଧ୍ୟ କୁହାଯାଏ।</p><h3>ମିଶ୍ର କ୍ରିୟା: ଏକାଧିକ ପଦ</h3><p><strong>ଏକାଧିକ ପଦରେ</strong> ପ୍ରକାଶିତ କ୍ରିୟା <strong>ମିଶ୍ର</strong> <span class="pyq">୨୦୨୧ · ୩୮</span>⁠। ଦୁଇ ଢାଞ୍ଚା:</p><ul><li>ବିଶେଷ୍ୟ + କ୍ରିୟା: ‘<strong>ଅବତରଣ କରିବା</strong>’ <span class="pyq">୨୦୨୫ · ୫୯</span>⁠, ‘ପାଠ କଲେ’, ‘ଆହାର କରୁଥିଲେ’।</li><li>କ୍ରିୟା + ସାହାଯ୍ୟକାରୀ କ୍ରିୟା: ‘ଖାଇ ଦେଲା’, ‘ଖାଇ ସାରିଲା’।</li></ul><p>ମିଶ୍ର କ୍ରିୟାକୁ ଅମିଶ୍ରରେ ବଦଳାଇ ହୁଏ କି? <strong>ହଁ</strong> <span class="pyq">୨୦୨୫ · ୪୩</span>⁠: ‘ପାଠ କଲେ’ → ‘ପଢ଼ିଲେ’, ‘ଉଦିତ ହେଲେ’ → ‘ଉଠିଲେ’।</p><h3>ଯୌଗିକ କ୍ରିୟା: ଦୁଇ ଧାତୁ</h3><p>ଯୌଗିକ କ୍ରିୟାରେ ଦୁଇଟି ଧାତୁ ଥାଏ। <strong>ପ୍ରଥମ</strong> ଧାତୁ <strong>ଅସମାପିକା</strong> ରୂପ ନିଏ (‑ଇ ବା ‑ଉ), <strong>ଦ୍ୱିତୀୟ</strong>ଟି କାଳ, ପୁରୁଷ, ବଚନ ବହନ କରେ।</p><p class="fx"><code>ଲେଖୁଥିଲା = ଲେଖୁ (ଅସମାପିକା) + ଥିଲା</code></p><p class="fx"><code>ପଡ଼ିଗଲେ = ପଡ଼ି (ଅସମାପିକା) + ଗଲେ</code></p><ul><li>ଯୌଗିକ କ୍ରିୟାର ପ୍ରଥମ କ୍ରିୟା ସର୍ବଦା <strong>ଅସମାପିକା</strong> <span class="pyq">୨୦୧୮ · ୨୫</span> <span class="pyq">୨୦୨୫ · ୬୬</span>⁠। ସାତ ବର୍ଷ ପରେ ଅବିକଳ ପ୍ରଶ୍ନ।</li><li>‘ପଡ଼ିଗଲେ’ <strong>ଯୌଗିକ</strong> <span class="pyq">୨୦୨୫ · ୬୪</span>⁠। ଏହା ଅକର୍ମକ ମଧ୍ୟ, କିନ୍ତୁ ପ୍ରଶ୍ନ ଗଠନ ପଚାରୁଛି।</li><li>‘ଖାଇଦେଇ ଯାଆନ୍ତୁ’ରେ <strong>ତିନୋଟି</strong> ଧାତୁ: ଖା, ଦେ, ଯା <span class="pyq">୨୦୨୫ · ୪୨</span>⁠।</li></ul><figure class="pq"><div class="pqh"><span class="pqy">୨୦୨୧ · ପ୍ରଶ୍ନ ୭୯</span></div><p class="pqs">‘ଋଷିମାନେ ବଣର ଫଳମୂଳ ଆହାର କରୁଥିଲେ’ — ଉକ୍ତ ବାକ୍ୟର ଯୌଗିକ କ୍ରିୟା ଚିହ୍ନିତ କର :</p><ol class="pqo"><li class=""><span class="pql">କ</span>ବଣର</li><li class=""><span class="pql">ଖ</span>ଫଳମୂଳ</li><li class=""><span class="pql">ଗ</span>ଆହାର</li><li class="ok"><span class="pql">ଘ</span>କରୁଥିଲେ</li></ol></figure><p>‘ଆହାର କରୁଥିଲେ’ ପୂରାଟି ମିଶ୍ର (ବିଶେଷ୍ୟ + କ୍ରିୟା)। କିନ୍ତୁ ତା’ ଭିତରେ ‘କରୁଥିଲେ’ = <code>କରୁ + ଥିଲେ</code>: ଦୁଇ ଧାତୁ (କର୍, ଥା)। ସେଥିପାଇଁ ଯୌଗିକ ଉତ୍ତର ‘କରୁଥିଲେ’।</p><aside class="co note"><div class="coh"><span class="cok">ଟିପ୍ପଣୀ</span>ଗୋଟିଏ କ୍ରିୟା, ଦୁଇ ନାମ</div><p>‘ଖାଇଦେଲା’ ଭଳି ରୂପ ପଦ ମାପରେ ମିଶ୍ର ଏବଂ ଧାତୁ ମାପରେ ଯୌଗିକ। ଦୁଇ ନାମ ଭୁଲ ନୁହେଁ। ପ୍ରଶ୍ନ ଯାହା ପଚାରୁଛି ଓ ବିକଳ୍ପରେ ଯାହା ଅଛି, ସେଇଟି ବାଛନ୍ତୁ: ‘ଏକାଧିକ ପଦ’ ଲେଖାଥିଲେ ମିଶ୍ର, ‘ପ୍ରଥମ କ୍ରିୟା ଅସମାପିକା’ ଲେଖାଥିଲେ ଯୌଗିକ।</p></aside><h3>ସହାୟକ ଓ ସାହାଯ୍ୟକାରୀ: ଦୁଇ ଅଲଗା ସାହାଯ୍ୟ</h3><p>ଶୁଣିବାକୁ ସମାନ, କିନ୍ତୁ ଦୁଇଟି ଅଲଗା ଦଳ। ଏହି ଯୋଡ଼ି ବାରମ୍ବାର ଆସେ।</p><div class="tw"><table><thead><tr><th>ଦଳ</th><th>କାମ</th><th>ଧାତୁ</th><th>ଉଦାହରଣ</th></tr></thead><tbody><tr><td><strong>ସହାୟକ</strong></td><td><strong>କାଳ</strong> ଗଢ଼ିବାରେ ସାହାଯ୍ୟ</td><td>ଅଛ୍, ଥା</td><td>ଯାଉ<strong>ଥିବ</strong>, ଖାଉ<strong>ଅଛି</strong></td></tr><tr><td><strong>ସାହାଯ୍ୟକାରୀ</strong></td><td>ମୁଖ୍ୟ କ୍ରିୟାକୁ <strong>ଅତିରିକ୍ତ ଭାବ</strong> ଦିଏ</td><td>ଦେ, ସାର୍, ପକା, ପଡ଼୍</td><td>ଖାଇ<strong>ଦେଲା</strong>, ଖାଇ<strong>ସାରିଲା</strong></td></tr></tbody></table></div><ul><li>‘ଯାଉଥିବ’ରେ ‘ଥା’ ଏକ <strong>ସହାୟକ</strong> କ୍ରିୟା <span class="pyq">୨୦୧୮ · ୩୨</span>⁠।</li><li>‘ଖାଇଦେଲା’ରେ ‘ଦେଲା’ ଏକ <strong>ସାହାଯ୍ୟକାରୀ</strong> କ୍ରିୟା <span class="pyq">୨୦୧୮ · ୪୧</span>⁠।</li><li>ସାହାଯ୍ୟକାରୀ କ୍ରିୟାର ଉଦାହରଣ: <strong>ଖାଇ ସାରିଲା</strong> <span class="pyq">୨୦୧୮ · ୬୬</span>⁠। ‘ସାରିଲା’ କାମ ସରିବା ଭାବ ଯୋଡ଼େ।</li><li>ଓଡ଼ିଆରେ କେତୋଟି ସହାୟକ କ୍ରିୟା, ଏହି ପ୍ରଶ୍ନ <strong>ବାଦ୍</strong> ହୋଇଛି <span class="pyq">୨୦୨୫ · ୩୩</span>⁠। ସାରସ୍ୱତ ବ୍ୟାକରଣରେ ଦୁଇଟି: <strong>ଅଛ୍</strong> ଓ <strong>ଥା</strong>।</li></ul><h3>ଆଭିମୁଖ୍ୟ: ସରିଛି ନା ଚାଲିଛି</h3><p><strong>ଆଭିମୁଖ୍ୟ</strong> ଅର୍ଥ କାମଟି କେଉଁ ଅବସ୍ଥାରେ: ସରିଛି (<strong>ସଂପନ୍ନ</strong>) ନା ଚାଲିଛି (<strong>ଅସଂପନ୍ନ</strong>)। ଏହାର ଦୁଇ ଚିହ୍ନ: ସଂପନ୍ନ ପାଇଁ <strong>‑ଇ</strong> (ପଢ଼ିଛି), ଅସଂପନ୍ନ ପାଇଁ <strong>‑ଉ</strong> (ପଢ଼ୁଛି)।</p><ul><li>କ୍ରିୟାପଦ ମଧ୍ୟରେ ଆଭିମୁଖ୍ୟବାଚକ ପ୍ରତ୍ୟୟ <strong>ଯୁକ୍ତ ଥାଏ</strong> <span class="pyq">୨୦୧୮ · ୧୩</span>⁠।</li><li>ଆଭିମୁଖ୍ୟଯୁକ୍ତ କ୍ରିୟାପଦ ସର୍ବଦା <strong>ଯୌଗିକ</strong> <span class="pyq">୨୦୧୮ · ୪୨</span>⁠: ‘ଲେଖିଥିଲା’, ‘ଲେଖୁଥିଲା’ ଦୁଇ ଧାତୁର।</li></ul><p>ଏହି ଦୁଇ ଚିହ୍ନ ଅଧ୍ୟାୟ ୧୦ର କାଳ ସାରଣୀର ମୂଳ।</p><h3>ଧ୍ୱନ୍ୟାତ୍ମକ କ୍ରିୟା: ଶବ୍ଦରୁ କ୍ରିୟା</h3><p>କୌଣସି ଶବ୍ଦର ଅନୁକରଣ (କଡ଼ମଡ଼, ସଡ଼ସଡ଼, ଝରଝର) ସହ ଛୋଟ କ୍ରିୟା ମିଶିଲେ <strong>ଧ୍ୱନ୍ୟାତ୍ମକ</strong> (ବା ଧ୍ୱନ୍ୟନୁକାରୀ) କ୍ରିୟା ହୁଏ।</p><ul><li>‘ସେ ଦାନ୍ତ <strong>କଡ଼ମଡ଼ କଲେ</strong>’ <span class="pyq">୨୦୧୮ · ୩୪</span>⁠।</li><li>‘<strong>ସଡ଼ସଡ଼ ହେବା</strong>’ <span class="pyq">୨୦୧୮ · ୬୭</span>⁠। ବାକି ବିକଳ୍ପ ଯାଉଯାଉ, ଧରିଧରି, ଗଡ଼ାଗଡ଼ି କେବଳ ଦ୍ୱିରୁକ୍ତି, କୌଣସି ଶବ୍ଦର ଅନୁକରଣ ନୁହେଁ।</li></ul><aside class="co key"><div class="coh"><span class="cok">ମନେ ରଖନ୍ତୁ</span>ଚିହ୍ନିବାର କ୍ରମ</div><p>ଗୋଟିଏ ଶବ୍ଦ, ଗୋଟିଏ ଧାତୁ → <strong>ଏକକ / ଅମିଶ୍ର</strong>। ବିଶେଷ୍ୟ + କର/ହେ → <strong>ମିଶ୍ର</strong>। ପ୍ରଥମଟି ‑ଇ/‑ଉ ରୂପ, ପରେ ଆଉ ଏକ ଧାତୁ → <strong>ଯୌଗିକ</strong>। ଶବ୍ଦର ଅନୁକରଣ → <strong>ଧ୍ୱନ୍ୟାତ୍ମକ</strong>। ବିଶେଷ୍ୟ ବା ବିଶେଷଣ ନିଜେ କ୍ରିୟା ହୋଇଗଲେ (କର ନ ଥାଇ) → <strong>ନାମଧାତୁ</strong> (ଅଧ୍ୟାୟ ୬)।</p></aside><div class="checks"><div class="checksh">ନିଜକୁ ପରଖ</div><details><summary>‘ଶୁଣିଦେଲା’ରେ ‘ଦେଲା’ ସହାୟକ ନା ସାହାଯ୍ୟକାରୀ?</summary><p>ସାହାଯ୍ୟକାରୀ।</p></details><details><summary>‘ଯାଉଥିଲା’ରେ ‘ଥିଲା’ କେଉଁ ଦଳର?</summary><p>ସହାୟକ (ଥା)।</p></details><details><summary>‘ସ୍ନାନ କରିବା’ ମିଶ୍ର ନା ଅମିଶ୍ର?</summary><p>ମିଶ୍ର। ‘ସ୍ନାନ’ ବିଶେଷ୍ୟ।</p></details><details><summary>ଯୌଗିକ କ୍ରିୟାର ପ୍ରଥମ କ୍ରିୟା କେଉଁ ରୂପ?</summary><p>ଅସମାପିକା।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>‘ବସିପଡ଼ିଲା’ରେ କେତୋଟି ଧାତୁ?</summary><p>ଦୁଇଟି: ବସ୍ ଓ ପଡ଼୍।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>‘ଝରଝର ବର୍ଷିଲା’ କେଉଁ ପ୍ରକାର?</summary><p>ଧ୍ୱନ୍ୟାତ୍ମକ।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>ଓଡ଼ିଆର ଦୁଇ ସହାୟକ ଧାତୁ?</summary><p>ଅଛ୍ ଓ ଥା।</p></details></div><nav class="pn"><a class="pv" href="#samapika"><span>ପୂର୍ବ</span>୪. ସମାପିକା ଓ ଅସମାପିକା</a><a class="nx" href="#namadhatu"><span>ପରବର୍ତ୍ତୀ</span>୬. ନାମଧାତୁ</a></nav></section>
+<section id="namadhatu"><div class="eb">ବିଶେଷ୍ୟ ବା ବିଶେଷଣରୁ କ୍ରିୟା</div><h2>୬. ନାମଧାତୁ</h2><p>ଗୋଟିଏ <strong>ବିଶେଷ୍ୟ</strong> ବା <strong>ବିଶେଷଣ</strong> ନିଜେ କ୍ରିୟା ହୋଇଗଲେ ତାହା <strong>ନାମଧାତୁ</strong> <span class="pyq">୨୦୨୧ · ୭୭</span>⁠। ଏଥିରେ ‘କର’ ବା ‘ହେ’ ପରି ଅଲଗା କ୍ରିୟା ନ ଥାଏ: ଶବ୍ଦଟି ସିଧାସଳଖ ‘‑ଇବା’ ବା ‘‑ଏଇବା’ ନେଇ କ୍ରିୟା ହୁଏ। ‘ନାମ’ ଶବ୍ଦର ଅର୍ଥ ଏଠାରେ ବିଶେଷ୍ୟ।</p><div class="tw"><table><thead><tr><th>ମୂଳ ଶବ୍ଦ</th><th>ପଦ</th><th>ନାମଧାତୁ</th><th>ପ୍ରଶ୍ନ</th></tr></thead><tbody><tr><td>ଅଙ୍କୁର</td><td>ବିଶେଷ୍ୟ</td><td>ଅଙ୍କୁରିବା</td><td><span class="pyq">୨୦୨୧ · ୯୧</span></td></tr><tr><td>ଆଗ</td><td>ବିଶେଷଣ</td><td>ଆଗେଇବା</td><td><span class="pyq">୨୦୨୧ · ୯୫</span></td></tr><tr><td>ଖନା (ନାକରେ କଥା କହୁଥିବା)</td><td>ବିଶେଷଣ</td><td>ଖନେଇବା</td><td><span class="pyq">୨୦୨୫ · ୪୮</span></td></tr><tr><td>ହୁଗୁଳା (ଢିଲା)</td><td>ବିଶେଷଣ</td><td>ହୁଗୁଳେଇବା</td><td><span class="pyq">୨୦୨୫ · ୬୭</span></td></tr><tr><td>ଅଟକ</td><td>ବିଶେଷ୍ୟ</td><td>ଅଟକିବା</td><td><span class="pyq">୨୦୧୮ · ୫୪</span> <span class="chk">CHECK</span><span class="chkn">ଉତ୍ତରମାଳା ‘ବିଶେଷ୍ୟ’ କହେ, କିନ୍ତୁ ସାରସ୍ୱତ ବ୍ୟାକରଣ ‘ଅଟକ’କୁ ବିଶେଷଣ ତାଲିକାରେ ରଖିଛି। ପରୀକ୍ଷାରେ ଉତ୍ତରମାଳାର ‘ବିଶେଷ୍ୟ’ ବାଛନ୍ତୁ।</span></td></tr></tbody></table></div><p>ପୁସ୍ତକର ଅନ୍ୟ ଉଦାହରଣ: ‘ଦାନ୍ତ’ → ‘ଦାନ୍ତଉଛି’, ‘ପାଚ’ → ‘ପାଚେଇଲା’।</p><h3>ନିୟମ ପ୍ରଶ୍ନ</h3><ul><li>ନାମଧାତୁ <strong>ବିଶେଷ୍ୟ ଓ ବିଶେଷଣ</strong>ରୁ ଗଠିତ <span class="pyq">୨୦୧୮ · ୫୦</span>⁠। ପ୍ରଶ୍ନର ଭାଷା ଟିକେ ଭୁଲ ଛପା, କିନ୍ତୁ ଅର୍ଥ ଏହା।</li><li>୨୦୨୫ରେ ଉତ୍ତର କେବଳ <strong>ବିଶେଷଣ</strong> <span class="pyq">୨୦୨୫ · ୪୭</span>⁠, କାରଣ ବାକି ବିକଳ୍ପ ଅବ୍ୟୟ, କାଳ, ବଚନ ଥିଲା। ଏଥିରୁ ‘ବିଶେଷ୍ୟରୁ ନାମଧାତୁ ହୁଏ ନାହିଁ’ ବୋଲି ଭାବନ୍ତୁ ନାହିଁ।</li><li>‘ଅଙ୍କୁର’ ପ୍ରଶ୍ନର ବିକଳ୍ପ ଥିଲା ପ୍ରୟୋଜନ, ଣିଜନ୍ତ, ସନନ୍ତ, ନାମ। ଉତ୍ତର <strong>ନାମ</strong> (ଧାତୁ)।</li><li>‘ଖନେଇବା’ ନାମଧାତୁ, <strong>ପ୍ରେରଣାର୍ଥକ ନୁହେଁ</strong>। ଶେଷରେ ‘‑ଏଇବା’ ଦେଖି ଫାନ୍ଦରେ ପଡ଼ନ୍ତୁ ନାହିଁ: ମୂଳ ‘ଖନା’ ଏକ ବିଶେଷଣ, ଧାତୁ ନୁହେଁ।</li></ul><aside class="co warn"><div class="coh"><span class="cok">ସାବଧାନ</span>ନାମଧାତୁ ବନାମ ମିଶ୍ର</div><p>‘ଅଙ୍କୁର ହେବା’ ମିଶ୍ର (ବିଶେଷ୍ୟ + ହେ)। ‘ଅଙ୍କୁରିବା’ ନାମଧାତୁ (ବିଶେଷ୍ୟଟି ନିଜେ କ୍ରିୟା)। ଛୋଟ କ୍ରିୟାଟି ଅଲଗା ରହିଲେ ମିଶ୍ର, ଲାଗିଯାଇ ଗୋଟିଏ ଶବ୍ଦ ହେଲେ ନାମଧାତୁ।</p></aside><div class="checks"><div class="checksh">ନିଜକୁ ପରଖ</div><details><summary>‘ଆଗେଇବା’ କେଉଁ ଶବ୍ଦରୁ?</summary><p>ଆଗ।</p></details><details><summary>‘ହୁଗୁଳେଇବା’ କେଉଁ ପଦରୁ ଗଠିତ?</summary><p>ବିଶେଷଣ (ହୁଗୁଳା)।</p></details><details><summary>‘ଖନେଇବା’ ପ୍ରେରଣାର୍ଥକ ନା ନାମଧାତୁ?</summary><p>ନାମଧାତୁ।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>‘ଛୋଟେଇବା’ କେଉଁ ପ୍ରକାର କ୍ରିୟା?</summary><p>ନାମଧାତୁ (‘ଛୋଟ’ ବିଶେଷଣରୁ)।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>‘ପାଚେଇଲା’ର ମୂଳ ଶବ୍ଦ?</summary><p>ପାଚ।</p></details></div><nav class="pn"><a class="pv" href="#prakara"><span>ପୂର୍ବ</span>୫. ଗଠନ ଅନୁସାରେ କ୍ରିୟା</a><a class="nx" href="#prerana"><span>ପରବର୍ତ୍ତୀ</span>୭. ପ୍ରେରଣାର୍ଥକ କ୍ରିୟା</a></nav></section>
+<section id="prerana"><div class="eb">ଅନ୍ୟକୁ କରାଇବା</div><h2>୭. ପ୍ରେରଣାର୍ଥକ କ୍ରିୟା</h2><h3>ଅର୍ଥ</h3><p><strong>ପ୍ରେରଣା</strong> ଅର୍ଥ ଉତ୍ସାହ ଦେବା, କରାଇବା। ଯେଉଁ କ୍ରିୟାରୁ <strong>କିଛି କରାଇବା</strong> ଅର୍ଥ ମିଳେ, ତାହା <strong>ପ୍ରେରଣାର୍ଥକ</strong> <span class="pyq">୨୦୧୮ · ୬୩</span>⁠।</p><ul><li>ପିଲା <strong>ଖାଏ</strong>। (ନିଜେ ଖାଏ)</li><li>ମାଆ ପିଲାକୁ <strong>ଖୁଆନ୍ତି</strong>। (ଅନ୍ୟକୁ ଖାଇବାକୁ ଦିଅନ୍ତି)</li></ul><p>‘ଖା’ ଧାତୁରୁ ‘<strong>ଖୁଆ</strong>’ ଏକ <strong>ପ୍ରେରଣାର୍ଥକ</strong> ଧାତୁ <span class="pyq">୨୦୧୮ · ୫୮</span>⁠।</p><div class="tw"><table><thead><tr><th>ମୂଳ ଧାତୁ</th><th>ପ୍ରେରଣାର୍ଥକ</th></tr></thead><tbody><tr><td>ଖା</td><td>ଖୁଆ (ଖୁଆଇବା)</td></tr><tr><td>ପଢ଼୍</td><td>ପଢ଼ା (ପଢ଼ାଇବା, ପଢ଼େଇବା)</td></tr><tr><td>ଶୋ</td><td>ଶୁଆ (ଶୁଆଇବା)</td></tr><tr><td>କର୍</td><td>କରା (କରାଇବା)</td></tr><tr><td>ଶୁଣ୍</td><td>ଶୁଣା (ଶୁଣେଇବା)</td></tr></tbody></table></div><h3>ଦୁଇ କର୍ତ୍ତା</h3><p>ପ୍ରେରଣାର୍ଥକ ବାକ୍ୟରେ ଦୁଇ କର୍ତ୍ତା ଥାଆନ୍ତି:</p><ul><li>ଯିଏ <strong>କରାଏ</strong> (ନିଜେ କରେ ନାହିଁ): <strong>ପ୍ରଯୋଜକ କର୍ତ୍ତା</strong> <span class="pyq">୨୦୨୧ · ୩୩</span>⁠। ‘ମାଆ ପିଲାକୁ ଖୁଆନ୍ତି’ରେ ମାଆ।</li><li>ଯିଏ ପ୍ରେରିତ ହୋଇ <strong>କରେ</strong>: <strong>ପ୍ରଯୋଜ୍ୟ କର୍ତ୍ତା</strong>। ଏଠାରେ ପିଲା। ପ୍ରଶ୍ନପତ୍ରରେ ଏହା ‘ପ୍ରଯୁଜ୍ୟ’ ଛପା ହୋଇଥିଲା।</li></ul><p>ମନେ ରଖିବାର ଉପାୟ: <strong>ଯୋଜକ</strong> = ଯିଏ ଯୋଜନା କରି ଲଗାଏ।</p><h3>କେଉଁ ପ୍ରତ୍ୟୟ ଲାଗେ: ‘ଆ’ ଓ ‘ଏ’</h3><p>ମୂଳ ଧାତୁରେ <strong>‘ଆ’</strong> ଲାଗି ପ୍ରେରଣାର୍ଥକ ହୁଏ: କରା, ପଢ଼ା। କଥିତ ରୂପରେ ‘ଆ’ ବଦଳରେ <strong>‘ଏ’</strong> ମଧ୍ୟ ଆସେ: ପଢ଼େଇଲେ, ଶୁଣେଇଲେ। ତିନି ପ୍ରଶ୍ନର ଉତ୍ତର ଏହି ଗୋଟିଏ କଥା କହେ:</p><ul><li><strong>‘ଆ’ ଓ ‘ଏ’</strong> <span class="pyq">୨୦୧୮ · ୩୦</span></li><li><strong>ଅ, ଆ ଏବଂ ଏ</strong> <span class="pyq">୨୦୨୫ · ୫୧</span> (ସବୁକୁ ଧରିଥିବା ବିକଳ୍ପ)</li><li><strong>ଏ</strong> <span class="pyq">୨୦୨୫ · ୬୫</span> (ବାକି ବିକଳ୍ପ ଉ, ଇ, ଟି ଥିଲା)</li></ul><figure class="pq"><div class="pqh"><span class="pqy">୨୦୨୫ · ପ୍ରଶ୍ନ ୬୫</span></div><p class="pqs">ପ୍ରେରଣାର୍ଥକ କ୍ରିୟାପଦରେ ______ ପ୍ରତ୍ୟୟ ସଂଯୁକ୍ତ ହୋଇଥାଏ ।</p><ol class="pqo"><li class=""><span class="pql">କ</span>ଉ</li><li class="ok"><span class="pql">ଖ</span>ଏ</li><li class=""><span class="pql">ଗ</span>ଇ</li><li class=""><span class="pql">ଘ</span>ଟି</li></ol></figure><div class="checks"><div class="checksh">ନିଜକୁ ପରଖ</div><details><summary>‘ମାଆ ପିଲାକୁ ଖୁଆଇଲେ’: ପ୍ରଯୋଜକ କର୍ତ୍ତା କିଏ?</summary><p>ମାଆ।</p></details><details><summary>ସେହି ବାକ୍ୟର ପ୍ରଯୋଜ୍ୟ କର୍ତ୍ତା?</summary><p>ପିଲା।</p></details><details><summary>‘ଦେଖିବା’ର ପ୍ରେରଣାର୍ଥକ ରୂପ?</summary><p>ଦେଖାଇବା (ଦେଖେଇବା)।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>‘ଶୁଆଇବା’ କେଉଁ ପ୍ରକାର?</summary><p>ପ୍ରେରଣାର୍ଥକ (‘ଶୋ’ରୁ)।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>ପ୍ରେରଣାର୍ଥକର ମୁଖ୍ୟ ପ୍ରତ୍ୟୟ?</summary><p>‘ଆ’ (କଥିତ ରୂପରେ ‘ଏ’)।</p></details></div><nav class="pn"><a class="pv" href="#namadhatu"><span>ପୂର୍ବ</span>୬. ନାମଧାତୁ</a><a class="nx" href="#karma"><span>ପରବର୍ତ୍ତୀ</span>୮. ସକର୍ମକ, ଅକର୍ମକ, ଦ୍ୱିକର୍ମକ</a></nav></section>
+<section id="karma"><div class="eb">କର୍ମ ଅଛି କି ନାହିଁ</div><h2>୮. ସକର୍ମକ, ଅକର୍ମକ, ଦ୍ୱିକର୍ମକ</h2><h3>ପରୀକ୍ଷା: ‘କ’ଣ?’ ପଚାରନ୍ତୁ</h3><p>ଯେଉଁ କ୍ରିୟାର <strong>କର୍ମ</strong> (ଯାହା ଉପରେ କାମ ପଡ଼େ) ଥାଏ, ତାହା <strong>ସକର୍ମକ</strong>। କର୍ମ ନ ଥିଲେ <strong>ଅକର୍ମକ</strong> <span class="pyq">୨୦୧୮ · ୪୮</span>⁠। ‘ନିଷ୍କର୍ମକ’ ଓ ‘କର୍ମହୀନ’ ବ୍ୟାକରଣର ନାମ ନୁହେଁ।</p><p>କ୍ରିୟାକୁ ‘<strong>କ’ଣ?</strong>’ ପଚାରନ୍ତୁ। ଉତ୍ତର ମିଳିଲେ ସକର୍ମକ, ନ ମିଳିଲେ ଅକର୍ମକ।</p><ul><li>ସେ ବହି ପଢ଼ୁଛି। କ’ଣ ପଢ଼ୁଛି? ବହି। → <strong>ସକର୍ମକ</strong></li><li>ପବନ ଧୀରେ <strong>ବହୁଛି</strong>। କ’ଣ ବହୁଛି? କିଛି ନାହିଁ। → <strong>ଅକର୍ମକ</strong> <span class="pyq">୨୦୨୧ · ୭୮</span>⁠। ‘ଧୀରେ’ କ୍ରିୟା ବିଶେଷଣ, କର୍ମ ନୁହେଁ।</li></ul><h3>ପଚରାଯାଇଥିବା ଅକର୍ମକ କ୍ରିୟା</h3><ul><li>ପଢ଼ିବା, ଦଳିବା, ମାରିବା, କାଶିବା ମଧ୍ୟରୁ ଅକର୍ମକ <strong>କାଶିବା</strong> <span class="pyq">୨୦୧୮ · ୩୩</span>⁠।</li><li>ଜଣାଇବା, ବାଟେଇବା, ଶୋଉଅଛି, ପଛଉଛି ମଧ୍ୟରୁ ଅକର୍ମକ <strong>ଶୋଉଅଛି</strong> <span class="pyq">୨୦୨୫ · ୫୪</span>⁠।</li></ul><p>ଶରୀର ବା ଅବସ୍ଥାର କ୍ରିୟା ସାଧାରଣତଃ ଅକର୍ମକ: କାଶିବା, ଶୋଇବା, ହସିବା, ବହିବା, ଜନ୍ମିବା।</p><h3>ଦ୍ୱିକର୍ମକ: ଦୁଇଟି କର୍ମ</h3><p>କେତେକ ସକର୍ମକ କ୍ରିୟା ବ୍ୟବହାରରେ <strong>ଦୁଇଟି</strong> କର୍ମ ନିଏ: ଏହି କଥା <strong>ଠିକ୍</strong> <span class="pyq">୨୦୨୧ · ୯୮</span>⁠। (କେତେକ, ସବୁ ନୁହେଁ।)</p><p>‘ଶିକ୍ଷକ ଛାତ୍ରକୁ ପ୍ରଶ୍ନ ପଚାରିଲେ’:</p><ul><li>କ’ଣ ପଚାରିଲେ? <strong>ପ୍ରଶ୍ନ</strong> → <strong>ମୁଖ୍ୟ କର୍ମ</strong> (ଜିନିଷ) <span class="pyq">୨୦୨୧ · ୯୯</span></li><li>କାହାକୁ ପଚାରିଲେ? <strong>ଛାତ୍ରକୁ</strong> → <strong>ଗୌଣ କର୍ମ</strong> (ପ୍ରାଣୀ)</li></ul><p>ଦ୍ୱିକର୍ମକ କ୍ରିୟାରେ ସାଧାରଣତଃ <strong>ପ୍ରାଣୀବାଚକ</strong> କର୍ମ ଗୌଣ <span class="pyq">୨୦୨୧ · ୬୧</span>⁠।</p><aside class="co key"><div class="coh"><span class="cok">ମନେ ରଖନ୍ତୁ</span>ମୁଖ୍ୟ = ଜିନିଷ, ଗୌଣ = ପ୍ରାଣୀ</div><p>‘କ’ଣ?’ର ଉତ୍ତର ମୁଖ୍ୟ କର୍ମ। ‘କାହାକୁ?’ର ଉତ୍ତର ଗୌଣ କର୍ମ।</p></aside><div class="checks"><div class="checksh">ନିଜକୁ ପରଖ</div><details><summary>‘ସେ ହସିଲା’ ସକର୍ମକ ନା ଅକର୍ମକ?</summary><p>ଅକର୍ମକ।</p></details><details><summary>‘ମୁଁ ଆମ୍ବ ଖାଉଛି’ ସକର୍ମକ ନା ଅକର୍ମକ?</summary><p>ସକର୍ମକ। କର୍ମ ‘ଆମ୍ବ’।</p></details><details><summary>‘ବାପା ମୋତେ ବହି ଦେଲେ’: ମୁଖ୍ୟ ଓ ଗୌଣ କର୍ମ?</summary><p>ମୁଖ୍ୟ ‘ବହି’, ଗୌଣ ‘ମୋତେ’।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>‘ଜନ୍ମିବା’ ସକର୍ମକ କି?</summary><p>ନାହିଁ, ଅକର୍ମକ।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>‘ବିଜୁଳି ଚମକୁଛି’ କେଉଁ ପ୍ରକାର?</summary><p>ଅକର୍ମକ।</p></details></div><nav class="pn"><a class="pv" href="#prerana"><span>ପୂର୍ବ</span>୭. ପ୍ରେରଣାର୍ଥକ କ୍ରିୟା</a><a class="nx" href="#nasti"><span>ପରବର୍ତ୍ତୀ</span>୯. ନାସ୍ତ୍ୟର୍ଥକ କ୍ରିୟା</a></nav></section>
+<section id="nasti"><div class="eb">ନ · ନାହିଁ · ନୁହେଁ</div><h2>୯. ନାସ୍ତ୍ୟର୍ଥକ କ୍ରିୟା</h2><p><strong>ନାସ୍ତ୍ୟର୍ଥକ</strong> ଅର୍ଥ ‘ନାହିଁ’ ବୁଝାଉଥିବା। ଏହାର ଓଲଟା <strong>ଅସ୍ତ୍ୟର୍ଥକ</strong> (‘ଅଛି’ ବୁଝାଉଥିବା)। ଓଡ଼ିଆରେ ନାସ୍ତି ପାଇଁ ତିନୋଟି ଛୋଟ ଶବ୍ଦ:</p><div class="tw"><table><thead><tr><th>ଶବ୍ଦ</th><th>କେଉଁଠି ବସେ</th><th>ଉଦାହରଣ</th></tr></thead><tbody><tr><td><strong>ନ</strong></td><td><strong>ଅସମାପିକା</strong>ର <strong>ଆଗରେ</strong> (ପୂର୍ବ ପ୍ରତ୍ୟୟ)</td><td>ସେ <strong>ନ</strong> ଖାଇ ଗଲା</td></tr><tr><td><strong>ନାହିଁ</strong></td><td><strong>ସମାପିକା</strong>ର <strong>ପଛରେ</strong> (ପର ପ୍ରତ୍ୟୟ)</td><td>ସେ ଯିବ <strong>ନାହିଁ</strong></td></tr><tr><td><strong>ନୁହେଁ</strong></td><td>ନିଜେ ଏକ <strong>କ୍ରିୟା</strong></td><td>ସେ ଶିକ୍ଷକ <strong>ନୁହେଁ</strong></td></tr></tbody></table></div><h3>ପତ୍ରରେ ଯାହା ଆସିଛି</h3><ul><li>କ୍ରିୟାପଦରେ ‘ନ’ ଏକ ନାସ୍ତିବାଚକ <strong>ପ୍ରତ୍ୟୟ</strong> <span class="pyq">୨୦୧୮ · ୨୯</span>⁠।</li><li>‘ଖାଉନଥିବି’ = <code>ଖାଉ + ନ + ଥିବି</code>: ‘ନ’ ଏକ <strong>ନାସ୍ତ୍ୟର୍ଥକ ପ୍ରତ୍ୟୟ</strong> <span class="pyq">୨୦୧୮ · ୪୯</span>⁠। ଫାନ୍ଦ ବିକଳ୍ପ ‘ଅସ୍ତ୍ୟର୍ଥକ’।</li><li>‘ନ’ ପୂର୍ବ ପ୍ରତ୍ୟୟ ଭାବେ <strong>ଅସମାପିକା</strong> ସହ ଲାଗେ <span class="pyq">୨୦୧୮ · ୪୭</span>⁠। ୨୦୨୫ରେ ଓଲଟା ପ୍ରଶ୍ନ: ଅସମାପିକା ସହ ନାସ୍ତି ପାଇଁ <strong>ନ</strong> <span class="pyq">୨୦୨୫ · ୬୧</span>⁠।</li><li>ସମାପିକା ସହ ପର ପ୍ରତ୍ୟୟ <strong>ନାହିଁ</strong> <span class="pyq">୨୦୧୮ · ୬୫</span>⁠।</li><li>ନାସ୍ତ୍ୟର୍ଥକ <strong>କ୍ରିୟା</strong>: <strong>ନୁହେଁ</strong> <span class="pyq">୨୦୨୫ · ୫୨</span>⁠। ତିନିଟି ମଧ୍ୟରେ କେବଳ ଏହା ନିଜେ କ୍ରିୟା।</li><li>‘ନ’ କେଉଁ କାଳରେ ବ୍ୟବହୃତ ହୁଏ ନାହିଁ, ଏହି ପ୍ରଶ୍ନ <strong>ବାଦ୍</strong> ହୋଇଛି <span class="pyq">୨୦୧୮ · ୬୨</span>⁠।</li></ul><aside class="co key"><div class="coh"><span class="cok">ମନେ ରଖନ୍ତୁ</span>ଦୁଇ ଧାଡ଼ିରେ</div><p>‘ନ’ ଆଗରେ, ଅସମାପିକା ସହ। ‘ନାହିଁ’ ପଛରେ, ସମାପିକା ସହ। ‘ନୁହେଁ’ ନିଜେ କ୍ରିୟା।</p></aside><div class="checks"><div class="checksh">ନିଜକୁ ପରଖ</div><details><summary>କ୍ରିୟାର ଆଗରେ କେଉଁଟି ବସେ: ‘ନ’ ନା ‘ନାହିଁ’?</summary><p>‘ନ’।</p></details><details><summary>‘ନ’, ‘ନାହିଁ’, ‘ନୁହେଁ’ ମଧ୍ୟରୁ କେଉଁଟି ନିଜେ କ୍ରିୟା?</summary><p>‘ନୁହେଁ’।</p></details><details><summary>‘ନ’ର ଓଲଟା ଅର୍ଥର ନାମ?</summary><p>ଅସ୍ତ୍ୟର୍ଥକ।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>‘ନ ଯାଇ’ରେ ‘ନ’ କେଉଁ ରୂପ ସହ?</summary><p>ଅସମାପିକା (‘ଯାଇ’ ‘ଇ’ରେ ଶେଷ)।</p></details></div><nav class="pn"><a class="pv" href="#karma"><span>ପୂର୍ବ</span>୮. ସକର୍ମକ, ଅକର୍ମକ, ଦ୍ୱିକର୍ମକ</a><a class="nx" href="#kala"><span>ପରବର୍ତ୍ତୀ</span>୧୦. କାଳ</a></nav></section>
+<section id="kala"><div class="eb">୨୨ ପ୍ରଶ୍ନ · ଅଲଗା ପରିବାର</div><h2>୧୦. କାଳ</h2><h3>କାଳ କ’ଣ</h3><p>କାଳ ସାହାଯ୍ୟରେ କାମର <strong>ସମୟ</strong> ବୁଝାଯାଏ <span class="pyq">୨୦୧୮ · ୧୧</span>⁠। କାମଟି ଏବେ ହେଉଛି, ଆଗରୁ ହୋଇସାରିଛି ନା ପରେ ହେବ। କାଳର ସୂଚନା <strong>କ୍ରିୟାପଦ</strong>ରୁ ମିଳେ <span class="pyq">୨୦୧୮ · ୨୮</span>⁠, କର୍ତ୍ତାରୁ ନୁହେଁ। ‘କାଳ କାହାର ସମୟ କହେ’ ପ୍ରଶ୍ନ ୨୦୨୫ରେ <strong>ବାଦ୍</strong> ହୋଇଛି <span class="pyq">୨୦୨୫ · ୩୪</span>⁠; ଉତ୍ତର ‘କ୍ରିୟା’ ହେବା କଥା।</p><h3>ତିନି କାଳ, ତିନି ଅବସ୍ଥା: ନଅଟି ରୂପ</h3><p>ପ୍ରତି କାଳ (ଅତୀତ, ବର୍ତ୍ତମାନ, ଭବିଷ୍ୟତ) ତିନି ଅବସ୍ଥାରେ ଆସେ: <strong>ସାଧାରଣ</strong>, <strong>ଅସଂପନ୍ନ</strong> (କାମ ଚାଲିଛି, ‑ଉ) ଓ <strong>ସଂପନ୍ନ</strong> (କାମ ସରିଛି, ‑ଇ)। ‘ସେ’ ସହ ‘ଖେଳ୍’ ଧାତୁ:</p><div class="tw"><table><thead><tr><th>ଅବସ୍ଥା</th><th>ଅତୀତ</th><th>ବର୍ତ୍ତମାନ</th><th>ଭବିଷ୍ୟତ</th></tr></thead><tbody><tr><td>ସାଧାରଣ</td><td>ଖେଳିଲା</td><td>ଖେଳେ</td><td>ଖେଳିବ</td></tr><tr><td>ଅସଂପନ୍ନ (‑ଉ)</td><td>ଖେଳୁଥିଲା</td><td>ଖେଳୁଛି</td><td>ଖେଳୁଥିବ</td></tr><tr><td>ସଂପନ୍ନ (‑ଇ)</td><td>ଖେଳିଥିଲା</td><td>ଖେଳିଛି</td><td>ଖେଳିଥିବ</td></tr></tbody></table></div><p>ସାରଣୀରୁ ତିନୋଟି ନିୟମ ଦେଖନ୍ତୁ:</p><ul><li><strong>‑ଉ</strong> ଅଥବା <strong>‑ଇ</strong>: କାମ ଚାଲିଛି ନା ସରିଛି। ଏହି <strong>ଦୁଇଟି</strong> ପ୍ରତ୍ୟୟ ଅସଂପନ୍ନ ଓ ସଂପନ୍ନ ଭାବ ଦେଖାଏ <span class="pyq">୨୦୧୮ · ୧୨</span>⁠।</li><li><strong>ଥିଲ୍</strong> = ଅତୀତ, <strong>ଥିବ୍</strong> = ଭବିଷ୍ୟତ, <strong>ଅଛ୍ (ଛି)</strong> = ବର୍ତ୍ତମାନ।</li><li>‘ଥା’ ଦୁଇ କାଳରେ ଲାଗେ: <strong>ଅତୀତ ଓ ଭବିଷ୍ୟତ</strong> <span class="pyq">୨୦୧୮ · ୫୧</span> <span class="pyq">୨୦୨୫ · ୩୫</span>⁠। ବର୍ତ୍ତମାନରେ ‘ଅଛ୍’ ଲାଗେ: ଖେଳୁଅଛି → ଖେଳୁଛି।</li></ul><h3>ସମୟ ଚିହ୍ନ (ବିକରଣ)</h3><div class="tw"><table><thead><tr><th>ଚିହ୍ନ</th><th>କାଳ</th><th>ଉଦାହରଣ</th></tr></thead><tbody><tr><td><strong>ଇଲ୍</strong></td><td>ଅତୀତ</td><td>ଖେଳିଲା, କରିଲା</td></tr><tr><td><strong>ଇବ୍</strong></td><td>ଭବିଷ୍ୟତ</td><td>ଖେଳିବ, ଥିବ (ଥା + ଇବ୍)</td></tr><tr><td><strong>ଅନ୍ତା</strong></td><td>ସମ୍ଭାବ୍ୟ ଭବିଷ୍ୟତ</td><td>ସେ ଆସନ୍ତା, କରନ୍ତା</td></tr></tbody></table></div><ul><li>‘ଇଲ’ ପ୍ରତ୍ୟୟ <strong>ଅତୀତ</strong> କାଳ ସୂଚକ <span class="pyq">୨୦୧୮ · ୫୬</span>⁠।</li><li>‘ଭୁଲି ଯାଇଥିବ’ରେ ଭବିଷ୍ୟତ ସୂଚକ ପ୍ରତ୍ୟୟ <strong>ଇବ</strong> <span class="pyq">୨୦୨୫ · ୪୫</span>⁠: ‘ଥିବ’ = ଥା + ଇବ୍। ପୂରା ‘ଯାଇଥିବ’ ବା ‘ଥିବ’ ଗୋଟିଏ ପ୍ରତ୍ୟୟ ନୁହେଁ।</li><li>‘ଅନ୍ତା’ <strong>ସମ୍ଭାବ୍ୟ ଭବିଷ୍ୟତ</strong> ସୂଚକ ପ୍ରତ୍ୟୟ <span class="pyq">୨୦୨୧ · ୮୧</span>⁠: ସର୍ତ୍ତ ବା ସମ୍ଭାବନାରେ ହେଉଥିବା କାମ: ‘ସେ ଆସିଥିଲେ ଭଲ ହୁଅନ୍ତା’।</li></ul><h3>ରୂପ ଦେଖି କାଳ କହିବା</h3><p>ନଅ ପ୍ରଶ୍ନ ଏହି ଢାଞ୍ଚାର। ସାରଣୀରେ ମିଳାନ୍ତୁ:</p><div class="tw"><table><thead><tr><th>ପ୍ରଶ୍ନ</th><th>ଉତ୍ତର</th><th>ପ୍ରଶ୍ନ ନମ୍ବର</th></tr></thead><tbody><tr><td>ସାଧାରଣ ବର୍ତ୍ତମାନ, ପ୍ରଥମ ପୁରୁଷ ଏକବଚନ</td><td><strong>ଖେଳେଁ</strong> (ମୁଁ ଖେଳେଁ)</td><td><span class="pyq">୨୦୧୮ · ୧୪</span></td></tr><tr><td>ସାଧାରଣ ଭବିଷ୍ୟତ, ତୃତୀୟ ପୁରୁଷ ବହୁବଚନ</td><td><strong>ଖେଳିବେ</strong></td><td><span class="pyq">୨୦୧୮ · ୧୫</span></td></tr><tr><td>ସଂପନ୍ନ ଅତୀତ, ଦ୍ୱିତୀୟ ପୁରୁଷ ବହୁବଚନ</td><td><strong>ପଢ଼ିଥିଲ</strong> (ତୁମେମାନେ)</td><td><span class="pyq">୨୦୧୮ · ୧୬</span></td></tr><tr><td>‘ପବନ ବହେ’</td><td><strong>ସାଧାରଣ ବର୍ତ୍ତମାନ</strong></td><td><span class="pyq">୨୦୧୮ · ୫୩</span></td></tr><tr><td>‘ଯାଇଛନ୍ତି’</td><td><strong>ସଂପନ୍ନ ବର୍ତ୍ତମାନ</strong></td><td><span class="pyq">୨୦୧୮ · ୫୭</span></td></tr><tr><td>‘ସେମାନେ ଖେଳିଥିବେ’</td><td><strong>ସଂପନ୍ନ ଭବିଷ୍ୟତ</strong></td><td><span class="pyq">୨୦୨୧ · ୩୬</span></td></tr><tr><td>‘ସେ ଖାଉଥିବ’</td><td><strong>ସମାପିକା ଓ ଅସଂପନ୍ନ</strong></td><td><span class="pyq">୨୦୨୫ · ୪୪</span></td></tr></tbody></table></div><p>‘ଖେଳୁଛି’ ଅସଂପନ୍ନ ବର୍ତ୍ତମାନ ଓ ‘ଖେଳିଛି’ ସଂପନ୍ନ ବର୍ତ୍ତମାନ, ତେଣୁ ୨୦୧୮ ପ୍ରଶ୍ନରେ ସାଧାରଣ ରୂପ କେବଳ ‘ଖେଳେଁ’।</p><h3>‘‑ଉଥିବ’: ଗୋଟିଏ ରୂପ, ଦୁଇ ଅର୍ଥ</h3><p>‘ଖେଳୁଥିବ’, ‘ପଢ଼ୁଥିବେ’ ଭଳି ରୂପର ଦୁଇ ଅର୍ଥ ଅଛି:</p><ul><li><strong>ଅସଂପନ୍ନ ଭବିଷ୍ୟତ</strong>: ‘କାଲି ଏହି ସମୟରେ ସେ ଖେଳୁଥିବ।’</li><li><strong>ଆନୁମାନିକ ବର୍ତ୍ତମାନ</strong> (ଅନୁମାନ): ‘ଏବେ ପିଲାମାନେ ପଢ଼ୁଥିବେ।’ (ପଢ଼ୁଛନ୍ତି ବୋଲି ଭାବୁଛି)</li></ul><figure class="pq"><div class="pqh"><span class="pqy">୨୦୨୧ · ପ୍ରଶ୍ନ ୬୮</span></div><p class="pqs">‘ପିଲାମାନେ ପଢ଼ୁଥିବେ’ — ଉକ୍ତ ବାକ୍ୟରେ ପଢ଼ୁଥିବେ କେଉଁ କାଳସୂଚକ ?</p><ol class="pqo"><li class=""><span class="pql">କ</span>ବିଶୁଦ୍ଧ ବର୍ତ୍ତମାନ</li><li class="ok"><span class="pql">ଖ</span>ଆନୁମାନିକ ବର୍ତ୍ତମାନ</li><li class=""><span class="pql">ଗ</span>ସମ୍ଭାବ୍ୟ ବର୍ତ୍ତମାନ</li><li class=""><span class="pql">ଘ</span>ନିତ୍ୟପ୍ରବୃତ୍ତ ବର୍ତ୍ତମାନ</li></ol></figure><figure class="pq"><div class="pqh"><span class="pqy">୨୦୧୮ · ପ୍ରଶ୍ନ ୨୨</span></div><p class="pqs">‘ଖେଳୁଥିବ’ କେଉଁ କାଳ ସୂଚକ ?</p><ol class="pqo"><li class=""><span class="pql">କ</span>ଅତୀତ</li><li class=""><span class="pql">ଖ</span>ବର୍ତ୍ତମାନ</li><li class=""><span class="pql">ଗ</span>ସମ୍ଭାବ୍ୟ</li><li class="ok"><span class="pql">ଘ</span>କେଉଁଟି ନୁହଁ</li></ol></figure><p>୨୦୧୮ରେ ବିକଳ୍ପ ଥିଲା ଅତୀତ, ବର୍ତ୍ତମାନ, ସମ୍ଭାବ୍ୟ। ଠିକ୍ ନାମ ‘ଅସଂପନ୍ନ ଭବିଷ୍ୟତ’ ବିକଳ୍ପରେ ନ ଥିବାରୁ ଉତ୍ତର <strong>କେଉଁଟି ନୁହଁ</strong>। ୨୦୨୧ରେ ‘ଆନୁମାନିକ ବର୍ତ୍ତମାନ’ ବିକଳ୍ପରେ ଥିଲା, ତେଣୁ ସେଇଟି ଉତ୍ତର। <strong>ବିକଳ୍ପ ଦେଖି</strong> ବାଛନ୍ତୁ।</p><h3>‘ଣି’ ପ୍ରତ୍ୟୟ</h3><p>‘ଣି’ ଏକ ଛୋଟ ପ୍ରତ୍ୟୟ। ଏହା କ୍ରିୟାପଦର <strong>ଶେଷରେ</strong> ଲାଗେ <span class="pyq">୨୦୧୮ · ୨୭</span>⁠: ଗଲାଣି, ପଢ଼ିଲେଣି, ଖାଇଛିଣି। ଏହା କାମ <strong>ସରିଯିବା</strong> ବା <strong>ସରିଥିବାର ସମ୍ଭାବନା</strong> ଦେଖାଏ।</p><ul><li>‘ସେ ଖାଇବଣି’ରେ ‘ଣି’ର ଅର୍ଥ <strong>ସମ୍ଭାବ୍ୟ ସମାପ୍ତି</strong> <span class="pyq">୨୦୧୮ · ୪୩</span>⁠: ସେ ଏତେବେଳକୁ ଖାଇସାରିଥିବ।</li><li>ଭବିଷ୍ୟତ କ୍ରିୟାରେ ‘ଣି’ <strong>ସମ୍ଭାବନା</strong> ଭାବ ଦିଏ <span class="pyq">୨୦୨୫ · ୫୫</span>⁠।</li><li>‘ଣି’ <strong>ବର୍ତ୍ତମାନ</strong> କାଳରେ (ସାଧାରଣ ବର୍ତ୍ତମାନ) ଲାଗେ ନାହିଁ <span class="pyq">୨୦୧୮ · ୪୬</span> <span class="pyq">୨୦୨୫ · ୩୨</span>⁠। ‘ଖାଏଣି’ ଭୁଲ, ‘ଖାଇଲାଣି’ ଠିକ୍।</li><li>‘ଣି’ <strong>ପାଦପୂରଣାର୍ଥକ ନୁହେଁ</strong> <span class="pyq">୨୦୨୫ · ୫୮</span>⁠, କାରଣ ଏହାର ନିଜସ୍ୱ ଅର୍ଥ ଅଛି। ‘ଟି’, ‘ହେ’, ‘ତ’ ପାଦପୂରଣାର୍ଥକ: କେବଳ ଶୁଣିବାକୁ ଭଲ ଲାଗିବା ପାଇଁ ଯୋଡ଼ାଯାଏ।</li></ul><aside class="co key"><div class="coh"><span class="cok">ମନେ ରଖନ୍ତୁ</span>କାଳ ଅଧ୍ୟାୟ ଗୋଟିଏ ଧାଡ଼ିରେ</div><p>‑ଉ ଚାଲିଛି, ‑ଇ ସରିଛି। ଥିଲ୍ ଅତୀତ, ଅଛ୍ ବର୍ତ୍ତମାନ, ଥିବ୍ ଭବିଷ୍ୟତ। ଇଲ୍ ଅତୀତ, ଇବ୍ ଭବିଷ୍ୟତ, ଅନ୍ତା ସମ୍ଭାବ୍ୟ। ‘ଣି’ ଶେଷରେ, ସରିବା ବା ସମ୍ଭାବନା, ସାଧାରଣ ବର୍ତ୍ତମାନରେ ନୁହେଁ।</p></aside><div class="checks"><div class="checksh">ନିଜକୁ ପରଖ</div><details><summary>‘ପଢ଼ିଥିଲା’ କେଉଁ କାଳ?</summary><p>ସଂପନ୍ନ ଅତୀତ।</p></details><details><summary>‘ଲେଖୁଛି’ କେଉଁ କାଳ?</summary><p>ଅସଂପନ୍ନ ବର୍ତ୍ତମାନ।</p></details><details><summary>‘ଥା’ କେଉଁ ଦୁଇ କାଳରେ ଲାଗେ?</summary><p>ଅତୀତ ଓ ଭବିଷ୍ୟତ।</p></details><details><summary>‘ସେ ଗଲାଣି’ରେ ‘ଣି’ କ’ଣ ବୁଝାଏ?</summary><p>କାମ ସରିଯାଇଛି (ସମାପ୍ତି)।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>ସଂପନ୍ନ ଭବିଷ୍ୟତ, ପ୍ରଥମ ପୁରୁଷ ଏକବଚନ, ‘ପଢ଼୍’ ଧାତୁ?</summary><p>ପଢ଼ିଥିବି (ମୁଁ ପଢ଼ିଥିବି)।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>ଅସଂପନ୍ନ ଅତୀତ, ତୃତୀୟ ପୁରୁଷ ବହୁବଚନ, ‘ଖେଳ୍’ ଧାତୁ?</summary><p>ଖେଳୁଥିଲେ (ସେମାନେ ଖେଳୁଥିଲେ)।</p></details><details><summary><span class="likely">ସମ୍ଭାବ୍ୟ</span>‘ସେ ଆସନ୍ତା’ କେଉଁ କାଳ?</summary><p>ସମ୍ଭାବ୍ୟ ଭବିଷ୍ୟତ (‘ଅନ୍ତା’)।</p></details></div><nav class="pn"><a class="pv" href="#nasti"><span>ପୂର୍ବ</span>୯. ନାସ୍ତ୍ୟର୍ଥକ କ୍ରିୟା</a><a class="nx" href="#sesa"><span>ପରବର୍ତ୍ତୀ</span>୧୧. ଶେଷ ସପ୍ତାହ</a></nav></section>
+<section id="sesa"><div class="eb">ଗୋଟିଏ ପୃଷ୍ଠାରେ ସବୁ</div><h2>୧୧. ଶେଷ ସପ୍ତାହ</h2><h3>ମନେ ରଖିବା ସାରଣୀ</h3><div class="tw"><table><thead><tr><th>ବିଷୟ</th><th>ମନେ ରଖନ୍ତୁ</th></tr></thead><tbody><tr><td>ଗଠନ</td><td>ଧାତୁ + ବିକରଣ + ବିଭକ୍ତି; ଅନ୍ୟୂନ ଗୋଟିଏ ବିଭକ୍ତି; ସବିକରଣରେ ଗୋଟିଏ ବିକରଣ</td></tr><tr><td>ବିକରଣ</td><td>ଖେଳିବେ → ଇବ୍; ଇଲ୍ ଅତୀତ, ଇବ୍ ଭବିଷ୍ୟତ</td></tr><tr><td>ସିଦ୍ଧ / ସାଧ୍ୟ</td><td>ସିଦ୍ଧ = କିଛି ଦେଖାଏ ନାହିଁ; ସାଧ୍ୟ = କାଳ, ପୁରୁଷ, ବଚନ ଦେଖାଏ</td></tr><tr><td>ଧାତୁ</td><td>‘ଯା’ ଅପୂର୍ଣ୍ଣରୂପ (ଗଲା); ଭୁଲ୍ ଦେଶଜ; କୁଟ୍ ତତ୍ସମ</td></tr><tr><td>ସଂସ୍କୃତ ମୂଳ</td><td>ଦେଖ୍ ← ଦୃଶ୍; ପଚାରିବା ← ପ୍ରଚ୍ଛ୍; ଲିପିବା ← ଲିମ୍ପ୍; ହେବା ← ଭୂ; ଧାରି ← ଧୃ; ଜାଜ୍ୱଲ୍ୟ ← ଜ୍ୱଲ୍ (ଅତିଶୟାର୍ଥକ)</td></tr><tr><td>ବିଭକ୍ତି</td><td>ପୁରୁଷ ଓ ବଚନ (ଲିଙ୍ଗ ନୁହେଁ); ପୂରା କ୍ରିୟାପଦ = କାଳ, ପୁରୁଷ, ବଚନ; ଅନ୍ତି = ତୃତୀୟ ବହୁବଚନ</td></tr><tr><td>ଅସମାପିକା</td><td>‑ଇ (ସରିଛି), ‑ଉ‑ଉ (ଚାଲିଛି), ‑ଅନ୍ତେ, ‑ଲେ; ‘ଇ’ ସହ ‘କରି’ ଯୋଡ଼େ</td></tr><tr><td>ଦ୍ୱିରୁକ୍ତି</td><td>‑ଉ ଦ୍ୱିତ୍ୱ = ଅସମାପିକା; ବସି ବସି = ସଂପନ୍ନତା ସୂଚକ; କାମରେ କ୍ରିୟା ବିଶେଷଣ; ମରାମରି ଅସମାପିକା</td></tr><tr><td>ପ୍ରକାର</td><td>ଏକକ = ଏକ ଧାତୁ + ଏକ ବିଭକ୍ତି; ମିଶ୍ର = ଏକାଧିକ ପଦ (ଅବତରଣ କରିବା); ଯୌଗିକ = ପ୍ରଥମଟି ଅସମାପିକା (ପଡ଼ିଗଲେ, କରୁଥିଲେ)</td></tr><tr><td>ସାହାଯ୍ୟ</td><td>ସହାୟକ = ଅଛ୍, ଥା (ଯାଉଥିବ); ସାହାଯ୍ୟକାରୀ = ଦେ, ସାର୍ (ଖାଇଦେଲା, ଖାଇ ସାରିଲା)</td></tr><tr><td>ଆଭିମୁଖ୍ୟ</td><td>‑ଇ ସଂପନ୍ନ, ‑ଉ ଅସଂପନ୍ନ; ପ୍ରତ୍ୟୟ ଯୁକ୍ତ ଥାଏ; ସର୍ବଦା ଯୌଗିକ</td></tr><tr><td>ଧ୍ୱନ୍ୟାତ୍ମକ</td><td>କଡ଼ମଡ଼ କଲେ, ସଡ଼ସଡ଼ ହେବା</td></tr><tr><td>ନାମଧାତୁ</td><td>ବିଶେଷ୍ୟ ଓ ବିଶେଷଣରୁ: ଅଙ୍କୁରିବା, ଆଗେଇବା, ଖନେଇବା, ହୁଗୁଳେଇବା, ଅଟକିବା</td></tr><tr><td>ପ୍ରେରଣାର୍ଥକ</td><td>କରାଇବା ଅର୍ଥ; ଖା → ଖୁଆ; ପ୍ରତ୍ୟୟ ‘ଆ’ ଓ ‘ଏ’; କରାଉଥିବା = ପ୍ରଯୋଜକ କର୍ତ୍ତା</td></tr><tr><td>କର୍ମ</td><td>ଅକର୍ମକ: କାଶିବା, ଶୋଉଅଛି, ବହୁଛି; ମୁଖ୍ୟ କର୍ମ = ଜିନିଷ, ଗୌଣ = ପ୍ରାଣୀ</td></tr><tr><td>ନାସ୍ତି</td><td>ନ = ଅସମାପିକା ଆଗରେ; ନାହିଁ = ସମାପିକା ପଛରେ; ନୁହେଁ = କ୍ରିୟା</td></tr><tr><td>କାଳ</td><td>ସମୟ, କ୍ରିୟାପଦରୁ; ଥା = ଅତୀତ ଓ ଭବିଷ୍ୟତ; ଅନ୍ତା = ସମ୍ଭାବ୍ୟ ଭବିଷ୍ୟତ</td></tr><tr><td>ଣି</td><td>ଶେଷରେ; ସମ୍ଭାବ୍ୟ ସମାପ୍ତି; ସାଧାରଣ ବର୍ତ୍ତମାନରେ ନୁହେଁ; ପାଦପୂରଣାର୍ଥକ ନୁହେଁ</td></tr></tbody></table></div><h3>ଅବିକଳ ଫେରିଥିବା ପ୍ରଶ୍ନ</h3><p>ପରୀକ୍ଷକ ପୁରୁଣା ପ୍ରଶ୍ନ ଅବିକଳ ଫେରାନ୍ତି। ଏମାନେ ଦୁଇଥର ଆସିସାରିଛନ୍ତି:</p><ul><li>‘ଯା’ ଅପୂର୍ଣ୍ଣରୂପ ଧାତୁ <span class="pyq">୨୦୧୮ · ୩୮</span> <span class="pyq">୨୦୨୫ · ୩୯</span></li><li>ଯୌଗିକ କ୍ରିୟାର ପ୍ରଥମ କ୍ରିୟା ଅସମାପିକା <span class="pyq">୨୦୧୮ · ୨୫</span> <span class="pyq">୨୦୨୫ · ୬୬</span></li><li>ଅକର୍ମକ କ୍ରିୟା ବାଛ <span class="pyq">୨୦୧୮ · ୩୩</span> <span class="pyq">୨୦୨୫ · ୫୪</span></li><li>‘ଣି’ ବର୍ତ୍ତମାନରେ ଲାଗେ ନାହିଁ <span class="pyq">୨୦୧୮ · ୪୬</span> <span class="pyq">୨୦୨୫ · ୩୨</span></li><li>‘ଥା’ ଅତୀତ ଓ ଭବିଷ୍ୟତରେ <span class="pyq">୨୦୧୮ · ୫୧</span> <span class="pyq">୨୦୨୫ · ୩୫</span></li><li>‘ନ’ ଅସମାପିକା ସହ <span class="pyq">୨୦୧୮ · ୪୭</span> <span class="pyq">୨୦୨୫ · ୬୧</span></li></ul><h3>CHECK ତାଲିକା</h3><ul><li>‘ଅଟକ’ ବିଶେଷ୍ୟ ନା ବିଶେଷଣ <span class="pyq">୨୦୧୮ · ୫୪</span>⁠: ଉତ୍ତରମାଳା ବିଶେଷ୍ୟ, ସାରସ୍ୱତ ବ୍ୟାକରଣ ବିଶେଷଣ। <span class="chk">CHECK</span><span class="chkn">ପରୀକ୍ଷାରେ ‘ବିଶେଷ୍ୟ’</span></li><li>‘ବଦଳ୍’ ବୈଦେଶିକ ଧାତୁର ଉଦାହରଣ ଆମର, ପତ୍ରର ନୁହେଁ। <span class="chk">CHECK</span></li><li>ବାଦ୍ ହୋଇଥିବା ଚାରି ପ୍ରଶ୍ନ: <span class="pyq">୨୦୧୮ · ୬୨</span> <span class="pyq">୨୦୨୫ · ୩୩</span> <span class="pyq">୨୦୨୫ · ୩୪</span> <span class="pyq">୨୦୨୫ · ୩୮</span>⁠। ଏମାନଙ୍କ ଉତ୍ତର ପାଇଁ ସମୟ ଦିଅନ୍ତୁ ନାହିଁ।</li></ul><nav class="pn"><a class="pv" href="#kala"><span>ପୂର୍ବ</span>୧୦. କାଳ</a></nav></section>
+<footer>ଉତ୍ତର: ଉଦ୍ୟମ IAS ପୁସ୍ତକ, ଯାହା OPSC ଉତ୍ତରମାଳା ଅନୁସରଣ କରେ। ପ୍ରଶ୍ନ: ଓଡ଼ିଆ ପତ୍ର ୨୦୧୮, ୨୦୨୧, ୨୦୨୫।</footer>
+</div></main>
+</div>
+<script>
+(function(){
+var nav=document.getElementById('nav'),btn=document.getElementById('navbtn'),links=[].slice.call(nav.querySelectorAll('a')),
+    secs=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))});
+btn.addEventListener('click',function(e){e.stopPropagation();var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
+document.addEventListener('click',function(e){if(nav.classList.contains('open')&&!nav.contains(e.target)){nav.classList.remove('open');btn.setAttribute('aria-expanded',false)}});
+links.forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');btn.setAttribute('aria-expanded',false)})});
+var last=-1;
+function spy(){var y=window.scrollY+90,idx=0;for(var i=0;i<secs.length;i++){if(secs[i].offsetTop<=y)idx=i}
+  if(idx!==last){last=idx;links.forEach(function(a,j){a.classList.toggle('on',j===idx)});
+    var on=links[idx];if(on&&nav.scrollHeight>nav.clientHeight){var r=on.getBoundingClientRect(),nr=nav.getBoundingClientRect();
+      if(r.top<nr.top+40||r.bottom>nr.bottom-40)nav.scrollTop+=r.top-nr.top-nr.height/3}}}
+window.addEventListener('scroll',spy,{passive:true});spy();
+})();
+</script>
+<script src="../../assets/pen-scroll.js?v=8" defer></script>
+<script>window.ASO_INK_KEY='aso-ink-odia-kriya-kala-2027';</script>
+<script>
+/* Pen-tablet drawing mode for the ASO guides.
+   Ink engine ported from the draw-app project (ink-stroke.ts + ink-canvas.tsx):
+   streamlined, pressure-sensitive strokes, Catmull-Rom smoothing, pen/mouse brush,
+   pen-eraser end, tablet quirks (flat pressure, missed pointerup, coalesced events).
+   New here: strokes are anchored to the chapter they start in and painted on tiles that scroll with the text, saved in localStorage,
+   highlighter, stroke eraser, undo, clear, hide, and "touch scrolls / touch draws". */
+(function () {
+  "use strict";
+  var KEY = window.ASO_INK_KEY || "aso-ink-" + location.pathname;
+
+  /* ---------------- ink engine (from ink-stroke.ts) ---------------- */
+  var PRESSURE_RATE = 0.275, DENSE_SPACING = 3, SAMPLE_SPACING = 0.75, WIDTH_STEP = 0.04;
+
+  function densify(pts, emit) {
+    var n = pts.length;
+    function knot(a, b) { return Math.max(1e-4, Math.sqrt(Math.hypot(b.x - a.x, b.y - a.y))); }
+    for (var i = 0; i < n - 1; i++) {
+      var p0 = pts[Math.max(0, i - 1)], p1 = pts[i], p2 = pts[i + 1], p3 = pts[Math.min(n - 1, i + 2)];
+      var steps = Math.max(1, Math.ceil(Math.hypot(p2.x - p1.x, p2.y - p1.y) / DENSE_SPACING));
+      var t1 = p0 === p1 ? 1e-4 : knot(p0, p1);
+      var t2 = t1 + knot(p1, p2);
+      var t3 = t2 + (p3 === p2 ? 1e-4 : knot(p2, p3));
+      for (var s = 1; s <= steps; s++) {
+        var u = s / steps, t = t1 + (t2 - t1) * u;
+        var lerp = function (a, b, ta, tb) { return ((tb - t) * a + (t - ta) * b) / (tb - ta); };
+        var ax1 = lerp(p0.x, p1.x, 0, t1), ay1 = lerp(p0.y, p1.y, 0, t1);
+        var ax2 = lerp(p1.x, p2.x, t1, t2), ay2 = lerp(p1.y, p2.y, t1, t2);
+        var ax3 = lerp(p2.x, p3.x, t2, t3), ay3 = lerp(p2.y, p3.y, t2, t3);
+        var bx1 = lerp(ax1, ax2, 0, t2), by1 = lerp(ay1, ay2, 0, t2);
+        var bx2 = lerp(ax2, ax3, t1, t3), by2 = lerp(ay2, ay3, t1, t3);
+        emit(lerp(bx1, bx2, t1, t2), lerp(by1, by2, t1, t2), p1.p + (p2.p - p1.p) * u);
+      }
+    }
+  }
+
+  function steady(input, brush, isComplete) {
+    var n = input.length;
+    if (n === 0) return [];
+    var size = brush.size, first = input[0], firstP = first.p, i = 1, minD2 = Math.pow(size / 3, 2);
+    while (i < n && Math.pow(input[i].x - first.x, 2) + Math.pow(input[i].y - first.y, 2) <= minD2) {
+      firstP = Math.max(firstP, input[i].p); i++;
+    }
+    var out = [{ x: first.x, y: first.y, p: firstP, dist: 0, run: 0 }];
+    var lag = Math.max(0.1, brush.streamline * size), px = first.x, py = first.y, run = 0, k = 1;
+    function take(ix, iy, ip, exact) {
+      var x = ix, y = iy;
+      if (!exact) {
+        var a = 1 - Math.exp(-Math.hypot(ix - px, iy - py) / lag);
+        x = px + (ix - px) * a; y = py + (iy - py) * a;
+      }
+      if (Math.abs(x - px) < 1e-4 && Math.abs(y - py) < 1e-4) return;
+      var d = Math.hypot(x - px, y - py);
+      run += d;
+      if (k++ < 4 && run < size) return;
+      out.push({ x: x, y: y, p: ip, dist: d, run: run });
+      px = x; py = y;
+    }
+    var kept = [first].concat(input.slice(i));
+    densify(kept, function (x, y, p) { take(x, y, p, false); });
+    if (isComplete && n > 1) { var last = input[n - 1]; take(last.x, last.y, last.p, true); }
+    return out;
+  }
+
+  function widths(pts, brush) {
+    var size = brush.size, thinning = brush.thinning, sim = brush.simulatePressure, easing = brush.easing, n = pts.length;
+    function radius(p) { return Math.max(0.05, size * easing(0.5 - thinning * (0.5 - p))); }
+    var total = pts[n - 1].run;
+    if (!sim && total < size) {
+      var max = pts.reduce(function (m, q) { return Math.max(m, q.p); }, 0.5);
+      return pts.map(function () { return radius(max); });
+    }
+    function step(prev, q) {
+      var sp = Math.min(1, q.dist / size), target = sim ? Math.min(1, 1 - sp) : q.p;
+      return Math.min(1, prev + (target - prev) * sp * PRESSURE_RATE);
+    }
+    var prev = sim ? 0.5 : pts[0].p;
+    for (var j = 0; j < n; j++) {
+      var q = pts[j];
+      if (q.run > size * 5) break;
+      var sp = Math.min(1, q.dist / size);
+      var p = sim ? Math.min(1, prev + (Math.min(1, 1 - sp) - prev) * sp * PRESSURE_RATE)
+                  : Math.min(1, prev + (q.p - prev) * 0.5);
+      prev += (p - prev) * 0.5;
+    }
+    return pts.map(function (q) { prev = step(prev, q); return radius(prev); });
+  }
+
+  function paintStroke(ctx, input, brush, isComplete) {
+    var pts = steady(input, brush, isComplete);
+    if (pts.length === 0) return;
+    var r = widths(pts, brush);
+    if (pts.length === 1) { ctx.beginPath(); ctx.arc(pts[0].x, pts[0].y, r[0], 0, Math.PI * 2); ctx.fill(); return; }
+    ctx.save();
+    ctx.strokeStyle = ctx.fillStyle; ctx.lineCap = "round"; ctx.lineJoin = "round";
+    var runWidth = -1;
+    function wOf(rad) { return Math.max(WIDTH_STEP, Math.round((2 * rad) / WIDTH_STEP) * WIDTH_STEP); }
+    function begin(x, y, w) { runWidth = w; ctx.beginPath(); ctx.moveTo(x, y); }
+    function end() { ctx.lineWidth = runWidth; ctx.stroke(); }
+    begin(pts[0].x, pts[0].y, wOf(r[0]));
+    function emit(x, y, rad) {
+      var w = wOf(rad);
+      ctx.lineTo(x, y);
+      if (w !== runWidth) { end(); begin(x, y, w); }
+    }
+    function line(x0, y0, r0, x1, y1, r1) {
+      var steps = Math.max(1, Math.ceil(Math.hypot(x1 - x0, y1 - y0) / SAMPLE_SPACING));
+      for (var s = 1; s <= steps; s++) { var u = s / steps; emit(x0 + (x1 - x0) * u, y0 + (y1 - y0) * u, r0 + (r1 - r0) * u); }
+    }
+    var n = pts.length;
+    function mid(i) { return { x: (pts[i].x + pts[i + 1].x) / 2, y: (pts[i].y + pts[i + 1].y) / 2, r: (r[i] + r[i + 1]) / 2 }; }
+    var a = mid(0);
+    line(pts[0].x, pts[0].y, r[0], a.x, a.y, a.r);
+    for (var i = 1; i < n - 1; i++) {
+      var c = pts[i], b = mid(i);
+      var approx = Math.hypot(c.x - a.x, c.y - a.y) + Math.hypot(b.x - c.x, b.y - c.y);
+      var steps = Math.max(1, Math.ceil(approx / SAMPLE_SPACING));
+      for (var s = 1; s <= steps; s++) {
+        var u = s / steps, w = 1 - u;
+        emit(w * w * a.x + 2 * w * u * c.x + u * u * b.x, w * w * a.y + 2 * w * u * c.y + u * u * b.y,
+             w * w * a.r + 2 * w * u * r[i] + u * u * b.r);
+      }
+      a = b;
+    }
+    line(a.x, a.y, a.r, pts[n - 1].x, pts[n - 1].y, r[n - 1]);
+    end();
+    ctx.restore();
+  }
+
+  /* ---------------- brushes (from ink-canvas.tsx) ---------------- */
+  var PEN_WIDTH_SCALE = 0.54;
+  function penEasing(t) { return (t * 0.65 + Math.sin((t * Math.PI) / 2) * 0.35) * PEN_WIDTH_SCALE; }
+  var PEN = { size: 4.6, thinning: 0.62, streamline: 0.62, simulatePressure: false, easing: penEasing };
+  var HI = { size: 18, thinning: 0, streamline: 0.35, simulatePressure: false, easing: function () { return 0.5; } };
+  var PEN_PRESSURE_BOOST = 1.25, MIN_PEN_PRESSURE = 0.025, MOUSE_PRESSURE = 0.5, PEN_MIN_STEP = 1;
+  var useCoalesced = !/iPad|iPhone|iPod/.test(navigator.userAgent) &&
+    !(navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
+  var COLORS = [
+    { n: "Black", v: "#111111" }, { n: "Blue", v: "#2b4cff" }, { n: "Red", v: "#dc2626" }, { n: "Green", v: "#15803d" },
+    { n: "Yellow highlighter", v: "#ffd400", hi: 1 }, { n: "Green highlighter", v: "#3ddc84", hi: 1 }, { n: "Pink highlighter", v: "#ff6fb5", hi: 1 }
+  ];
+
+  /* ---------------- page layout + state ----------------
+     The ink is painted on canvas TILES that sit inside the page (position:absolute), so they scroll
+     with the text natively, in the same frame. (A fixed canvas repainted on scroll lags one frame
+     behind and looks like parallax.) Only tiles near the screen exist; the rest are dropped.
+     Each stroke is stored relative to the chapter <section> it starts in: x in the column's units
+     (scaled when the column width changes), y from the section top. So opening a Q&A or a new
+     layout moves the ink together with its chapter. */
+  var col = document.querySelector("main .col") || document.body;
+  var secs = [].slice.call(document.querySelectorAll("main section[id]"));
+  var L = { left: 0, w: 1, tops: {}, docW: 1, docH: 1 };
+  function measure() {
+    var sx = window.scrollX, sy = window.scrollY, r = col.getBoundingClientRect();
+    L.left = r.left + sx; L.w = Math.max(1, col.clientWidth);
+    L.tops = {};
+    secs.forEach(function (s) { L.tops[s.id] = s.getBoundingClientRect().top + sy; });
+    L.docW = document.documentElement.clientWidth;
+    L.docH = Math.max(document.documentElement.scrollHeight, document.body.scrollHeight);
+  }
+  function topOf(s) { return s.a && L.tops[s.a] != null ? L.tops[s.a] : 0; }
+  function sectionAt(pageY) {
+    var best = null, bt = -1e9;
+    secs.forEach(function (s) { var t = L.tops[s.id]; if (t <= pageY && t > bt) { bt = t; best = s.id; } });
+    return best;
+  }
+
+  var strokes = [], undo = [], current = null, activePointer = null, lastKept = null, erasing = false, erased = [];
+  var state = { on: false, color: COLORS[0].v, hi: false, eraser: false, touchDraws: false, hidden: false };
+  try { var sv = JSON.parse(localStorage.getItem(KEY) || "null"); if (sv && sv.strokes) strokes = sv.strokes; if (sv && sv.touchDraws) state.touchDraws = true; } catch (e) {}
+
+  var saveT = 0;
+  function save() {
+    clearTimeout(saveT);
+    saveT = setTimeout(function () {
+      try { localStorage.setItem(KEY, JSON.stringify({ v: 2, touchDraws: state.touchDraws, strokes: strokes })); } catch (e) {}
+    }, 400);
+  }
+
+  /* ---------------- painting ---------------- */
+  var TILE = 512;
+  var layer = document.createElement("div");
+  layer.id = "inkl"; layer.setAttribute("aria-hidden", "true");
+  var live = document.createElement("canvas"), lctx = live.getContext("2d"), liveTop = 0;
+  live.className = "inkt"; live.style.display = "none";
+  layer.appendChild(live);
+  var tmp = document.createElement("canvas"), tctx = tmp.getContext("2d");
+  var tiles = {}, dpr = 1, frame = 0;
+
+  // Paint one stroke onto canvas context c, whose top edge is at page y = top.
+  function paint(c, s, top, done) {
+    var k = L.w / s.w, ox = L.left, oy = topOf(s) - top;
+    var pts = s.pts.map(function (q) { return { x: ox + q[0] * k, y: oy + q[1], p: s.pen && s.flat ? MOUSE_PRESSURE : q[2] }; });
+    if (s.hi) {
+      var cv = c.canvas;
+      if (tmp.width !== cv.width || tmp.height !== cv.height) { tmp.width = cv.width; tmp.height = cv.height; }
+      tctx.setTransform(1, 0, 0, 1, 0, 0); tctx.clearRect(0, 0, tmp.width, tmp.height);
+      tctx.setTransform(dpr, 0, 0, dpr, 0, 0); tctx.fillStyle = s.c;
+      paintStroke(tctx, pts, HI, done);
+      c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 0.4; c.drawImage(tmp, 0, 0); c.restore();
+    } else {
+      c.setTransform(dpr, 0, 0, dpr, 0, 0); c.fillStyle = s.c;
+      paintStroke(c, pts, PEN, done);
+    }
+  }
+  function yRange(s) { var t = topOf(s); return [t + s.b[1], t + s.b[3]]; }
+
+  function paintTile(t) {
+    t.ctx.setTransform(1, 0, 0, 1, 0, 0); t.ctx.clearRect(0, 0, t.c.width, t.c.height);
+    if (state.hidden) return;
+    strokes.forEach(function (s) { var y = yRange(s); if (y[1] > t.top && y[0] < t.top + t.h) paint(t.ctx, s, t.top, true); });
+  }
+  function dropTile(i) { var t = tiles[i]; t.c.width = t.c.height = 0; t.c.remove(); delete tiles[i]; }
+  function makeTile(i) {
+    var top = i * TILE, h = Math.min(TILE, L.docH - top);
+    if (h <= 0) return;
+    var c = document.createElement("canvas");
+    c.className = "inkt";
+    c.style.top = top + "px"; c.style.width = L.docW + "px"; c.style.height = h + "px";
+    c.width = Math.max(1, Math.round(L.docW * dpr)); c.height = Math.max(1, Math.round(h * dpr));
+    var t = tiles[i] = { c: c, ctx: c.getContext("2d"), top: top, h: h };
+    layer.appendChild(c); paintTile(t);
+  }
+  // Keep tiles from one screen above to two screens below the view; drop the rest.
+  function ensureTiles() {
+    var vh = window.innerHeight, sy = window.scrollY, last = Math.ceil(L.docH / TILE) - 1;
+    var lo = Math.max(0, Math.floor((sy - vh) / TILE)), hi = Math.min(last, Math.floor((sy + 2 * vh) / TILE));
+    Object.keys(tiles).forEach(function (i) { if (i < lo - 1 || i > hi + 1) dropTile(i); });
+    for (var i = lo; i <= hi; i++) if (!tiles[i]) makeTile(i);
+  }
+  function repaintAll() { Object.keys(tiles).forEach(function (i) { paintTile(tiles[i]); }); }
+  function rebuild() {
+    dpr = window.devicePixelRatio || 1;
+    Object.keys(tiles).forEach(dropTile);
+    measure(); ensureTiles();
+  }
+
+  function renderLive() {
+    frame = 0;
+    lctx.setTransform(1, 0, 0, 1, 0, 0); lctx.clearRect(0, 0, live.width, live.height);
+    if (current) paint(lctx, current.s, liveTop, false);
+  }
+  function request() { if (!frame) frame = requestAnimationFrame(renderLive); }
+  // The stroke being drawn goes on its own canvas covering the screen at pen-down time.
+  function startLive() {
+    var h = Math.max(1, Math.min(window.innerHeight, L.docH - window.scrollY));
+    liveTop = window.scrollY;
+    live.style.top = liveTop + "px"; live.style.width = L.docW + "px"; live.style.height = h + "px";
+    live.width = Math.round(L.docW * dpr); live.height = Math.round(h * dpr);
+    live.style.display = "block";
+  }
+  function stopLive() { live.style.display = "none"; live.width = live.height = 1; }
+
+  /* ---------------- drawing input (from ink-canvas.tsx) ---------------- */
+  var input = document.createElement("div");
+  input.id = "inki"; input.setAttribute("aria-hidden", "true");
+
+  function pageOf(e, isPen, s) {
+    var k = L.w / s.w;
+    return [Math.round(((e.clientX + window.scrollX - L.left) / k) * 10) / 10,
+      Math.round((e.clientY + window.scrollY - topOf(s)) * 10) / 10,
+      isPen ? Math.round(Math.min(1, Math.max(MIN_PEN_PRESSURE, e.pressure * PEN_PRESSURE_BOOST)) * 1000) / 1000 : MOUSE_PRESSURE];
+  }
+  function notePressure(cur, raw) {
+    if (!cur.s.pen || raw === 0) return;
+    if (cur.first === null) cur.first = raw; else if (raw !== cur.first) cur.s.flat = false;
+  }
+  function addPoint(cur, pt) {
+    var pts = cur.s.pts;
+    if (cur.s.pen && lastKept && Math.hypot(pt[0] - lastKept[0], pt[1] - lastKept[1]) < PEN_MIN_STEP) { pts[pts.length - 1] = pt; return; }
+    var prev = pts[pts.length - 1];
+    if (prev && prev[0] === pt[0] && prev[1] === pt[1] && prev[2] === pt[2]) return;
+    pts.push(pt); lastKept = pt;
+  }
+  function bbox(pts, pad) {
+    var x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+    pts.forEach(function (q) { x0 = Math.min(x0, q[0]); y0 = Math.min(y0, q[1]); x1 = Math.max(x1, q[0]); y1 = Math.max(y1, q[1]); });
+    return [x0 - pad, y0 - pad, x1 + pad, y1 + pad];
+  }
+
+  // Stroke eraser: remove every stroke that has a point near the pen.
+  function eraseAt(e) {
+    var px = e.clientX + window.scrollX, py = e.clientY + window.scrollY, R = 14, hit = [];
+    strokes.forEach(function (s) {
+      var k = L.w / s.w, X = (px - L.left) / k, Y = py - topOf(s);
+      if (X < s.b[0] - R || X > s.b[2] + R || Y < s.b[1] - R || Y > s.b[3] + R) return;
+      var r2 = Math.pow(R / k + (s.hi ? 9 : 2), 2);
+      for (var i = 0; i < s.pts.length; i++) {
+        var dx = s.pts[i][0] - X, dy = s.pts[i][1] - Y;
+        if (dx * dx + dy * dy <= r2) { hit.push(s); return; }
+      }
+    });
+    if (hit.length) { strokes = strokes.filter(function (s) { return hit.indexOf(s) < 0; }); erased = erased.concat(hit); repaintAll(); }
+  }
+
+  function onDown(e) {
+    if (!state.on) return;
+    if (e.pointerType === "mouse" && e.button !== 0 && e.button !== 5) return;
+    if (e.pointerType === "touch" && !state.touchDraws) return;
+    if (activePointer !== null) endStroke(null);
+    e.preventDefault();
+    try { input.setPointerCapture(e.pointerId); } catch (x) {}
+    activePointer = e.pointerId;
+    var isPen = e.pointerType === "pen";
+    // Shift held: the pen drags the page like a hand tool instead of drawing.
+    if (e.shiftKey) { panning = { y: e.clientY, x: e.clientX }; lastTap = null; input.style.cursor = "grabbing"; return; }
+    // The flipped (eraser) end of a pen reports button 5 / buttons bit 32.
+    erasing = state.eraser || e.button === 5 || (e.buttons & 32) === 32;
+    if (erasing) { erased = []; eraseAt(e); return; }
+    var s = { c: state.color, hi: state.hi ? 1 : 0, pen: isPen, flat: true, w: L.w, a: sectionAt(e.clientY + window.scrollY), pts: [], b: null };
+    current = { first: null, s: s };
+    s.pts.push(pageOf(e, isPen, s));
+    notePressure(current, e.pressure);
+    lastKept = s.pts[0];
+    downTime = e.timeStamp; downX = e.clientX; downY = e.clientY;
+    startLive(); request();
+  }
+  function onMove(e) {
+    if (e.pointerId !== activePointer) return;
+    if ((e.buttons & 33) === 0 && e.pointerType !== "touch") { endStroke(null); return; }   // release was missed
+    if (panning) {
+      // The page follows the pen: drag up to read further down.
+      // "instant": the page has scroll-behavior:smooth, which would make the drag lag.
+      window.scrollBy({ left: panning.x - e.clientX, top: panning.y - e.clientY, behavior: "instant" });
+      panning.x = e.clientX; panning.y = e.clientY;
+      return;
+    }
+    if (erasing) { eraseAt(e); return; }
+    if (!current) return;
+    var evs = (useCoalesced && e.getCoalescedEvents && e.getCoalescedEvents()) || [];
+    (evs.length ? evs : [e]).forEach(function (ev) { notePressure(current, ev.pressure); addPoint(current, pageOf(ev, current.s.pen, current.s)); });
+    request();
+  }
+  // Double-tap to clear (as in draw-app). The browser's own dblclick uses the system's very tight
+  // distance limit, so taps are detected here with a looser one.
+  var TAP_MAX_MOVE = 10, TAP_MAX_TIME = 300, DOUBLE_TAP_DISTANCE = 30, DOUBLE_TAP_TIME = 450;
+  var downTime = 0, downX = 0, downY = 0, lastTap = null;
+  var panning = null, shiftDown = false;
+  function setCursor() {
+    input.style.cursor = !state.on ? "" : panning ? "grabbing" : shiftDown ? "grab" : state.eraser ? "cell" : "crosshair";
+  }
+  // True when this stroke is a tap that completes a double-tap. Otherwise it remembers the tap
+  // (or forgets the last one if this was a real stroke).
+  function isDoubleTap(s, e) {
+    var p0 = s.pts[0];
+    var isTap = !!e && e.type === "pointerup" && e.timeStamp - downTime <= TAP_MAX_TIME &&
+      s.pts.every(function (q) { return Math.hypot(q[0] - p0[0], q[1] - p0[1]) <= TAP_MAX_MOVE; });
+    if (!isTap) { lastTap = null; return false; }
+    if (lastTap && downTime - lastTap.time <= DOUBLE_TAP_TIME && Math.hypot(downX - lastTap.x, downY - lastTap.y) <= DOUBLE_TAP_DISTANCE) {
+      return true;
+    }
+    lastTap = { x: downX, y: downY, time: e.timeStamp, s: s };
+    return false;
+  }
+
+  function endStroke(e) {
+    activePointer = null;
+    if (panning) { panning = null; setCursor(); return; }
+    if (erasing) {
+      erasing = false; lastTap = null;
+      if (erased.length) { undo.push({ t: "erase", list: erased }); save(); }
+      erased = []; return;
+    }
+    if (current && isDoubleTap(current.s, e)) {
+      // Drop the dot the first tap left, then clear; Undo brings back the page as it was.
+      var dot = lastTap.s; lastTap = null; current = null;
+      var u = undo[undo.length - 1];
+      if (u && u.t === "add" && u.s === dot) { undo.pop(); strokes = strokes.filter(function (x) { return x !== dot; }); }
+      doClear(); repaintAll(); stopLive();
+      return;
+    }
+    if (current) {
+      var s = current.s;
+      s.b = bbox(s.pts, s.hi ? 12 : 6);
+      strokes.push(s); undo.push({ t: "add", s: s }); current = null;
+      var y = yRange(s);
+      Object.keys(tiles).forEach(function (i) { var t = tiles[i]; if (y[1] > t.top && y[0] < t.top + t.h && !state.hidden) paint(t.ctx, s, t.top, true); });
+      save();
+    }
+    stopLive();
+  }
+  function onUp(e) { if (e.pointerId === activePointer) endStroke(e); }
+
+  function doUndo() {
+    var a = undo.pop(); if (!a) return;
+    if (a.t === "add") strokes = strokes.filter(function (s) { return s !== a.s; });
+    else strokes = strokes.concat(a.list);
+    repaintAll(); save();
+  }
+  function doClear() {
+    if (!strokes.length) return;
+    undo.push({ t: "erase", list: strokes }); strokes = []; repaintAll(); save();
+  }
+
+  /* ---------------- toolbar: a rail on the right edge ---------------- */
+  var I = {
+    pen: '<path d="M4 20l1.2-4.6L15.8 4.8a1.7 1.7 0 0 1 2.4 0l1 1a1.7 1.7 0 0 1 0 2.4L8.6 18.8z"/><path d="M14 6.6l3.4 3.4"/>',
+    erase: '<path d="M8.5 19.5L3.8 14.8a1.6 1.6 0 0 1 0-2.3L12.5 3.8a1.6 1.6 0 0 1 2.3 0l5.4 5.4a1.6 1.6 0 0 1 0 2.3l-8 8z"/><path d="M8 9l7 7M8.5 19.5H20"/>',
+    undo: '<path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/>',
+    hand: '<path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11"/><path d="M11 10.5V4a1.5 1.5 0 0 1 3 0v6.5"/><path d="M14 10.5V5.5a1.5 1.5 0 0 1 3 0V14a7 7 0 0 1-7 7h-.5a6 6 0 0 1-4.8-2.4L3 15.5a1.6 1.6 0 0 1 2.5-2L8 15"/>',
+    eye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+    eyeoff: '<path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3 3.8M6.6 6.6A17 17 0 0 0 2 12s3.6 7 10 7a9.5 9.5 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/>',
+    trash: '<path d="M4 7h16M10 11v6M14 11v6"/><path d="M6 7l1 13h10l1-13M9 7V4h6v3"/>',
+    close: '<path d="M6 6l12 12M18 6L6 18"/>'
+  };
+  function ic(n) { return '<svg viewBox="0 0 24 24" aria-hidden="true">' + I[n] + "</svg>"; }
+  function tool(id, icon, label, title) {
+    return '<button type="button" class="itool" id="' + id + '" title="' + title + '">' + ic(icon) + '<span class="il">' + label + "</span></button>";
+  }
+
+  var bar = document.createElement("div");
+  bar.id = "ink"; bar.setAttribute("role", "toolbar"); bar.setAttribute("aria-label", "Drawing tools"); bar.setAttribute("aria-orientation", "vertical");
+  var pens = COLORS.filter(function (c) { return !c.hi; }), his = COLORS.filter(function (c) { return c.hi; });
+  function sw(list) {
+    return list.map(function (c) {
+      var i = COLORS.indexOf(c);
+      return '<button type="button" class="isw' + (c.hi ? " hi" : "") + '" data-c="' + i + '" aria-label="' + c.n + '" title="' + c.n + '" style="--sw:' + c.v + '"></button>';
+    }).join("");
+  }
+  bar.innerHTML =
+    '<button type="button" id="inkon" class="itab" aria-pressed="false" title="Draw on the page (D). Hold Shift and drag to scroll.">' + ic("pen") + '<span class="iv">Draw · D</span></button>' +
+    '<div class="ipanel" id="inkpanel">' +
+      '<div class="ihead"><span class="ik">Ink</span><button type="button" class="ix" id="inkoff" title="Stop drawing (D)" aria-label="Stop drawing">' + ic("close") + "</button></div>" +
+      '<div class="ig"><span class="ik">Pen</span><div class="isws">' + sw(pens) + "</div></div>" +
+      '<div class="ig"><span class="ik">Mark</span><div class="isws">' + sw(his) + "</div></div>" +
+      '<div class="ig itools">' +
+        tool("inker", "erase", "Erase", "Erase whole strokes (E). The back end of a pen erases too.") +
+        tool("inkun", "undo", "Undo", "Undo (Ctrl/Cmd+Z)") +
+        tool("inktc", "hand", "Finger", "Pen and mouse always draw. Choose whether a finger scrolls or draws.") +
+        tool("inkhd", "eye", "Hide", "Hide or show the ink") +
+        tool("inkcl", "trash", "Clear", "Erase every drawing on this page (or double-tap the page). Undo brings it back.") +
+      "</div>" +
+    "</div>";
+  var $ = function (id) { return bar.querySelector("#" + id); };
+
+  function sync() {
+    document.body.classList.toggle("drawing", state.on);
+    bar.classList.toggle("open", state.on);
+    $("inkon").setAttribute("aria-pressed", state.on);
+    $("inker").setAttribute("aria-pressed", state.eraser);
+    $("inktc").setAttribute("aria-pressed", state.touchDraws);
+    $("inktc").querySelector(".il").textContent = state.touchDraws ? "Finger ✎" : "Finger ↕";
+    $("inkhd").setAttribute("aria-pressed", state.hidden);
+    $("inkhd").innerHTML = ic(state.hidden ? "eyeoff" : "eye") + '<span class="il">' + (state.hidden ? "Show" : "Hide") + "</span>";
+    [].forEach.call(bar.querySelectorAll(".isw"), function (b) {
+      b.setAttribute("aria-pressed", !state.eraser && COLORS[+b.dataset.c].v === state.color);
+    });
+    input.style.pointerEvents = state.on ? "auto" : "none";
+    input.style.touchAction = state.touchDraws ? "none" : "pan-y";
+    setCursor();
+  }
+  bar.addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    if (b.classList.contains("isw")) { var c = COLORS[+b.dataset.c]; state.color = c.v; state.hi = !!c.hi; state.eraser = false; }
+    else if (b.id === "inkon") { state.on = true; if (state.hidden) { state.hidden = false; repaintAll(); } }
+    else if (b.id === "inkoff") state.on = false;
+    else if (b.id === "inker") state.eraser = !state.eraser;
+    else if (b.id === "inkun") doUndo();
+    else if (b.id === "inkcl") doClear();
+    else if (b.id === "inktc") { state.touchDraws = !state.touchDraws; save(); }
+    else if (b.id === "inkhd") { state.hidden = !state.hidden; repaintAll(); }
+    sync();
+  });
+  // Hold Shift to scroll by dragging: the cursor turns into a hand while Shift is down.
+  function onShift(e) { if (e.key === "Shift") { shiftDown = e.type === "keydown"; if (!panning) setCursor(); } }
+  window.addEventListener("keydown", onShift);
+  window.addEventListener("keyup", onShift);
+  window.addEventListener("keydown", function (e) {
+    if (e.metaKey || e.ctrlKey || e.altKey) {
+      if ((e.key === "z" || e.key === "Z") && state.on && !e.shiftKey) { e.preventDefault(); doUndo(); }
+      return;
+    }
+    if (e.repeat || /input|textarea|select/i.test((e.target && e.target.tagName) || "")) return;
+    var k = e.key.toLowerCase();
+    if (k === "d") { state.on = !state.on; if (state.on && state.hidden) { state.hidden = false; repaintAll(); } sync(); }
+    else if (k === "e" && state.on) { state.eraser = !state.eraser; sync(); }
+  });
+
+  /* ---------------- wire up ---------------- */
+  document.body.appendChild(layer);
+  document.body.appendChild(input);
+  document.body.appendChild(bar);
+  rebuild(); sync();
+  var rT = 0;
+  function relayout() { clearTimeout(rT); rT = setTimeout(rebuild, 120); }
+  window.addEventListener("resize", relayout);
+  // Page height changes (a Q&A opened, fonts arrived) move the chapters: re-measure and repaint.
+  if (window.ResizeObserver) new ResizeObserver(relayout).observe(document.querySelector("main") || document.body);
+  window.addEventListener("load", relayout);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(relayout);
+  var sT = false;
+  window.addEventListener("scroll", function () { if (!sT) { sT = true; requestAnimationFrame(function () { sT = false; ensureTiles(); }); } }, { passive: true });
+  window.addEventListener("blur", function () { shiftDown = false; if (activePointer !== null) endStroke(); setCursor(); });
+  input.addEventListener("pointerdown", onDown);
+  // Moves and releases are heard on the whole window: pointer capture can be lost just before the
+  // pen lifts (seen with UGEE tablets at the window edge) and the stroke would stay stuck.
+  window.addEventListener("pointermove", onMove);
+  window.addEventListener("pointerup", onUp);
+  window.addEventListener("pointercancel", onUp);
+})();
+</script>
+</body></html>
