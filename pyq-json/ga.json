@@ -1,0 +1,4010 @@
+{
+  "2015": [
+    {
+      "question": "Jayanta Mahapatra was awarded Padmashree for his contribution to:",
+      "options": {
+        "A": "Science and Technology",
+        "B": "Literature and Education",
+        "C": "Social Service",
+        "D": "Dance and Music"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "The 34th National Games of 2011 were held in:",
+      "options": {
+        "A": "Uttarakhand",
+        "B": "Kerala",
+        "C": "Karnataka",
+        "D": "Jharkhand"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Mamta Sharma was appointed in 2011 as the Chairperson of:",
+      "options": {
+        "A": "National Commission for Minorities",
+        "B": "National Commission for Protection of Child Rights",
+        "C": "National Commission for Women",
+        "D": "National Commission for Backward Classes"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Bhimsen Joshi was awarded Bharat Ratna in the year:",
+      "options": {
+        "A": "2001",
+        "B": "2006",
+        "C": "2008",
+        "D": "2010"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "In 2012, Bhavani Mukharjee received Dronacharya Award for:",
+      "options": {
+        "A": "Table tennis",
+        "B": "Badminton",
+        "C": "Hockey",
+        "D": "Athletics"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Mahender Singh Dhoni was the Captain of IPL Team known as:",
+      "options": {
+        "A": "Chennai Super Kings",
+        "B": "Kolkata Night Riders",
+        "C": "Deccan Chargers",
+        "D": "Rajasthan Royals"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which one of the following Odissi Dancer was awarded the Guinness World Records?",
+      "options": {
+        "A": "Pratap Das",
+        "B": "Payal Biswal",
+        "C": "Aruna Mohanty",
+        "D": "Niranjan Tripathy"
+      },
+      "answer": null
+    },
+    {
+      "question": "Who among the following is the director of the film Salabudha?",
+      "options": {
+        "A": "Sabyasachi Mohapatra",
+        "B": "Nirad Mohapatra",
+        "C": "Prasanta Nanda",
+        "D": "Adoor Gopalakrishnan"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Kai Po Che film is based on the book “The Three Mistakes of My Life” written by:",
+      "options": {
+        "A": "Chetan Bhagat",
+        "B": "Vikram Seth",
+        "C": "Salman Rushdie",
+        "D": "Yann Martel"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "The Asian Games of 2010 were held in:",
+      "options": {
+        "A": "China",
+        "B": "India",
+        "C": "Singapore",
+        "D": "Malaysia"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "The first disabled athlete to qualify for an able bodied event in the 2012 London Olympics in 400 metres race was:",
+      "options": {
+        "A": "Oscar Pistorius",
+        "B": "Walter Rallis",
+        "C": "Raymond Irchovich",
+        "D": "Gerald Hangovin"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Who among the following film-actors has been conferred the Honorary Doctorate in Arts and Culture by the Bedford University, London?",
+      "options": {
+        "A": "Shahrukh Khan",
+        "B": "Amir Khan",
+        "C": "Saif Ali Khan",
+        "D": "Anil Kapoor"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "What are the names of the mascots of the London Olympics, 2012?",
+      "options": {
+        "A": "Manlock and Wendeville",
+        "B": "Wenlock and Mandeville",
+        "C": "Fuwa, the dolls",
+        "D": "Athena and Phevos"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which of the following countries has renamed part of its territory in Antarctica after its Queen?",
+      "options": {
+        "A": "United Kingdom",
+        "B": "Japan",
+        "C": "Spain",
+        "D": "Belgium"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Life of Pi, a film directed by Ang Lee is based on the Novel written by:",
+      "options": {
+        "A": "Margaret Atwood",
+        "B": "Salman Rushdie",
+        "C": "Yann Martel",
+        "D": "Ravi Subramaniam"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Who was the First Woman President of Indian National Congress?",
+      "options": {
+        "A": "Kadambini Ganguli",
+        "B": "Sarojini Naidu",
+        "C": "Annie Besant",
+        "D": "Kamala Nehru"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Swami Vivekananda went to U.S.A. and participated in the World Religions Conference held in 1893 at:",
+      "options": {
+        "A": "New York",
+        "B": "Chicago",
+        "C": "Philadelphia",
+        "D": "Washington"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Who was the author of the book, Annihilation of Caste?",
+      "options": {
+        "A": "B. R. Ambedkar",
+        "B": "Jawaharlal Nehru",
+        "C": "Jotiba Phule",
+        "D": "Periyar Ramaswamy Naickar"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Who among the following was the First Viceroy of India?",
+      "options": {
+        "A": "Lord Ripon",
+        "B": "Lord Curzon",
+        "C": "Lord Mountbatten",
+        "D": "Lord Canning"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Who among the following first propounded the idea of Basic Education?",
+      "options": {
+        "A": "Jawahar Lal Nehru",
+        "B": "Raja Rammohan Roy",
+        "C": "Mahatma Gandhi",
+        "D": "Dayanand Saraswati"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The Sharada Act was passed in the year:",
+      "options": {
+        "A": "1929",
+        "B": "1932",
+        "C": "1935",
+        "D": "1947"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Arrange the following in chronological order:\n(I) Dandi March\n(II) Simon Commission\n(III) Poona Pact\n(IV) Gandhi-Irwin Pact",
+      "options": {
+        "A": "II, I, III, IV",
+        "B": "II, I, IV, III",
+        "C": "IV, III, I, II",
+        "D": "IV, III, II, I"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "‘Desabandhu’ is the title of:",
+      "options": {
+        "A": "R. N. Tagore",
+        "B": "B. C. Pal",
+        "C": "B. R. Ambedkar",
+        "D": "C. R. Das"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Who said that the Directive Principles of State Policy are just like “a Cheque on Bank payable at the convenience of the Bank”?",
+      "options": {
+        "A": "Jawaharlal Nehru",
+        "B": "K. T. Shah",
+        "C": "B. R. Ambedkar",
+        "D": "Vallabhbhai Patel"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "The authority to sepcify which castes shall be deemed to be Scheduled Castes (SC’s) rests with the:",
+      "options": {
+        "A": "Commissioner for Scheduled Castes and Tribes",
+        "B": "Prime Minister",
+        "C": "President of India",
+        "D": "Governor of the State"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "A Retired Judge of a High Court is not permitted to practice as a lawyer in:",
+      "options": {
+        "A": "Supreme Court",
+        "B": "Any Court in India",
+        "C": "High Courts",
+        "D": "Except the High Court where he retired"
+      },
+      "answer": null
+    },
+    {
+      "question": "Money Bill is introduced in:",
+      "options": {
+        "A": "Lok Sabha",
+        "B": "Rajya Sabha",
+        "C": "Joint Session of Parliament",
+        "D": "None of the above"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "The Fundamental Rights can be suspended by the:",
+      "options": {
+        "A": "Governor",
+        "B": "President",
+        "C": "Law Minister",
+        "D": "Prime Minister"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "An algae type ocean deposit is called:",
+      "options": {
+        "A": "Neritic remains",
+        "B": "Diatom Ooze",
+        "C": "Pteropod Ooze",
+        "D": "Pelagic deposits"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Earth is a very big magnet. In which direction does its magnetic field extend?",
+      "options": {
+        "A": "West to East",
+        "B": "North to South",
+        "C": "South to North",
+        "D": "East to West"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Identify the odd one from the following:",
+      "options": {
+        "A": "Tsunami",
+        "B": "Earthquake",
+        "C": "Windmills",
+        "D": "Cyclones"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The Earth is at its maximum distance from the Sun on:",
+      "options": {
+        "A": "30th January",
+        "B": "22nd December",
+        "C": "22nd September",
+        "D": "4th July"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "The humidity is measured by:",
+      "options": {
+        "A": "Conductivity meter",
+        "B": "Hygrometer",
+        "C": "Psychomotor",
+        "D": "Auxanometer"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which one of the following is not correctly matched?",
+      "options": {
+        "A": "Darjeeling - West Bengal",
+        "B": "Mount Abu - Rajasthan",
+        "C": "Kodaikanal - Tamil Nadu",
+        "D": "Simla - Uttar Pradesh"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "The Mixed Economy Model of Economic Development was introduced by:",
+      "options": {
+        "A": "Mahatma Gandhi",
+        "B": "Dr. B. R. Ambedkar",
+        "C": "Jawaharlal Nehru",
+        "D": "Indira Gandhi"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "What is M-Commerce?",
+      "options": {
+        "A": "Machine Commerce",
+        "B": "Mobile Commerce",
+        "C": "Money Commerce",
+        "D": "Marketing Commerce"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Union Carbide India Ltd. manufactured essentially:",
+      "options": {
+        "A": "Heavy Water",
+        "B": "Petrochemicals",
+        "C": "Fertilizers",
+        "D": "Leather Goods"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "The Bokaro Iron and Steel Plant is located in:",
+      "options": {
+        "A": "West Bengal",
+        "B": "Andhra Pradesh",
+        "C": "Jharkhand",
+        "D": "Bihar"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which one of the following statements is not correct about India’s population as per the 2011 Census Report?",
+      "options": {
+        "A": "Literacy rate has gone up from 65% to 74%",
+        "B": "Kerala has the highest literacy rate",
+        "C": "Bihar has the lowest literacy rate",
+        "D": "Men outnumber women in growth of literates"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Who propounded the adoption of ‘PURA’ model to eradicate rural poverty?",
+      "options": {
+        "A": "Dr. A. P. J. Abdul Kalam",
+        "B": "Abhijit Sen",
+        "C": "Maulana Abul Kalam Azad",
+        "D": "Prof. A. M. Pathan"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "The total population divided by available arable land area is referred to as:",
+      "options": {
+        "A": "Population density",
+        "B": "Nutritional density",
+        "C": "Agricultural density",
+        "D": "Industrial density"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "National Maila Mukti Yatra aims to deal with:",
+      "options": {
+        "A": "Manual scavenging",
+        "B": "Open defecation",
+        "C": "Untouchability",
+        "D": "Reservation in jobs"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "The Himalayan Queen, Shivalik Express Train runs between:",
+      "options": {
+        "A": "Siliguri and Darjeeling",
+        "B": "Kalka and Shimla",
+        "C": "Mettupalayam and Udhagamandalam",
+        "D": "Karjat and Khandala"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Consumption for the sake of enjoying social acknowledgement is called:",
+      "options": {
+        "A": "Rational consumption",
+        "B": "Social consumption",
+        "C": "Conspicuous consumption",
+        "D": "Demonstration consumption"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "IQ stands for:",
+      "options": {
+        "A": "Intelligent Question",
+        "B": "Intelligent Quotation",
+        "C": "Intelligence Quotient",
+        "D": "Internal Quantity"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The Spinning Jenny was invented by:",
+      "options": {
+        "A": "John Kay",
+        "B": "James Hargraves",
+        "C": "Richard Arkwright",
+        "D": "Cartwright"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "The Largest Planet in the Solar System is:",
+      "options": {
+        "A": "Earth",
+        "B": "Mars",
+        "C": "Jupiter",
+        "D": "Saturn"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The infective stage of Malaria is known as:",
+      "options": {
+        "A": "Gametocyte",
+        "B": "Ring state",
+        "C": "Sporozoite",
+        "D": "Merozoite"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "What type of mirror is used in a view finding mirror of a vehicle?",
+      "options": {
+        "A": "Convex mirror",
+        "B": "Plain mirror",
+        "C": "Concave mirror",
+        "D": "Paraboloidal mirror"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Wheat, Barley, Lemon, Orange, Rye and Pearl millet belong to:",
+      "options": {
+        "A": "The same plant family",
+        "B": "Two plant families",
+        "C": "Three plant families",
+        "D": "Four plant families"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Photosynthetic vesicle found in bacteria is called a:",
+      "options": {
+        "A": "Mesosome",
+        "B": "Chromatophore",
+        "C": "Genophore",
+        "D": "Pneumatophore"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Polar-Bears hold cures for:",
+      "options": {
+        "A": "Type II diabetes",
+        "B": "Osteoporosis",
+        "C": "Breast Cancer",
+        "D": "Kidney failure"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which Colour / Colours of Light has the highest velocity through vacuum?",
+      "options": {
+        "A": "Blue",
+        "B": "Red",
+        "C": "Green",
+        "D": "All of the above"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "The ultimate source of energy in a hydroelectric power station is:",
+      "options": {
+        "A": "Solar energy",
+        "B": "The potential energy of water",
+        "C": "The kinetic energy of water",
+        "D": "The electro-chemical energy of water"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Green glands are associated with:",
+      "options": {
+        "A": "Reproduction",
+        "B": "Excretion",
+        "C": "Respiration",
+        "D": "Digestion"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "During respiration, the gases enter into the blood and leave the same by the process of:",
+      "options": {
+        "A": "Active transport",
+        "B": "Diffusion",
+        "C": "Diffusion and active transport",
+        "D": "Osmosis"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Heart is devoid of:",
+      "options": {
+        "A": "Cardiac Muscle",
+        "B": "Involuntary Muscle",
+        "C": "Voluntary Muscle",
+        "D": "Smooth Muscle"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which one of the following is a fungal disease?",
+      "options": {
+        "A": "Leucoderma",
+        "B": "Eczema",
+        "C": "Ringworm",
+        "D": "Elephantiasis"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Chickenpox is caused by:",
+      "options": {
+        "A": "DNA Virus",
+        "B": "Variola Virus",
+        "C": "Streptococcus",
+        "D": "Vibrio Cholera"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Find out the odd one among the following:",
+      "options": {
+        "A": "Marble",
+        "B": "Chalk",
+        "C": "Limestone",
+        "D": "Slaked Lime"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "The hydraulic brake used in automobiles is a direct application of:",
+      "options": {
+        "A": "Archimedes’ principle",
+        "B": "Torricelli law",
+        "C": "Bernoulli’s Theorem",
+        "D": "Pascal’s law"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which one of the following is the fastest?",
+      "options": {
+        "A": "CD-ROM",
+        "B": "RAM",
+        "C": "Registers",
+        "D": "Cache"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The process which is not helpful in the prevention of rusting of iron is:",
+      "options": {
+        "A": "Annealing",
+        "B": "Applying Grease",
+        "C": "Galvanizing",
+        "D": "Painting"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Denatured alcohol:",
+      "options": {
+        "A": "Is a form of alcohol",
+        "B": "Is unfit for drinking as it contains poisonous substances",
+        "C": "Contains coloured impurities",
+        "D": "Is sweet to taste"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Supersonic airplanes create a shock wave called:",
+      "options": {
+        "A": "Transition wave",
+        "B": "Ultrasound",
+        "C": "Transverse wave",
+        "D": "Sonic Boom"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which of the following gets deficient in the human body due to Dengue fever?",
+      "options": {
+        "A": "Platelets",
+        "B": "Haemoglobin",
+        "C": "Sugar",
+        "D": "Sodium"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which is NOT a correct statement?",
+      "options": {
+        "A": "Phenols are acidic.",
+        "B": "In benzene all the atoms lie in one plane.",
+        "C": "Methylated spirit contains only methanol.",
+        "D": "Dilute solutions contains less amount of solute."
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The red, orange and yellow colours of leaves are due to:",
+      "options": {
+        "A": "Carotenoids",
+        "B": "Aldehydes",
+        "C": "Tannis",
+        "D": "Lignins"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "We receive sunlight on earth surface. What type of light beams are these?",
+      "options": {
+        "A": "Random",
+        "B": "Parallel",
+        "C": "Converging",
+        "D": "Diverging"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Kaziranga is known for:",
+      "options": {
+        "A": "Tiger",
+        "B": "Birds",
+        "C": "Lion",
+        "D": "Elephants"
+      },
+      "answer": null
+    },
+    {
+      "question": "AIQ stands for:",
+      "options": {
+        "A": "An Intelligent Question",
+        "B": "Air India Quorum",
+        "C": "Artificial Intelligence Quotient",
+        "D": "Artificial Information Quality"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The Headquarters of the UNESCO is located at:",
+      "options": {
+        "A": "New York",
+        "B": "Paris",
+        "C": "Geneva",
+        "D": "Berlin"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Special Drawing Rights (SDRs) relate to:",
+      "options": {
+        "A": "World Bank",
+        "B": "RBI",
+        "C": "WTO",
+        "D": "IMF"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "The National Institute of Technology in Odisha is located at:",
+      "options": {
+        "A": "Rourkela",
+        "B": "Cuttack",
+        "C": "Bhubaneswar",
+        "D": "Sambalpur"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "The South-South Dialogue is associated with:",
+      "options": {
+        "A": "Co-operation among developing nations",
+        "B": "Disarmament Conference",
+        "C": "Summit meeting between developed and developing countries",
+        "D": "Non-Alignment Movement"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Who was the Founder of Indian Institute of Science?",
+      "options": {
+        "A": "C. V. Raman",
+        "B": "G. D. Birla",
+        "C": "J. N. Tata",
+        "D": "Jawahar Lal Nehru"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The Headquarters of the Indian Sapce Research Organisation is located at:",
+      "options": {
+        "A": "Bangalore",
+        "B": "Trivandrum",
+        "C": "Chennai",
+        "D": "Hyderabad"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Human Development Index was formulated by:",
+      "options": {
+        "A": "ASEAN",
+        "B": "IBRD",
+        "C": "UNDP",
+        "D": "UNCTAD"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "International boundary between India and China is demarcated by:",
+      "options": {
+        "A": "Radcliffe Line",
+        "B": "Maginot Line",
+        "C": "Mc Mohan Line",
+        "D": "Durand Line"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Who was the famous composer of Music and Saint Poet of Medieval Orissa?",
+      "options": {
+        "A": "Maheswar Mahapatra",
+        "B": "Bishnu Panda",
+        "C": "Jayadeva",
+        "D": "Ananda Deva"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Vasco-da-Gama reached the Malabar Coast of Calicut in the year:",
+      "options": {
+        "A": "1492",
+        "B": "1495",
+        "C": "1497",
+        "D": "1498"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Who made the film ‘Bandit Queen’?",
+      "options": {
+        "A": "Satyajit Roy",
+        "B": "Paul Rambali",
+        "C": "P. J. Sunita",
+        "D": "Shekhar Kapoor"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Guru Nanak was born at:",
+      "options": {
+        "A": "Amritsar",
+        "B": "Sirhind",
+        "C": "Talwandi",
+        "D": "Anandpur"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Who was the author of Vikramanka Charitra?",
+      "options": {
+        "A": "Vikramaditya",
+        "B": "Kalhana",
+        "C": "Bilhana",
+        "D": "Harshavardana"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which of the following Sikh Gurus introduced the Concept of Khalsa?",
+      "options": {
+        "A": "Guru Gobind Singh",
+        "B": "Guru Tej Bahadur",
+        "C": "Guru Banda Saheb",
+        "D": "Guru Arjun Dev"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Ikat is identified with:",
+      "options": {
+        "A": "Odisha Handlooms",
+        "B": "Bengal Cotton",
+        "C": "Metal Work",
+        "D": "Kanchi Silk"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Padmini Rout is a:",
+      "options": {
+        "A": "Badminton Player",
+        "B": "Chess Player",
+        "C": "Cricket Player",
+        "D": "Hockey Player"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "“Eye for an eye and tooth for a tooth” is the guiding principle of:",
+      "options": {
+        "A": "Attributive theory of Justice",
+        "B": "Retributive theory of Justice",
+        "C": "Deterrent theory of Justice",
+        "D": "Reformative theory of Justice"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Who among the following was awarded the Nobel Prize in Economics?",
+      "options": {
+        "A": "Alfred Marshall",
+        "B": "Joan Robbins",
+        "C": "J. M. Keynes",
+        "D": "Amartya Sen"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which continent is known as ‘Cradle of Mankind’?",
+      "options": {
+        "A": "Asia",
+        "B": "Africa",
+        "C": "Europe",
+        "D": "South America"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which one of the following is not a real Garden?",
+      "options": {
+        "A": "Vrindavan Garden of Mysore",
+        "B": "Hanging Garden of Mumbai",
+        "C": "Eden Garden of Kolkata",
+        "D": "Shalimar Garden of Kashmir"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Who among the following introduced Mudravinyoga in Odissi Dance?",
+      "options": {
+        "A": "Kelucharan Mohapatra",
+        "B": "Pankaj Charan Das",
+        "C": "Mayadhar Rout",
+        "D": "Kumkum Mohanty"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "C. V. Raman was awarded Nobel Prize in the field of:",
+      "options": {
+        "A": "Biology",
+        "B": "Mathematics",
+        "C": "Physics",
+        "D": "Chemistry"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The most populated desert in the world is:",
+      "options": {
+        "A": "Sahara",
+        "B": "Gobi",
+        "C": "Thar",
+        "D": "None of the above"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The City of Prayag was named Allahabad by:",
+      "options": {
+        "A": "Aurangzeb",
+        "B": "Akbar",
+        "C": "Shahjahan",
+        "D": "Bahadur Shah Zafar"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Torah is the sacred book of:",
+      "options": {
+        "A": "Zoroastrianism",
+        "B": "Confucianism",
+        "C": "Taoism",
+        "D": "Judaism"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Kuchipudi Dance belongs to:",
+      "options": {
+        "A": "Andhra Pradesh",
+        "B": "Karnataka",
+        "C": "Tamil Nadu",
+        "D": "Kerala"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which bank was the first to introduce ATMs to the world?",
+      "options": {
+        "A": "Hong Kong Bank",
+        "B": "Standard Chartered Bank",
+        "C": "Bank of America",
+        "D": "Citi Bank"
+      },
+      "answer": null
+    },
+    {
+      "question": "At which of the following Olympic Games, Leslie Claudius was the Captain of the Indian Hockey Team?",
+      "options": {
+        "A": "1936, Berlin",
+        "B": "1960, Rome",
+        "C": "1956, Melbourne",
+        "D": "1964, Tokyo"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which of the following is not a neighbouring State of Odisha?",
+      "options": {
+        "A": "West Bengal",
+        "B": "Andhra Pradesh",
+        "C": "Chhattisgarh",
+        "D": "Madhya Pradesh"
+      },
+      "answer": "D"
+    }
+  ],
+  "2018": [
+    {
+      "question": "Who has been crowned Femina Miss India World 2018?",
+      "options": {
+        "A": "Shreya Rao",
+        "B": "Anukreethy Vas",
+        "C": "Meenakshi Chaudhary",
+        "D": "Neelam Khurana"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which renowned personality has been appointed as the Brand Ambassador of the Sikkim Government?",
+      "options": {
+        "A": "Akshay Kumar",
+        "B": "A. R. Rahman",
+        "C": "Virat Kohli",
+        "D": "Sachin Tendulkar"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "The first biannual Indian Air Force Commanders' Conference 2018 was held in which city?",
+      "options": {
+        "A": "New Delhi",
+        "B": "Guwahati",
+        "C": "Pune",
+        "D": "Mumbai"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "What was the theme of National Statistics Day 2018?",
+      "options": {
+        "A": "Statistics for Common Man",
+        "B": "Quality Assurance in Official Statistics",
+        "C": "Statistics for New India",
+        "D": "Statistics for Development"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Who has been crowned as India's first Tribal Queen?",
+      "options": {
+        "A": "Panchami Majhi",
+        "B": "Rashmirekha Hansdah",
+        "C": "Tulasi Munda",
+        "D": "Pallavi Durua"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Under the India Smart Cities Award 2018, which Smart City has been selected for the 'City Award' for showing great momentum in implementation of projects?",
+      "options": {
+        "A": "Jabalpur",
+        "B": "Visakhapatnam",
+        "C": "Surat",
+        "D": "Pune"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Who has been sworn in as the new Prime Minister of Italy?",
+      "options": {
+        "A": "Matteo Salvini",
+        "B": "Sergio Mattarella",
+        "C": "Giuseppe Conte",
+        "D": "Luigi Di Maio"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "What is India's rank in the Global Peace Index 2018?",
+      "options": {
+        "A": "138th",
+        "B": "129th",
+        "C": "136th",
+        "D": "128th"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "What is the theme of 2018 World Oceans Day (WOD)?",
+      "options": {
+        "A": "Prevent oceans from plastic pollution",
+        "B": "Our Oceans, Our Future",
+        "C": "Healthy Oceans, Healthy Planet",
+        "D": "Preventing plastic pollution and encouraging solutions for a healthy ocean"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which Indian Armed Force is observing the year 2018 as 'Year of Disabled Soldiers in Line of Duty'?",
+      "options": {
+        "A": "Indian Army",
+        "B": "Indian Air Force",
+        "C": "Indian Navy",
+        "D": "Indian Coast Guard"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Who has been honoured with the DRDO Lifetime Achievement Award 2017?",
+      "options": {
+        "A": "Vasudev Kalkunte Aatre",
+        "B": "G. Satheesh Reddy",
+        "C": "S. Christopher",
+        "D": "V. K. Saraswat"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "The military exercise of the Indian Army 'Gandiv Vijay 2018' was concluded in which state?",
+      "options": {
+        "A": "Odisha",
+        "B": "Rajasthan",
+        "C": "Himachal Pradesh",
+        "D": "Uttar Pradesh"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "The upper part of a sea/aquatic ecosystem contains",
+      "options": {
+        "A": "Plankton",
+        "B": "Nekton",
+        "C": "Plankton and Nekton",
+        "D": "Benthos"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Greenhouse effect is warming due to",
+      "options": {
+        "A": "Infra-red rays reaching earth",
+        "B": "Moisture layer in atmosphere",
+        "C": "Increase in temperature due to increase in carbon dioxide concentration of atmosphere",
+        "D": "Ozone layer of atmosphere"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Study of inter-relationships between organisms and their environment is",
+      "options": {
+        "A": "Ecology",
+        "B": "Ecosystem",
+        "C": "Phytogeography",
+        "D": "Ethology"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which is not correct about the Right to Privacy as per the judgement delivered by the Supreme Court of India?",
+      "options": {
+        "A": "It is a fundamental right of the citizens.",
+        "B": "It is an intrinsic part of Article 21 of the Constitution of India.",
+        "C": "It is absolute unlike the Right to Life and Personal Liberty.",
+        "D": "It is a unanimous decision by a nine judge bench of the Supreme Court headed by Chief Justice J. S. Khehar."
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which places shall be the terminals for the first Bullet Train of India?",
+      "options": {
+        "A": "Ahmedabad and Delhi",
+        "B": "Ghogha and Dahej",
+        "C": "Mumbai and Ahmedabad",
+        "D": "Mumbai and Karnali"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which team won the Ranji Trophy 2017-18?",
+      "options": {
+        "A": "Delhi",
+        "B": "Gujarat",
+        "C": "Mumbai",
+        "D": "Vidarbha"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Who is the recipient of the Dada Saheb Phalke Award 2017?",
+      "options": {
+        "A": "Shatrughan Sinha",
+        "B": "Vinod Khanna",
+        "C": "Reema Lagoo",
+        "D": "Sridevi"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which month shall be celebrated every year as the National Nutrition Month under POSHAN Abhiyan?",
+      "options": {
+        "A": "March",
+        "B": "May",
+        "C": "August",
+        "D": "September"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Who have won the 2018 Raman Magsaysay Award?",
+      "options": {
+        "A": "M. S. Swaminathan and Sanjay Rajaram",
+        "B": "Bharat Vatwani and Sonam Wangchuk",
+        "C": "Gauri Lankesh and Rajendra Singh",
+        "D": "Medha Patkar and Kailash Satyarthi"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which country has allowed women to drive with effect from June 2018?",
+      "options": {
+        "A": "Iran",
+        "B": "Saudi Arabia",
+        "C": "Iraq",
+        "D": "Jordan"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which country hosted the Commonwealth Heads of Government Meeting 2018?",
+      "options": {
+        "A": "India",
+        "B": "Australia",
+        "C": "Denmark",
+        "D": "England"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which city has been projected by the Population Division of the UN Department of Economic and Social Affairs to be the most populous city of the world in 2028?",
+      "options": {
+        "A": "Tokyo",
+        "B": "Delhi",
+        "C": "Beijing",
+        "D": "Mumbai"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Who is the author of the book 'Gandhi: The Years That Changed The World (1914-1948)'?",
+      "options": {
+        "A": "Bipan Chandra",
+        "B": "Ramachandra Guha",
+        "C": "Romila Thapar",
+        "D": "Fatima Meer"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which battle put an end to the French challenge to British supremacy in India?",
+      "options": {
+        "A": "Battle of Seringapatam",
+        "B": "Battle of Plassey",
+        "C": "Battle of Buxar",
+        "D": "Battle of Wandiwash"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which is not correct?",
+      "options": {
+        "A": "Odisha was conquered by the British in 1803.",
+        "B": "Odisha was ruled by the Marathas at the time of conquest.",
+        "C": "Odisha was ceded to the East India Company by the Treaty of Argaon.",
+        "D": "Odisha's conquest was effected by Richard Wellesley."
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which Act introduced the principle of elections?",
+      "options": {
+        "A": "Indian Councils Act 1892",
+        "B": "Indian Councils Act 1909",
+        "C": "Government of India Act 1919",
+        "D": "Government of India Act 1935"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Where was the Revolt of 1857 kindled?",
+      "options": {
+        "A": "Delhi",
+        "B": "Meerut",
+        "C": "Barrackpore",
+        "D": "Lucknow"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Where was the headquarters of the Ghadar Party established?",
+      "options": {
+        "A": "Vancouver",
+        "B": "San Francisco",
+        "C": "Portland",
+        "D": "Berlin"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "When did Gandhiji address a public meeting at Cuttack during the Non-cooperation Movement?",
+      "options": {
+        "A": "January 24, 1921",
+        "B": "March 23, 1921",
+        "C": "March 27, 1921",
+        "D": "August 3, 1921"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "When did Gandhiji break the salt law at Dandi?",
+      "options": {
+        "A": "March 12, 1930",
+        "B": "March 16, 1930",
+        "C": "April 5, 1930",
+        "D": "April 6, 1930"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Where did Subhas Chandra Bose establish the Provisional Government of Free India?",
+      "options": {
+        "A": "Tokyo",
+        "B": "Singapore",
+        "C": "Bangkok",
+        "D": "Berlin"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "What is not correct regarding the Preamble of the Indian Constitution?",
+      "options": {
+        "A": "It embodies the ideals of the Constitution.",
+        "B": "It is an integral part of the Constitution.",
+        "C": "It can not be amended.",
+        "D": "It is enforceable in a Court of Law."
+      },
+      "answer": "D"
+    },
+    {
+      "question": "What does Article 35(A) of the Indian Constitution provide for?",
+      "options": {
+        "A": "Inapplicability of declaration of National Emergency in Jammu and Kashmir without concurrence by the Government of the State",
+        "B": "Limitation of fundamental rights of the armed forces personnel deployed in insurgency areas",
+        "C": "Saving of laws with respect to permanent residents of Jammu and Kashmir and their rights",
+        "D": "Restriction to citizen's rights in the area under force of martial law"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Who are the electors for the Office of the Vice President of India?",
+      "options": {
+        "A": "Elected members of Lok Sabha and Rajya Sabha",
+        "B": "Elected members of Lok Sabha, Rajya Sabha and State Legislative Assemblies",
+        "C": "Elected members of only Rajya Sabha",
+        "D": "Elected and nominated members of Lok Sabha and Rajya Sabha"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "What is an advance grant made by the Parliament pending regular passage of the budget called?",
+      "options": {
+        "A": "Appropriation Bill",
+        "B": "Vote on Account",
+        "C": "Vote on Credit",
+        "D": "Supplementary Grant"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which writ is issued by the Supreme Court or a High Court to command a public authority to perform a public statutory duty that it has failed to perform?",
+      "options": {
+        "A": "Habeas Corpus",
+        "B": "Mandamus",
+        "C": "Certiorari",
+        "D": "Quo Warranto"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which subject has been transferred from the State List to the Concurrent List by a Constitutional Amendment?",
+      "options": {
+        "A": "Public Health and Sanitation",
+        "B": "Education",
+        "C": "Agriculture",
+        "D": "Road Transport"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "When was the amendment providing Constitutional Status to Municipalities made effective?",
+      "options": {
+        "A": "1991",
+        "B": "1992",
+        "C": "1993",
+        "D": "1994"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which is the largest constituent of the atmosphere?",
+      "options": {
+        "A": "Methane",
+        "B": "Oxygen",
+        "C": "Carbon dioxide",
+        "D": "Nitrogen"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which type of rock is granite?",
+      "options": {
+        "A": "Sedimentary",
+        "B": "Igneous",
+        "C": "Metamorphic",
+        "D": "Organic"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "What is not correct with regard to earthquakes?",
+      "options": {
+        "A": "It is caused by endogenetic forces of earth.",
+        "B": "The magnitude of energy released by it is measured by Richter Scale.",
+        "C": "The damage caused by it is measured by Mercalli Intensity Scale.",
+        "D": "Epicentre is the point deep under the ground where it actually begins."
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which state is not bisected by the Tropic of Cancer?",
+      "options": {
+        "A": "Gujarat",
+        "B": "Odisha",
+        "C": "West Bengal",
+        "D": "Rajasthan"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Why is Chilika Lake called a Lagoon?",
+      "options": {
+        "A": "It is formed due to damming of sections of river channels.",
+        "B": "It is formed due to flowing in of rain water into local depressions.",
+        "C": "It is produced due to erosional and depositional action of waves in the coastal regions.",
+        "D": "It is formed by remnants of ancient ocean and sea areas."
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which state has the longest coastline?",
+      "options": {
+        "A": "Gujarat",
+        "B": "Andhra Pradesh",
+        "C": "Maharashtra",
+        "D": "Odisha"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Where are the oldest rocks found?",
+      "options": {
+        "A": "Himalayas",
+        "B": "Aravallis",
+        "C": "Siwaliks",
+        "D": "Indo-Gangetic Plain"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which state has the highest percentage of its geographical area covered by forests as per the Government Report of 2018?",
+      "options": {
+        "A": "Madhya Pradesh",
+        "B": "Arunachal Pradesh",
+        "C": "Nagaland",
+        "D": "Mizoram"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which is a tool of executive control to enforce administrative accountability?",
+      "options": {
+        "A": "Audit",
+        "B": "Pressure Groups",
+        "C": "Writs",
+        "D": "Appointment and Removal"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "What was the theme of the 21st National Conference on e-governance in 2018?",
+      "options": {
+        "A": "Artificial intelligence and e-governance",
+        "B": "Transparency and e-governance",
+        "C": "Technology and good governance",
+        "D": "Technology for Accelerating Development"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "What is called a Rolling Plan?",
+      "options": {
+        "A": "A plan that changes its target every year",
+        "B": "A plan that changes its allocation every year",
+        "C": "A plan that does not change its target every year",
+        "D": "A plan that changes its target and allocation every year"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which is the most appropriate measure of a country's economic growth?",
+      "options": {
+        "A": "Gross Domestic Product",
+        "B": "Net Domestic Product",
+        "C": "Gross National Product",
+        "D": "Per Capita Real Income"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which is the first open defecation free state?",
+      "options": {
+        "A": "Rajasthan",
+        "B": "Kerala",
+        "C": "Sikkim",
+        "D": "Himachal Pradesh"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which Scheme is intended to provide market-relevant skill development training to the youth?",
+      "options": {
+        "A": "Sampada",
+        "B": "Swayam",
+        "C": "Saksham",
+        "D": "Sankalp"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "What is the product 'Ulta Chaata' used for?",
+      "options": {
+        "A": "Retaliating attack",
+        "B": "Recycling plastic",
+        "C": "Tracking absconded criminal",
+        "D": "Conserving and harvesting rain water"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which is the first indigenous Battle Tank of the Indian Army?",
+      "options": {
+        "A": "Ajeya",
+        "B": "Arjun",
+        "C": "Bhishma",
+        "D": "Vijayanta"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "From where was the Rafale aircraft acquired?",
+      "options": {
+        "A": "England",
+        "B": "France",
+        "C": "Italy",
+        "D": "Switzerland"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Where is the Indian National Defence University under construction?",
+      "options": {
+        "A": "Amethi",
+        "B": "Pune",
+        "C": "Binola",
+        "D": "Dehradun"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "What is the lander of Chandrayaan-2 named?",
+      "options": {
+        "A": "Raman",
+        "B": "Kalam",
+        "C": "Homi",
+        "D": "Vikram"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "What are non-stick cooking utensils coated with?",
+      "options": {
+        "A": "Anodized Aluminium",
+        "B": "Enameled Cast Iron",
+        "C": "Teflon",
+        "D": "Copper"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "What was the theme of World Earth Day (2018), observed worldwide to demonstrate support for environment protection?",
+      "options": {
+        "A": "Clean Earth-Green Earth",
+        "B": "Environmental and Climate Literacy",
+        "C": "Trees for the Earth",
+        "D": "End Plastic Pollution"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "What is not correct with respect to Olive Ridley Sea Turtles?",
+      "options": {
+        "A": "Gahirmatha is the world's largest known nesting and breeding ground of such turtles.",
+        "B": "Two other mass nesting beaches for such turtles in Odisha are located at the mouths of rivers Rushikulya and Daya.",
+        "C": "The eggs of such turtles hatch at night and the hatchlings are highly sensitive to light.",
+        "D": "These species are recognised as Vulnerable in the Red List of IUCN."
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which is not mentioned as a greenhouse gas in the Kyoto Protocol to the UN Framework Convention on Climate Change?",
+      "options": {
+        "A": "Carbon dioxide",
+        "B": "Carbon monoxide",
+        "C": "Methane",
+        "D": "Nitrous oxide"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Whose concept was the Non-Aligned Movement?",
+      "options": {
+        "A": "Marshal Josip Broz Tito",
+        "B": "Sukarno",
+        "C": "Gamal Abdel Nasser",
+        "D": "Jawaharlal Nehru"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Who is eligible to be the Chairman of the National Human Rights Commission of India? (rule as it stood in 2018)",
+      "options": {
+        "A": "The sitting Chief Justice of India",
+        "B": "A former Chief Justice of India",
+        "C": "A former Judge of the Supreme Court",
+        "D": "A former Chief Justice of a High Court"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which of the following statements is correct about the President of India?",
+      "options": {
+        "A": "Addresses the first session of Parliament after each General Election.",
+        "B": "Addresses the first session of Parliament at the beginning of each year.",
+        "C": "Addresses every session of Parliament.",
+        "D": "Never addresses Parliament."
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Who founded the Ahmedabad Textile Labour Association?",
+      "options": {
+        "A": "Mahatma Gandhi",
+        "B": "J. B. Kripalani",
+        "C": "N. M. Joshi",
+        "D": "Sardar Vallabhbhai Patel"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "82½ degree E longitude is geographically significant to India because",
+      "options": {
+        "A": "It determines the Indian Standard Time",
+        "B": "It has a bearing on the tropical climate of India",
+        "C": "It divides India into eastern and western zones",
+        "D": "It enables determining local time in eastern India"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "For regulation of the insurance trade in the country, the Government has formed",
+      "options": {
+        "A": "SEBI",
+        "B": "Reserve Bank of India",
+        "C": "Insurance Regulatory and Development Authority",
+        "D": "General Insurance Corporation"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "For what is the Manas Sanctuary in Assam known?",
+      "options": {
+        "A": "Bears",
+        "B": "Rhinos",
+        "C": "Elephants",
+        "D": "Bisons"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Historians say the British signed the Treaty of Bassein (1802) with a 'Cypher'. Who was this 'Cypher'?",
+      "options": {
+        "A": "Raghunath Rao",
+        "B": "Daulat Rao Sindhia",
+        "C": "Baji Rao II",
+        "D": "Nana Fadnavis"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "In India, how many states share the coastline?",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "10"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which of the following mountain ranges forms a dividing line between the Ganges Plain and the Deccan Plateau?",
+      "options": {
+        "A": "Aravalli",
+        "B": "Vindhya",
+        "C": "Satpura",
+        "D": "Ajanta"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "The Integrated Kashang Hydroelectric Project and the Sainj Hydroelectric Project, supported by the Asian Development Bank, are located in which state?",
+      "options": {
+        "A": "Jammu & Kashmir",
+        "B": "Himachal Pradesh",
+        "C": "Uttarakhand",
+        "D": "Punjab"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Via which amendment of the Constitution of India was Delhi designated as the National Capital Territory (NCT)?",
+      "options": {
+        "A": "63rd Amendment Act",
+        "B": "69th Amendment Act",
+        "C": "74th Amendment Act",
+        "D": "76th Amendment Act"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "What is the current repo rate in the second bi-monthly monetary policy review of RBI for FY19?",
+      "options": {
+        "A": "6.50%",
+        "B": "6.25%",
+        "C": "6.00%",
+        "D": "6.75%"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which among the following acts has not been enacted by the Parliament of India?",
+      "options": {
+        "A": "AFSPA",
+        "B": "POTA",
+        "C": "MCOCA",
+        "D": "FEMA"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Who has written the book titled 'The Perils of Democracy'?",
+      "options": {
+        "A": "P. S. Ramamohan Rao",
+        "B": "P. C. Alexander",
+        "C": "Gurudas Kamat",
+        "D": "Shankar Dayal Sharma"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Who among the following was the first Speaker of the Lok Sabha?",
+      "options": {
+        "A": "Ganesh Vasudev Mavalankar",
+        "B": "M. A. Ayyangar",
+        "C": "Sardar Hukam Singh",
+        "D": "N. Sanjiva Reddy"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "The 'Ninety East Ridge' is a submarine volcanic ridge located in the",
+      "options": {
+        "A": "Pacific Ocean",
+        "B": "Atlantic Ocean",
+        "C": "Indian Ocean",
+        "D": "Arctic Ocean"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which among the following would be the longest day in Australia?",
+      "options": {
+        "A": "June 21",
+        "B": "September 22",
+        "C": "December 22",
+        "D": "March 23"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Hindu and Jain mythology refer to which among the following as the centre of the universe?",
+      "options": {
+        "A": "Mount Kailash",
+        "B": "Ujjain",
+        "C": "Mount Meru",
+        "D": "Pushkar Lake"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Bring out the sea which has no coastline.",
+      "options": {
+        "A": "White Sea",
+        "B": "Tasman Sea",
+        "C": "Sargasso Sea",
+        "D": "Japan Sea"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which among the following is the largest tropical lake in the world?",
+      "options": {
+        "A": "Lake Victoria",
+        "B": "Lake Malawi",
+        "C": "Lake Kivu",
+        "D": "Lake Turkana"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "On which date is World Hindi Day celebrated?",
+      "options": {
+        "A": "January 10",
+        "B": "January 15",
+        "C": "January 17",
+        "D": "December 17"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which among the following Viceroys was associated with the 'Ilbert Bill Controversy'?",
+      "options": {
+        "A": "Lord Curzon",
+        "B": "Lord Lytton",
+        "C": "Lord Ripon",
+        "D": "Lord Hardinge"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Arrange the following events/movements in the correct order of their chronology:\n(i) Rowlatt Act Satyagraha\n(ii) Civil Disobedience Movement\n(iii) Boycott of Simon Commission\n(iv) Quit India Movement",
+      "options": {
+        "A": "(i), (ii), (iii), (iv)",
+        "B": "(i), (iii), (ii), (iv)",
+        "C": "(ii), (iii), (iv), (i)",
+        "D": "None of the above"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "The only session of the Indian National Congress presided over by Mahatma Gandhi was held at",
+      "options": {
+        "A": "Belgaum",
+        "B": "Faizpur",
+        "C": "Allahabad",
+        "D": "Karachi"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "At which among the following places was the National Flag hoisted for the first time in India?",
+      "options": {
+        "A": "Lucknow",
+        "B": "Nagpur",
+        "C": "Kolkata",
+        "D": "Delhi"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Bring out the only incorrect statement:",
+      "options": {
+        "A": "Kaveri is the longest river of Tamil Nadu.",
+        "B": "India is the second largest producer of chillies after China.",
+        "C": "The Regulating Act 1773 established a Supreme Court in India.",
+        "D": "The Attorney General of India is appointed under Article 76."
+      },
+      "answer": "B"
+    },
+    {
+      "question": "UDYAMI helpline is for",
+      "options": {
+        "A": "Large capital industries",
+        "B": "Female entrepreneurs",
+        "C": "Farmers introducing technology in farming",
+        "D": "Micro, small and medium size enterprises"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "What is the upper limit of an RTGS transaction in India?",
+      "options": {
+        "A": "Rs. 5 Lakhs",
+        "B": "Rs. 10 Lakhs",
+        "C": "Rs. 15 Lakhs",
+        "D": "No limit"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Who among the following has written the book 'Growth and Finance'?",
+      "options": {
+        "A": "Bimal Jalan",
+        "B": "K. Subba Rao",
+        "C": "C. Rangarajan",
+        "D": "Amartya Sen"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which among the following is popularly known as the mercantile law of India?",
+      "options": {
+        "A": "Contract Law",
+        "B": "Law of Torts",
+        "C": "Labour Law",
+        "D": "Property Law"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Mutual Funds are regulated in India by which among the following?",
+      "options": {
+        "A": "RBI",
+        "B": "SEBI",
+        "C": "Stock Exchanges",
+        "D": "RBI and SEBI both"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "In which year was the Mission Olympics programme of the Army launched?",
+      "options": {
+        "A": "1999",
+        "B": "2000",
+        "C": "2001",
+        "D": "2002"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which is not an agency of the U.N.?",
+      "options": {
+        "A": "International Committee of Red Cross",
+        "B": "FAO",
+        "C": "IMF",
+        "D": "ILO"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "An Indian who became President of the International Court of Justice is",
+      "options": {
+        "A": "Dr. Nagendra Singh",
+        "B": "Justice R. N. Thakur",
+        "C": "Justice P. N. Bhagwati",
+        "D": "Justice H. R. Reddy"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which of the following countries is not a permanent member of the UN Security Council?",
+      "options": {
+        "A": "China",
+        "B": "Japan",
+        "C": "Russia",
+        "D": "France"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Who became the first Indian cricketer to score 2,000 runs in T20 International Cricket?",
+      "options": {
+        "A": "Mithali Raj",
+        "B": "Virat Kohli",
+        "C": "Rohit Sharma",
+        "D": "Harmanpreet Kaur"
+      },
+      "answer": "A"
+    }
+  ],
+  "2021": [
+    {
+      "question": "In the guidelines announced by Union Finance Minister in the 2022-2023 Budget, instead of using the term 'Crypto Currency', the term ______ is used.",
+      "options": {
+        "A": "Bitcoins Assets",
+        "B": "Ethercoins Assets",
+        "C": "Altcoins Assets",
+        "D": "Virtual Digital Assets"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which State in India presented 'Child Budget' as part of the Annual State Budget?",
+      "options": {
+        "A": "Andhra Pradesh",
+        "B": "Gujarat",
+        "C": "Sikkim",
+        "D": "Madhya Pradesh"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "The Government of India announced its decision to convert 150 villages into 'Villages of Excellence' with technical assistance from ______.",
+      "options": {
+        "A": "Japan",
+        "B": "Israel",
+        "C": "USA",
+        "D": "Netherlands"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which one of the following is not the objective of 'Operation Sajag' launched by Delhi Police?",
+      "options": {
+        "A": "To curb area domination exercise",
+        "B": "Keeping tap on criminals",
+        "C": "Intensive checking at pickets",
+        "D": "Special rewards to traffic-friendly drivers"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "The GSI has approved the setting up of country's first Geological Park at ______.",
+      "options": {
+        "A": "Lamheta, Jabalpur",
+        "B": "Kadagu, Karnataka",
+        "C": "Idukki, Kerala",
+        "D": "Talala Gir, Gujarat"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Match the following:\nState Dance\n(I) Meghalaya (i) Hojagiri\n(II) Mizoram (ii) Wangala Dance\n(III) Manipur (iii) Bamboo Dance\n(IV) Tripura (iv) Thang ta",
+      "options": {
+        "A": "I-ii, II-iii, III-iv, IV-i",
+        "B": "I-iii, II-i, III-ii, IV-iv",
+        "C": "I-ii, II-i, III-iii, IV-iv",
+        "D": "I-iii, II-iv, III-i, IV-iv"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "The Central Board of Secondary Education has introduced 'Data Science Subject' as a subject for its students of 8-12 class in collaboration with ______ company.",
+      "options": {
+        "A": "Inter",
+        "B": "Dell",
+        "C": "Microsoft",
+        "D": "Infosys"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which of the following statements is not correct?",
+      "options": {
+        "A": "Recently the Ministry of Earth Sciences has launched the Deep Ocean Mission",
+        "B": "This Mission mode project is to support the Green Economy initiative of Government of India",
+        "C": "This project is aimed to study bio-diversity, the impact of climate change etc",
+        "D": "In 2022 India signed a contract with International Sea Board Authority"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Digital India 'BHASHINI' is ______. Which one of the above is not correct?",
+      "options": {
+        "A": "India's Artificial Intelligence-led Language Translation Platform",
+        "B": "It gives access to global content in their own languages",
+        "C": "It is a step to realize digital photography",
+        "D": "It promotes Digital India Vision"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The theme of 'Earth Day-2022' is ______.",
+      "options": {
+        "A": "Nurture the Nature",
+        "B": "Go Green, Save Green",
+        "C": "Save the Earth, Save the Future",
+        "D": "Invest in our Planet"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which of the following statements is not correct?\n(I) The Chang'e5 Lunar Space Craft Mission is undertaken by China\n(II) It found water at its landing site\n(III) It is the third Lunar Exploration Mission of Russia\n(IV) The Chang'e5 Lunar Space Craft was launched on November 23, 2020",
+      "options": {
+        "A": "(II) and (IV)",
+        "B": "(III) only",
+        "C": "(IV) only",
+        "D": "(I) only"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which country recently passed a law to make 'ethnic unity' mandatory?",
+      "options": {
+        "A": "Tibet",
+        "B": "Vietnam",
+        "C": "Nepal",
+        "D": "Myanmar"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which of the following countries is not a Member of SAARC?",
+      "options": {
+        "A": "Bhutan",
+        "B": "Bangladesh",
+        "C": "Singapore",
+        "D": "Sri Lanka"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The 15th 'World Forestry Congress' was held at ______.",
+      "options": {
+        "A": "Seoul, Korea",
+        "B": "Durban, South Africa",
+        "C": "Jakarta, Indonesia",
+        "D": "Buenos Aires, Argentina"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "'South Asia Economic Focus' a bi-annual Economic Report is published by ______.",
+      "options": {
+        "A": "Asian Development Bank",
+        "B": "IMF",
+        "C": "World Bank",
+        "D": "World Economic Forum"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "'Minamata Convention' is an international platform to discuss about ______.",
+      "options": {
+        "A": "Mercury Pollution",
+        "B": "Air Pollution",
+        "C": "Soil Pollution",
+        "D": "Silicon Pollution"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which of the following statements is not correct?",
+      "options": {
+        "A": "Ukraine is the fourth largest country in Europe after Russia",
+        "B": "Kyiv is the largest city in Ukraine",
+        "C": "It shares its borders with Russia to East and Northeast borders",
+        "D": "It has coastline along the sea of Azov"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "According to 'Charitable Aid Foundation' which country topped 'World Giving Index, 2021'?",
+      "options": {
+        "A": "Kenya",
+        "B": "India",
+        "C": "Indonesia",
+        "D": "New Zealand"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "With which American Scientist Professor Deepak Dhar shared the prestigious Boltzmann medal in Statistical Physics for the Year 2022?",
+      "options": {
+        "A": "John Hopfield",
+        "B": "Kenneth G. Wilson",
+        "C": "Sam F. Edwards",
+        "D": "Dan Frenkal"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "'Dharma Guardian Military Exercise' is conducted between which of the following countries?",
+      "options": {
+        "A": "India and Bhutan",
+        "B": "India and USA",
+        "C": "India and Japan",
+        "D": "India and France"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which of the following is not a matched pair?",
+      "options": {
+        "A": "Gulab Singh / Jammu",
+        "B": "Duleep Singh / Punjab",
+        "C": "Shah Shuja / Rohilkhand",
+        "D": "Wajid Ali Shah / Awadh"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which is not the matched pair?",
+      "options": {
+        "A": "Krishnaraja Wodeyar / Mysore",
+        "B": "Nizamulmulk Asaf Jah / Hyderabad",
+        "C": "Govinda Chandra / Cachar",
+        "D": "Zaman Shah / Peshawar"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Clause 43, of the Charter Act of 1813 of the British Parliament concerned:",
+      "options": {
+        "A": "Law and Order situation in India",
+        "B": "Education in India",
+        "C": "Foreign policy and trade relations in India",
+        "D": "Initiation of Indian Renaissance"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "For colonial times in India, which of the following sequence is in proper order – from the lowest to the highest?",
+      "options": {
+        "A": "Munsif's Court, Sadr Amin's Court, Zilla Court, Sadr Diwani Adalat",
+        "B": "Sadr Diwani Adalat, Munsif's Court, Zilla Court, Sadr Amin's Court",
+        "C": "Munsif's Court, Zilla Court, Sadr Amin's Court, Sadr Diwani Adalat",
+        "D": "Sadr Diwani Adalat, Sadr Amin's Court, Zilla Court, Munsif's Court"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Bhangi was a clan that ruled over a part of:",
+      "options": {
+        "A": "Dakhan",
+        "B": "Rohilkhand",
+        "C": "Kaveri Delta",
+        "D": "Punjab"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "\"ekam sat, vipraha bahudha vadanti\" comes from the:",
+      "options": {
+        "A": "Mahabharata",
+        "B": "Ramayana",
+        "C": "Vedas",
+        "D": "Brahmanas"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Deindustrialisation was the result of:",
+      "options": {
+        "A": "An effort by the colonial rulers to destroy India's economy",
+        "B": "India's industry not being able to adjust to modern industrial production",
+        "C": "Lack of scientific and technical education in India",
+        "D": "India not having easy access to petroleum sources"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which of the combination is correct?",
+      "options": {
+        "A": "M.K. Gandhi was the editor of the Pratap; V.D. Savarkar founded the National Herald; Jawaharlal Nehru founded the Free India Society; Madan Mohan Malviya was the Chairman of the Hindustan Times; Ganesh Shankar Vidyarthi wrote the Hind Swaraj.",
+        "B": "M.K. Gandhi wrote the Hind Swaraj; V.D. Savarkar founded the Free India Society; Jawaharlal Nehru founded the National Herald; Madan Mohan Malviya was the Chairman of the Hindustan Times; Ganesh Shankar Vidyarthi was the editor of the Pratap.",
+        "C": "M.K. Gandhi wrote the Hind Swaraj; V.D. Savarkar founded the Free India Society; Jawaharlal Nehru founded the National Herald; Madan Mohan Malviya was the editor of the Pratap; Ganesh Shankar Vidyarthi was the Chairman of the Hindustan Times.",
+        "D": "M.K. Gandhi wrote the Hind Swaraj; V.D. Savarkar was the editor of the Pratap; Jawaharlal Nehru founded the National Herald; Madan Mohan Malviya was the Chairman of the Hindustan Times; Ganesh Shankar Vidyarthi founded the Free India Society."
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which ruler was known as 'but shikan'?",
+      "options": {
+        "A": "Alauddin Khalji",
+        "B": "Sikandar Shah Miri",
+        "C": "Sikandar Lodhi",
+        "D": "Aurangzeb"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "The five principles of Panchsheel are substantially a reiteration of:",
+      "options": {
+        "A": "The UN Charter",
+        "B": "The Charter of the League of Nations",
+        "C": "The Treaty of Berlin",
+        "D": "The Protocols of Zion"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "From which Constitution, Indian Constitution borrowed the provision of Single Citizenship?",
+      "options": {
+        "A": "Australia",
+        "B": "Canada",
+        "C": "USSR",
+        "D": "British"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Who / which among the following has been given the power by the Constitution of India to impose 'Reasonable Restrictions' on the Fundamental Rights?",
+      "options": {
+        "A": "President of India",
+        "B": "Parliament",
+        "C": "Supreme Court",
+        "D": "High Courts"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Article 21A refers to:",
+      "options": {
+        "A": "Right to Freedom",
+        "B": "Right to Religion",
+        "C": "Right to Education",
+        "D": "Right Against Exploitation"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which of the Rights deals with Right to Vote and to be elected in India?",
+      "options": {
+        "A": "Fundamental Rights",
+        "B": "Natural Rights",
+        "C": "Constitutional Right",
+        "D": "Legal Right"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Who / Which of the following can abolish a State Legislative Council?",
+      "options": {
+        "A": "Parliament",
+        "B": "Governor",
+        "C": "President",
+        "D": "State Assembly"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which of the following Articles of the Constitution of India refers to proportional Representation by means of the single transferable vote?",
+      "options": {
+        "A": "Article 53",
+        "B": "Article 54",
+        "C": "Article 54A",
+        "D": "Article 55(3)"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "In which year did the Constitution (99th) Amendment Act come into force?",
+      "options": {
+        "A": "2013",
+        "B": "2014",
+        "C": "2015",
+        "D": "2016"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which of the following statements is not correct?",
+      "options": {
+        "A": "The Chairman of the UPSC shall be ineligible for further employment under the Government of India or of any State",
+        "B": "A member of the UPSC is eligible for appointment as Chairman of the UPSC or Chairman of any State Commission",
+        "C": "The Chairman of a State Commission shall be eligible for appointment as a member or Chairman of the UPSC or as Chairman of any other State Commission",
+        "D": "A member of the State Commission will be eligible for any other employment under the Government of India or of a State"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which of the following Amendments has repealed Articles 19(1)(F) and 31?",
+      "options": {
+        "A": "42nd Amendment",
+        "B": "43rd Amendment",
+        "C": "44th Amendment",
+        "D": "73rd Amendment"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Who among the following appoints Comptroller and Auditor General of India?",
+      "options": {
+        "A": "President",
+        "B": "Prime Minister",
+        "C": "Chief Justice of the Supreme Court",
+        "D": "Finance Minister of India"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which of the following has submitted 'Right to Information: Master key to Good Governance' report?",
+      "options": {
+        "A": "Sarkaria Commission",
+        "B": "Punchhi Commission",
+        "C": "Administrative Reforms Commission – 1",
+        "D": "Administrative Reforms Commission – 2"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which of the following commissions has identified 27 modes of corruption?",
+      "options": {
+        "A": "Vohra Committee",
+        "B": "Central Vigilance Commission",
+        "C": "Santhanam Committee",
+        "D": "Sarkaria Commission"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "How many members are in Finance Commission?",
+      "options": {
+        "A": "A chairman and two other members",
+        "B": "A chairman and three other members",
+        "C": "A chairman and four other members",
+        "D": "A chairman and five other members"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which of the following is the most effective means of citizen's control over administration?",
+      "options": {
+        "A": "Public Opinion",
+        "B": "Election",
+        "C": "Pressure groups",
+        "D": "Advisory Committee"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "How can a new All India Service be created?",
+      "options": {
+        "A": "By a resolution of the Rajya Sabha",
+        "B": "By an order of the President",
+        "C": "By a resolution of the UPSC",
+        "D": "By an act of the Parliament"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which of the following committees laid down the British concept of Civil Service neutrality?",
+      "options": {
+        "A": "Fulton Committee",
+        "B": "Masterman Committee",
+        "C": "Sapru Committee",
+        "D": "Northcote–Trevelyan Committee"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "In which of the Five Year Plans in India, the concept of financial inclusion was included for the first time?",
+      "options": {
+        "A": "8th",
+        "B": "9th",
+        "C": "10th",
+        "D": "11th"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which of the following is accountable for the assessment of poverty?",
+      "options": {
+        "A": "HRD Ministry",
+        "B": "Ministry of Defence",
+        "C": "NITI Aayog",
+        "D": "Home Ministry"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Who among the following had adopted the strategy of 'Rolling Plan'?",
+      "options": {
+        "A": "Jawaharlal Nehru",
+        "B": "Rajiv Gandhi",
+        "C": "Narendra Modi",
+        "D": "Morarji Desai"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which of the lists contains Economic Planning as a subject?",
+      "options": {
+        "A": "Concurrent List",
+        "B": "State List",
+        "C": "Union List",
+        "D": "Special List"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Who is the first Chairperson of the National Human Rights Commission?",
+      "options": {
+        "A": "Justice Ranganath Mishra",
+        "B": "Justice M. N. Venkatachalliah",
+        "C": "Justice J. S. Verma",
+        "D": "Justice K. G. Balakrishnan"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Where is the Head-quarter of the International Solar Alliance?",
+      "options": {
+        "A": "Gurugram",
+        "B": "Paris",
+        "C": "Leon",
+        "D": "London"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which country hosted the virtual mode of the Summit meeting of 20th Shanghai Cooperation Organisation (SCO) in November, 2021?",
+      "options": {
+        "A": "China",
+        "B": "Russia",
+        "C": "India",
+        "D": "Kazakhstan"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "What are the total membership countries of NATO?",
+      "options": {
+        "A": "29",
+        "B": "30",
+        "C": "33",
+        "D": "35"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Where is the head-quarter of the NATO?",
+      "options": {
+        "A": "London",
+        "B": "Madrid",
+        "C": "Brussels",
+        "D": "Istanbul"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which country hosted the fifth Summit meeting of BIMSTEC in virtual mode in March, 2022?",
+      "options": {
+        "A": "India",
+        "B": "Sri Lanka",
+        "C": "Bangladesh",
+        "D": "Myanmar"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which among the following countries was elected to the UN Security Council as a Non-permanent member in June 2022?",
+      "options": {
+        "A": "Mozambique",
+        "B": "South Korea",
+        "C": "Canada",
+        "D": "Peru"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "How many years does a non-permanent member serve in the UN Security Council?",
+      "options": {
+        "A": "One year",
+        "B": "Two years",
+        "C": "Three years",
+        "D": "Five years"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which organization vision is to enable 'One World, One Sun, One Grid'?",
+      "options": {
+        "A": "Ministry of New and Renewable Energy",
+        "B": "Power Grid Corporation of India Ltd.",
+        "C": "International Solar Alliance",
+        "D": "Inter-governmental Panel on Climate Change"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "With which is the principle of 'Common But Differentiated Responsibilities' associated?",
+      "options": {
+        "A": "Paris Agreement on Climate Change",
+        "B": "BRICS Summit 2022",
+        "C": "NATO",
+        "D": "International Solar Alliance"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which one of the following options are not correctly matched with respect to the name of plates and the type of plate boundary?",
+      "options": {
+        "A": "The North American plate and Eurasian plate are diverging plates",
+        "B": "The Nazca plate and South American plates are diverging plates",
+        "C": "The Nazca plate and Pacific plates are exhibiting diverging plate boundary",
+        "D": "Indian-Australian plate and Eurasian plate are converging plates"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which one of the following ocean current is found in southern hemisphere?",
+      "options": {
+        "A": "Oyashio Current",
+        "B": "West Wind Drift",
+        "C": "Gulf Stream",
+        "D": "Canaries Current"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which one of the following is not correctly matched?",
+      "options": {
+        "A": "Prairies → North America",
+        "B": "Pampas → North America",
+        "C": "Veldt → South Africa",
+        "D": "Steppes → European Russia"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Match List-I (Type of Mountain) with List-II (Example):\nList-I List-II\n(a) Block-mountain (i) Himalayas\n(b) Old folded mountain (ii) Black-forest\n(c) Relict mountain (iii) Scottish Highlands\n(d) Young folded mountain (iv) Appalachian\nCode (a b c d):",
+      "options": {
+        "A": "iii i ii iv",
+        "B": "iii i iv ii",
+        "C": "ii iv iii i",
+        "D": "ii iv i iii"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which one of the following regions has the largest number of active volcanoes?",
+      "options": {
+        "A": "Alaska",
+        "B": "Aleutian Islands",
+        "C": "Hawaii Islands",
+        "D": "Iceland"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which one of the following rivers has a \"bird-foot\" delta?",
+      "options": {
+        "A": "Danube",
+        "B": "Mississippi",
+        "C": "Niger",
+        "D": "Nile"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which one of the following is not correctly matched?",
+      "options": {
+        "A": "Khamsin → North Africa and Arabia",
+        "B": "Bora → Adriatic coast",
+        "C": "Mistral → France",
+        "D": "Samoo → America"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Match List-I (Tropical Cyclone) with List-II (Region/Country):\nList-I List-II\n(a) Baigio (i) China\n(b) Cyclone (ii) Philippines\n(c) Hurricane (iii) Madagascar\n(d) Typhoon (iv) USA\nCode (a b c d):",
+      "options": {
+        "A": "ii iii i iv",
+        "B": "ii iii iv i",
+        "C": "iii iv i ii",
+        "D": "iii iv ii i"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Match List-I (Köppen's Symbol) with List-II (Climate):\nList-I List-II\n(a) BWk (i) Cold mid-latitude steppe\n(b) BWh (ii) Hot mid-latitude steppe\n(c) BSh (iii) Hot low latitude desert\n(d) BSk (iv) Cold low latitude desert\nCode (a b c d):",
+      "options": {
+        "A": "iv iii ii i",
+        "B": "iv ii iii i",
+        "C": "i iii ii iv",
+        "D": "i ii iii iv"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "The widest continental shelf is found in the:",
+      "options": {
+        "A": "Arctic ocean",
+        "B": "Atlantic ocean",
+        "C": "Indian ocean",
+        "D": "Pacific ocean"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which one of the following geosynclines is the oldest?",
+      "options": {
+        "A": "Delhi geosyncline",
+        "B": "Dharwar geosyncline",
+        "C": "Eastern Ghat geosyncline",
+        "D": "Satpura geosyncline"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which one of the following rivers does not originate from the Maikal Range?",
+      "options": {
+        "A": "Tapi",
+        "B": "Son",
+        "C": "Narmada",
+        "D": "Mahanadi"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which category of the following forests occupy the largest percentage in India?",
+      "options": {
+        "A": "Conifers and pines",
+        "B": "Equatorial evergreen",
+        "C": "Tropical deciduous",
+        "D": "Desert vegetation"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Consider the following statements and select the correct answer using the code given below:\n(i) The Gujarat Plain was formed by the depositional work of parallel consequent rivers\n(ii) The Gujarat Plain contains the Cretaceous lava formations",
+      "options": {
+        "A": "Only (i) is correct",
+        "B": "Only (ii) is correct",
+        "C": "Both (i) and (ii) are correct",
+        "D": "Neither (i) nor (ii) is correct"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Who among the following scholars did not delineate 'the climatic regions of India'?",
+      "options": {
+        "A": "Blandford, H. E.",
+        "B": "Coppack, J.",
+        "C": "Spate, O. H. K.",
+        "D": "Singh, R. L."
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Arrange the rivers in ascending order of their contribution to the formation of coastal plains:",
+      "options": {
+        "A": "The Mahanadi > the Brahmani > the Baitarini > the Rushikulya > the Subarnarekha",
+        "B": "The Mahanadi > the Baitarini > the Brahmani > the Subarnarekha > the Rushikulya",
+        "C": "The Mahanadi > the Rushikulya > the Brahmani > the Baitarini > the Subarnarekha",
+        "D": "The Mahanadi > the Brahmani > the Baitarini > the Subarnarekha > the Rushikulya"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Match the morphological units of Rolling uplands (List-I) with the correct river basin (List-II):\nList-I (Morphological Units) List-II (Basin Associated)\n(a) The Rajgangpur – Panposh Uplands (i) Ib Basin\n(b) The Jharsuguda Uplands (ii) Northern Tel Basin\n(c) The Balangir – Titlagarh – Patnagarh Uplands (iii) The Sabari Basin\n(d) The Malakanagiri Uplands (iv) Koel and the Sankh Rivers\nCode (a b c d):",
+      "options": {
+        "A": "iv i ii iii",
+        "B": "i ii iii iv",
+        "C": "iii ii i iv",
+        "D": "ii iii i iv"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Ranga Mati and Rugidia soil belongs to which primary soil group in Odisha?",
+      "options": {
+        "A": "Regur Soil",
+        "B": "Laterite Soil",
+        "C": "The Brown Forest Earth",
+        "D": "Yellow Earth"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which of the following factor is responsible for fluctuation in Monsoon in India?",
+      "options": {
+        "A": "If 2nd equatorial trough does not merge with ITCZ",
+        "B": "Southern Branch of South West Tropical Jet re-establish over Northern India",
+        "C": "Late disappearance of Southern Branch of Subtropical Westerly jet stream from Northern India",
+        "D": "Development of Strong Low Pressure cell over Tibetan Landmass"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Among the following options which mountain pass doesn't belong to the correct state:",
+      "options": {
+        "A": "Bara Lacha la Pass → Himachal Pradesh",
+        "B": "Mana Pass → Uttarakhand",
+        "C": "Jelep La → Arunachal Pradesh",
+        "D": "Nathu La → Sikkim"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The Indian National Defence University (INDU) is located at:",
+      "options": {
+        "A": "Dehradun",
+        "B": "New Delhi",
+        "C": "Binola Village, Haryana",
+        "D": "Chennai"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The present Chief of Air Staff of India is:",
+      "options": {
+        "A": "MM Naravane",
+        "B": "V. R. Chaudhari",
+        "C": "Bipin Rawat",
+        "D": "Hari Kumar"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "QUAD comprises of the following countries:",
+      "options": {
+        "A": "USA, UK, Japan and India",
+        "B": "Russia, UK, France, India and Australia",
+        "C": "USA, India, Japan and Australia",
+        "D": "UK, Japan, India and Australia"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Who is known as the 'Missile Woman of India'?",
+      "options": {
+        "A": "Dr. Tessy Thomas",
+        "B": "Indira Gandhi",
+        "C": "Gunjan Saxena",
+        "D": "Mary Kom"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "On 28 January, 2022, which helicopter was officially inducted into Indian Naval Ship (INS) Utkrosh at Port Blair:",
+      "options": {
+        "A": "ALH Mk III",
+        "B": "MI-24",
+        "C": "CH-47 Chinook",
+        "D": "AH-64 Apache"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "The only Air Force Officer to have received the Param Vir Chakra is:",
+      "options": {
+        "A": "Air Commodore Ravish Malhotra",
+        "B": "Flying Officer Nirmal Jit Singh Sekhon",
+        "C": "Sqn. Ldr. Abhinandan Varthaman",
+        "D": "Wing Commander Rakesh Sharma"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "The S-400 Missile Defence System is procured by India from:",
+      "options": {
+        "A": "France",
+        "B": "Russia",
+        "C": "USA",
+        "D": "Israel"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "In a boost to Atmanirbhar Bharat, which aircraft was given Acceptance of Necessity by the Defence Acquisition Council in June 2022, to be manufactured by HAL?",
+      "options": {
+        "A": "Rafael",
+        "B": "Mirage 2000",
+        "C": "Dornier",
+        "D": "SU-30"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "In January 2022, the Border Roads Organisation carried out the final blast on Sela Tunnel. The tunnel is located in:",
+      "options": {
+        "A": "Meghalaya",
+        "B": "Manipur",
+        "C": "Ladakh",
+        "D": "Arunachal Pradesh"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "The equivalent rank of a Squadron Leader in the Army is:",
+      "options": {
+        "A": "Major",
+        "B": "Brigadier",
+        "C": "Captain",
+        "D": "Subedar Major"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Who were awarded Nobel Prize in Chemistry in 2019 for developing lithium-ion batteries?",
+      "options": {
+        "A": "Benjamin List and David MacMillan",
+        "B": "Emmanuelle Charpentier and Jennifer A. Doudna",
+        "C": "Roger Penrose, Reinhard Genzel and Andrea Ghez",
+        "D": "John B. Goodenough, M. Stanley Whittingham and Akira Yoshino"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which recent online campaign led to declaration of Jaypore Rainforest as National Park in Assam?",
+      "options": {
+        "A": "Siang Bachao Andolan",
+        "B": "Takam Mishing Porin Kebang",
+        "C": "Save Dehing Patkai",
+        "D": "None of these"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which of the following is not a greenhouse gas?",
+      "options": {
+        "A": "O₃",
+        "B": "N₂O",
+        "C": "NO₂",
+        "D": "CFCs"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Who developed the concept of hotspots?",
+      "options": {
+        "A": "Stuart L. Pimm",
+        "B": "Edward J. Laurent",
+        "C": "John Muir",
+        "D": "Norman Myers"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "What are parasitic, photosynthetic plants called?",
+      "options": {
+        "A": "Semiparasites",
+        "B": "Hemiparasites",
+        "C": "Microparasites",
+        "D": "Holoparasites"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "How frequently pollutants are being monitored under National Air Quality Monitoring Programme [NAMP]?",
+      "options": {
+        "A": "Once in a week",
+        "B": "Twice in a week",
+        "C": "Alternate days",
+        "D": "Once in a fortnight"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "What is the total species diversity across all communities within a geographic area called?",
+      "options": {
+        "A": "Alpha diversity",
+        "B": "Beta diversity",
+        "C": "Gamma diversity",
+        "D": "Delta diversity"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which is the world's largest Solar Park?",
+      "options": {
+        "A": "Benban Solar Park, Egypt",
+        "B": "Bhadla Solar Park, India",
+        "C": "Huanghe Hydropower Hainan Solar Park, China",
+        "D": "Noor Abu Dhabi, United Arab Emirate"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "What is the modeling approach for evaluating the response of individual species to climate change called?",
+      "options": {
+        "A": "Zero dimension model",
+        "B": "Box model",
+        "C": "General circulation model",
+        "D": "Bioclimatic envelope model"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which of the following have high assimilation efficiencies of over 90 percent?",
+      "options": {
+        "A": "Secondary carnivores",
+        "B": "Herbivores",
+        "C": "Predatory spiders",
+        "D": "Social insects"
+      },
+      "answer": "A"
+    }
+  ],
+  "2025": [
+    {
+      "question": "SEVOTTAM is a",
+      "options": {
+        "A": "Quality Management System",
+        "B": "Qualified Management System",
+        "C": "Performance Management System",
+        "D": "Quantity Management System"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "What is the theme of World Earth Day - 2024?",
+      "options": {
+        "A": "Planet vs. Plastic",
+        "B": "Caring for Soils: Measure, Monitor, Manage",
+        "C": "Land Restoration, Desertification and Drought Resilience",
+        "D": "Our Power, Our Planet"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "The '100 Din Beti Bachao, Beti Padhao' campaign was launched in which of the following districts?",
+      "options": {
+        "A": "Palamu district, Jharkhand",
+        "B": "Ganjam district, Odisha",
+        "C": "Dhenkanal district, Odisha",
+        "D": "Ranchi, Jharkhand"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Consider the following statements about the Indian Navy's TROPEX-25 exercise:\n1. TROPEX-25 focuses exclusively on Western Fleet operations and excludes carrier-based air power.\n2. One of its core aims is to support India's Indo-Pacific strategy by countering regional threats.\nWhich of the above statements is/are correct?",
+      "options": {
+        "A": "Only 1",
+        "B": "Both 1 and 2",
+        "C": "Only 2",
+        "D": "Neither 1 nor 2"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Consider the following statements regarding the World Meteorological Organization (WMO):\n1. It is a specialized agency of the United Nations focusing on meteorology, operational hydrology and related geophysical sciences.\n2. WMO has declared 2024 as the warmest year on record, based on six international datasets.\n3. Its Headquarters are located in Vienna, Austria.\nWhich of the above statements is/are correct?",
+      "options": {
+        "A": "Only 1 and 2",
+        "B": "Only 2 and 3",
+        "C": "Only 1 and 3",
+        "D": "1, 2 and 3"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which of the following statements regarding maternity leave in India as interpreted by the Supreme Court recently is/are INCORRECT?\n1. The Supreme Court held that maternity leave is a constitutional right under Article 21 - Right to life.\n2. Maternity leave benefits are applicable only up to two children, beyond which no benefits will be provided.\n3. Maternity leave is a form of paid leave guaranteed under Article 19 of the Constitution.",
+      "options": {
+        "A": "2 and 3",
+        "B": "1 and 2",
+        "C": "1 and 3",
+        "D": "1, 2 and 3"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which of the following countries did NOT participate in the anti-submarine warfare exercise Sea Dragon 2025, held off the coast of Guam, USA?",
+      "options": {
+        "A": "India",
+        "B": "Japan",
+        "C": "South Korea",
+        "D": "France"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Where is SpaceX's headquarters located?",
+      "options": {
+        "A": "Seattle, Washington",
+        "B": "Palo Alto, California",
+        "C": "Hawthorne, California",
+        "D": "Austin, Texas"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which country announced the 'Golden Dome' missile defence system?",
+      "options": {
+        "A": "Russia",
+        "B": "Israel",
+        "C": "United States",
+        "D": "China"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The 'Ilbert Bill Controversy' took place during the tenure of which Viceroy of British India?",
+      "options": {
+        "A": "Lord Lytton",
+        "B": "Lord Ripon",
+        "C": "Lord Curzon",
+        "D": "Lord Dufferin"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "'Operation Jindagi' is related to",
+      "options": {
+        "A": "Joshimath land subsidence",
+        "B": "Varunavat landslide",
+        "C": "Silkyara tunnel collapse",
+        "D": "Mizoram landslide"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The hills situated closer to Kanyakumari are",
+      "options": {
+        "A": "Cardamom hills",
+        "B": "Nilgiri hills",
+        "C": "Anamalai hills",
+        "D": "Shevaroy hills"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which ministry launched the Bharat Ranbhoomi Darshan initiative?",
+      "options": {
+        "A": "Ministry of Culture",
+        "B": "Ministry of Home Affairs",
+        "C": "Ministry of Tourism",
+        "D": "Ministry of Defence"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which of the following historical structures and their new names are wrongly paired?\n1. Fort William - Nehru Durg\n2. Kitchener House - Manekshaw House\n3. Fort St. David - Vijay Durg\n4. St. George's Gate - Shivaji Gate",
+      "options": {
+        "A": "1 and 4",
+        "B": "2 and 3",
+        "C": "1 and 3",
+        "D": "2 and 4"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The National Institute of Rural Development and Panchayati Raj (NIRDPR) is located in which of the following cities?",
+      "options": {
+        "A": "Cuttack",
+        "B": "New Delhi",
+        "C": "Pune",
+        "D": "Hyderabad"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "In Odisha State, 'Hexadeltaic region' is named after",
+      "options": {
+        "A": "Six deltaic districts of the State",
+        "B": "Six coastal districts of the State",
+        "C": "Six rivers of the State",
+        "D": "Hexagonal shape of the region in the State"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "From which of the following countries was the provision of the nomination of Rajya Sabha members borrowed?",
+      "options": {
+        "A": "Australia",
+        "B": "United Kingdom",
+        "C": "USA",
+        "D": "Ireland"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Consider the following statements about the Prime Minister and Union Council of Ministers in India:\n1. The Prime Minister must always be a member of the Lok Sabha.\n2. The Council of Ministers is collectively responsible to the Lok Sabha.\n3. The Prime Minister can allocate portfolios to Ministers.\n4. If someone becomes a Minister or Prime Minister without being an MP, such a person has to get elected to the Parliament within six months.\nWhich of the statements given above is/are correct?",
+      "options": {
+        "A": "Only 2, 3 and 4",
+        "B": "Only 1, 2 and 3",
+        "C": "Only 1, 3 and 4",
+        "D": "Only 1, 2 and 4"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "What happens if the Rajya Sabha suggests amendments to a Money Bill?",
+      "options": {
+        "A": "The Lok Sabha is bound to accept them",
+        "B": "The Lok Sabha may or may not accept them",
+        "C": "The bill is sent to a Joint Session of both the Houses",
+        "D": "The bill is automatically rejected"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "What is 'Operation Zero Line'?",
+      "options": {
+        "A": "Border between Bhutan and India",
+        "B": "Border between Bangladesh and India",
+        "C": "Border between Nepal and India",
+        "D": "Border between Myanmar and India"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which sector contributes the most to India's GDP as of 2024?",
+      "options": {
+        "A": "Agriculture",
+        "B": "Services",
+        "C": "Manufacturing",
+        "D": "Mining"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "World Water Day is celebrated every year on",
+      "options": {
+        "A": "23rd March",
+        "B": "22nd March",
+        "C": "22nd April",
+        "D": "21st March"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Plant and animal species that exist only in a specific geographic region are called",
+      "options": {
+        "A": "Endangered species",
+        "B": "Endemic species",
+        "C": "Epidemic species",
+        "D": "Vulnerable species"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Mumps is an",
+      "options": {
+        "A": "Contagious waterborne viral disease",
+        "B": "Contagious airborne viral disease",
+        "C": "Contagious waterborne bacterial disease",
+        "D": "Contagious airborne bacterial disease"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which country partnered with the Government of Odisha to launch the 'Net Zero Vision' for Bhubaneswar?",
+      "options": {
+        "A": "USA",
+        "B": "UK",
+        "C": "France",
+        "D": "Thailand"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "The Central Pollution Control Board (CPCB) has developed 'The Comprehensive Environmental Pollution Index (CEPI)' in collaboration with",
+      "options": {
+        "A": "Council of Scientific and Industrial Research",
+        "B": "Indian Institute of Technology, Delhi",
+        "C": "Indian Institute of Science, Bengaluru",
+        "D": "National Environmental Engineering Research Institute, Nagpur"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which river in Odisha witnessed the nesting of over 6.98 lakh Olive Ridley turtles during 'Operation Olivia' in February 2025?",
+      "options": {
+        "A": "Mahanadi",
+        "B": "Brahmani",
+        "C": "Rushikulya",
+        "D": "Subarnarekha"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "World Consumer Rights Day is celebrated on",
+      "options": {
+        "A": "March 15",
+        "B": "March 3",
+        "C": "February 15",
+        "D": "April 15"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Consider the following statements about the Indo-Tibetan Border Police (ITBP):\n1. The ITBP recently opened a new Company Operating Base (COB) in Kutul, Rajasthan, to counter cross-border terrorism.\n2. The ITBP was established after the 1962 Sino-Indian War and plays a key role in both high-altitude border security and internal counter-insurgency.\n3. Apart from its security duties, the ITBP has been actively involved in disaster relief operations, including rescue efforts during the 2013 Uttarakhand floods.\nWhich of the above statements is/are correct?",
+      "options": {
+        "A": "Only 1 and 2",
+        "B": "Only 2 and 3",
+        "C": "Only 1 and 3",
+        "D": "1, 2 and 3"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Who introduced the 'Censorship of the Press Act' in 1799?",
+      "options": {
+        "A": "Lord Wellesley",
+        "B": "Lord William Bentinck",
+        "C": "Lord Cranbrook",
+        "D": "Lord Curzon"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which of the following statements are true regarding the Karachi Session of the Indian National Congress (1931)?\ni. The Session was held under the Presidentship of Motilal Nehru.\nii. The socialist radicalism found reflection in the Congress.\niii. It passed a resolution on Fundamental Rights and Duties and an Economic Programme.\niv. A resolution was passed to draw up an All-India Agrarian Programme.",
+      "options": {
+        "A": "i and ii",
+        "B": "ii and iii",
+        "C": "i and iii",
+        "D": "ii and iv"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "The word 'Secular' was inserted in the Preamble of the Indian Constitution by which Constitutional Amendment?",
+      "options": {
+        "A": "25th Amendment",
+        "B": "42nd Amendment",
+        "C": "44th Amendment",
+        "D": "52nd Amendment"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "What is the minimum age limit prescribed for the membership of the State Legislative Council?",
+      "options": {
+        "A": "21 years",
+        "B": "25 years",
+        "C": "30 years",
+        "D": "35 years"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Consider the following statements with respect to the Election Commission of India:\n1. Article 324 of the Indian Constitution grants the Election Commission the power to supervise and control the conduct of elections.\n2. The Election Commission of India is responsible for conducting local body elections.\n3. The Election Commission was a single-member body until 1993 and thereafter it became a multi-member body permanently.\n4. The Chief Election Commissioner shall not be removed from his office except in like manner and on the like grounds as a judge of the Supreme Court of India.\nWhich of the statements given above is/are correct?",
+      "options": {
+        "A": "Only 1 and 4",
+        "B": "Only 1, 3 and 4",
+        "C": "Only 1 and 3",
+        "D": "Only 2 and 4"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Who among the following said that the Preamble of the Indian Constitution is 'The Keynote of the Constitution'?",
+      "options": {
+        "A": "Morris Jones",
+        "B": "K. T. Shah",
+        "C": "Granville Austin",
+        "D": "Ernest Barker"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Consider the following statements about the Pralay Missile:\n1. Pralay is an air-to-surface cruise missile developed by DRDO.\n2. It has a range of 700 - 1500 km and is designed for naval warfare.\nWhich of the above statements is/are correct?",
+      "options": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which of the following statements about the Sardar Vallabhbhai Patel National Police Academy is INCORRECT?",
+      "options": {
+        "A": "It is located in Hyderabad, Telangana",
+        "B": "It trains officers of the Indian Police Service (IPS)",
+        "C": "It was established in 1978",
+        "D": "It is named after India's first Deputy Prime Minister"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which of the following Acts aimed to introduce provincial autonomy and the establishment of a federal court?",
+      "options": {
+        "A": "The Indian Councils Act, 1909",
+        "B": "The Government of India Act, 1919",
+        "C": "The Government of India Act, 1935",
+        "D": "The Indian Independence Act, 1947"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Consider the following statements with reference to climate:\nI. Indian Ocean Dipole is also known as 'Indian Nino'.\nII. It is similar to the El Nino phenomenon.",
+      "options": {
+        "A": "Only I",
+        "B": "Both I and II",
+        "C": "Only II",
+        "D": "Neither I nor II"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which Five Year Plan introduced the concept of 'Rolling Plan' in India?",
+      "options": {
+        "A": "First Plan",
+        "B": "Second Plan",
+        "C": "Third Plan",
+        "D": "None of the above"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which of the following Committees is NOT associated with Civil Services in any manner?",
+      "options": {
+        "A": "B. R. Mehta Committee",
+        "B": "Yugandhar Committee",
+        "C": "Yoginder K. Alagh Committee",
+        "D": "Hota Committee"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which Union Ministry hosted the Purple Fest, 2025 at Rashtrapati Bhavan?",
+      "options": {
+        "A": "Ministry of Health and Family Welfare",
+        "B": "Ministry of Social Justice and Empowerment",
+        "C": "Ministry of Women and Child Development",
+        "D": "Ministry of Home Affairs"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Mount Lewotobi Laki-Laki, an active volcano, is located in which country?",
+      "options": {
+        "A": "Philippines",
+        "B": "Indonesia",
+        "C": "Japan",
+        "D": "Malaysia"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "BIMSTEC Youth Summit, 2025 was held in",
+      "options": {
+        "A": "Myanmar",
+        "B": "Bangladesh",
+        "C": "Thailand",
+        "D": "India"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which one of the following is NOT correct?",
+      "options": {
+        "A": "First Governor-General of Fort William was Warren Hastings",
+        "B": "First Chief Justice of the Supreme Court in British India was Elijah Impey",
+        "C": "First Law Member of the Governor-General's Council was Lord Amherst",
+        "D": "First Viceroy as well as the Governor-General of India was Lord Canning"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Consider the following statements with reference to ground water:\nI. India is the largest ground water user in the world.\nII. India's rank is 120 among 122 countries in the Water Quality Index.",
+      "options": {
+        "A": "Only I",
+        "B": "Both I and II",
+        "C": "Only II",
+        "D": "Neither I nor II"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "The Santhanam Committee on prevention of corruption was appointed in the year",
+      "options": {
+        "A": "1961",
+        "B": "1964",
+        "C": "1963",
+        "D": "1962"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "What type of orbit was the satellite EOS-09 intended to be placed into by ISRO's PSLV-C61 Mission?",
+      "options": {
+        "A": "Geostationary Orbit",
+        "B": "Low Earth Orbit",
+        "C": "Sun-Synchronous Polar Orbit",
+        "D": "Medium Earth Orbit"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which is the first country to criminalize AI-generated Child Sexual Abuse Material (CSAM)?",
+      "options": {
+        "A": "USA",
+        "B": "Canada",
+        "C": "UK",
+        "D": "Australia"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which of the following statements regarding Operation Keller is/are correct?\n1. Operation Keller was conducted by the Indian Army in Jammu and Kashmir's Shopian district.\n2. The operation led to the neutralisation of three Hizbul Mujahideen terrorists.",
+      "options": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Consider the following statements about the scramjet engine technology tested by DRDO recently:\n1. Scramjet engines have moving parts that compress incoming air before combustion.\n2. Scramjet engines are ideal for subsonic missile systems due to their fuel efficiency.\n3. Scramjets combust fuel in supersonic airflow, enabling efficient operation at hypersonic speeds.\nWhich of the above statements is/are correct?",
+      "options": {
+        "A": "Only 1 and 2",
+        "B": "Only 1 and 3",
+        "C": "Only 2 and 3",
+        "D": "Only 3"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Consider the following statements about the NITI Aayog:\n1. The aim of NITI Aayog is to achieve Sustainable Development Goals and to enhance cooperative federalism in the country.\n2. The Prime Minister is the Chairperson of the NITI Aayog.\n3. There are 8 full-time members in the NITI Aayog.\nWhich of the above statements is/are correct?",
+      "options": {
+        "A": "2 and 3",
+        "B": "2",
+        "C": "1",
+        "D": "1 and 2"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Savannas are",
+      "options": {
+        "A": "Temperate Grasslands",
+        "B": "Coniferous Forest",
+        "C": "Temperate Deciduous Forest",
+        "D": "Tropical Grasslands"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "On which date was 'Poorna Swaraj' declared as the goal of the Indian National Congress?",
+      "options": {
+        "A": "26 January 1930",
+        "B": "12 March 1930",
+        "C": "9 August 1942",
+        "D": "15 August 1947"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "What is the name of the 17th edition of the India-Mongolia Joint Military Exercise?",
+      "options": {
+        "A": "Exercise Desert Knight",
+        "B": "Exercise Nomadic Elephant",
+        "C": "Exercise Khan Quest",
+        "D": "Exercise Yudh Abhyas"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "A Joint State Public Service Commission can be created by",
+      "options": {
+        "A": "An act of Parliament",
+        "B": "A resolution of the Rajya Sabha",
+        "C": "An order of the President",
+        "D": "Acts of the concerned State Legislature"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Who founded the 'Central National Mohammedan Association' (1877-78)?",
+      "options": {
+        "A": "Abdul Latif Khan",
+        "B": "Sayyid Ahmed Khan",
+        "C": "Sayyid Amir Ali",
+        "D": "Muhammad Ali"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Match List I (party or body) with List II (person):\ni. Communist Party of India\nii. Servants of the People Society\niii. Indian Trade Union Congress\niv. Labour Swaraj Party\na. N. M. Joshi\nb. Qazi Nazrul Islam\nc. Lala Lajpat Rai\nd. M. N. Roy",
+      "options": {
+        "A": "i-c, ii-d, iii-b, iv-a",
+        "B": "i-a, ii-b, iii-c, iv-d",
+        "C": "i-d, ii-c, iii-a, iv-b",
+        "D": "i-c, ii-d, iii-a, iv-b"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which of the following is an exclusive function of the Rajya Sabha in relation to the Lok Sabha?",
+      "options": {
+        "A": "Electing the Vice-President",
+        "B": "Creation of All India Services",
+        "C": "Altering Boundary of States",
+        "D": "Creation of new Legislative Council in States"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Arrange the mountain ranges from North to South:\nI. Devagiri\nII. Gandhamardan\nIII. Mahendragiri\nIV. Malyagiri",
+      "options": {
+        "A": "I, II, III, IV",
+        "B": "II, IV, III, I",
+        "C": "IV, II, I, III",
+        "D": "I, II, IV, III"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which of the following Committees recommended the establishment of the National Stock Exchange (NSE) in India?",
+      "options": {
+        "A": "Narasimham Committee",
+        "B": "Rangarajan Committee",
+        "C": "Abid Hussain Committee",
+        "D": "Pherwani Committee"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which tax reform in India aimed to unify multiple indirect taxes into a single tax?",
+      "options": {
+        "A": "GST",
+        "B": "VAT",
+        "C": "Excise Duty",
+        "D": "Customs Duty"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which data is used to measure the Multidimensional Poverty Index in India?",
+      "options": {
+        "A": "Human Development Index",
+        "B": "National Family Health Survey",
+        "C": "Gini Coefficient",
+        "D": "Poverty Gap Index"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which one of the following statements is INCORRECT?",
+      "options": {
+        "A": "'Hindu' was founded by G. Subramania Iyer",
+        "B": "'Young India' was published by Mahatma Gandhi",
+        "C": "'Bombay Times' was founded by Sanjibani",
+        "D": "'Amrita Bazar Patrika' was founded by Sisir Kumar Ghosh"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which of the following is NOT a component of India's fiscal deficit?",
+      "options": {
+        "A": "Revenue Deficit",
+        "B": "Primary Deficit",
+        "C": "Monetary Deficit",
+        "D": "Effective Revenue Deficit"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Match the evidence of global warming:\n1. At 400 feet every year\n2. Andes Mountain of Peru from 1978 to 1995\n3. Nearly 25 percent over the last 60 years\n4. Russian Caucasus Mountain in the past four decades\na. The edge of the West Antarctic ice sheet is shrinking\nb. Glacial retreat increased seven fold\nc. Glacial ice has shrunk in the Tien Shan Mountain, China\nd. Almost half of all glacial ice melted away",
+      "options": {
+        "A": "a-1, b-2, c-3, d-4",
+        "B": "a-1, b-2, c-4, d-3",
+        "C": "a-1, b-3, c-2, d-4",
+        "D": "a-2, b-1, c-3, d-4"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Match the Indian States on the International Boundaries:\n1. Bhutan and Bangladesh\n2. China and Nepal\n3. China\n4. Pakistan\na. Gujarat\nb. Himachal Pradesh\nc. Uttarakhand\nd. West Bengal",
+      "options": {
+        "A": "a-1, b-2, c-3, d-4",
+        "B": "a-2, b-1, c-4, d-3",
+        "C": "a-3, b-4, c-1, d-2",
+        "D": "a-4, b-3, c-2, d-1"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which of the following is NOT a function of the Reserve Bank of India?",
+      "options": {
+        "A": "Monetary Policy Regulation",
+        "B": "Currency Issuance",
+        "C": "Regulation of Stock Exchanges",
+        "D": "Lender of the Last Resort"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The Kyoto Protocol was adopted on",
+      "options": {
+        "A": "11th December 1997",
+        "B": "21st December 2004",
+        "C": "10th December 1987",
+        "D": "9th December 2003"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which is the deepest part of the ocean in the world?",
+      "options": {
+        "A": "The Challenger Deep in the Mariana Trench",
+        "B": "The Horizon Deep in the Tonga Trench",
+        "C": "South Sandwich Trench in the South Atlantic Ocean",
+        "D": "Oceanic Trench in the Indian Ocean"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "The Indian Institute of Public Administration was established in",
+      "options": {
+        "A": "1954",
+        "B": "1953",
+        "C": "1952",
+        "D": "1955"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which of the following statements regarding World Tuberculosis (TB) Day, 2025 is/are correct?\n1. It is observed on March 24 to commemorate Dr. Robert Koch's discovery of the TB bacteria in 1882.\n2. The 2025 theme is 'Yes! We Can End TB.'",
+      "options": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Consider the following statements regarding Exercise Desert Flag-10:\n1. The Indian Air Force is participating in the exercise with Tejas and Rafale aircraft.\n2. The exercise is being held at Al Dhafra Air Base, hosted by the United Arab Emirates Air Force.\n3. One of the key objectives of the exercise is to enhance interoperability through complex aerial combat scenarios involving multiple nations.\nWhich of the above statements is/are correct?",
+      "options": {
+        "A": "Only 1 and 2",
+        "B": "Only 2 and 3",
+        "C": "Only 1 and 3",
+        "D": "1, 2 and 3"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "The title 'Goodwill Ambassador' is most commonly associated with which of the following?",
+      "options": {
+        "A": "Regional trade organizations",
+        "B": "Space exploration programs",
+        "C": "Military alliances",
+        "D": "United Nations and its specialized agencies"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which one of the following storm-centres of the Revolt of 1857 is wrongly matched?",
+      "options": {
+        "A": "Revolt at Kanpur - Nana Sahib",
+        "B": "Revolt at Jagdishpur - Kunwar Singh",
+        "C": "Revolt at Faizabad - Hazrat Mahal",
+        "D": "Revolt at Jhansi - Rani Lakshmibai"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which one of the following Acts is wrongly matched?",
+      "options": {
+        "A": "The First Factory Act - 1881",
+        "B": "The Royal Titles Act - 1876",
+        "C": "Repeal of the Vernacular Press Act - 1878",
+        "D": "Calcutta Corporation Act - 1899"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which one of the following pairs is NOT correctly matched?",
+      "options": {
+        "A": "First Schedule - Contains the name of States and Union Territories",
+        "B": "Second Schedule - Forms of Oath and affirmation",
+        "C": "Fourth Schedule - Allocation of seats in the Rajya Sabha",
+        "D": "Fifth Schedule - Provisions related to Scheduled Areas and Scheduled Tribes"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which one of the following Articles of the Constitution deals with Indian Foreign Policy?",
+      "options": {
+        "A": "Article 49",
+        "B": "Article 50",
+        "C": "Article 51",
+        "D": "Article 52"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Find out the correct match (Mineral - Place):\ni. Monazite\nii. Chromite\niii. Limestone\niv. Copper\na. Baula-Nuasahi (Keonjhar)\nb. Kesarpur (Mayurbhanj)\nc. Chhatrapur (Ganjam)\nd. Sunki (Koraput)",
+      "options": {
+        "A": "i-b, ii-c, iii-a, iv-d",
+        "B": "i-c, ii-a, iii-d, iv-b",
+        "C": "i-a, ii-d, iii-b, iv-c",
+        "D": "i-c, ii-a, iii-b, iv-d"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which river crosses the equator twice?",
+      "options": {
+        "A": "Amazon",
+        "B": "Nile",
+        "C": "Congo",
+        "D": "Niger"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "What is the correct sequence of the following?\ni. The Hartog Committee\nii. The Hunter Education Commission\niii. The Sadler University Commission\niv. Kothari Education Commission",
+      "options": {
+        "A": "i, ii, iii, iv",
+        "B": "iii, iv, ii, i",
+        "C": "ii, iii, iv, i",
+        "D": "ii, iii, i, iv"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which of the following Articles are related to the Right to Religion?",
+      "options": {
+        "A": "Articles 14 to 18",
+        "B": "Articles 19 to 22",
+        "C": "Articles 25 to 28",
+        "D": "Articles 29 and 30"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which election method is used for Lok Sabha elections in India?",
+      "options": {
+        "A": "Proportional Representation",
+        "B": "First Past The Post (FPTP)",
+        "C": "Single Transferable Vote (STV)",
+        "D": "Mixed Electoral System"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "What is edge species?",
+      "options": {
+        "A": "The species which occur abundantly in the ecotone",
+        "B": "Species on the verge of extinction",
+        "C": "Rare species",
+        "D": "Endemic species"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Match the composition of the atmosphere:\na. Oxygen\nb. Nitrogen\nc. Ozone\nd. Water vapour\n1. Most variable gas, 0.2 to 4 percent\n2. Only 21 percent of the volume\n3. 78 percent of the volume\n4. Less than 0.00005 percent, unevenly distributed",
+      "options": {
+        "A": "a-1, b-2, c-3, d-4",
+        "B": "a-2, b-3, c-1, d-4",
+        "C": "a-2, b-3, c-4, d-1",
+        "D": "a-4, b-1, c-3, d-2"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The UNESCO Memory of the World (MoW) Register primarily aims to preserve which of the following?",
+      "options": {
+        "A": "Endangered monuments and archaeological sites of historical value",
+        "B": "Oral traditions, folk songs, and other intangible cultural practices",
+        "C": "Ancient scripts, historical documents, and other forms of documentary heritage",
+        "D": "Traditional knowledge systems passed down through generations"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Who among the following is NOT a member of the Committee that recommends to the President of India the appointments of the Chairperson and members of the National Human Rights Commission?",
+      "options": {
+        "A": "Prime Minister of India",
+        "B": "Home Minister",
+        "C": "Deputy Speaker of the Lok Sabha",
+        "D": "Leader of the Opposition in the Rajya Sabha"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "In which region was the 'Ryotwari System' primarily implemented?",
+      "options": {
+        "A": "Bengal Presidency",
+        "B": "Central Provinces",
+        "C": "Madras and Bombay Presidency",
+        "D": "North-Western Provinces and Oudh"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Which among the following Committees/Commissions recommended that the appointment of Governors should be non-partisan?",
+      "options": {
+        "A": "Sarkaria Commission",
+        "B": "Vohra Committee",
+        "C": "2nd Administrative Reforms Commission",
+        "D": "Gadgil Committee"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Between India and which country did Exercise 'Dharma Guardian' take place?",
+      "options": {
+        "A": "Japan",
+        "B": "Nepal",
+        "C": "Sri Lanka",
+        "D": "Indonesia"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "What should be the maximum size of the Council of Ministers as per the 91st Constitution Amendment Act (2003)?",
+      "options": {
+        "A": "10% of the Lok Sabha's total members",
+        "B": "15% of the Lok Sabha's total members",
+        "C": "20% of the Lok Sabha's total members",
+        "D": "No fixed limit"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Which one of the following options is correctly matched with respect to top four States with maximum increase in forest and tree cover (as per ISFR 2023)?",
+      "options": {
+        "A": "Chhattisgarh, Uttar Pradesh, Odisha and Rajasthan",
+        "B": "Madhya Pradesh, Mizoram, Chhattisgarh and Assam",
+        "C": "Odisha, Rajasthan, Assam and Mizoram",
+        "D": "Uttar Pradesh, Uttarakhand, Himachal Pradesh and Tripura"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Match the Biogeographical Regions of India:\na. Trans-Himalayan\nb. Himalayan\nc. Semi-Arid\nd. Western Ghats\n1. High mountains, rich in species\n2. Sparse vegetation, richest wild sheep and goat communities\n3. Dense forests with many diverse species\n4. Adjoins the desert, rich species diversity",
+      "options": {
+        "A": "a-1, b-2, c-3, d-4",
+        "B": "a-2, b-1, c-4, d-3",
+        "C": "a-2, b-4, c-3, d-1",
+        "D": "a-1, b-4, c-3, d-2"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "The famous Hirakud Project and Mahanadi Canal are supplying ample irrigation water to:\n1. Puri District\n2. Cuttack District\n3. Sambalpur District\n4. Keonjhar District\nSelect the correct combination:",
+      "options": {
+        "A": "1, 2, 3, 4",
+        "B": "Only 1, 2 and 3",
+        "C": "Only 1, 2",
+        "D": "Only 3"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "The Royal Commission on Superior Civil Service in India is popularly known as",
+      "options": {
+        "A": "Lee Commission",
+        "B": "Islington Commission",
+        "C": "British Commission",
+        "D": "Civil Service Commission"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Which of the following statements about Lala Lajpat Rai are true?\ni. He was reverentially remembered by Indians as 'Uncrowned King of India'.\nii. He was a fearless journalist and founded and edited 'The Punjabee'.\niii. He also edited the Quarterly Journal of the 'Poona Sarvajanik Sabha'.\niv. He had the fighting spirit and pride in his Motherland characteristic of a true Arya Samajist.",
+      "options": {
+        "A": "i and ii",
+        "B": "ii and iii",
+        "C": "ii and iv",
+        "D": "i and iv"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Who among the following was NOT associated with the Labour Swaraj Party (1925)?",
+      "options": {
+        "A": "Muzaffar Ahmed",
+        "B": "Qazi Nazrul Islam",
+        "C": "Hemanta Kumar Sarkar",
+        "D": "S. A. Dange"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Which of the following Directive Principles of State Policy was added to the Indian Constitution in 1976?",
+      "options": {
+        "A": "Organization of Village Panchayats",
+        "B": "Prohibition of Cow Slaughter",
+        "C": "Uniform Civil Code",
+        "D": "Free Legal Aid to the Poor"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "What is the theme of National Voters' Day, 2025?",
+      "options": {
+        "A": "Nothing Like Voting, I Vote for Sure",
+        "B": "Making Elections Inclusive, Accessible, and Participative",
+        "C": "Making Our Voters Empowered, Vigilant, Safe, and Informed",
+        "D": "Electoral Literacy for Stronger Democracy"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "What was the first mammal species reported as extinct due to human-induced climate change?",
+      "options": {
+        "A": "Hydrodamalis gigas (Steller's sea cow)",
+        "B": "Balaenoptera musculus (Blue whale)",
+        "C": "Bramble Cay melomys (Bramble Cay mosaic-tailed rat)",
+        "D": "Capra pyrenaica pyrenaica (The Pyrenean ibex)"
+      },
+      "answer": "C"
+    }
+  ]
+}

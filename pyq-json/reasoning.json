@@ -1,0 +1,2072 @@
+{
+  "2015": [
+    {
+      "question": "Find the correct number to fill the blank so that the same pattern continues. 2, 12, 30, 56, 90, ____.",
+      "options": {
+        "A": "132",
+        "B": "121",
+        "C": "130",
+        "D": "129"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Find the correct number to fill the blank so that the same pattern continues. 2, 7, 28, 63, 126, ____.",
+      "options": {
+        "A": "216",
+        "B": "217",
+        "C": "215",
+        "D": "219"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Find the correct number to fill the blank so that the same pattern continues. 999, 730, 511, 344, 215, ____.",
+      "options": {
+        "A": "123",
+        "B": "124",
+        "C": "125",
+        "D": "126"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Find the correct number to fill the blank so that the same pattern continues. 11, 14, 24, 41, 65, ____.",
+      "options": {
+        "A": "91",
+        "B": "93",
+        "C": "96",
+        "D": "98"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Find the correct letter or letters to fill the blank so that the same pattern continues. Z, L, X, J, V, H, T, F, ____, ____.",
+      "options": {
+        "A": "R, D",
+        "B": "R, E",
+        "C": "S, E",
+        "D": "Q, D"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Find the correct letter or letters to fill the blank so that the same pattern continues. BD, GI, LN, QS, ____.",
+      "options": {
+        "A": "TV",
+        "B": "UW",
+        "C": "WX",
+        "D": "VX"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Find the correct letter or letters to fill the blank so that the same pattern continues. cx, fu, ir, ____, ol, ri.",
+      "options": {
+        "A": "lo",
+        "B": "mn",
+        "C": "no",
+        "D": "op"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Find the correct letter or letters to fill the blank so that the same pattern continues. OTE, PUF, QVG, RWH, ____.",
+      "options": {
+        "A": "SYJ",
+        "B": "TXI",
+        "C": "SXJ",
+        "D": "SXI"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "If South-East becomes North, North-East becomes West and so on, what will West become?",
+      "options": {
+        "A": "North-East",
+        "B": "North-West",
+        "C": "South-East",
+        "D": "South-West"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Rahul put his time piece on the table in such a way that at 6 P.M. the hour hand points to North. In which direction will the minute hand point at 9.15 P.M.?",
+      "options": {
+        "A": "South-East",
+        "B": "South",
+        "C": "North",
+        "D": "West"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "A is 40 m South-West of B. C is 40 m South-East of B. Then C is in which direction of A?",
+      "options": {
+        "A": "West",
+        "B": "North-East",
+        "C": "South",
+        "D": "East"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "The town of Paranda is located on Green Lake. The town of Akram is West of Paranda. Tokhada is East of Akram but West of Paranda. Kakran is East of Bopri but West of Tokhada and Akram. If they are all in the same district, which town is the farthest West?",
+      "options": {
+        "A": "Bopri",
+        "B": "Kakran",
+        "C": "Akram",
+        "D": "Paranda"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "If cloud is called white, white is called rain, rain is called green, green is called air, air is called blue and blue is called water, where will the birds fly?",
+      "options": {
+        "A": "Air",
+        "B": "Cloud",
+        "C": "Blue",
+        "D": "Rain"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "In a certain code, '37' means 'which class' and '583' means 'caste and class'. What is the code for 'Caste'?",
+      "options": {
+        "A": "3",
+        "B": "7",
+        "C": "8",
+        "D": "Either 5 or 8"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "If D = 4 and COVER = 63, then BASIS = ?",
+      "options": {
+        "A": "55",
+        "B": "54",
+        "C": "50",
+        "D": "49"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "If in a certain language CALCUTTA is coded as GEPGYXXE, which word would be coded as FSQFCE?",
+      "options": {
+        "A": "BOMBYA",
+        "B": "BOMYAB",
+        "C": "BOMBAY",
+        "D": "BOBAMY"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Sanjeev ranks seventh from the top and twenty eight from the bottom in a class. How many students are there in the class?",
+      "options": {
+        "A": "37",
+        "B": "36",
+        "C": "35",
+        "D": "34"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "In a row of trees, one tree is fifth from either end of the row. How many trees are there in the row?",
+      "options": {
+        "A": "8",
+        "B": "9",
+        "C": "10",
+        "D": "11"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Raman ranks sixteenth from the top and forty ninth from the bottom in a class. How many students are there in the class?",
+      "options": {
+        "A": "64",
+        "B": "65",
+        "C": "66",
+        "D": "Can not be determined"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Some boys are sitting in a row. P is sitting fourteenth from the left and Q is seventh from the right. If there are four boys between P and Q, which of the following could be the total number of boys in the row?",
+      "options": {
+        "A": "25",
+        "B": "23",
+        "C": "21",
+        "D": "19"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "A is 3 years older than B and 3 years younger than C, while B and D are twins. How many years older is C than D?",
+      "options": {
+        "A": "3",
+        "B": "6",
+        "C": "9",
+        "D": "12"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "A farmer built a fence around his square plot. He used 27 fence poles on each side of the square. How many poles did he need altogether?",
+      "options": {
+        "A": "54",
+        "B": "84",
+        "C": "104",
+        "D": "108"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "A father is now three times as old as his son. Five years back, he was four times as old as his son. The age of the son (in years) is:",
+      "options": {
+        "A": "10",
+        "B": "12",
+        "C": "15",
+        "D": "18"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "A man has Rs.480 in the denominations of one rupee notes, five rupee notes and ten rupee notes. The number of each denomination is equal. What is the total number of notes that he has?",
+      "options": {
+        "A": "45",
+        "B": "75",
+        "C": "90",
+        "D": "120"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "A is two years older than B who is twice as old as C. If the total of the ages of A, B and C is 27, then how old is B?",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "10"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "A man is 24 years older than his son. In two years, his age will be twice the age of his son. The present age of his son is:",
+      "options": {
+        "A": "14 years",
+        "B": "18 years",
+        "C": "20 years",
+        "D": "22 years"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "At present, the ratio between the ages of Arun and Deepak is 4 : 3. After 6 years, Arun’s age will be 26 years. What is the age of Deepak at present?",
+      "options": {
+        "A": "12 years",
+        "B": "15 years",
+        "C": "19 and half",
+        "D": "21 years"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Choose the pair with the same relationship: Numismatist : Coins.",
+      "options": {
+        "A": "Philatelist : Stamps",
+        "B": "Jeweller : Jewels",
+        "C": "Cartographer : Maps",
+        "D": "Geneticist : Chromosomes"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Peas and gram belong to the pulses group. Which of the following also belongs to this group?",
+      "options": {
+        "A": "Rice",
+        "B": "Barley",
+        "C": "Beans",
+        "D": "Coconut"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Complete the analogy:42 : 20 : :64 : ?",
+      "options": {
+        "A": "31",
+        "B": "32",
+        "C": "33",
+        "D": "34"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "The five problem figures are labelled A-E. Select the answer figure that continues their series.",
+      "figure": "figures/reasoning-2015-q31.png",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The five problem figures are labelled A-E. Select the answer figure that continues their series.",
+      "figure": "figures/reasoning-2015-q32.png",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "The five problem figures are labelled A-E. Select the answer figure that continues their series.",
+      "figure": "figures/reasoning-2015-q33.png",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The five problem figures are labelled A-E. Select the answer figure that continues their series.",
+      "figure": "figures/reasoning-2015-q34.png",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Choose the alternative that most closely resembles the mirror image of the combination AN54WMG3.",
+      "figure": "figures/reasoning-2015-q35.png",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Choose the alternative that most closely resembles the mirror image of the combination DL9CG4728.",
+      "figure": "figures/reasoning-2015-q36.png",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Choose the alternative that most closely resembles the mirror image of the combination GEOGRAPHY.",
+      "figure": "figures/reasoning-2015-q37.png",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Choose the correct mirror image of the given figure(X) from the four alternatives.",
+      "figure": "figures/reasoning-2015-q38.png",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Count the number of cubes in the following figure.",
+      "figure": "figures/reasoning-2015-q39.png",
+      "options": {
+        "A": "28",
+        "B": "36",
+        "C": "40",
+        "D": "42"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Count the number of cubes in the following figure.",
+      "figure": "figures/reasoning-2015-q40.png",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "10",
+        "D": "12"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Choose the box that is similar to the box formed from the given sheet of paper(X).",
+      "figure": "figures/reasoning-2015-q41.png",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 4 only",
+        "C": "2 and 3 only",
+        "D": "1 and 4 only"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Choose the box that is similar to the box formed from the given sheet of paper(X).",
+      "figure": "figures/reasoning-2015-q42.png",
+      "options": {
+        "A": "1 and 3 only",
+        "B": "1 and 4 only",
+        "C": "2 and 4 only",
+        "D": "3 and 4 only"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Group the nine figures into three classes, using every figure exactly once.",
+      "figure": "figures/reasoning-2015-q43.png",
+      "options": {
+        "A": "1,5,7;2,4,6;3,9,8",
+        "B": "1,5,7;2,4,8;3,6,9",
+        "C": "1,4,7;2,5,8;3,6,9",
+        "D": "1,7,9;3,5,8;2,4,6"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Group the nine figures into three classes, using every figure exactly once.",
+      "figure": "figures/reasoning-2015-q44.png",
+      "options": {
+        "A": "1,3,9;2,5,6;4,7,8",
+        "B": "1,3,9;2,7,8;4,5,6",
+        "C": "1,2,4;3,5,7;6,8,9",
+        "D": "1,3,6;2,4,8;5,7,9"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Group the nine figures into three classes, using every figure exactly once.",
+      "figure": "figures/reasoning-2015-q45.png",
+      "options": {
+        "A": "1,2,3;4,5,8;6,7,9",
+        "B": "1,5,6;2,3,4;7,8,9",
+        "C": "1,3,5;2,4,8;6,7,9",
+        "D": "1,4,7;2,5,8;3,6,9"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Group the nine figures into three classes, using every figure exactly once.",
+      "figure": "figures/reasoning-2015-q46.png",
+      "options": {
+        "A": "1,2,3;4,5,6;7,8,9",
+        "B": "1,3,5;2,4,6;7,8,9",
+        "C": "1,5,9;3,6,2;4,7,8",
+        "D": "1,9,7;2,8,5;3,4,6"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Find the alternative which contains figure (X) as its part.",
+      "figure": [
+        "figures/reasoning-2015-q47-a.png",
+        "figures/reasoning-2015-q47-b.png"
+      ],
+      "options": {
+        "A": "Figure A",
+        "B": "Figure B",
+        "C": "Figure C",
+        "D": "Figure D"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Find the alternative figure that contains figure(X) as its part. Extra lines may be ignored, but the target’s shape and orientation must be retained.",
+      "figure": "figures/reasoning-2015-q48.png",
+      "options": {
+        "A": "Figure A",
+        "B": "Figure B",
+        "C": "Figure C",
+        "D": "Figure D"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Find the alternative containing the capsule-shaped figure(X) with an interior that is not crossed by any additional line.",
+      "figure": "figures/reasoning-2015-q49.png",
+      "options": {
+        "A": "Figure A",
+        "B": "Figure B",
+        "C": "Figure C",
+        "D": "Figure D"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Find the alternative figure that contains figure(X) as its part. Extra lines may be ignored, but the target’s shape and orientation must be retained.",
+      "figure": "figures/reasoning-2015-q50.png",
+      "options": {
+        "A": "Figure A",
+        "B": "Figure B",
+        "C": "Figure C",
+        "D": "Figure D"
+      },
+      "answer": "B"
+    }
+  ],
+  "2018": [
+    {
+      "question": "Arrange the words given below in a meaningful sequence:\n(i) Presentation\n(ii) Recommendation\n(iii) Arrival\n(iv) Discussion\n(v) Introduction",
+      "options": {
+        "A": "(v), (iii), (iv), (i), (ii)",
+        "B": "(iii), (v), (iv), (ii), (i)",
+        "C": "(iii), (v), (i), (iv), (ii)",
+        "D": "(v), (iii), (i), (ii), (iv)"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "How many such pairs of digits are there in the number 421579368, each of which has as many digits between them in the number as when they are arranged in ascending order?",
+      "options": {
+        "A": "None",
+        "B": "One",
+        "C": "Two",
+        "D": "Three"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "How many 4’s are there preceded by 7 but not followed by 3?\n59321742697461328741\n38325674395820187463",
+      "options": {
+        "A": "Four",
+        "B": "Three",
+        "C": "Six",
+        "D": "Five"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "If South-East becomes North, North-East becomes West and so on, what will West become?",
+      "options": {
+        "A": "North-East",
+        "B": "North-West",
+        "C": "South-East",
+        "D": "South-West"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Seismography : Earthquake :: Tachometer : ?",
+      "options": {
+        "A": "Rotational speed",
+        "B": "Strains",
+        "C": "Resistances",
+        "D": "Volcanoes"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "ABCDEFGHIJKLMNOPQRSTUVWXYZ Which letter in this alphabet is the eighth letter to right of the letter and which is tenth letter to the left of the last but one letter of the alphabet?",
+      "options": {
+        "A": "X",
+        "B": "W",
+        "C": "I",
+        "D": "H"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "If you write down all the numbers from 1 to 100, then how many times do you write 3?",
+      "options": {
+        "A": "11",
+        "B": "18",
+        "C": "20",
+        "D": "21"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "P is the brother of Q and R. S is R’s mother. T is P’s father. Which of the following statements cannot be definitely true?",
+      "options": {
+        "A": "T is Q’s father",
+        "B": "S is P’s mother",
+        "C": "P is S’s son",
+        "D": "Q is T’s son"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Pointing to a lady, a man said, “The son of her only brother is the brother of my wife.” How is the lady related to the man?",
+      "options": {
+        "A": "Mother’s sister",
+        "B": "Grandmother",
+        "C": "Mother-in-law",
+        "D": "Sister of father-in-law"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "There are six persons A, B, C, D, E and F. C is the sister of F. B is the brother of E’s husband. D is the father of A and grandfather of F. There are two fathers, three brothers and a mother in the group. Who is the mother?",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "E"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "A is B’s sister. C is B’s mother. D is C’s father. E is D’s mother. Then how is A related to D?",
+      "options": {
+        "A": "Grandfather",
+        "B": "Grandmother",
+        "C": "Daughter",
+        "D": "Granddaughter"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "A woman introduces a man as the son of the brother of her mother. How is the man related to the woman?",
+      "options": {
+        "A": "Nephew",
+        "B": "Son",
+        "C": "Cousin",
+        "D": "Uncle to Grandson"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Find the missing number in the series: 4, 18, ?, 100, 180, 294, 448",
+      "options": {
+        "A": "48",
+        "B": "50",
+        "C": "58",
+        "D": "60"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Find the missing number in the series: 3, 5, 5, 19, 7, 41, 9, ?",
+      "options": {
+        "A": "71",
+        "B": "61",
+        "C": "79",
+        "D": "69"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Find the missing number in the series: 1, 2, 3, 10, ?, 9802",
+      "options": {
+        "A": "99",
+        "B": "199",
+        "C": "299",
+        "D": "999"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Two bus tickets from city A to B and three tickets from city A to C cost Rs. 77, but three tickets from city A to B and two tickets from city A to C cost Rs. 73. What are the fares for cities B and C from A?",
+      "options": {
+        "A": "Rs. 4, Rs. 23",
+        "B": "Rs. 13, Rs. 17",
+        "C": "Rs. 15, Rs. 14",
+        "D": "Rs. 17, Rs. 13"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "In a certain code language, ‘134’ means ‘good and tasty’; ‘478’ means ‘see good pictures’ and ‘719’ means ‘pictures and faint’. Which of the following digits stands for ‘see’?",
+      "options": {
+        "A": "9",
+        "B": "2",
+        "C": "1",
+        "D": "8"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "583 is related to 293, in the same way as 488 is related to:",
+      "options": {
+        "A": "291",
+        "B": "378",
+        "C": "487",
+        "D": "581"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Sam ranked 9th from the top and 38th from the bottom in a class. How many students are there in the class?",
+      "options": {
+        "A": "45",
+        "B": "47",
+        "C": "46",
+        "D": "48"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "If FRIEND is coded as HUMJTK, how is CANDLE written in that code?",
+      "options": {
+        "A": "EDRIRL",
+        "B": "DCQHQK",
+        "C": "ESJFME",
+        "D": "DEQJQM"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "In a certain code language, COMPUTER is written as RFUVQNPC. How will MEDICINE be written in that code language?",
+      "options": {
+        "A": "MFEDJJOE",
+        "B": "EOJDEJFM",
+        "C": "MFEJDJOE",
+        "D": "EOJDJEFM"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "If ROSE is coded as 6821, CHAIR is coded as 73456 and PREACH is coded as 961473, what will be the code for SEARCH?",
+      "options": {
+        "A": "246173",
+        "B": "214673",
+        "C": "214763",
+        "D": "216473"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "One morning after sunrise, Suresh was standing facing a pole. The shadow of the pole fell exactly to his right. To which direction was he facing?",
+      "options": {
+        "A": "East",
+        "B": "West",
+        "C": "South",
+        "D": "Data is inadequate"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Find the odd one out:",
+      "options": {
+        "A": "Crusade",
+        "B": "Campaign",
+        "C": "Expedition",
+        "D": "Cruise"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "If in the word DISTURBANCE, the first letter is interchanged with the last letter, the second letter is interchanged with the tenth letter and so on, which letter would come after the letter T in the newly formed word?",
+      "options": {
+        "A": "S",
+        "B": "I",
+        "C": "T",
+        "D": "N"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "A tailor had a number of shirt pieces to cut from a roll of fabric. He cut each roll of equal length into 10 pieces. He cut at the rate of 45 cuts a minute. How many rolls would be cut in 24 minutes?",
+      "options": {
+        "A": "32 rolls",
+        "B": "54 rolls",
+        "C": "108 rolls",
+        "D": "120 rolls"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Find the number of triangles in the given figure.",
+      "figure": "figures/reasoning-2018-q27.png",
+      "options": {
+        "A": "8",
+        "B": "10",
+        "C": "12",
+        "D": "14"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Observe the dots on a die (one to six dots) in the following figures. How many dots are contained on the face opposite to that containing four dots?",
+      "figure": "figures/reasoning-2018-q28.png",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "6",
+        "D": "Cannot be determined"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "A picture is copied onto a sheet of paper 8.5 inches by 10 inches. A 1.5-inch margin is left all around. What area in square inches does the picture cover?",
+      "options": {
+        "A": "76",
+        "B": "35",
+        "C": "49",
+        "D": "38.5"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Choose the box that is similar to the box formed from the given sheet of paper (X).",
+      "figure": "figures/reasoning-2018-q30.png",
+      "options": {
+        "A": "1, 2 & 3",
+        "B": "1, 3 & 4",
+        "C": "2 & 3",
+        "D": "2, 3 & 4"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Determine the number of rectangles and hexagons in the following figure.",
+      "figure": "figures/reasoning-2018-q31.png",
+      "options": {
+        "A": "30, 5",
+        "B": "32, 3",
+        "C": "28, 5",
+        "D": "30, 3"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Count the number of cubes in the given figure.",
+      "figure": "figures/reasoning-2018-q32.png",
+      "options": {
+        "A": "80",
+        "B": "87",
+        "C": "89",
+        "D": "90"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Find the minimum number of straight lines required to make the given figure.",
+      "figure": "figures/reasoning-2018-q33.png",
+      "options": {
+        "A": "16",
+        "B": "17",
+        "C": "18",
+        "D": "19"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Count the number of triangles and squares in the given figure.",
+      "figure": "figures/reasoning-2018-q34.png",
+      "options": {
+        "A": "36 triangles, 7 squares",
+        "B": "38 triangles, 9 squares",
+        "C": "40 triangles, 7 squares",
+        "D": "42 triangles, 9 squares"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Choose a figure which would most closely resemble the unfolded form of figure (Z).",
+      "figure": "figures/reasoning-2018-q35.png",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "A die is numbered from 1 to 6 in different ways. If 1 is opposite to 5 and 2 is opposite to 3, then:",
+      "options": {
+        "A": "4 is adjacent to 3 and 6",
+        "B": "2 is adjacent to 4 and 6",
+        "C": "4 is adjacent to 5 and 6",
+        "D": "6 is adjacent to 3 and 4"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "A cube is painted blue on two adjacent surfaces and black on the surfaces opposite to blue surfaces and green on the remaining faces. Now the cube is cut into 216 smaller cubes of equal size. How many smaller cubes have no surface painted?",
+      "options": {
+        "A": "56",
+        "B": "48",
+        "C": "32",
+        "D": "64"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "How many pairs of letters are there in the word CASTRAPHONE which have as many letters between them in the word as in the alphabet?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "How many four-letter English words accepted by the Merriam-Webster Scrabble dictionary can be formed with ESRO, using all four letters exactly once? Count plural forms as words.",
+      "options": {
+        "A": "None",
+        "B": "One",
+        "C": "Two",
+        "D": "Five"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "34 is related to 12, in the same way as 59 is related to:",
+      "options": {
+        "A": "45",
+        "B": "38",
+        "C": "26",
+        "D": "14"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "What is the number of triangles that can be formed whose vertices are the vertices of an octagon but have only one side common with that of the octagon?",
+      "options": {
+        "A": "64",
+        "B": "32",
+        "C": "24",
+        "D": "16"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Choose the alternative which most closely resembles the mirror image of the given combination. TARAIN1014A",
+      "figure": "figures/reasoning-2018-q42.png",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Choose the alternative which most closely resembles the mirror image of the given combination. 1965INDOPAK",
+      "figure": "figures/reasoning-2018-q43.png",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Choose the alternative which most closely resembles the mirror image of the given combination. MALAYALAM",
+      "figure": "figures/reasoning-2018-q44.png",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Choose the alternative which most closely resembles the mirror image of the given combination. SUPERVISOR",
+      "figure": "figures/reasoning-2018-q45.png",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Find the mirror image when the exact time shown in a clock was 8:40.",
+      "options": {
+        "A": "3:20",
+        "B": "3:30",
+        "C": "8:20",
+        "D": "9:20"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Find the mirror image when the exact time shown in a clock was 6:07.",
+      "options": {
+        "A": "5:63",
+        "B": "6:53",
+        "C": "5:53",
+        "D": "8:53"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "In a row of boys, if A who is 10th from the left and B who is 9th from the right interchange their positions, A becomes 15th from the left. How many boys are there in the row?",
+      "options": {
+        "A": "23",
+        "B": "31",
+        "C": "27",
+        "D": "28"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "If Z = 52 and ACT = 48, then BAT will be equal to:",
+      "options": {
+        "A": "39",
+        "B": "41",
+        "C": "44",
+        "D": "46"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "If the first and second letters in the word DEPRESSION were interchanged, also the third and the fourth letters, the fifth and the sixth letters and so on, which of the following would be the seventh letter from the right?",
+      "options": {
+        "A": "R",
+        "B": "O",
+        "C": "S",
+        "D": "P"
+      },
+      "answer": "D"
+    }
+  ],
+  "2021": [
+    {
+      "question": "Select the correct option that indicates the arrangement of the given words in the order in which they appear in a telephone directory:\n(I) Krishanmurty\n(II) Krishnamurthy\n(III) Krishnmurthi\n(IV) Krishanmurthy\n(V) Krishnamurti",
+      "options": {
+        "A": "(IV), (I), (II), (V), (III)",
+        "B": "(IV), (I), (II), (III), (V)",
+        "C": "(IV), (V), (II), (III), (I)",
+        "D": "(IV), (III), (V), (III), (II)"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "In a certain code language, 'VIRTUE' is coded as '201' and 'TRAGEDY' is coded as '218'. How will 'PROFANE' be coded in that language?",
+      "options": {
+        "A": "570",
+        "B": "342",
+        "C": "432",
+        "D": "456"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "One hundred and twenty five cubes of the same size are arranged in the form of a cube on a table. Then a column of five cubes is removed from each of the four corners. All the exposed faces of the rest of the solid\n(except the face touching the table) are coloured red. Answer the following question based on this statement. How many small cubes are there in the solid after the removal of the columns?",
+      "options": {
+        "A": "120",
+        "B": "110",
+        "C": "105",
+        "D": "100"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "One hundred and twenty five cubes of the same size are arranged in the form of a cube on a table. Then a column of five cubes is removed from each of the four corners. All the exposed faces of the rest of the solid\n(except the face touching the table) are coloured red. Answer the following question based on this statement. How many cubes do not have any coloured face?",
+      "options": {
+        "A": "12",
+        "B": "24",
+        "C": "36",
+        "D": "48"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "One hundred and twenty five cubes of the same size are arranged in the form of a cube on a table. Then a column of five cubes is removed from each of the four corners. All the exposed faces of the rest of the solid\n(except the face touching the table) are coloured red. Answer the following question based on this statement. How many cubes have only one red face?",
+      "options": {
+        "A": "40",
+        "B": "25",
+        "C": "20",
+        "D": "15"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "David gets on the elevator at the 11th floor of a building and rides up at the rate of 57 floors per minute. At the same time, Albert gets on an elevator at the 51st floor of the same building and rides down at the rate of 63 floors per minute. If they continue travelling at these rates, then at which floor will their paths cross?",
+      "options": {
+        "A": "19",
+        "B": "28",
+        "C": "30",
+        "D": "37"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "An egg vendor calls on his first customer and sells half his eggs and half an egg. To the second customer, he sells half of what he has left with and half an egg, and to the third customer, he sells half of what he was then left with and half an egg. However, he did not break any egg. If in the end, the vendor was left with three eggs, how many eggs did he have initially?",
+      "options": {
+        "A": "26",
+        "B": "31",
+        "C": "39",
+        "D": "None of these"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "How many triangles are there in the given figure?",
+      "figure": "figures/reasoning-2021-q8.png",
+      "options": {
+        "A": "45",
+        "B": "38",
+        "C": "40",
+        "D": "35"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Choose the box that is similar to the box formed from the given sheet of paper:",
+      "figure": "figures/reasoning-2021-q9.png",
+      "options": {
+        "A": "1, 2 and 3",
+        "B": "1, 2 and 4",
+        "C": "2 and 3",
+        "D": "2, 3 and 4"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Select the option in which the numbers are related in the same way as are the numbers of the following set, (24, 10, 392):",
+      "options": {
+        "A": "(29, 18, 242)",
+        "B": "(27, 15, 480)",
+        "C": "(26, 12, 369)",
+        "D": "(21, 18, 234)"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "There are deer and peacocks in a zoo. By counting heads they are 80. The number of their legs is 200. How many peacocks are there?",
+      "options": {
+        "A": "20",
+        "B": "30",
+        "C": "50",
+        "D": "60"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "What day of the week was 31st January, 2007?",
+      "options": {
+        "A": "Tuesday",
+        "B": "Monday",
+        "C": "Thursday",
+        "D": "Wednesday"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Arrange the following words in the order in which they appear in an English dictionary:\n(I) Meticulous\n(II) Metric\n(III) Method\n(IV) Mettle\n(V) Meter",
+      "options": {
+        "A": "(V), (III), (I), (IV), (II)",
+        "B": "(V), (III), (I), (II), (IV)",
+        "C": "(III), (IV), (V), (I), (II)",
+        "D": "(V), (I), (III), (II), (IV)"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Rasik walked 20 m towards north. Then he turned right and walks 30 m. Then he turns right and walks 35 m. Then he turns left and walks 15 m. Finally he turns left and walks 15 m. In which direction and how many metres is he from the starting position?",
+      "options": {
+        "A": "15 m West",
+        "B": "30 m East",
+        "C": "30 m West",
+        "D": "45 m East"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "How is 'sure' written in a code language? I. 'he is sure' is written as 'ja ha main' in that code language. II. 'is she sure' is written as 'Ka ja main' in that code language.",
+      "options": {
+        "A": "Ja",
+        "B": "Ja or main",
+        "C": "Ma",
+        "D": "Ha"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Pointing to a woman, Nirmal said, “She is the daughter of my wife’s grandmother’s only child”. How is the woman related to Nirmal if she is not the wife of Nirmal?",
+      "options": {
+        "A": "Wife",
+        "B": "Sister-in-law",
+        "C": "Sister",
+        "D": "None of these"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "If ZIP = 198 and ZAP = 246, then how will you code VIP?",
+      "options": {
+        "A": "174",
+        "B": "222",
+        "C": "888",
+        "D": "990"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Rani and Shreshtha are a married couple having two daughters, Medha and Deepti. Deepti is married to Anurag who is the son of Garima and Tarun. Nidhi is the daughter of Anurag. Komal, who is Anurag’s sister, is married to Harshit and has two sons, Aman and Prem. Prem is the grandson of Garima and Tarun. What is the relationship between Aman and Nidhi?",
+      "options": {
+        "A": "Cousins",
+        "B": "Husband-Wife",
+        "C": "Father-Daughter",
+        "D": "Uncle-Niece"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Rani and Shreshtha are a married couple having two daughters, Medha and Deepti. Deepti is married to Anurag who is the son of Garima and Tarun. Nidhi is the daughter of Anurag. Komal, who is Anurag’s sister, is married to Harshit and has two sons, Aman and Prem. Prem is the grandson of Garima and Tarun. How is Komal related to Deepti?",
+      "options": {
+        "A": "Aunt",
+        "B": "Sister-in-law",
+        "C": "Sister",
+        "D": "None of these"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Rani and Shreshtha are a married couple having two daughters, Medha and Deepti. Deepti is married to Anurag who is the son of Garima and Tarun. Nidhi is the daughter of Anurag. Komal, who is Anurag’s sister, is married to Harshit and has two sons, Aman and Prem. Prem is the grandson of Garima and Tarun. Which of the following is true?",
+      "options": {
+        "A": "Tarun is Deepti’s maternal uncle",
+        "B": "Aman is the son of Medha",
+        "C": "Garima is Harshit’s mother-in-law",
+        "D": "Nidhi is cousin of Komal"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "In a certain code, MOTHER is written as ONHURF. How will ANSWER be written in that code?",
+      "options": {
+        "A": "NBXSSE",
+        "B": "NBWRRF",
+        "C": "MAVSPE",
+        "D": "NBWTRF"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Find the odd one out:",
+      "options": {
+        "A": "Platform",
+        "B": "Dock",
+        "C": "Bus-stand",
+        "D": "Park"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Find the odd one out:",
+      "options": {
+        "A": "Lion",
+        "B": "Tiger",
+        "C": "Fox",
+        "D": "Deer"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "A doctor said to his compounder, “I go to see the patients at their residence after every 3 hours 30 minutes. I have already gone to the patient 1 hour 20 minutes ago and next time I shall go at 1:40 P.M.” At what time was this information given to the compounder by the doctor?",
+      "options": {
+        "A": "11:30 A.M.",
+        "B": "11:20 A.M.",
+        "C": "10:10 A.M.",
+        "D": "None of these"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "If in the word SEPTUAGENARIAN first three and then next three letters are written in reverse order and the rest of the letters are written as they appear in English alphabet, the positions of how many letters get changed in the new arrangement?",
+      "options": {
+        "A": "Nil",
+        "B": "2",
+        "C": "10",
+        "D": "12"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "How many rhombuses are in the figure?",
+      "figure": "figures/reasoning-2021-q26.png",
+      "options": {
+        "A": "16",
+        "B": "13",
+        "C": "14",
+        "D": "17"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "What is the minimum number of different colours required to paint the given figure such that no two adjacent regions have the same colour?",
+      "figure": "figures/reasoning-2021-q27.png",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Seven years from now, Anamika will be as old as Malini was 4 years ago. Srinidhi was born 2 years ago. The average age of Anamika, Malini and Srinidhi 10 years from now will be 33 years. What is the present age of Anamika?",
+      "options": {
+        "A": "30 years",
+        "B": "31 years",
+        "C": "29 years",
+        "D": "28 years"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Nurture : Neglect :: Denigrate : ?",
+      "options": {
+        "A": "Reveal",
+        "B": "Extol",
+        "C": "Recognise",
+        "D": "Calumlnate"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "One term in the following number series is wrong. After the initial 1, the intended terms are three times the successive positive perfect squares. Find out the wrong term.\n1, 3, 12, 25, 48",
+      "options": {
+        "A": "3",
+        "B": "12",
+        "C": "25",
+        "D": "48"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "One term in the following number series is wrong. Find out the wrong term. 105, 85, 60, 30, 0, −45, −90",
+      "options": {
+        "A": "105",
+        "B": "60",
+        "C": "0",
+        "D": "−45"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "One term in the following number series is wrong. Find out the wrong term.\n325, 259, 204, 160, 127, 105, 96",
+      "options": {
+        "A": "325",
+        "B": "127",
+        "C": "105",
+        "D": "96"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Latex is related to Rubber as Flax is to ______.",
+      "options": {
+        "A": "Linen",
+        "B": "Wool",
+        "C": "Jute",
+        "D": "Cotton"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "In a certain code language, “GOAT” is written as “45” and “COAT” is written as “41”. How is “BOAT” written in that code language?",
+      "options": {
+        "A": "40",
+        "B": "41",
+        "C": "42",
+        "D": "43"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "In a certain code language, TUTORIAL is written as DODNGLCF and DANCE is written as YCJMZ. How is EDUCATION written in that code?",
+      "options": {
+        "A": "ZYMODCLNJ",
+        "B": "ZYOMCDLNJ",
+        "C": "ZYOMDCLNJ",
+        "D": "ZYOTNLCMD"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "The door of Aditya’s house faces the East. From the back side of his house, he walks straight 50 meters, then turns to the right and walks 50 meters again. Finally, he turns towards left and stops after walking 25 meters. Now, Aditya is in which direction from the starting point?",
+      "options": {
+        "A": "South-East",
+        "B": "North-East",
+        "C": "South-West",
+        "D": "North-West"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "A man is facing towards West and turns through 45° clock-wise, again 180° clock-wise and then turns through 270° anti clock-wise. In which direction is he facing now?",
+      "options": {
+        "A": "West",
+        "B": "North-West",
+        "C": "North",
+        "D": "South-West"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "In a row of thirty boys, R is 4th from right end and W is 10th from the left end. How many boys are there between R and W?",
+      "options": {
+        "A": "15",
+        "B": "16",
+        "C": "17",
+        "D": "Cannot be determined"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "How many cubes are there in the figure?",
+      "figure": "figures/reasoning-2021-q39.png",
+      "options": {
+        "A": "15",
+        "B": "9",
+        "C": "12",
+        "D": "8"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Three positions of a dice are given. Find out which number is found opposite the number 2 in the given cube:",
+      "figure": "figures/reasoning-2021-q40.png",
+      "options": {
+        "A": "6",
+        "B": "5",
+        "C": "3",
+        "D": "1"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "These questions are based on five words given below: THE MOD CPU RAM SHE If the third alphabet in each of the word is changed to the next alphabet in English alphabetical order, how many words thus formed have more than two vowel?",
+      "options": {
+        "A": "None",
+        "B": "One",
+        "C": "Two",
+        "D": "Three"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "These questions are based on five words given below: THE MOD CPU RAM SHE If the given words are arranged in the order as they would appear in the English dictionary from left to right, which of the following will be the fourth from the left?",
+      "options": {
+        "A": "SHE",
+        "B": "MOD",
+        "C": "CPU",
+        "D": "RAM"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Select the option in which the numbers are related in the same way as are the numbers of the following set, (24, 10, 392):",
+      "options": {
+        "A": "(29, 18, 242)",
+        "B": "(27, 15, 480)",
+        "C": "(26, 12, 369)",
+        "D": "(21, 18, 234)"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "If REQUEST is written as S2R52TU, then how will ACID be written?",
+      "options": {
+        "A": "1394",
+        "B": "IC94",
+        "C": "BDJE",
+        "D": "1D3E"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Nandini is the only daughter of Madan’s sister Sangita’s brother. How is Nandini related to Madan?",
+      "options": {
+        "A": "Daughter",
+        "B": "Niece",
+        "C": "Cousin",
+        "D": "Niece or Daughter"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Choose the alternative which closely resembles the mirror image of the given combination: TARAIN1014A",
+      "figure": "figures/reasoning-2021-q46.png",
+      "options": {
+        "A": "Figure 1",
+        "B": "Figure 2",
+        "C": "Figure 3",
+        "D": "Figure 4"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Choose the correct water image of the question figure, from the given answer figures (assume that water is along XY):",
+      "figure": "figures/reasoning-2021-q47.png",
+      "options": {
+        "A": "Figure 1",
+        "B": "Figure 2",
+        "C": "Figure 3",
+        "D": "Figure 4"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Choose the correct mirror image from the answer figures (a), (b), (c) and (d):",
+      "figure": "figures/reasoning-2021-q48.png",
+      "options": {
+        "A": "Figure (a)",
+        "B": "Figure (b)",
+        "C": "Figure (c)",
+        "D": "Figure (d)"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "How many rectangles are there in the given diagram?",
+      "figure": "figures/reasoning-2021-q49.png",
+      "options": {
+        "A": "20",
+        "B": "26",
+        "C": "21",
+        "D": "14"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "A clock seen through a mirror shows quarter past three. What is the correct time shown by the clock?",
+      "options": {
+        "A": "9:45",
+        "B": "9:15",
+        "C": "8:45",
+        "D": "3:15"
+      },
+      "answer": "C"
+    }
+  ],
+  "2025": [
+    {
+      "question": "Choose the most appropriate option to complete the following series. V, R, N, __, F, B",
+      "options": {
+        "A": "K",
+        "B": "H",
+        "C": "J",
+        "D": "P"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "In a certain code language, STRAIGHT is written TSARGITH. How will THURSDAY be written as in that language?",
+      "options": {
+        "A": "AYSDURTH",
+        "B": "HTRUDSYA",
+        "C": "UHTDRSYA",
+        "D": "HTRUDSAY"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "A class of boys is standing in only one row. A boy is at thirty-third position from both the ends in this sequence. How many boys are there in the class?",
+      "options": {
+        "A": "64",
+        "B": "65",
+        "C": "69",
+        "D": "66"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Suraj drove his bicycle towards the north. Then he turned to the right and covered a distance of 2 km. Then, he turned to the right and covered a distance of 4 km. He found himself 2 km east of his starting point. How far did he go by bicycle in the north direction?",
+      "options": {
+        "A": "2 km",
+        "B": "4 km",
+        "C": "6 km",
+        "D": "8 km"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "At present, A is younger than B by 8 years. If 4 years ago, their ages were in the ratio 1 : 2, then what is the present age of B (in years)?",
+      "options": {
+        "A": "12",
+        "B": "20",
+        "C": "11",
+        "D": "18"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Find the missing figure in the series from the given answer figures.",
+      "figure": "figures/reasoning-2025-q6.png",
+      "options": {
+        "A": "Figure 1",
+        "B": "Figure 2",
+        "C": "Figure 3",
+        "D": "Figure 4"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Find the missing figure in the series from the Answer figures. After the first figure, the dot alternates between the two opposite sectors shown. Continue that alternation.",
+      "figure": "figures/reasoning-2025-q7.png",
+      "options": {
+        "A": "Figure 4",
+        "B": "Figure 2",
+        "C": "Figure 3",
+        "D": "Figure 1"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Select the mirror image of the following figure:",
+      "figure": "figures/reasoning-2025-q8.png",
+      "options": {
+        "A": "Figure A",
+        "B": "Figure B",
+        "C": "Figure C",
+        "D": "Figure D"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Two different positions of the same dice are shown. Which number will be at the top if 6 is at the bottom?",
+      "figure": "figures/reasoning-2025-q9.png",
+      "options": {
+        "A": "4",
+        "B": "3",
+        "C": "5",
+        "D": "2"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Group the given figures into three classes using each figure only once.",
+      "figure": "figures/reasoning-2025-q10.png",
+      "options": {
+        "A": "7, 8, 9; 2, 4, 3; 1, 5, 6",
+        "B": "1, 3, 2; 4, 5, 7; 6, 8, 9",
+        "C": "1, 6, 8; 3, 4, 7; 2, 5, 9",
+        "D": "1, 6, 9; 3, 4, 7; 2, 5, 8"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Group the given figures into three classes using each figure only once.",
+      "figure": "figures/reasoning-2025-q11.png",
+      "options": {
+        "A": "1, 2, 4; 3, 5, 6; 7, 8, 9",
+        "B": "1, 7, 8; 3, 5, 6; 2, 4, 9",
+        "C": "1, 3, 4; 2, 8, 9; 5, 6, 7",
+        "D": "1, 7, 8; 2, 3, 6; 4, 5, 9"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "You are given a figure (X) followed by four alternative figures (1), (2), (3) and (4), such that figure (X) is embedded in one of them. Find the alternative figure which contains figure (X) as its part.",
+      "figure": "figures/reasoning-2025-q12.png",
+      "options": {
+        "A": "Figure 1",
+        "B": "Figure 2",
+        "C": "Figure 3",
+        "D": "Figure 4"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "You are given a figure (X) followed by four alternative figures (1), (2), (3) and (4), such that figure (X) is embedded in one of them. Find the alternative figure which contains figure (X) as its part.",
+      "figure": "figures/reasoning-2025-q13.png",
+      "options": {
+        "A": "Figure 1",
+        "B": "Figure 2",
+        "C": "Figure 3",
+        "D": "Figure 4"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "The calendar for the year 2007 will be the same for the year",
+      "options": {
+        "A": "2014",
+        "B": "2016",
+        "C": "2017",
+        "D": "2018"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Choose the appropriate number to complete the series: 1, 4, 27, 16, ?, 36, 343",
+      "options": {
+        "A": "125",
+        "B": "25",
+        "C": "87",
+        "D": "120"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Arrange the following words in the order in which they appear in an English Dictionary:\n(I) Radical\n(II) Radiate\n(III) Racket\n(IV) Radius\n(V) Radar",
+      "options": {
+        "A": "(III), (V), (II), (I), (IV)",
+        "B": "(III), (V), (II), (IV), (I)",
+        "C": "(III), (V), (IV), (I), (II)",
+        "D": "(III), (IV), (II), (I), (V)"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Patro walks 10 km towards North. From there he walks 6 km towards South. Then, he walks 3 km towards East. How far and in which direction is he with reference to his starting point?",
+      "options": {
+        "A": "5 km West",
+        "B": "7 km West",
+        "C": "7 km East",
+        "D": "5 km North-east"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "In a certain code language, 'cool drinks available here' is written as 'bhu man juk lop', 'available lost objects here' is written as 'gan bhu nut juk', 'be cool search objects' is written as 'vax der man nut', and 'available drinks desert search' is written as 'but juk der lop'. How will 'lost drinks' be written in that language?",
+      "options": {
+        "A": "gan lop",
+        "B": "nut gan",
+        "C": "lop bhu",
+        "D": "juk gan"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "There are seven persons A, B, C, D, E, F, and G. Each of them has different heights. C is shorter than only G. The number of persons taller than B is equal to the number of persons shorter than D. Neither A nor E is shortest. Who among the following is shortest?",
+      "options": {
+        "A": "G",
+        "B": "D",
+        "C": "B",
+        "D": "F"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "Find the missing figures in the series from the Answer figures given below:",
+      "figure": "figures/reasoning-2025-q20.png",
+      "options": {
+        "A": "Figure 1",
+        "B": "Figure 4",
+        "C": "Figure 3",
+        "D": "Figure 2"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "A cube of side 18 cm is painted yellow on all the faces and then cut into smaller cubes of sides 3 cm each. Find the number of smaller cubes that have only two faces painted.",
+      "options": {
+        "A": "48",
+        "B": "20",
+        "C": "64",
+        "D": "36"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Group the given figures into three classes using each figure only once.",
+      "figure": "figures/reasoning-2025-q22.png",
+      "options": {
+        "A": "1, 4; 2, 3; 5, 6",
+        "B": "1, 5; 2, 6; 4, 3",
+        "C": "1, 6; 2, 3; 4, 5",
+        "D": "1, 2; 3, 6; 4, 5"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Group the given figures into three classes using each figure only once.",
+      "figure": "figures/reasoning-2025-q23.png",
+      "options": {
+        "A": "1, 3, 9; 2, 5, 8; 4, 6, 7",
+        "B": "2, 5, 9; 1, 3, 8; 2, 6, 7",
+        "C": "1, 5, 8; 4, 6, 7; 2, 3, 9",
+        "D": "1, 8, 9; 4, 6, 7; 2, 3, 5"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "In the following question, select the related word pair from the given alternatives: Tuberculosis : Lungs :: Typhoid : ?",
+      "options": {
+        "A": "Intestine",
+        "B": "Liver",
+        "C": "Lungs",
+        "D": "Brain"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Select the option in which the numbers are related in the same way as the numbers of the following set, (18, 6, 216). Match both relations linking the first and third numbers to the middle number, using the same multiplier and the same positive integer exponent, respectively.",
+      "options": {
+        "A": "(20, 4, 160)",
+        "B": "(21, 7, 343)",
+        "C": "(27, 3, 243)",
+        "D": "(30, 5, 180)"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Arrange the following words in the order in which they appear in an English Dictionary:\n(I) Unimportant\n(II) Understand\n(III) Unnecessary\n(IV) Uncertain\n(V) Unethical",
+      "options": {
+        "A": "(IV), (V), (II), (I), (III)",
+        "B": "(IV), (II), (V), (I), (III)",
+        "C": "(IV), (II), (V), (III), (I)",
+        "D": "(IV), (III), (II), (I), (V)"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "These questions are based on five words given below: LAP BUT CAR SON HID If the second alphabet in each of the word is changed to the next alphabet in the English alphabetic order, how many words having no vowels will be formed?",
+      "options": {
+        "A": "Three",
+        "B": "Five",
+        "C": "Four",
+        "D": "Two"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "These questions are based on five words given below: LAP BUT CAR SON HID If the given words are arranged in the order as they would appear in the English dictionary from left to right, which of the following will be the fourth from the right?",
+      "options": {
+        "A": "LAP",
+        "B": "SON",
+        "C": "BUT",
+        "D": "CAR"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "A man is facing towards west and turns through 45° clockwise, again 180° clockwise and then turns through 270° anti-clockwise. Which direction is he facing now?",
+      "options": {
+        "A": "West",
+        "B": "North-west",
+        "C": "South",
+        "D": "South-west"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "In a certain code language, 'first of all' is written as 'kan dan san', 'who is first' is written as 'zan kan ven', and 'this is pale' is written as 'ven gen len'. How will 'who' be written in that language?",
+      "options": {
+        "A": "kan",
+        "B": "gen",
+        "C": "zan",
+        "D": "ven"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "In a row, Aman is at the 20th position from the left and Gita is at the 14th position from the right. If they interchange their positions, Aman becomes 30th from the left. Now, what is the position of Gita from the right?",
+      "options": {
+        "A": "24th",
+        "B": "22nd",
+        "C": "25th",
+        "D": "20th"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "In a row of 26 persons facing North, Person A is 13th from the right side. After shifting him third to the left from the existing position, what is his position from the left side now?",
+      "options": {
+        "A": "10",
+        "B": "14",
+        "C": "11",
+        "D": "12"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The average of the ages of three persons A, B and C is 45 years and the average age of A, C and D is 51 years. If the age of D is 56 years, what is the age of B?",
+      "options": {
+        "A": "35 years",
+        "B": "38 years",
+        "C": "36 years",
+        "D": "36.5 years"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Find the missing figure in the series from the Answer figures given below:",
+      "figure": "figures/reasoning-2025-q34.png",
+      "options": {
+        "A": "Figure 1",
+        "B": "Figure 2",
+        "C": "Figure 3",
+        "D": "Figure 4"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Find the missing figure in the series from the Answer figures given below:",
+      "figure": "figures/reasoning-2025-q35.png",
+      "options": {
+        "A": "Figure 1",
+        "B": "Figure 2",
+        "C": "Figure 3",
+        "D": "Figure 4"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Choose the alternative which resembles with mirror image of given combination: EFFECTIVE",
+      "figure": "figures/reasoning-2025-q36.png",
+      "options": {
+        "A": "Figure 2",
+        "B": "Figure 1",
+        "C": "Figure 3",
+        "D": "Figure 4"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Two rotated positions of a dice are given below. Which number will be at the top if '3' is at the bottom?",
+      "figure": "figures/reasoning-2025-q37.png",
+      "options": {
+        "A": "4",
+        "B": "1",
+        "C": "2",
+        "D": "6"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "The minimum number of colours required to paint all the sides of a cube so that no two adjacent faces may have the same colours is:",
+      "options": {
+        "A": "3",
+        "B": "6",
+        "C": "4",
+        "D": "2"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Select the mirror image of the following figure:",
+      "figure": "figures/reasoning-2025-q39.png",
+      "options": {
+        "A": "Figure A",
+        "B": "Figure B",
+        "C": "Figure C",
+        "D": "Figure D"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "Find the odd one out:",
+      "options": {
+        "A": "Parrot",
+        "B": "Bat",
+        "C": "Crow",
+        "D": "Sparrow"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "Ram moved a distance of 75 metres towards the north. He then turned to the left and walking for about 25 metres, turned left again and walked 80 metres. Finally, she turned to the right at an angle of 45°. In which direction was she moving finally?",
+      "options": {
+        "A": "South-west",
+        "B": "North-east",
+        "C": "North-west",
+        "D": "South-east"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "In a certain code language, 'MOST' is written as '134' and 'FUR' is written as '90'. How will 'SUCCESS' be written in that language?",
+      "options": {
+        "A": "89",
+        "B": "175",
+        "C": "215",
+        "D": "178"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "If N = 28 and ORE = 76, then how will you code PALE?",
+      "options": {
+        "A": "68",
+        "B": "72",
+        "C": "76",
+        "D": "19"
+      },
+      "answer": "A"
+    },
+    {
+      "question": "In a row of boys, Bhavuk is at 7th position from left end. Bhavan is at 16th position from right end. If there are 6 boys between them, how many boys are there in the row?",
+      "options": {
+        "A": "26",
+        "B": "27",
+        "C": "29",
+        "D": "20"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "A cube of side 125 cm is painted red on all the faces and then cut into smaller cubes of sides 25 cm each. Find the number of smaller cubes having at least two faces painted.",
+      "options": {
+        "A": "48",
+        "B": "36",
+        "C": "44",
+        "D": "52"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "Group the given figures into three classes according to the shape of their outer boundary, using each figure only once.",
+      "figure": "figures/reasoning-2025-q46.png",
+      "options": {
+        "A": "2, 4, 7; 1, 8, 9; 3, 5, 6",
+        "B": "2, 6, 9; 1, 5, 7; 3, 4, 8",
+        "C": "2, 6, 7; 1, 5, 8; 3, 4, 9",
+        "D": "2, 8, 7; 1, 5, 9; 3, 4, 6"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "The ratio between the present ages of A and B is 3 : 5. If the ratio of their ages five years after becomes 13 : 20, then the present age of B is:",
+      "options": {
+        "A": "40 years",
+        "B": "35 years",
+        "C": "30 years",
+        "D": "32 years"
+      },
+      "answer": "B"
+    },
+    {
+      "question": "One term in the following number series is wrong. Find out the wrong term.\n125, 126, 124, 127, 123, 129",
+      "options": {
+        "A": "126",
+        "B": "124",
+        "C": "123",
+        "D": "129"
+      },
+      "answer": "D"
+    },
+    {
+      "question": "One term in the following number series is wrong. After the initial 1, the intended terms are three times the successive positive perfect squares. Find out the wrong term.\n1, 3, 12, 25, 48",
+      "options": {
+        "A": "3",
+        "B": "12",
+        "C": "25",
+        "D": "48"
+      },
+      "answer": "C"
+    },
+    {
+      "question": "One term in the following number series is wrong. Find out the wrong term.\n2, 5, 10, 50, 500, 5000",
+      "options": {
+        "A": "5",
+        "B": "10",
+        "C": "50",
+        "D": "5000"
+      },
+      "answer": "D"
+    }
+  ]
+}
