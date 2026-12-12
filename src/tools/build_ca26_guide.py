@@ -1,41 +1,31 @@
 #!/usr/bin/env python3
-"""Build ga/guides/ca-jan-nov-2026.html: current affairs Jan–Nov 2026, ranked by how likely they are to come.
+"""Build ga/guides/ca-jan-nov-2026.html from ONE source: ga/guides/ca-jan-nov-2026.md
 
     python3 src/tools/build_ca26_guide.py      (then python3 src/tools/add_pen_scroll.py)
 
-Inputs
-  src/tools/ca26_pyq_tags.py      every current-affairs question of the 2018/2021/2025 GA papers, tagged (chapter 1)
-  src/guide/ca26/*.txt            the researched items, one file per area, in this format:
-      # Chapter name
-      ## Sub-heading
-      ### Item title
-      when: Mar 2026
-      tier: A | B | C
-      check: no | yes – what is unsure
-      what: … / facts: a · b · c / family: … / likely: stem [Ans: x] / src: url | url
-Chapters follow the trend-weighted share of each type in the past papers (2018 x0.5, 2021 x1, 2025 x2).
+The .md is the whole guide (its section "00 · About this file" explains the layout for people and LLMs):
+  # Title, then the intro paragraph (the page's first paragraph)
+  ## 00 · About this file          skipped on the page
+  ## 01 · What the past papers ask  plain Markdown: paragraphs, ### sub-headings, | tables |, - lists, **bold**, *italic*
+  ## NN · Chapter                   first line "Past-paper weight: NN% (...)"; ### sub-heading; #### item:
+      - When: Feb 2026 · Tier: A
+      - Check: what is unsure       (only when unconfirmed)
+      - What: … / - Facts: a · b / - Family: …
+      - Likely question: stem — Answer: x
+      - Sources: url | url
+The builder adds a table of items per chapter to chapter 01, a tier-A one-line chapter and the CHECK list.
 """
-import html, os, re, sys, collections
+import html, os, re, collections
 from urllib.parse import urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-sys.path.insert(0, os.path.join(ROOT, "src", "tools"))
-import ca26_pyq_tags as T
-
+MD = os.path.join(ROOT, "ga/guides/ca-jan-nov-2026.md")
 OUT = os.path.join(ROOT, "ga/guides/ca-jan-nov-2026.html")
-SRC = os.path.join(ROOT, "src", "guide", "ca26")
-YW = {2018: 0.5, 2021: 1.0, 2025: 2.0}
-
-# chapter id, title, files, past-paper types it covers
-CHAPTERS = [
-    ("defence", "Defence and internal security", ["defence-a.txt", "defence-b.txt"], ["def"]),
-    ("world", "International affairs and organisations", ["international.txt"], ["intl"]),
-    ("reports", "Reports, indices and the economy", ["reports-economy.txt"], ["rep", "eco"]),
-    ("envsci", "Environment, science and space", ["environment-science.txt"], ["env", "sci"]),
-    ("govt", "Schemes, laws, courts and days", ["schemes-days.txt"], ["sch", "day", "jud"]),
-    ("odisha", "Odisha", ["odisha.txt"], ["odi"]),
-    ("people", "Awards, sports, books and people", ["awards-sports.txt"], ["awd", "spo", "book", "app"]),
-]
+# fixed anchors for chapters the hub links to; any new chapter gets an id made from its title
+IDS = {"What the past papers ask": "pyq", "Defence and internal security": "defence",
+       "International affairs and organisations": "world", "Reports, indices and the economy": "reports",
+       "Environment, science and space": "envsci", "Schemes, laws, courts and days": "govt",
+       "Odisha": "odisha", "Awards, sports, books and people": "people"}
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 # ------------------------------------------------------------------ css (reference manual, light only)
@@ -92,35 +82,89 @@ def month_of(when):
     y = re.search(r"(20\d\d)", when)
     return (int(y.group(1)) if y else 2026, MONTHS.index(m.group(1)) + 1)
 
-def parse(path):
-    """-> list of (subheading, item dict)"""
-    out, sub = [], ""
-    if not os.path.exists(path):
-        return out
-    cur, last = None, None
-    for raw in open(path, encoding="utf-8").read().split("\n"):
-        ln = raw.rstrip()
-        if ln.startswith("### "):
-            cur = {"title": ln[4:].strip()}
-            out.append((sub, cur)); last = None; continue
-        if ln.startswith("## "):
-            sub = ln[3:].strip(); cur = None; continue
-        if ln.startswith("# ") or not ln.strip():
-            continue
-        if cur is None:
-            continue
-        m = re.match(r"^(when|tier|check|what|facts|family|likely|src):\s*(.*)$", ln.strip())
+def slug(t):
+    return IDS.get(t) or re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+
+def parse_md(path):
+    """-> (intro, chapters) ; chapter = dict(title, weight, lines (chapter 01) or subs [(sub, [items])])"""
+    intro, chapters, cur, sub, it = "", [], None, None, None
+    lines = open(path, encoding="utf-8").read().split("\n")
+    pre = []
+    for ln in lines:
+        s = ln.rstrip()
+        m = re.match(r"^## (\d+)\s*·\s*(.+)$", s)
         if m:
-            last = m.group(1); cur[last] = m.group(2).strip()
-        elif last:
-            cur[last] += " " + ln.strip()
-    for _, it in out:
-        t = (it.get("tier", "B").strip()[:1] or "B").upper()
-        it["tier"] = t if t in "ABC" else "B"
-        c = it.get("check", "no").strip()
-        it["chk"] = "" if re.match(r"^no\b", c, re.I) or not c else re.sub(r"^yes\s*[–—:-]*\s*", "", c, flags=re.I) or "not confirmed"
-        it["ym"] = month_of(it.get("when", ""))
-    return out
+            cur = dict(no=int(m.group(1)), title=m.group(2).strip(), weight=None, lines=[], subs=[])
+            chapters.append(cur); sub = it = None; continue
+        if cur is None:
+            if s and not s.startswith("# "): pre.append(s)
+            continue
+        if cur["no"] <= 1:
+            cur["lines"].append(s); continue
+        m = re.match(r"^Past-paper weight:\s*([\d.]+)%", s)
+        if m and it is None:
+            cur["weight"] = float(m.group(1)); continue
+        if s.startswith("### "):
+            sub = (s[4:].strip(), []); cur["subs"].append(sub); it = None; continue
+        if s.startswith("#### "):
+            if sub is None:
+                sub = ("News", []); cur["subs"].append(sub)
+            it = {"title": s[5:].strip(), "tier": "B", "chk": "", "when": ""}; sub[1].append(it); continue
+        m = re.match(r"^- (When|Check|What|Facts|Family|Likely question|Sources):\s*(.*)$", s)
+        if m and it is not None:
+            k, v = m.group(1), m.group(2).strip()
+            if k == "When":
+                mm = re.match(r"^(.*?)\s*·\s*Tier:\s*([ABC])\s*$", v)
+                it["when"], it["tier"] = (mm.group(1), mm.group(2)) if mm else (v, "B")
+            elif k == "Check": it["chk"] = v or "not confirmed"
+            elif k == "Likely question":
+                q, _, a = v.rpartition(" — Answer: ")
+                it["likely"] = ("%s [Ans: %s]" % (q, a)) if q else v
+            elif k == "Sources": it["src"] = v
+            else: it[k.lower()] = v
+    intro = " ".join(pre)
+    for c in chapters:
+        for _, its in c["subs"]:
+            for x in its: x["ym"] = month_of(x["when"])
+    return intro, chapters
+
+def md_inline(t):
+    t = esc(t)
+    t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+    t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", t)
+    return re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
+
+def md_block(lines, chno):
+    """Small Markdown renderer for chapter 01: paragraphs, ### (numbered), tables, lists."""
+    out, i, h3 = [], 0, 0
+    while i < len(lines):
+        s = lines[i]
+        if not s.strip(): i += 1; continue
+        if s.startswith("### "):
+            h3 += 1
+            out.append('<h3><span class="h3n">%d.%d</span>%s</h3>' % (chno, h3, md_inline(s[4:].strip()))); i += 1; continue
+        if s.startswith("|"):
+            rows = []
+            while i < len(lines) and lines[i].startswith("|"):
+                rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")]); i += 1
+            head, body = rows[0], [r for r in rows[1:] if not all(re.match(r"^:?-+:?$", c) for c in r)]
+            num = [all(re.match(r"^[\d*%., ]*$", r[k]) for r in body if k < len(r)) for k in range(len(head))]
+            t = '<div class="tw"><table class="t"><thead><tr>%s</tr></thead><tbody>' % "".join(
+                '<th%s>%s</th>' % (' class="num"' if num[k] and k else "", md_inline(h)) for k, h in enumerate(head))
+            for r in body:
+                r = (r + [""] * len(head))[:len(head)]
+                t += "<tr>%s</tr>" % "".join('<td data-l="%s"%s>%s</td>' % (esc(head[k]), ' class="num"' if num[k] and k else "", md_inline(c)) for k, c in enumerate(r))
+            out.append(t + "</tbody></table></div>"); continue
+        if s.startswith("- "):
+            ul = []
+            while i < len(lines) and lines[i].startswith("- "):
+                ul.append(lines[i][2:]); i += 1
+            out.append("<ul>%s</ul>" % "".join("<li>%s</li>" % md_inline(x) for x in ul)); continue
+        para = [s]; i += 1
+        while i < len(lines) and lines[i].strip() and not re.match(r"^(###|\||- )", lines[i]):
+            para.append(lines[i]); i += 1
+        out.append("<p>%s</p>" % md_inline(" ".join(para)))
+    return "".join(out), h3
 
 def item_html(it, num):
     tier = it["tier"]
@@ -151,140 +195,51 @@ def item_html(it, num):
         s += '<p class="src">Sources · %s</p>' % " · ".join(links)
     return s + "</article>"
 
-# ------------------------------------------------------------------ chapter 1: the past papers
-def analysis():
-    cnt = {y: collections.Counter(t for _, t, _, _, _ in qs) for y, qs in T.Q.items()}
-    tot = {y: len(qs) for y, qs in T.Q.items()}
-    w = {k: sum(cnt[y][k] * YW[y] for y in T.Q) for k, _ in T.TYPES}
-    wt = sum(w.values())
-    parts = []
-    parts.append("<p>Before collecting 2026 news, every past paper was read again, question by question. A question was "
-                 "counted as current affairs when it rests on news (a new exercise, a theme, a rank, a launch). Static "
-                 "questions such as history, polity and fixed dates were left out. The result is below. It decides how "
-                 "much space each kind of news gets in this guide.</p>")
-    parts.append('<div class="tw"><table class="t"><thead><tr><th>Paper</th><th class="num">Current affairs</th><th>Held</th></tr></thead><tbody>'
-                 + "".join('<tr><td>%d paper</td><td class="num">%d of 100</td><td>%s</td></tr>' % (y, tot[y], T.EXAM[y]) for y in T.Q)
-                 + "</tbody></table></div>")
-    parts.append("<p>So about one question in three is current affairs, every time. The mix inside that third has changed a lot.</p>")
-    parts.append('<h3><span class="h3n">1.1</span>What kind of news is asked</h3>')
-    rows = ""
-    order = sorted(T.TYPES, key=lambda kv: -w[kv[0]])
-    for k, name in order:
-        a, b, c = cnt[2018][k], cnt[2021][k], cnt[2025][k]
-        avg = (a + b) / 2
-        trend = ("gone" if c == 0 and b == 0 else "rising" if c >= 2 and c >= b and c > avg * 1.3
-                 else "falling" if c < avg * 0.7 else "steady")
-        share = 100 * w[k] / wt
-        rows += '<tr><td>%s</td><td class="num">%d</td><td class="num">%d</td><td class="num">%d</td><td>%s</td><td class="num">%.0f%%</td></tr>' % (
-            esc(name), a, b, c, trend, share)
-    rows += '<tr><td><strong>Total</strong></td><td class="num"><strong>%d</strong></td><td class="num"><strong>%d</strong></td><td class="num"><strong>%d</strong></td><td></td><td class="num"><strong>100%%</strong></td></tr>' % (
-        tot[2018], tot[2021], tot[2025])
-    parts.append('<div class="tw"><table class="t"><thead><tr><th>Type</th><th class="num">2018</th><th class="num">2021</th><th class="num">2025</th><th>Trend</th><th class="num">Weight</th></tr></thead><tbody>%s</tbody></table></div>' % rows)
-    parts.append("<p><strong>Weight</strong> is each type's share after giving the newest paper more say: 2025 counts twice, "
-                 "2021 once and 2018 half. This follows the trend instead of the plain average.</p>")
-    d = cnt
-    parts.append("<p>Three things stand out. First, <strong>defence has taken over</strong>: %d questions in 2018, %d in 2021 "
-                 "and %d in 2025, so 2025 had more defence questions than any other two types together. Defence is its own "
-                 "syllabus item (h), and the setter now reads defence news closely: exercise editions, air bases, "
-                 "which country stayed out, a missile's type and range. Second, the old \"who won what\" questions "
-                 "have <strong>almost disappeared</strong>. Awards, sports, books and appointments gave %d questions in 2018, "
-                 "%d in 2021 and %d in 2025. Third, <strong>Odisha news is small</strong>: %d, %d and %d questions. "
-                 "Odisha is asked heavily in the static part (rivers, hills, minerals), not in current affairs.</p>" % (
-                     d[2018]["def"], d[2021]["def"], d[2025]["def"],
-                     sum(d[2018][k] for k in ("awd", "spo", "book", "app")),
-                     sum(d[2021][k] for k in ("awd", "spo", "book", "app")),
-                     sum(d[2025][k] for k in ("awd", "spo", "book", "app")),
-                     d[2018]["odi"], d[2021]["odi"], d[2025]["odi"]))
-    # styles
-    parts.append('<h3><span class="h3n">1.2</span>How the questions are asked</h3>')
-    st = {y: collections.Counter(s for _, _, _, s, _ in qs) for y, qs in T.Q.items()}
-    rows = "".join('<tr><td>%s</td><td class="num">%d</td><td class="num">%d</td><td class="num">%d</td></tr>' % (
-        esc(T.STYLE[s]), st[2018][s], st[2021][s], st[2025][s]) for s in ["one", "stmt", "notc", "match", "theme"])
-    rows += '<tr><td><strong>Total</strong></td><td class="num"><strong>%d</strong></td><td class="num"><strong>%d</strong></td><td class="num"><strong>%d</strong></td></tr>' % (tot[2018], tot[2021], tot[2025])
-    parts.append('<div class="tw"><table class="t"><thead><tr><th>Style</th><th class="num">2018</th><th class="num">2021</th><th class="num">2025</th></tr></thead><tbody>%s</tbody></table></div>' % rows)
-    parts.append("<p>In 2018 not one current-affairs question used statements. In 2025, %d did, %d of them on defence. "
-                 "A statement question needs the details, not just the headline. This guide gives each item a "
-                 "<em>Facts</em> line with the edition, venue, partner, numbers and firsts.</p>" % (
-                     st[2025]["stmt"], sum(1 for _, k, _, s, _ in T.Q[2025] if s == "stmt" and k == "def")))
-    # age
-    parts.append('<h3><span class="h3n">1.3</span>How old the news was on exam day</h3>')
-    ages = collections.Counter()
-    for _, _, m, _, _ in T.Q[2025]:
-        if m:
-            y, mo = map(int, m.split("-"))
-            ages[(2025 - y) * 12 + 11 - mo] += 1
-    known = sum(ages.values())
-    band = collections.OrderedDict([("4–6 months", (4, 6)), ("7–9 months", (7, 9)), ("10–12 months", (10, 12)), ("over a year", (13, 99))])
-    rows = ""
-    for name, (lo, hi) in band.items():
-        n = sum(v for k, v in ages.items() if lo <= k <= hi)
-        rows += '<tr><td>%s</td><td class="num">%d</td><td><span class="bar-v" style="width:%dpx"></span></td></tr>' % (name, n, n * 12)
-    rows += '<tr><td><strong>Dated questions</strong></td><td class="num"><strong>%d</strong></td><td></td></tr>' % known
-    parts.append("<p>The 2025 paper was held on 9 November 2025. Of its %d current-affairs questions, %d can be dated to a month:</p>" % (tot[2025], known))
-    parts.append('<div class="tw"><table class="t"><thead><tr><th>Age on exam day</th><th class="num">Questions</th><th>Spread</th></tr></thead><tbody>%s</tbody></table></div>' % rows)
-    parts.append("<p>The newest dated items were from May 2025, about six months before the exam. So the paper is set "
-                 "months ahead, and very little from the last five months came. Move that pattern to an exam around "
-                 "<strong>17 January 2027</strong>: the richest months are about <strong>January to September 2026</strong>, most of all "
-                 "February to August, and October–November 2026 is less likely. Older items can still come. Earth Day's <em>previous</em> year's theme was asked "
-                 "in 2025, and one 2023 rescue too. So this guide covers January to November 2026, and every item from "
-                 "February to August starts with a higher tier.</p>")
-    parts.append('<h3><span class="h3n">1.4</span>The examiner repeats</h3><ul>%s</ul>' % "".join(
-        "<li><strong>%s</strong>: %s</li>" % (esc(a), esc(b)) for a, b in T.REPEATS))
-    parts.append("<p>Yearly events come back with a new edition: exercises, themes of days, summits, indices. "
-                 "Every one of these that happened in 2026 is in this guide.</p>")
-    return "".join(parts), w, wt
-
 # ------------------------------------------------------------------ build
-an_html, w, wt = analysis()
+intro, md_ch = parse_md(MD)
 chapters = []   # (id, title, eyebrow, html, items)
-chapters.append(("pyq", "What the past papers ask", "Analysis · 2018, 2021, 2025", an_html, []))
-
-all_items = []
-plan_rows = ""
-n = 0
-for cid, title, files, types in CHAPTERS:
-    items = []
-    for f in files:
-        items += parse(os.path.join(SRC, f))
-    # merge sub-headings in first-seen order; inside each, sort by month
-    subs = collections.OrderedDict()
-    for sub, it in items:
-        subs.setdefault(sub or "News", []).append(it)
-    share = 100 * sum(w[k] for k in types) / wt
-    tiers = collections.Counter(it["tier"] for _, it in items)
+all_items, plan_rows, n = [], "", 0
+an_h3 = 0
+for c in md_ch:
+    if c["no"] == 0:
+        continue
+    if c["no"] == 1:
+        body, an_h3 = md_block(c["lines"], 1)
+        chapters.append((slug(c["title"]), c["title"], "Analysis · 2018, 2021, 2025", body, []))
+        continue
+    items = [it for _, its in c["subs"] for it in its]
+    tiers = collections.Counter(it["tier"] for it in items)
+    share = c["weight"] or 0
     body = ('<div class="eyebrow" style="margin-top:14px">Past-paper weight <b>%.0f%%</b> · %d items · A %d · B %d · C %d</div>' % (
         share, len(items), tiers["A"], tiers["B"], tiers["C"]))
     k = len(chapters) + 1
-    for j, (sub, its) in enumerate(subs.items(), 1):
-        its.sort(key=lambda it: (it["ym"], "ABC".index(it["tier"])))
+    for j, (sub, its) in enumerate(c["subs"], 1):
         body += '<h3><span class="h3n">%d.%d</span>%s</h3>' % (k, j, esc(sub))
         for it in its:
             n += 1
-            it["num"] = n; it["ch"] = title
+            it["num"] = n; it["ch"] = c["title"]
             body += item_html(it, n)
             all_items.append(it)
-    if not items:
-        body += "<p><em>This chapter is still being researched.</em></p>"
-    plan_rows += '<tr><td>%s</td><td class="num">%.0f%%</td><td class="num">%d</td><td class="num">%d</td></tr>' % (
-        esc(title), share, len(items), tiers["A"])
-    chapters.append((cid, title, "News · Jan–Nov 2026", body, items))
+    plan_rows += '<tr><td>%s</td><td class="num" data-l="Weight">%.0f%%</td><td class="num" data-l="Items">%d</td><td class="num" data-l="Tier A">%d</td></tr>' % (
+        esc(c["title"]), share, len(items), tiers["A"])
+    chapters.append((slug(c["title"]), c["title"], "News · Jan–Nov 2026", body, items))
 
 tot_items = len(all_items)
 tot_A = sum(1 for it in all_items if it["tier"] == "A")
-plan = ('<h3><span class="h3n">1.5</span>How this guide shares its space</h3>'
+plan = ('<h3><span class="h3n">1.%d</span>How this guide shares its space</h3>'
         '<div class="tw"><table class="t"><thead><tr><th>Chapter</th><th class="num">Weight</th><th class="num">Items</th><th class="num">Tier A</th></tr></thead><tbody>%s'
-        '<tr><td><strong>Total</strong></td><td class="num"><strong>100%%</strong></td><td class="num"><strong>%d</strong></td><td class="num"><strong>%d</strong></td></tr></tbody></table></div>'
+        '<tr><td><strong>Total</strong></td><td class="num" data-l="Weight"><strong>100%%</strong></td><td class="num" data-l="Items"><strong>%d</strong></td><td class="num" data-l="Tier A"><strong>%d</strong></td></tr></tbody></table></div>'
         '<p>Each item has a tier. <strong>A</strong> (very likely) is a type the paper asks again and again, a headline, '
         'a first or a record, or a new edition of something already asked. <strong>B</strong> is possible. '
         '<strong>C</strong> is background. Use the buttons at the top to see only A, or A and B, for fast revision. '
-        'Items that rest on one report, or on sources that disagree, carry a <span class="chk">CHECK</span> tag.</p>') % (plan_rows, tot_items, tot_A)
+        'Items that rest on one report, or on sources that disagree, carry a <span class="chk">CHECK</span> tag.</p>') % (an_h3 + 1, plan_rows, tot_items, tot_A)
 cid, t0, e0, h0, _ = chapters[0]
 chapters[0] = (cid, t0, e0, h0 + plan, [])
 
 # quick sheet of tier A
 q = '<p>Every tier-A item in one line, in chapter order. Read it in the last week.</p>'
-for cid, title, files, types in CHAPTERS:
-    its = [it for it in all_items if it["ch"] == title and it["tier"] == "A"]
+for cid, title, eb, body, items in list(chapters[1:]):
+    its = [it for it in items if it["tier"] == "A"]
     if not its:
         continue
     q += "<h3>%s</h3><ul class=\"quick\">" % esc(title)
@@ -327,11 +282,11 @@ head = """<!doctype html>
 <main><div class="col">
 <header class="mast"><h1>Current Affairs, Jan–Nov 2026</h1><p class="tag">Every 2026 news item with a real chance<br>in <b>GA Paper I</b>, ranked by what<br>the 2018, 2021 and 2025 papers asked.</p></header>
 <div class="orn" aria-hidden="true">· · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · ·</div>
-<p class="dropcap">This guide was built in two steps. First, all three past General Awareness papers were read again to see what kind of current affairs OPSC asks, how it asks, and how old the news is. Then 2026 news was collected month by month from January to November, with each fact checked on two sites where possible. Space follows the past papers: defence gets the most, because 2025 had 13 defence questions; Odisha news gets a small share, because only 3 Odisha news questions came in three papers.</p>
+<p class="dropcap">%s</p>
 <div class="stats"><span class="count">%d items</span><span class="count">%d tier A</span><span class="count">%d chapters</span><span class="count">about %s words</span></div>
 <div class="toc"><div class="tochead"><h2>Table of Contents.</h2><span class="line"></span><span class="r"><span>%d</span> chapters</span></div><ol class="toclist">%s</ol></div>
 <div class="filt" role="group" aria-label="Show tiers"><span class="lab">Show</span><button class="btn" data-f="" aria-pressed="true">All</button><button class="btn" data-f="fAB" aria-pressed="false">A + B</button><button class="btn" data-f="fA" aria-pressed="false">A only</button></div>
-""" % (css, "".join(nav), tot_items, tot_A, len(chapters), "{:,}".format(round(total_words, -2)), len(chapters), "".join(toc))
+""" % (css, "".join(nav), md_inline(intro), tot_items, tot_A, len(chapters), "{:,}".format(round(total_words, -2)), len(chapters), "".join(toc))
 foot = """</div></main>
 <button class="btn" id="up" aria-label="Back to top">Top</button>
 <footer><div class="col"><p>OPSC ASO 2027 · Current Affairs Jan–Nov 2026 · built 12 Dec 2026 from the 2018, 2021 and 2025 GA papers and news from January to November 2026.</p><p>Tags marked CHECK rest on one report or on sources that disagree: confirm them before the exam.</p></div></footer>
