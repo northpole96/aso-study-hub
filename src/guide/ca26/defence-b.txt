@@ -1,0 +1,1099 @@
+# Defence and Internal Security, June to November 2026
+
+## Exercises
+
+### Khaan Quest 2026: Indian Army in Mongolia
+when: Jun–Jul 2026
+tier: A
+check: no
+what: Khaan Quest is a multinational peacekeeping exercise hosted every year by Mongolia. The 23rd edition ran from 20 June to 3 July 2026 at the Five Hills Training Area near Ulaanbaatar. India sent 40 soldiers, mainly from a battalion of the JAT Regiment, including two women officers. Training was for UN peacekeeping under Chapter VII of the UN Charter (the chapter that allows force to keep peace).
+facts: 23rd edition · host Mongolia · venue Five Hills Training Area, Ulaanbaatar · 20 June–3 July 2026 · Indian contingent 40, mostly JAT Regiment · about 18 nations, over 1,000 troops · drills: static and mobile checkpoints, cordon and search
+family: India–Mongolia bilateral army exercise is Nomadic Elephant (18th edition, Pithoragarh, Sept 2026; the 17th was asked in the 2025 paper) · Khaan Quest began as a US–Mongolia drill in 2003 · Mongolia capital Ulaanbaatar
+likely: Exercise Khaan Quest 2026, in which an Indian Army contingent took part, was hosted by which country? [Ans: Mongolia]
+src: https://newsonair.gov.in/indian-army-contingent-leaves-for-mongolia-to-participate-in-exercise-khaan-quest-2026/ | https://theprint.in/india/indian-army-contingent-to-take-part-in-multinational-exercise-in-mongolia/2962682/ | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf
+
+### Pitch Black 2026: IAF Rafales in Australia
+when: Jul–Aug 2026
+tier: A
+check: no
+what: Pitch Black is the Royal Australian Air Force's biggest air combat exercise, held every two years. The 2026 edition ran from 20 July to 7 August 2026 from RAAF bases at Darwin, Tindal and Amberley, with air forces from more than 20 countries. The Indian Air Force (IAF) flew from RAAF Base Darwin with four Rafale fighters, two C-17 Globemaster III transports and an IL-78 mid-air refueller (about 120 personnel); it was the Rafale's first Pitch Black, and an Australian KC-30A tanker refuelled IAF Rafales for the first time.
+facts: host Royal Australian Air Force · biennial (every two years) · 20 July–7 August 2026 · IAF at RAAF Base Darwin: 4 Rafale, 2 C-17, 1 IL-78, about 120 personnel · first Rafale participation in Pitch Black · Japan's F-35A also debuted · over 20 air forces · IAF earlier took part in 2018, 2022, 2024 · exercise is about 45 years old
+family: Pitch Black is flown from RAAF Darwin and Tindal in northern Australia (Amberley also used in 2026) · other IAF foreign air drills: Red Flag (USA), Garuda (France), Desert Flag (UAE; asked in 2025), Tarang Shakti (India hosts) · Udara Shakti with Malaysia came right after
+likely: Exercise Pitch Black 2026, in which IAF Rafale aircraft took part, is hosted by the air force of which country? [Ans: Australia]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-July-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf | https://www.defence.gov.au/news-events/releases/2026-08-07/exercise-pitch-black-2026-concludes | https://newsonair.gov.in/exercise-pitch-black-2026-iaf-rafales-arrive-in-australia-for-air-combat-exercise/
+
+### Udara Shakti 2026: IAF with Royal Malaysian Air Force
+when: Aug 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter); exact dates and IAF aircraft type not confirmed
+what: Udara Shakti is a bilateral air exercise between the Indian Air Force and the Royal Malaysian Air Force, held in Malaysia. In 2026 the IAF flew joint missions with Malaysian Su-30MKM and F/A-18 Hornet fighters.
+facts: India–Malaysia air exercise · held in Malaysia · Malaysian aircraft: Su-30MKM, F/A-18 Hornet · came just after Pitch Black 2026
+family: India–Malaysia army exercise is Harimau Shakti (6th edition at Ipoh, Nov 2026) · Malaysia's Su-30MKM is a cousin of India's Su-30MKI
+likely: Udara Shakti 2026 was an air exercise between India and which country? [Ans: Malaysia]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf
+
+### Maitree-XV: India–Thailand army exercise in Surat Thani
+when: Aug 2026
+tier: A
+check: no
+what: Maitree is the yearly India–Thailand army exercise. The 15th edition ran from 18 to 31 August 2026 at Vibhavadi Rangsit Camp, Surat Thani, Thailand. Each side sent 85 soldiers; India's came mainly from the 9 Gorkha Rifles. The focus was counter-insurgency and counter-terror work in jungle and semi-urban areas.
+facts: 15th edition · 18–31 August 2026 · Vibhavadi Rangsit Camp, Surat Thani, Thailand · 85 personnel each side · India: 9 Gorkha Rifles · Thailand: 3rd Battalion, 25th Infantry Brigade, 5th Division · 2025 edition was at Umroi, Meghalaya
+family: India–Thailand IAF HADR drill Siam Bharat 2026 at Agra (Aug) · India–Thailand naval patrol is Indo-Thai CORPAT · 10th Thailand–India Defence Dialogue held in Bangkok on 16 June 2026
+likely: The 15th edition of Exercise Maitree (2026) was held at Surat Thani between India and which country? [Ans: Thailand]
+src: https://newsonair.gov.in/indian-army-contingent-departs-for-thailand-for-joint-military-exercise-maitree-xv/ | https://currentaffairs.adda247.com/india-thailand-joint-military-exercise-maitree-xv-2026/ | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf
+
+### Siam Bharat 2026: India–Thailand air force HADR drill at Agra
+when: Aug 2026
+tier: B
+check: yes – one source only (DRDO newsletter)
+what: HADR means Humanitarian Assistance and Disaster Relief. The Indian Air Force and Royal Thai Air Force held Exercise Siam Bharat 2026 at Air Force Station Agra from 23 to 26 August 2026 under the theme "Together for Humanity". NDRF, NDMA, the National Remote Sensing Centre and the Indian Army also joined.
+facts: IAF + Royal Thai Air Force · Air Force Station Agra · 23–26 August 2026 · theme "Together for Humanity" · HADR exercise · held under the Joint Exercise Matrix 2025–2028
+family: Maitree (India–Thailand army) ran at the same time in Thailand · NDRF = National Disaster Response Force; NDMA = National Disaster Management Authority (chaired by the PM)
+likely: Exercise Siam Bharat 2026, a HADR exercise held at Agra, was between the Indian Air Force and the air force of which country? [Ans: Thailand]
+src: https://drdo.gov.in/drdo/sites/default/files/publication-document/NL_Nov2026.pdf
+
+### India–US Navy EOD exercise at Kochi
+when: Aug 2026
+tier: C
+check: yes – one source only (MP-IDSA newsletter)
+what: EOD means Explosive Ordnance Disposal, the safe finding and destroying of bombs and mines. The Indian Navy–US Navy EOD Exercise 2026 was held at Southern Naval Command, Kochi, from 10 to 14 August 2026.
+facts: Indian Navy + US Navy · Southern Naval Command, Kochi · 10–14 August 2026 · Explosive Ordnance Disposal
+family: Southern Naval Command HQ is Kochi; Western is Mumbai; Eastern is Visakhapatnam · India–US big naval drills: Malabar (with Japan, Australia), Tiger Triumph (tri-service)
+likely: The India–US Navy Explosive Ordnance Disposal (EOD) Exercise 2026 was held at which naval command? [Ans: Southern Naval Command, Kochi]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf
+
+### Yudh Abhyas 2026: 22nd edition at Auli and Mahajan
+when: Sep 2026
+tier: A
+check: no
+what: Yudh Abhyas is the yearly India–US army exercise, begun in 2004. The 22nd edition opened on 15 September 2026 at Auli (Uttarakhand) and Mahajan Field Firing Range (Rajasthan), and ran about two weeks (to around 28 September). About 600 soldiers from each side trained to use Integrated Battle Groups (self-contained brigade-sized fighting groups) in mountain and semi-mountain terrain. The US sent troops of the 11th Airborne Division (Alaska) and the 3rd Multi-Domain Task Force.
+facts: 22nd edition · opened 15 September 2026 · venues Auli (Uttarakhand) and Mahajan Field Firing Range (Rajasthan) · about 600 per side · focus Integrated Battle Groups, drones and counter-drone, long-range fires · US: 11th Airborne Division, 3rd Multi-Domain Task Force · NOT in Alaska (a common wrong option)
+family: 2025 edition (21st) was at Fort Wainwright, Alaska · India–US tri-service HADR exercise is Tiger Triumph · India–US special forces exercise is Vajra Prahar · Auli also hosted Yudh Abhyas 2022
+likely: The 22nd edition of India–US exercise Yudh Abhyas (2026) was held at which places? [Ans: Auli (Uttarakhand) and Mahajan (Rajasthan)]
+src: https://newsonair.gov.in/india-us-joint-military-exercise-yudh-abhyas-begins-at-auli-in-uttarakhand-mahajan-field-firing-range-in-rajasthan/ | https://www.army.mil/article/295425/us_indian_armies_open_exercise_yudh_abhyas_2026 | https://www.gktoday.in/india-us-yudh-abhyas-2026-begins-at-auli-and-mahajan/
+
+### Veer Guardian 2026: Japanese fighters fly in India
+when: Sep 2026
+tier: A
+check: no
+what: Veer Guardian is the bilateral air exercise between the Indian Air Force and the Japan Air Self-Defence Force (JASDF). The 2026 edition was held at Air Force Station Jodhpur from 9 to 22 September 2026. India flew Tejas, Su-30MKI and Rafale; Japan brought F-2A fighters, the first time Japanese fighter aircraft took part in an exercise in India.
+facts: IAF + JASDF · Air Force Station Jodhpur, Rajasthan · 9–22 September 2026 · India: LCA Tejas, Su-30MKI, Rafale · Japan: F-2A · first Japanese fighters in India
+family: India–Japan army exercise Dharma Guardian (asked in 2021 and 2025) · naval exercise JAIMEX (Nov 2026) · Japan's Defence Minister Shinjiro Koizumi visited Delhi on 20 August 2026 · 4th India–Japan 2+2 held in Tokyo on 19 November 2026 · first Veer Guardian was in Japan in 2023 (Hyakuri base)
+likely: Exercise Veer Guardian 2026, held at Jodhpur, was an air exercise between India and which country? [Ans: Japan]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-September-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf | https://newsonair.gov.in/india-japan-conduct-air-exercise-veer-guardian-2026-at-air-force-station-jodhpur/
+
+### Nomadic Elephant 2026: 18th edition at Pithoragarh
+when: Sep 2026
+tier: A
+check: no
+what: Nomadic Elephant is the yearly India–Mongolia army exercise. The 18th edition ran from 21 September to 3 October 2026 at the Foreign Training Node, Pithoragarh, Uttarakhand, with 45 soldiers from each side.
+facts: 18th edition · India–Mongolia · 21 September–3 October 2026 · Foreign Training Node, Pithoragarh, Uttarakhand · 45 personnel each side · venue alternates between India and Mongolia
+family: The 17th edition (2025) was in Ulaanbaatar, Mongolia, and was asked in the 2025 OPSC paper · Indian Army also took part in Khaan Quest 2026 in Mongolia (June–July) · Foreign Training Nodes also at Umroi (Meghalaya) and Chaubatia (Uttarakhand)
+likely: The 18th edition of Exercise Nomadic Elephant (2026), held at Pithoragarh, is between India and which country? [Ans: Mongolia]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-September-2026.pdf
+
+### SLINEX-26: India–Sri Lanka naval exercise at Visakhapatnam
+when: Sep 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: SLINEX (Sri Lanka–India Naval Exercise) is the bilateral naval exercise of the two navies. The 13th edition, SLINEX-26, was held at Visakhapatnam from 17 to 21 September 2026. The exercise series was started in 2005.
+facts: 13th edition · Visakhapatnam · 17–21 September 2026 · started 2005 · India + Sri Lanka navies
+family: India–Sri Lanka army exercise is Mitra Shakti · Rajnath Singh visited Colombo on 9 September 2026 and met President Anura Kumara Dissanayake and PM Harini Amarasuriya; MoUs on upgrading six L70 air defence guns and on National Defence College cooperation
+likely: SLINEX-26, held at Visakhapatnam in September 2026, is a naval exercise between India and which country? [Ans: Sri Lanka]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-September-2026.pdf | https://ddnews.gov.in/en/india-mongolia-joint-military-exercise-nomadic-elephant-2026-commences-in-uttarakhands-pithoragarh/
+
+### AIME-2026: second ASEAN–India Maritime Exercise in the Philippines
+when: Sep 2026
+tier: A
+check: no
+what: The second ASEAN–India Maritime Exercise (AIME-2026) began at Subic Bay, Philippines, on 28 September 2026. INS Sahyadri and INS Kulish took part with navies of ASEAN members. The theme was "Anchored in Trust, United at Sea". 2026 is the ASEAN–India Year of Maritime Cooperation.
+facts: 2nd edition · Subic Bay, Philippines · began 28 September 2026 · Indian ships INS Sahyadri, INS Kulish · theme "Anchored in Trust, United at Sea" · 2026 = ASEAN–India Year of Maritime Cooperation
+family: 1st AIME was in May 2023 (South China Sea, from Singapore) · 13th ADMM-Plus held in the Philippines, Rajnath Singh spoke on 29 October 2026 · ASEAN has 11 members (Timor-Leste joined in 2025) · inaugural ASEAN–India Defence Think Tank Forum at MP-IDSA, 14 October 2026
+likely: The second edition of the ASEAN–India Maritime Exercise (AIME-2026) was held at which place? [Ans: Subic Bay, Philippines]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-September-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf
+
+### Colombo Security Conclave tabletop exercise at Visakhapatnam
+when: Sep 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: The Colombo Security Conclave (CSC) is a regional security group of Indian Ocean countries. A three-day Table Top Exercise (a paper and map war-game, not with real ships) under the CSC was held at Eastern Naval Command, Visakhapatnam, in September 2026 (reported on 11 September). It practised a joint response to illegal activity at sea, in line with India's MAHASAGAR vision.
+facts: Colombo Security Conclave · Table Top Exercise · Eastern Naval Command, Visakhapatnam · September 2026 · theme: illicit maritime activities in the Indian Ocean Region
+family: CSC members: India, Sri Lanka, Maldives, Mauritius, Bangladesh (Seychelles observer); secretariat in Colombo · MAHASAGAR = Mutual and Holistic Advancement for Security and Growth Across Regions (announced 2025, successor to SAGAR)
+likely: A Table Top Exercise of which regional grouping was held at Visakhapatnam in September 2026? [Ans: Colombo Security Conclave]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-September-2026.pdf
+
+### QUAD-at-Sea Ship Observer Mission: ICGS Shaunak sails to Perth
+when: Sep 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: Indian Coast Guard Ship Shaunak sailed from Chennai to Perth, Australia, on 25 September 2026 for the QUAD-at-Sea Ship Observer Mission. Coast guard officers of the four Quad countries (India, Australia, Japan, USA) sail together to learn from each other. It followed the Quad Foreign Ministers' Joint Statement of 26 May 2026.
+facts: ICGS Shaunak · Chennai to Perth · 25 September 2026 · Quad = India, Australia, Japan, USA · follows Quad Foreign Ministers' statement of 26 May 2026
+family: The first Quad-at-Sea Ship Observer Mission was in 2025 aboard a US Coast Guard cutter going to Guam · Malabar 2026 (Nov) had all four Quad navies
+likely: ICGS Shaunak sailed to Perth in September 2026 as part of which mission? [Ans: QUAD-at-Sea Ship Observer Mission]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-September-2026.pdf
+
+### KAZIND-2026: India–Kazakhstan exercise at Oskemen
+when: Sep–Oct 2026
+tier: B
+check: yes – one source only; edition number and dates not confirmed (opening ceremony reported 30 September 2026)
+what: KAZIND is the India–Kazakhstan army exercise. KAZIND-2026 opened at Oskemen in East Kazakhstan around 29 September 2026. It trained for counter-terror operations under a UN mandate in semi-urban and mountain areas, with drones, counter-drone and special heliborne drills.
+facts: India + Kazakhstan · venue Oskemen, Kazakhstan · opened late September 2026 · Indian contingent commander Col Arun Dev Singh Jamwal · UN-mandate counter-terror theme
+family: India's other Central Asia drills: Dustlik (Uzbekistan; 2026 edition held in Uzbekistan, not Pune), Khanjar (Kyrgyzstan) · Kazakhstan capital Astana
+likely: Exercise KAZIND-2026 was held at Oskemen between India and which country? [Ans: Kazakhstan]
+src: https://newsable.asianetnews.com/world/kazind-2026-india-kazakhstan-joint-military-exercise-begins-articleshow-sk9rtzv
+
+### Varuna 2026 and Konkan-26: INS Trishul in Europe
+when: Sep–Oct 2026
+tier: A
+check: no
+what: INS Trishul, a stealth frigate, was deployed to Europe from 22 September to 28 October 2026. At Toulon it took part in the 24th edition of Varuna, the India–France naval exercise. It then did Exercise Konkan-26 with Britain's Royal Navy off Plymouth (8–15 October) and called at Valencia (Spain), Lisbon (Portugal) and Civitavecchia (Italy), where it held a PASSEX (a short passing exercise) with the Italian Navy.
+facts: Varuna = India–France navy, 24th edition, Toulon, from 22 September 2026 · Konkan-26 = India–UK navy, off Plymouth, 8–15 October 2026 · ship INS Trishul · port calls Valencia, Lisbon, Civitavecchia
+family: Varuna began in 1993 (named Varuna since 2001) · India–France army exercise Shakti, air exercise Garuda · India–UK army exercise Ajeya Warrior · Indian Navy ships buy French Rafale-M (2025 deal for 26 jets)
+likely: Exercise Varuna, whose 24th edition was held off Toulon in 2026, is a naval exercise between India and which country? [Ans: France]
+src: https://en.wikipedia.org/wiki/Varuna_(naval_exercise) | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf | https://ddnews.gov.in/en/ins-sahyadri-kulish-conclude-participation-in-asean-india-maritime-exercise-2026/
+
+### Tarang Shakti 2026: IAF hosts second edition at Jodhpur
+when: Sep–Oct 2026
+tier: A
+check: no
+what: Tarang Shakti is the biggest multinational air exercise hosted by the Indian Air Force. The second edition ran from 26 September to 12 October 2026 at Jodhpur, Rajasthan, under the theme "Power in Partnership". Seven foreign air forces flew with the IAF and 32 countries sent observers. US F-35 stealth fighters took part for the first time.
+facts: 2nd edition · Jodhpur · 26 September–12 October 2026 · theme "Power in Partnership" · 7 foreign air forces flew (8 flying nations counting India): USA (6 F-35s, KC-135), France (4 Rafales, A330 MRTT, A400M), UAE (6 F-16s), Australia (C-130J), Bangladesh (C-130J), Germany, Sri Lanka · 32 observer nations · about 80 aircraft
+family: 1st Tarang Shakti was in 2024 (Sulur, Tamil Nadu, and Jodhpur) · Rajnath Singh addressed participants on 10 October 2026 · 94th Air Force Day was on 8 October 2026 at Hindan
+likely: Which of the following countries' air forces took part in Exercise Tarang Shakti 2026 with aircraft? (options mixing USA, France, UAE, Japan) [Ans: USA, France and UAE; Japan was not a flying participant]
+src: https://en.wikipedia.org/wiki/Exercise_Tarang_Shakti | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf | https://newsable.asianetnews.com/world/exercise-tarang-shakti-2026-begins-in-jodhpur-with-foreign-allies-articleshow-ozdlh5n | https://www.outlookindia.com/national/tarang-shakti-2026-iaf-to-exercise-with-f-35s-for-first-time-10-air-chiefs-to-attend
+
+### SAREX-2026: Coast Guard search and rescue exercise off Paradip
+when: Oct 2026
+tier: A
+check: no
+what: SAREX is the Indian Coast Guard's National Maritime Search and Rescue Exercise. The 12th edition, SAREX-2026, was opened by Minister of State for Defence Sanjay Seth on 7 October 2026, and the sea exercise was held on 8 October about 45 km off Paradip, Odisha, the first time it was held off the Odisha coast. It was held under the National Maritime Search and Rescue Board (NMSARB). 32 observers from 30 foreign countries watched it.
+facts: organiser Indian Coast Guard · 12th edition · off Paradip, Odisha (first time off Odisha) · inaugurated 7 October 2026 by Raksha Rajya Mantri Sanjay Seth; sea exercise 8 October · under National Maritime Search and Rescue Board · 32 observers from 30 countries · theme "Leveraging Technology to Strengthen SAR Preparedness and Maritime Safety"
+family: Indian Coast Guard chairs NMSARB; DG of ICG is the National SAR coordinator · SAREX-2024 was held off Kochi · Paradip port is in Jagatsinghpur district, Odisha · Coast Guard set up 1977 (Act 1978), under Ministry of Defence
+likely: The multinational Search and Rescue Exercise SAREX-2026 of the Indian Coast Guard was held off which port? [Ans: Paradip, Odisha]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf | https://www.orissapost.com/?p=899928
+
+### Mountain Guardian 2026: India–UAE army exercise at Chaubatia
+when: Oct 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter); whether this is the first edition under this name is not confirmed
+what: The India–UAE Joint Military Exercise Mountain Guardian 2026 was held from 5 to 18 October 2026 at Chaubatia, Uttarakhand (a Foreign Training Node in the Kumaon hills).
+facts: India + UAE armies · Chaubatia, Uttarakhand · 5–18 October 2026
+family: Earlier India–UAE army exercise was called Desert Cyclone · India–UAE air exercise Desert Knight; IAF took part in UAE's Desert Flag-10 (asked in 2025) · India–UAE Strategic Defence Partnership Framework signed May 2026; 14th JDCC met in Abu Dhabi on 26 November 2026
+likely: Exercise Mountain Guardian 2026, held at Chaubatia, was between the armies of India and which country? [Ans: UAE]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf
+
+### INDRA 2026 and India–Korea drill: INS Sahyadri in the Pacific
+when: Oct 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: INS Sahyadri, a guided-missile stealth frigate, reached Vladivostok on 10 October 2026 and took part in INDRA 2026 with the Russian Navy from 13 to 18 October. It then reached Busan on 26 October for an India–Republic of Korea naval exercise with ROKS Munmu the Great.
+facts: INDRA = India–Russia exercise · INDRA 2026 at Vladivostok, 13–18 October 2026 · ship INS Sahyadri · India–South Korea drill at Busan with ROKS Munmu the Great (from 26 October)
+family: INDRA started in 2003 · Sahyadri also took part in AIME-2026 (Philippines), Malabar 2026 (Japan) and JAIMEX 2026 · COAS Gen Dhiraj Seth visited Russia 16–18 September 2026
+likely: The India–Russia naval exercise INDRA 2026 was held at which port? [Ans: Vladivostok]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf
+
+### IBSAMAR IX: India–Brazil–South Africa naval exercise
+when: Oct 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter); venue and dates not found
+what: IBSAMAR is the naval exercise of the IBSA group (India, Brazil, South Africa). INS Tarkash, a stealth frigate, took part in the ninth edition (IBSAMAR IX) in 2026 after visiting Mombasa, Kenya, on 29 September. It later visited Port Louis, Mauritius, on 30 October for the 192nd Aapravasi Diwas.
+facts: IBSAMAR = India–Brazil–South Africa Maritime exercise · 9th edition, 2026 · Indian ship INS Tarkash · Mombasa visit 29 September · Port Louis 30 October 2026 (192nd Aapravasi Diwas)
+family: IBSA Dialogue Forum formed by the Brasilia Declaration, 2003 · first IBSAMAR 2008 · IBSAMAR is usually held off South Africa (Simon's Town) · Aapravasi Diwas marks arrival of Indian indentured labourers in Mauritius (2 November 1834)
+likely: IBSAMAR, whose ninth edition took place in 2026, is a maritime exercise among which countries? [Ans: India, Brazil and South Africa]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf
+
+### AUSTRAHIND 2026: fifth edition at Thiruvananthapuram
+when: Oct–Nov 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: AUSTRAHIND is the India–Australia army exercise. The fifth edition was held at Thiruvananthapuram, Kerala, from 19 October to 1 November 2026.
+facts: 5th edition · India + Australia armies · Thiruvananthapuram, Kerala · 19 October–1 November 2026
+family: 2nd India–Australia Defence Ministers' Dialogue held in New Delhi on 1 June 2026 (Rajnath Singh and Richard Marles) · India–Australia navy exercise AUSINDEX · Pitch Black is Australia's air exercise
+likely: The fifth edition of AUSTRAHIND (2026) was held at Thiruvananthapuram between India and which country? [Ans: Australia]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf
+
+### SIMBEX-2026: 33rd edition at Visakhapatnam
+when: Oct 2026
+tier: A
+check: no
+what: SIMBEX (Singapore–India Maritime Bilateral Exercise) is one of India's oldest naval exercises. India hosted the 33rd edition from 21 to 26 October 2026. The harbour phase was at Visakhapatnam and the sea phase in the Bay of Bengal. India sent INS Nilgiri and INS Kamorta; Singapore sent RSS Supreme.
+facts: 33rd edition · 21–26 October 2026 · Visakhapatnam and Bay of Bengal · India: INS Nilgiri, INS Kamorta, P-8I, Do-228, Hawk, MH-60R · Singapore: RSS Supreme with SH-70B helicopter
+family: SIMBEX began in 1994 · INS Kulish called at Tuas, Singapore on 6 October 2026 · India–Singapore army exercise is Agni Warrior
+likely: The 33rd edition of SIMBEX was held in October 2026 between India and which country? [Ans: Singapore]
+src: https://en.wikipedia.org/wiki/SIMBEX | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf
+
+### BIMSTEC Maritime Security Exercise: first edition
+when: Oct–Nov 2026
+tier: A
+check: no
+what: The first-ever BIMSTEC Maritime Security Exercise ran from 30 October to 3 November 2026 under the Andaman and Nicobar Command, with its sea phase off Sri Vijaya Puram (the new name of Port Blair). Prime Minister Modi had announced it at the 6th BIMSTEC Summit in Thailand. All seven BIMSTEC members were invited; naval ships from India, Myanmar and Sri Lanka took part in the harbour and sea phases.
+facts: inaugural (1st) edition · 30 October–3 November 2026 · Andaman and Nicobar Command · sea phase off Sri Vijaya Puram, 2–3 November · announced at the 6th BIMSTEC Summit (Thailand) · BIMSTEC = Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka, Thailand · ships: India, Myanmar, Sri Lanka
+family: BIMSTEC formed 1997 (Bangkok Declaration); secretariat Dhaka · Andaman and Nicobar Command (2001) is India's only tri-service theatre command · Port Blair renamed Sri Vijaya Puram in 2024 · BIMSTEC Youth Summit 2025 was asked in the 2025 paper
+likely: The first BIMSTEC Maritime Security Exercise (2026) concluded at which place? [Ans: Sri Vijaya Puram (Port Blair)]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf | https://newsonair.gov.in/india-hosts-bimstec-maritime-security-exercise-in-andaman-and-nicobar-islands/
+
+### Tiger Triumph 2026: India–US tri-service HADR drill
+when: Oct–Nov 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: Tiger Triumph is the India–US tri-service (army, navy, air force) exercise for disaster relief. The fifth edition ran from 31 October to 5 November 2026 and ended at Visakhapatnam. It had a staff exercise and a tabletop exercise focused on joint amphibious (sea-to-land) operations.
+facts: 5th edition · India–US · tri-service HADR · 31 October–5 November 2026 · Visakhapatnam · STAFFEX + TTX · amphibious focus
+family: First Tiger Triumph was in 2019 · India–US army: Yudh Abhyas; special forces: Vajra Prahar; navy: Malabar (with Japan, Australia)
+likely: Tiger Triumph 2026, a tri-service HADR exercise, was held between India and which country? [Ans: USA]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf
+
+### Malabar 2026: 29th edition off Japan
+when: Nov 2026
+tier: A
+check: no
+what: Malabar is the naval exercise of the four Quad navies: India, the USA, Japan and Australia. The 29th edition ran from 5 to 12 November 2026, hosted by Japan, with the harbour phase at Yokosuka. India sent INS Sahyadri. Japan sent JS Ise and JS Mogami and a submarine; Australia sent HMAS Stuart; P-8A and P-1 patrol aircraft flew.
+facts: 29th edition · 5–12 November 2026 · host Japan (Yokosuka, Honshu) · India: INS Sahyadri · Japan: JS Ise, JS Mogami, submarine · Australia: HMAS Stuart · USA also took part · four countries only
+family: Malabar began in 1992 as India–US drill; Japan permanent member from 2015; Australia rejoined 2020 · 2025 edition (28th) was hosted at Guam · Sahyadri then did JAIMEX with JS Ise on 13–14 November
+likely: Which country hosted Exercise Malabar 2026? [Ans: Japan]
+src: https://en.wikipedia.org/wiki/Exercise_Malabar | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf
+
+### JAIMEX 2026: India–Japan naval exercise
+when: Nov 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: JAIMEX is the Japan–India Maritime Exercise. In 2026 INS Sahyadri sailed with the Japanese helicopter carrier-destroyer JS Ise on 13–14 November, right after Malabar, doing tactical moves, signal drills and cross-deck helicopter landings.
+facts: Japan–India Maritime Exercise · 13–14 November 2026 · INS Sahyadri with JS Ise · cross-deck landings
+family: JAIMEX started 2012 (as JIMEX) · Rajnath Singh visited Yokosuka naval base on 18 November 2026 and toured the Mogami-class frigate JS Natori · Veer Guardian (air), Dharma Guardian (army)
+likely: JAIMEX 2026 was a naval exercise between India and which country? [Ans: Japan]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf
+
+### Rahat Mitra: first India–Myanmar tri-service HADR exercise
+when: Nov 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: India and Myanmar held their first-ever bilateral tri-service HADR exercise, named RAHAT MITRA, at Chennai on 5 November 2026. More than 300 personnel from both countries' armed forces took part. The 8th India–Myanmar Naval Exercise (IMNEX-26) followed at Visakhapatnam from 10 to 14 November 2026.
+facts: Rahat Mitra = maiden India–Myanmar tri-service HADR exercise · Chennai · 5 November 2026 · over 300 personnel · IMNEX-26 = 8th edition, Visakhapatnam, 10–14 November 2026
+family: "Rahat" means relief · India's 2025 Myanmar earthquake help was Operation Brahma · Myanmar is the only ASEAN country sharing a land border with India
+likely: RAHAT MITRA, the first bilateral tri-service HADR exercise held at Chennai in November 2026, was between India and which country? [Ans: Myanmar]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf
+
+### Naseem Al Bahr 2026: India–Oman naval exercise
+when: Nov 2026
+tier: C
+check: yes – one source only (MP-IDSA newsletter); exact dates and venue not found
+what: Naseem Al Bahr ("Sea Breeze") is the bilateral naval exercise of the Indian Navy and the Royal Navy of Oman. Its 15th edition was held in 2026. INS Surat sailed with the Omani ship Al-Mu'azzar for boarding drills (VBSS: visit, board, search and seizure).
+facts: 15th edition · India + Oman · INS Surat and Al-Mu'azzar · harbour phase on bomb disposal, mine countermeasures, hydrography
+family: India–Oman army exercise Al Najah; air exercise Eastern Bridge · Indian Navy uses Duqm port in Oman
+likely: Exercise Naseem Al Bahr is a naval exercise between India and which country? [Ans: Oman]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf
+
+### Sahayata Setu: IAF multinational HADR exercise at Jamnagar
+when: Nov 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter); participating countries not found
+what: The Indian Air Force hosted Exercise SAHAYATA SETU, a multinational HADR (disaster relief) exercise, at Air Force Station Jamnagar, Gujarat, from 17 to 19 November 2026.
+facts: host IAF · Air Force Station Jamnagar, Gujarat · 17–19 November 2026 · multinational HADR
+family: "Sahayata Setu" means bridge of help · other IAF-hosted multinational exercise: Tarang Shakti (Jodhpur, Sept–Oct 2026)
+likely: Exercise Sahayata Setu (November 2026), a multinational HADR exercise of the IAF, was held at which air base? [Ans: Jamnagar]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf
+
+### Harimau Shakti-VI: India–Malaysia army exercise at Ipoh
+when: Nov 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: Harimau Shakti ("Tiger Strength") is the India–Malaysia army exercise. Its sixth edition was held at Ipoh, Malaysia, from 19 to 30 November 2026, practising sub-conventional (counter-insurgency) operations under a Chapter VII UN mandate.
+facts: 6th edition · India + Malaysia · Ipoh, Malaysia · 19–30 November 2026 · Chapter VII UN mandate theme
+family: Harimau = tiger in Malay · 12th India–Malaysia Sub-Committee on Military Cooperation met in New Delhi on 1 July 2026 · IAF–RMAF air exercise Udara Shakti 2026
+likely: Harimau Shakti-VI (2026), held at Ipoh, was between India and which country? [Ans: Malaysia]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf
+
+### Suryakiran 2026: 20th India–Nepal exercise at Saljhandi
+when: Nov–Dec 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: Suryakiran is the India–Nepal army exercise. The 20th edition began on 25 November 2026 at the Nepal Army Battle School, Saljhandi, Nepal, and runs to 8 December. It trains for counter-insurgency and counter-terror operations.
+facts: 20th edition · India + Nepal · Nepal Army Battle School, Saljhandi (Nepal) · 25 November–8 December 2026
+family: COAS Gen Dhiraj Seth visited Nepal 17–19 August 2026 and was made Honorary General of the Nepali Army by President Ram Chandra Paudel (a tradition between the two armies)
+likely: The 20th edition of Exercise Suryakiran (2026) is a joint exercise between India and which country? [Ans: Nepal]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf
+
+### Garuda Shakti 2026: 11th India–Indonesia special forces exercise
+when: Oct–Nov 2026
+tier: A
+check: no
+what: Garuda Shakti is the joint exercise of the special forces of India and Indonesia. The 11th edition was held at Banyuwangi, East Java, Indonesia, from 27 October 2026 and closed on 5 November 2026. India sent soldiers of the Parachute Regiment (Special Forces); they trained with Indonesian Special Forces in jungle operations, helicopter-borne assault, combat tracking and drone surveillance, ending with a 48-hour validation exercise.
+facts: 11th edition · India + Indonesia · special forces · Banyuwangi, East Java, Indonesia · 27 October–5 November 2026 · Indian unit: Parachute Regiment (Special Forces) · jungle warfare, heliborne assault, drones · 48-hour validation exercise
+family: Garuda is the mythical eagle on Indonesia's national emblem · do not confuse with Exercise Garuda, the India–France air exercise · India–Indonesia navy exercise is Samudra Shakti; the two navies also run a coordinated patrol (CORPAT) · Indonesia's President Prabowo Subianto was chief guest at Republic Day 2025
+likely: Exercise Garuda Shakti 2026, held at Banyuwangi, is a special forces exercise between India and which country? [Ans: Indonesia]
+src: https://newsonair.gov.in/indian-and-indonesian-special-forces-begin-garuda-shakti-2026-validation-exercise-in-east-java/ | https://www.newkerala.com/news/a/india-indonesia-joint-special-forces-exercise-garuda-shakti-2026-918.htm
+
+### Mitra Shakti-XII: India–Sri Lanka army exercise at Maduru Oya
+when: Nov 2026
+tier: A
+check: no
+what: Mitra Shakti ("friendship strength") is the yearly India–Sri Lanka army exercise. The 12th edition was held at the Army Training School, Maduru Oya, Sri Lanka, from 13 to 26 November 2026. About 170 Indian soldiers, mainly from the Rajputana Rifles, trained with the Sri Lankan Army in counter-terrorism operations in a semi-urban setting under a United Nations mandate.
+facts: 12th edition · India + Sri Lanka · Army Training School, Maduru Oya, Sri Lanka · 13–26 November 2026 · about 170 Indian personnel, mainly Rajputana Rifles · counter-terrorism, semi-urban, UN mandate
+family: 11th edition (2025) was at Belagavi, Karnataka, 10–23 November 2025 · India–Sri Lanka naval exercise is SLINEX (SLINEX-26 at Visakhapatnam) · Rajnath Singh visited Colombo on 9 September 2026
+likely: The 12th edition of Exercise Mitra Shakti (2026), held at Maduru Oya, is between India and which country? [Ans: Sri Lanka]
+src: https://newsonair.gov.in/india-sri-lanka-military-exercise-mitra-shakti-concludes/ | https://newswire.lk/2026/11/26/india-sri-lanka-bilateral-military-exercise-mitra-shakti-xii-concludes
+
+## Missiles and tests
+
+### Multi-layered ballistic missile defence and NASM-MR maiden test
+when: Jun 2026
+tier: A
+check: no
+what: DRDO demonstrated a multi-layered ballistic missile defence (BMD) system on 10–11 June 2026, with flight tests of its AD-1 and AD-2 interceptors against long-range ballistic missile targets (announced by the Defence Ministry on 13 June). In the same campaign it carried out the maiden flight test of the Naval Anti-Ship Missile–Medium Range (NASM-MR), fired from a land-based truck launcher. Multi-layered means interceptors at different heights, so a missile missed by one layer can be hit by the next. The test site was not stated in the releases.
+facts: DRDO · 10–11 June 2026 (announced 13 June) · multi-layered BMD against long-range ballistic missiles · AD-1 and AD-2 interceptors · maiden test of NASM-MR (Naval Anti-Ship Missile–Medium Range), range reported about 300 km
+family: India's two-tier BMD has PAD/PDV (outside atmosphere) and AAD (inside atmosphere) interceptors · NASM-SR (short range) was first tested in 2022 from a Navy Sea King helicopter · Kusha long-range SAM tested 23 July 2026
+likely: The maiden flight test of NASM-MR was carried out in June 2026. What does NASM-MR stand for? [Ans: Naval Anti-Ship Missile–Medium Range]
+src: https://telanganatoday.com/drdo-successfully-tests-multi-layered-missile-defence-system-and-naval-anti-ship-missile | https://newsable.asianetnews.com/india/drdo-successfully-tests-multilayered-ballistic-missile-defence-system-articleshow-i7xc46n | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf | https://www.navalnews.com/naval-news/2026/06/india-conducts-spate-of-tests-for-anti-ship-land-attack-bmd-and-hypersonic-ground-attack-missiles/
+
+### RudraM-II air-to-surface missile flight tests
+when: Jun 2026
+tier: B
+check: yes – exact date, aircraft and range not confirmed (one newsletter source)
+what: DRDO and the IAF carried out successful flight tests of RudraM-II, an air-to-surface missile fired from an aircraft. Research Centre Imarat (RCI), Hyderabad, was the lead lab, with DRDL, HEMRL, ARDE and ITR.
+facts: RudraM-II · air-to-surface missile · DRDO + IAF · nodal lab Research Centre Imarat (RCI), Hyderabad · partner labs DRDL, HEMRL, ARDE, ITR
+family: RudraM-I is India's first anti-radiation missile (hits enemy radars), first tested 2020 from Su-30MKI · RudraM-II was first tested in May 2024 from a Su-30MKI; reported range about 300+ km (check) · RCI is part of Dr APJ Abdul Kalam Missile Complex, Hyderabad
+likely: RudraM-II, flight-tested in 2026, is which type of missile? [Ans: air-to-surface missile]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf | https://www.airforce-technology.com/news/drdo-iaf-rudram-missile/
+
+### Long Range Land Attack Cruise Missile (LRLACM) test
+when: Jun 2026
+tier: A
+check: no
+what: DRDO conducted a successful flight test of the Long Range Land Attack Cruise Missile (LRLACM) on 15 June 2026 from Dr APJ Abdul Kalam Island, Odisha. A cruise missile flies low like a small jet plane all the way to its target, unlike a ballistic missile that arcs high. The nodal lab is the Aeronautical Development Establishment (ADE), Bengaluru. All mission objectives were met, tracked by the Integrated Test Range, Chandipur.
+facts: LRLACM · DRDO · 15 June 2026 · Dr APJ Abdul Kalam Island, Odisha · land-attack cruise missile · nodal lab Aeronautical Development Establishment (ADE), Bengaluru · range not officially stated; media report about 1,000 km
+family: LRLACM grew out of the Nirbhay cruise missile · first LRLACM test was in November 2024 from ITR Chandipur · Abdul Kalam Island (old name Wheeler Island) is off Bhadrak district, Odisha · BrahMos is a supersonic cruise missile (India–Russia)
+likely: The Long Range Land Attack Cruise Missile (LRLACM) tested in June 2026 was developed by which organisation? [Ans: DRDO]
+src: https://newsonair.gov.in/drdo-successfully-conducts-flight-test-of-indigenously-developed-long-range-land-attack-cruise-missile/ | https://en.wikipedia.org/wiki/2026_in_India | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf | https://ddindia.co.in/2026/06/drdo-conducts-flight-test-of-long-range-land-attack-cruise-missile/
+
+### Pinaka Long Range Guided Rocket tested at Chandipur
+when: Jul 2026
+tier: A
+check: no
+what: DRDO flight-tested the Pinaka Long Range Guided Rocket (LRGR) at the Integrated Test Range (ITR), Chandipur, Odisha, on 8 July 2026. It was tested for a user-set minimum range of 60 km and hit the target precisely; its maximum range of 120 km had been proved in the maiden test at Chandipur on 29 December 2025, so it can now hit targets from 60 to 120 km. It was fired from the in-service Pinaka launcher, so one launcher can fire Pinaka rockets of different ranges.
+facts: Pinaka LRGR (LRGR-120) · 8 July 2026 · ITR Chandipur, Odisha · 60 km minimum-range test · maiden 120 km test 29 December 2025 · range band 60–120 km · designed by ARDE Pune with HEMRL Pune, DRDL and RCI Hyderabad · fired from existing Pinaka launcher
+family: Pinaka is a multi-barrel rocket launcher named after Lord Shiva's bow; used in the Kargil war · ARDE = Armament Research and Development Establishment · ITR Chandipur is in Balasore district, Odisha · Armenia is a major Pinaka buyer
+likely: The Pinaka Long Range Guided Rocket was flight-tested on 8 July 2026 at which test range? [Ans: Integrated Test Range, Chandipur (Odisha)]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-July-2026.pdf | https://drdo.gov.in/drdo/sites/default/files/publication-document/NL_Aug2026.pdf | https://www.newsonair.gov.in/india-successfully-conducts-maiden-flight-test-of-120-km-range-pinaka-rocket-at-chandipur-in-odisha
+
+### Kusha long-range surface-to-air missile: maiden test
+when: Jul 2026
+tier: A
+check: no
+what: DRDO conducted the maiden flight test of Kusha, India's own long-range surface-to-air missile (LRSAM), on 23 July 2026 from Dr APJ Abdul Kalam Island, Odisha. It hit an electronic target that copied a fast, high-flying threat; reports say the kill came beyond 142 km. Kusha is meant to shoot down fighters, cruise missiles, drones and large aircraft, and is often called India's answer to Russia's S-400.
+facts: Kusha (Project Kusha) · long-range SAM · maiden test 23 July 2026 · Dr APJ Abdul Kalam Island, Odisha (Launch Complex IV) · lead lab DRDL Hyderabad; BEL radars · interceptors M1 (about 150 km), M2 (about 250 km), M3 (about 350–400 km) · Raksha Mantri: capability held by only a handful of nations
+family: Indian air defence layers: Akash (about 25–30 km), MRSAM (about 70–100 km, with Israel), S-400 Sudarshan Chakra (Russia, 400 km), Kusha (indigenous long range) · Akash Teer air defence network was praised after Operation Sindoor
+likely: 'Kusha', which had its maiden flight test in July 2026, is which type of missile? [Ans: long-range surface-to-air missile]
+src: https://newsonair.gov.in/drdo-successfully-conducts-maiden-flight-test-of-long-range-surface-to-air-missile-kusha/ | https://drdo.gov.in/drdo/sites/default/files/publication-document/NL_Sep2026.pdf | https://en.wikipedia.org/wiki/Project_Kusha
+
+### India's first 350 kg thrust expendable turbojet engine
+when: Jul 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter); test date not found
+what: DRDO developed India's first indigenous expendable turbojet engine in the 350 kg thrust class. An expendable engine is a small jet engine meant for one flight only, as in a missile or loitering drone. It was designed by the Gas Turbine Research Establishment (GTRE) and made and assembled by Azad Engineering, Hyderabad.
+facts: 350 kg thrust class · expendable turbojet · designer GTRE, Bengaluru · manufacturer Azad Engineering, Hyderabad · for future long-range cruise missiles and loitering munitions
+family: GTRE also developed the Kaveri engine · Small Turbo Fan Engine (Manik) powers Nirbhay/LRLACM · loitering munition = drone that circles and then dives onto a target (kamikaze drone)
+likely: Which DRDO laboratory designed India's first indigenous 350 kg thrust class expendable turbojet engine? [Ans: Gas Turbine Research Establishment (GTRE)]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-July-2026.pdf
+
+### Agni-4 ballistic missile test-fired from Chandipur
+when: Aug 2026
+tier: A
+check: no
+what: India test-fired the Agni-4 ballistic missile from the Integrated Test Range, Chandipur, Odisha, on 6 August 2026. It was a training (readiness) launch by the Strategic Forces Command, which handles India's nuclear-capable missiles. Agni-4 has a range of about 4,000 km and runs on solid fuel.
+facts: Agni-4 · 6 August 2026 · ITR Chandipur, Odisha · the 2026 Defence Ministry statement calls it a "Medium Range Ballistic Missile" (the 2024 statement said "Intermediate Range"); answer by range in an exam · Strategic Forces Command · range about 4,000 km · solid fuel, two-stage · developer DRDO; made by BDL · nuclear-capable
+family: Agni family: Agni-1 (700 km), Agni-2 (2,000 km), Agni-3 (3,000 km), Agni-4 (4,000 km), Agni-5 (5,000 km+, MIRV test Mission Divyastra 2024), Agni-Prime (1,000–2,000 km) · Strategic Forces Command set up 2003 under the Nuclear Command Authority
+likely: Agni-4, test-fired on 6 August 2026, has a range of about? [Ans: 4,000 km]
+src: https://en.wikipedia.org/wiki/Agni-IV | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf | https://newsonair.gov.in/india-successfully-test-fires-medium-range-agni-4-ballistic-missile-in-odisha/
+
+### High-Altitude Platform (HAPS) flight trial at Sheopur
+when: Oct 2026
+tier: A
+check: no
+what: A High-Altitude Platform is a lighter-than-air airship that floats in the stratosphere at about 20 km and acts like a cheap "pseudo-satellite" for watching and listening. DRDO's ADRDE, Agra, flew its indigenous HAP from the trial site at Sheopur, Madhya Pradesh, on 4 October 2026 (announced 6 October) with the IAF and civil aviation bodies. It climbed to 21 km and, by the Defence Ministry release, stayed at 20 km for more than 30 minutes, sending live video and data, before being brought down and recovered.
+facts: developer Aerial Delivery Research and Development Establishment (ADRDE), Agra · flight 4 October 2026, announced 6 October · Sheopur, Madhya Pradesh · peak about 21 km · more than 30 minutes at 20 km (Defence Ministry; DRDO newsletter says over 50 minutes above 20 km) · payloads planned: ELINT, COMINT, electro-optical · earlier Stratospheric Airship maiden flight: 3 May 2025, Sheopur, about 17 km, 62 minutes
+family: DAC on 3 July 2026 approved Fixed-Wing High Altitude Pseudo Satellites (FW-HAPS) for the IAF · Sheopur district has Kuno National Park (cheetahs) · stratosphere starts at about 10–15 km
+likely: DRDO's High-Altitude Platform flown in October 2026 was developed by which laboratory? [Ans: ADRDE, Agra]
+src: https://drdo.gov.in/drdo/sites/default/files/publication-document/NL_Nov2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf | https://www.thehansindia.com/business/drdo-successfully-tests-indigenous-high-altitude-airship-at-21-km-1129582 | https://newsonair.gov.in/drdo-successfully-conducts-flight-trial-of-indigenously-developed-high-altitude-platform/
+
+### Advanced High-Altitude Parachute: first live jump at Nyoma
+when: Oct 2026
+tier: B
+check: yes – exact date of the jump not found
+what: DRDO carried out the first live jump of its Advanced High-Altitude Parachute (AHAP) at the Nyoma (Mudh) drop zone in Ladakh, one of the world's highest drop zones, at about 16,000 feet. AHAP is a static-line parachute (it opens automatically by a line tied to the aircraft) for dropping many paratroopers at once. Separately, the Military Combat Parachute System (MCPS) was jumped from 22,000 feet and landed at Nyoma.
+facts: AHAP · developer ADRDE, Agra · made by OPF Kanpur (Gliders India Ltd) · first live jump at Nyoma (Mudh DZ), Ladakh · about 16,000 ft · works up to 18,000 ft · MCPS jump from 22,000 ft, opened at 20,000 ft, landed at 13,700 ft
+family: Nyoma has India's highest airfield project (Mudh–Nyoma) close to the LAC · ADRDE also made the HAP airship · Gliders India Ltd is one of the seven new DPSUs formed from the Ordnance Factory Board in 2021
+likely: DRDO's Advanced High-Altitude Parachute had its first live jump in 2026 at which drop zone? [Ans: Nyoma (Mudh), Ladakh]
+src: https://drdo.gov.in/drdo/sites/default/files/publication-document/NL_Nov2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf
+
+### Indigenous AIP system for submarines reaches key milestone
+when: Oct 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: AIP (Air Independent Propulsion) lets a diesel submarine stay underwater for many days without surfacing to charge batteries. The "Setting to Work Phase-2" of DRDO's indigenous AIP Energy Module, developed by the Naval Materials Research Laboratory (NMRL), began on 24 October 2026 at L&T's AM Naik Heavy Engineering Complex, Hazira, Gujarat.
+facts: AIP = Air Independent Propulsion · developer NMRL (Ambernath, Maharashtra) · STW-2 phase started 24 October 2026 · at L&T Hazira, Gujarat · fuel-cell based
+family: DRDO's AIP is to be fitted to the Kalvari-class (Scorpene) submarines during refits · Kalvari class is built by MDL under Project 75 · Project 75I is for six new AIP submarines
+likely: India's indigenous Air Independent Propulsion (AIP) system for submarines is developed by which DRDO laboratory? [Ans: Naval Materials Research Laboratory (NMRL)]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf
+
+### Pralay quasi-ballistic missile user trial
+when: Nov 2026
+tier: A
+check: no
+what: DRDO successfully flight-tested Pralay, an indigenous quasi-ballistic surface-to-surface missile, off the Odisha coast on 5 November 2026. A quasi-ballistic missile flies a low, flat path and can change direction, so it is hard to shoot down. The missile hit simulated targets at 500 km as part of a user trial; the Ministry said induction will follow soon.
+facts: Pralay · 5 November 2026 · ITR Chandipur, Odisha (Launch Complex-III) · quasi-ballistic, surface-to-surface, short-range · range 150–500 km · payload 500–1,000 kg · lead lab RCI Hyderabad; BEL and BDL production partners · road-mobile, canisterised
+family: Pralay type and range were asked in the 2025 OPSC paper · Pralay is for the Army and IAF, with Prahaar (150 km) and BrahMos · China's Dongfeng-12 and Russia's Iskander are similar
+likely: Pralay, tested on 5 November 2026, is which type of missile? [Ans: quasi-ballistic surface-to-surface missile]
+src: https://newsonair.gov.in/drdo-successfully-tests-indigenously-developed-pralay-missile/ | https://en.wikipedia.org/wiki/Pralay_(missile) | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf
+
+### Raksha Mantri opens Advanced Weapon System Complex at DRDL
+when: Jun 2026
+tier: C
+check: yes – one source only (MP-IDSA newsletter)
+what: Rajnath Singh inaugurated an Advanced Weapon System Complex at DRDO's Defence Research and Development Laboratory (DRDL) in the Dr APJ Abdul Kalam Missile Complex, Hyderabad, on 12 June 2026. He praised Indian missiles used in Operation Sindoor. DRDL celebrated its 65th Raising Day in 2026.
+facts: DRDL, Hyderabad · Dr APJ Abdul Kalam Missile Complex · 12 June 2026 · Advanced Weapon System Complex
+family: Missile Complex labs: DRDL, RCI, ASL · DRDL leads Kusha and Akash
+likely: The Advanced Weapon System Complex inaugurated in June 2026 is located in which DRDO laboratory? [Ans: DRDL, Hyderabad]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf | https://drdo.gov.in/drdo/sites/default/files/publication-document/NL_Aug2026.pdf
+
+## Ships, aircraft and inductions
+
+### PM commissions INS Dunagiri, Sanshodhak and Agray at Kolkata
+when: Jun 2026
+tier: A
+check: no
+what: Prime Minister Narendra Modi commissioned three Navy ships at Kolkata on 21 June 2026: INS Dunagiri, a Project 17A stealth frigate; INS Sanshodhak, a large survey vessel; and INS Agray, an anti-submarine warfare shallow water craft. All three were built by Garden Reach Shipbuilders and Engineers (GRSE), Kolkata.
+facts: 21 June 2026 · Kolkata · by PM Modi · INS Dunagiri (F36, P17A frigate) · INS Sanshodhak (Survey Vessel Large) · INS Agray (ASW Shallow Water Craft) · builder GRSE · designed by Navy's Warship Design Bureau
+family: Project 17A = 7 Nilgiri-class frigates, 4 by MDL (Mumbai) and 3 by GRSE: Nilgiri, Udaygiri, Himgiri, Taragiri, Dunagiri, Mahendragiri, Vindhyagiri · survey vessels of the class: Sandhayak, Nirdeshak, Ikshak, Sanshodhak · GRSE is a DPSU in Kolkata
+likely: INS Dunagiri, INS Sanshodhak and INS Agray were commissioned together in June 2026 at which city? [Ans: Kolkata]
+src: https://en.wikipedia.org/wiki/Nilgiri-class_frigate_(2019) | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf
+
+### INS Mahendragiri: sixth Project 17A frigate commissioned
+when: Jul 2026
+tier: A
+check: no
+what: The Navy commissioned INS Mahendragiri (F38), the sixth Project 17A stealth frigate, into the Eastern Fleet at Visakhapatnam on 11 July 2026, with Rajnath Singh present. It was built by Mazagon Dock Shipbuilders (MDL), Mumbai, with over 75 per cent Indian content.
+facts: INS Mahendragiri · pennant F38 · 6th P17A frigate · commissioned 11 July 2026 · Visakhapatnam, Eastern Fleet · builder MDL Mumbai · over 75% indigenous
+family: Named after Mahendragiri hill in the Eastern Ghats of Gajapati district, Odisha · Seventh and last P17A ship Vindhyagiri delivered by GRSE on 27 November 2026 · P17A follows Project 17 (Shivalik class)
+likely: INS Mahendragiri, commissioned in July 2026, is named after a hill in which state? [Ans: Odisha]
+src: https://en.wikipedia.org/wiki/Nilgiri-class_frigate_(2019) | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-July-2026.pdf
+
+### Vindhyagiri delivered: Project 17A completed
+when: Nov 2026
+tier: A
+check: no
+what: GRSE, Kolkata, delivered Vindhyagiri (Yard 3024), the seventh and final Nilgiri-class (Project 17A) stealth frigate, to the Navy on 27 November 2026. It uses CODOG propulsion (combined diesel or gas, meaning diesel engines for cruising and gas turbines for speed).
+facts: Vindhyagiri · 7th and last P17A frigate · delivered 27 November 2026 · builder GRSE Kolkata · CODOG propulsion · commissioning expected later
+family: Named after the Vindhya range · earlier INS Vindhyagiri (Leander class) served 1981–2012 · President Droupadi Murmu launched Vindhyagiri in August 2023
+likely: Vindhyagiri, delivered in November 2026, is the last ship of which project? [Ans: Project 17A (Nilgiri class)]
+src: https://en.wikipedia.org/wiki/Nilgiri-class_frigate_(2019) | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf
+
+### Anti-Submarine Warfare Shallow Water Craft: Malvan, Mangrol, Amini, Ashank
+when: Jul–Nov 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: ASW Shallow Water Craft are small warships that hunt submarines close to the coast. INS Malvan, the second Mahe-class craft built by Cochin Shipyard (CSL), was commissioned at Karwar on 22 July 2026; it was the sixth such craft to join the Navy. CSL delivered Mangrol (third of its class) on 21 August. GRSE delivered Amini (5 November) and Ashank (23 November).
+facts: INS Malvan commissioned 22 July 2026, Karwar · Mahe class, CSL Kochi, 2nd of 8 · over 80% indigenous · Mangrol delivered 21 August 2026 (CSL) · Amini delivered 5 November, Ashank 23 November 2026 (GRSE) · armed with lightweight torpedoes, rocket launchers, sonars
+family: Navy ordered 16 ASW SWC in 2019: 8 from GRSE (Arnala class) and 8 from CSL (Mahe class) · INS Agray (GRSE) commissioned 21 June 2026 · Karwar is INS Kadamba, Project Seabird base, Karnataka
+likely: INS Malvan, commissioned in July 2026, was built by which shipyard? [Ans: Cochin Shipyard Limited]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-July-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf
+
+### INS Nipun: second Nistar-class diving support vessel
+when: Jul–Aug 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter, two issues)
+what: Hindustan Shipyard Limited (HSL), Visakhapatnam, delivered Nipun, the second indigenous Diving Support Vessel (DSV), on 30 July 2026. The Navy commissioned INS Nipun at Mumbai on 31 August 2026. It supports deep-sea diving, underwater rescue, salvage and submarine rescue.
+facts: Nipun · 2nd Nistar-class DSV · builder Hindustan Shipyard Ltd, Visakhapatnam · delivered 30 July 2026 · commissioned 31 August 2026, Mumbai · about 75% indigenous · built to Indian Register of Shipping rules
+family: INS Nistar, first of class, was commissioned in July 2025 · HSL also building five Fleet Support Ships (FSS-1 launched 6 October 2026) · Nistar's name revives a 1971 war submarine rescue ship
+likely: INS Nipun, commissioned in August 2026, is which type of vessel? [Ans: Diving Support Vessel]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-July-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf
+
+### INS Samarthak: Navy's first Multi-Purpose Vessel, built by L&T
+when: Aug–Oct 2026
+tier: A
+check: no
+what: Samarthak is the first of the Navy's new Multi-Purpose Vessels (MPVs), built by the private firm Larsen and Toubro (L&T) at its Kattupalli shipyard near Chennai under Make in India. It was delivered on 27 August 2026 and commissioned as INS Samarthak at Naval Base Karwar on 16 October 2026 in the presence of Vice-President C. P. Radhakrishnan. It will do low-intensity sea operations, weapon and target trials, act as a mothership for drones and unmanned systems, and help in disaster relief.
+facts: INS Samarthak · first-of-class Multi-Purpose Vessel · builder L&T Shipyard, Kattupalli (Tamil Nadu), a private shipyard · delivered 27 August 2026 · commissioned 16 October 2026, Karwar, by Vice-President C. P. Radhakrishnan · over 75% indigenous · sister ship Utkarsh still on trials · roles: trials platform, drone mothership, HADR
+family: L&T Kattupalli also repairs US Navy ships · other private yards in defence: Adani (AEW&C Mk-II partner), Tata Advanced Systems (loitering munitions, C-295 aircraft at Vadodara) · public shipyards: MDL, GRSE, GSL, HSL, CSL
+likely: INS Samarthak, the Indian Navy's first Multi-Purpose Vessel commissioned in October 2026, was built by? [Ans: Larsen and Toubro (L&T), Kattupalli]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf | https://www.deccanchronicle.com/southern-states/karnataka/indian-navy-inducts-indigenous-multi-purpose-warship-samarthak-in-karwar-1996335 | https://www.marineinsight.com/indian-navy-commissions-first-multipurpose-ship-ins-samarthak-built-by-a-private-shipyard/
+
+### First indigenous Fleet Support Ship launched at Hindustan Shipyard
+when: Oct 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter); ship name "Surya" appears only in the contents line
+what: Rajnath Singh launched the first Fleet Support Ship (FSS-1), reported as 'Surya', at Hindustan Shipyard Limited (HSL), Visakhapatnam, on 6 October 2026. He also laid the keel of FSS-5 and opened an upgraded slipway and a 300-tonne Goliath crane. Fleet support ships carry fuel, food and ammunition to warships at sea.
+facts: FSS-1 launched 6 October 2026 · HSL, Visakhapatnam · five FSS on order · keel of FSS-5 laid same day · 300-tonne Goliath crane
+family: FSS lets the Navy stay far out at sea (blue-water role) · HSL came under Ministry of Defence in 2010 · INS Nipun also built by HSL
+likely: India's first indigenous Fleet Support Ship was launched in October 2026 at which shipyard? [Ans: Hindustan Shipyard Limited, Visakhapatnam]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf
+
+### Coast Guard gets Air Cushion Vehicle, ICGS Akshay and ICGS Ajit
+when: Jun–Aug 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: The first of six indigenous Air Cushion Vehicles (hovercraft that ride on a cushion of air over water, mud and sand), built by Chowgule and Company, was inducted into the Indian Coast Guard in Goa on 18 June 2026. ICGS Akshay, a new Fast Patrol Vessel, was commissioned at Goa Shipyard on 27 June. Goa Shipyard handed over another FPV, ICGS Ajit (Yard 1277), on 25 August 2026. The keel of the fourth of six Next Generation Offshore Patrol Vessels (MDL) was laid on 25 June.
+facts: first indigenous ACV inducted 18 June 2026, Goa, builder Chowgule and Company · ICGS Akshay (FPV) commissioned 27 June 2026, Goa Shipyard · ICGS Ajit (FPV) handed over 25 August 2026, over 65% indigenous · NG-OPV keel (4th of 6) at MDL, 25 June 2026
+family: ICG motto "Vayam Rakshamah" (We Protect) · ICG is under the Ministry of Defence; Director General Paramesh Sivamani (26th DG) · 43rd ICG Commanders' Conference, New Delhi, 17 September 2026
+likely: The first indigenous Air Cushion Vehicle inducted by the Indian Coast Guard in June 2026 was built by? [Ans: Chowgule and Company, Goa]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf
+
+### Netra AEW&C gets Final Operational Clearance
+when: Jun 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: DRDO handed the Final Operational Clearance (FOC) certificate of the indigenous Netra Airborne Early Warning and Control (AEW&C) system to the IAF on 25 June 2026. AEW&C is a flying radar that spots enemy aircraft and missiles far away. Netra got its Initial Operational Clearance in 2017.
+facts: Netra AEW&C · FOC handed over 25 June 2026 · IOC in 2017 · developer DRDO's Centre for Airborne Systems (CABS), Bengaluru · mounted on Embraer ERJ-145 jets
+family: AEW&C Mk-II: on 22 July 2026 DRDO's CABS signed contracts with AI Engineering Services (convert six Airbus A321s) and Adani Defence (mission-system production partner) · IAF also flies the bigger A-50 Phalcon AWACS
+likely: 'Netra', which received Final Operational Clearance in June 2026, is which type of system? [Ans: Airborne Early Warning and Control (AEW&C) system]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf
+
+### AEW&C Mk-II contracts: six Airbus A321s and Adani Defence
+when: Jul 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter and DRDO newsletter headline)
+what: DRDO's Centre for Airborne Systems (CABS) signed two contracts on 22 July 2026 for the AEW&C Mk-II programme. AI Engineering Services Limited (AIESL) will convert six Airbus A321 airliners into military "green" aircraft. Adani Defence Systems and Technologies was chosen as Development-cum-Production Partner for the radar mission systems.
+facts: AEW&C Mk-II · 22 July 2026 · platform: six Airbus A321 · AIESL converts aircraft · Adani Defence = Development-cum-Production Partner · CABS Bengaluru
+family: Netra Mk-I got FOC in June 2026 · AIESL is an Air India subsidiary now under the government's AIAHL · "green" aircraft = bare airframe before military fit-out
+likely: The AEW&C Mk-II programme, for which contracts were signed in July 2026, will use which aircraft? [Ans: Airbus A321]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-July-2026.pdf | https://drdo.gov.in/drdo/sites/default/files/publication-document/NL_Sep2026.pdf
+
+### HAL hands over Tejas trainers and HTT-40; Koraput's 2,000th engine
+when: Sep–Oct 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: On 18 September 2026 at Bengaluru, HAL handed over two LCA Tejas FOC twin-seat trainers and three HTT-40 basic trainer aircraft to the IAF, and four Dhruv NG helicopters to Pawan Hans Ltd. On 6 October 2026 Rajnath Singh saw HAL Koraput (Odisha) deliver its 2,000th aero-engine and announced a second Shakti engine line (₹218 crore, 100 engines a year by 2028–29) and more AL-31FP engines (30 to 50 a year, ₹335 crore).
+facts: 18 September 2026 · 2 Tejas FOC twin-seaters + 3 HTT-40 to IAF · 4 Dhruv NG to Pawan Hans · HAL Koraput 2,000th engine on 6 October 2026 · second Shakti engine line ₹218 crore · AL-31FP output 30 to 50 a year (₹335 crore)
+family: HAL Koraput (Sunabeda, Odisha) makes engines for Su-30MKI (AL-31FP) and MiG aircraft · Shakti engine powers the Dhruv helicopter · HTT-40 = Hindustan Turbo Trainer-40 · HAL HQ Bengaluru
+likely: HAL's Koraput division, which delivered its 2,000th aero-engine in October 2026, is located in which state? [Ans: Odisha]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-September-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf
+
+### MQ-9B Sea Guardian drones leased for the Navy
+when: Aug 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: The Ministry of Defence signed a contract on 17 August 2026 with General Atomics Aeronautical Systems (USA) to lease two MQ-9B Sea Guardian drones for the Navy for 30 months, worth about ₹1,943 crore. These are HALE drones (High-Altitude Long-Endurance) flown by remote pilots for sea surveillance.
+facts: two MQ-9B Sea Guardian · lease 30 months · about ₹1,943 crore · signed 17 August 2026 · General Atomics (GA-ASI), USA · HALE RPAS
+family: India signed a deal in October 2024 to buy 31 MQ-9B (15 Navy, 8 Army, 8 IAF) · Navy has leased MQ-9Bs since 2020 · RPAS = Remotely Piloted Aircraft System
+likely: The MQ-9B Sea Guardian drones leased by the Navy in August 2026 are made by which company? [Ans: General Atomics, USA]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf
+
+### Varunastra torpedoes and GSAT-7C satellite: ₹4,106 crore contracts
+when: Oct 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter); exact signing date not found
+what: The Ministry of Defence signed contracts worth about ₹4,106 crore for GSAT-7C, a dedicated communication satellite for the IAF, and Varunastra heavyweight torpedoes for the Navy. The GSAT-7C contract, worth ₹2,563 crore, went to NewSpace India Limited (NSIL), ISRO's commercial arm, Bengaluru.
+facts: total about ₹4,106 crore · GSAT-7C for IAF, ₹2,563 crore, NSIL Bengaluru · Varunastra heavyweight torpedoes for Navy · October 2026
+family: GSAT-7 "Rukmini" (2013) is the Navy's satellite; GSAT-7A "Angry Bird" (2018) serves the IAF · Varunastra was designed by NSTL Visakhapatnam and is made by BDL · Shyena is the lightweight torpedo
+likely: GSAT-7C, for which a contract was signed in October 2026, is a communication satellite for which service? [Ans: Indian Air Force]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf
+
+## Contracts and DAC approvals
+
+### DAC clears ₹52,000 crore: Akash Tarang, MPATGM, kamikaze drones
+when: Jul 2026
+tier: A
+check: no
+what: The Defence Acquisition Council (DAC), chaired by Rajnath Singh, gave Acceptance of Necessity (AoN, the first approval step for a purchase) to proposals worth about ₹52,000 crore on 3 July 2026. Army: AKASH TARANG anti-drone electronic warfare system, MPATGM, MRSAM, V-SHORADS, active protection systems for tanks and jet-powered kamikaze drones. Navy: Multi-Influence Ground Mines and ship-borne drones. IAF: Fixed-Wing High-Altitude Pseudo-Satellites.
+facts: 3 July 2026 · about ₹52,000 crore · Army: Akash Tarang anti-UAV EW, MPATGM, MRSAM, V-SHORADS, APS for tanks, jet kamikaze drones · Navy: MIGM, NSUAS, electric propulsion test facility · IAF: FW-HAPS
+family: DAC is chaired by the Raksha Mantri; set up 2001 after the Kargil Review · MPATGM = Man-Portable Anti-Tank Guided Missile (DRDO) · V-SHORADS = Very Short Range Air Defence System (DRDO RCI) · DAP 2020 is the procurement rulebook
+likely: The AKASH TARANG system approved by the DAC in July 2026 is meant for? [Ans: anti-drone (anti-UAV) electronic warfare]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-July-2026.pdf | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2280728
+
+### DAC clears about ₹1.10 lakh crore
+when: Sep 2026
+tier: A
+check: no
+what: The DAC gave AoN to capital purchase proposals worth about ₹1.10 lakh crore on 7 September 2026. About 98 per cent of the buying will be from Indian industry. Army items include CBRN (chemical, biological, radiological, nuclear) recce vehicles, mine layers, Advanced Light Helicopters, trawl tanks and the Sarvatra bridge system; the Navy gets Arudhra radars and marine gas turbines; the IAF gets ground-based jammers and upgrades for its aircraft.
+facts: 7 September 2026 · about ₹1.10 lakh crore · about 98% from Indian industry · chaired by Rajnath Singh · Army: CBRN recce vehicles, High Mobility Vehicles, self-propelled mechanical mine layers, ALHs, trawl tanks, Sarvatra bridge system · Navy: Arudhra radars, design and development of Marine Gas Turbines · IAF: Ground-Based Multi-Purpose Jammers, DEFSAC (Defence Forces Secure Access Card) system
+family: AoN = Acceptance of Necessity · categories: Buy (Indian-IDDM) is the top priority (IDDM = Indigenously Designed, Developed and Manufactured)
+likely: In September 2026 the DAC accorded AoN to proposals worth about how much? [Ans: ₹1.10 lakh crore]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-September-2026.pdf | https://pib.gov.in/PressReleasePage.aspx?PRID=2307452 | https://www.deccanchronicle.com/nation/dac-clears-11-lakh-crore-defence-deals-1985613
+
+### DAC clears about ₹2.12 lakh crore in October
+when: Oct 2026
+tier: A
+check: no
+what: The DAC, chaired by Rajnath Singh, gave AoN to proposals of the armed forces worth about ₹2,12,000 crore on 26 October 2026, the largest single approval in the June–November period (the March 2026 DAC had cleared about ₹2.38 lakh crore). About 82 per cent will be bought from Indian industry. The list includes VSHORADS air defence, long-range kamikaze drones, counter-drone systems, self-propelled tracked guns and light multi-role helicopters for the Army, Active Offboard Decoy Systems for the Navy, and mobile X-band Doppler weather radars for the IAF.
+facts: 26 October 2026 · about ₹2.12 lakh crore · AoN · chaired by Raksha Mantri · about 82% from Indian industry · Army: VSHORADS, long-range kamikaze drones, surveillance UAVs, counter-drone systems, self-propelled tracked gun system, Light Multi Role Helicopters, High Mobility Vehicles, Gun Shot Response System · Navy: Active Offboard Decoy System (AODS), indigenous naval platforms · IAF: helicopters, air defence systems, weapons, Mobile X-Band Doppler Weather Radar
+family: Other 2026 DACs: March (about ₹2.38 lakh crore, the biggest of the year), 3 July (₹52,000 crore), 7 September (₹1.10 lakh crore) · Defence budget 2026–27 presented 1 February 2026
+likely: The DAC meeting of 26 October 2026 approved proposals worth about? [Ans: ₹2.12 lakh crore]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf | https://www.deccanchronicle.com/amp/nation/defence-panel-clears-rs-212-lakh-cr-arms-proposals-1999137
+
+### Eight Next Generation Corvettes ordered from GRSE and GSL
+when: Nov 2026
+tier: A
+check: no
+what: The Ministry of Defence signed contracts worth ₹53,866.50 crore on 2 November 2026 with Garden Reach Shipbuilders and Engineers (GRSE) and Goa Shipyard Limited (GSL) to build eight Next Generation Corvettes for the Navy. GRSE will build five and GSL three. It is the first time the Navy designed warships itself and chose DPSU builders through open competition.
+facts: 8 Next Generation Corvettes · ₹53,866.50 crore · signed 2 November 2026 · GRSE 5, GSL 3 · Navy's own design · DPSUs chosen by competition
+family: Corvette = small warship, smaller than a frigate · GRSE (Kolkata) also built P17A frigates · GSL (Vasco, Goa) builds Coast Guard FPVs · biggest DPSU shipyard is MDL Mumbai
+likely: The contract for eight Next Generation Corvettes signed in November 2026 was split between which two shipyards? [Ans: GRSE and Goa Shipyard Limited]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf | https://www.theweek.in/news/defence/2026/11/02/grse-signs-indian-rupee-32000-crore-deal-for-five-warships-armed-with-anti-ship-missiles-anti-submarine-warfare-capabilities.amp.html
+
+### 160 SAT-SAAW glide bombs from BDL for the IAF
+when: Sep 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: The Ministry of Defence signed a ₹810.79 crore contract with Bharat Dynamics Limited (BDL) on 23 September 2026 for 160 Satellite Smart Anti-Airfield Weapons (SAT-SAAW) for the IAF. SAT-SAAW is a satellite-guided glide bomb that wrecks enemy runways; it can be dropped from Jaguar, Hawk and Su-30MKI jets.
+facts: 160 SAT-SAAW · ₹810.79 crore · BDL · 23 September 2026 · Buy (Indian-IDDM) · aircraft: Jaguar, Hawk, Su-30MKI · 60% indigenous content
+family: SAAW was developed by DRDO's RCI; first tested 2016 · BDL HQ Hyderabad, makes Akash, Astra, MRSAM · Gaurav and Gautham are other DRDO glide bombs
+likely: SAT-SAAW, ordered in September 2026, is which type of weapon? [Ans: precision-guided air-to-ground glide bomb (anti-airfield weapon)]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-September-2026.pdf
+
+### Loitering munitions for the Army from Tata and NIBE
+when: Aug 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: The Ministry of Defence signed contracts with Tata Advanced Systems Limited and NIBE Private Limited on 14 August 2026 for Loiter Munition Systems for the Army, worth about ₹1,577 crore. A loitering munition is a drone that circles over an area, finds a target and then dives onto it like a missile.
+facts: 14 August 2026 · about ₹1,577 crore · Tata Advanced Systems + NIBE Pvt Ltd · Army · loitering munitions with accessories
+family: Loitering munitions used in Operation Sindoor (May 2025) · "jet-based kamikaze drones" approved by DAC 3 July 2026 · Nagastra-1 is an Indian loitering munition (Solar Industries)
+likely: In August 2026 the MoD signed contracts with Tata Advanced Systems and NIBE for which systems? [Ans: Loiter Munition Systems for the Army]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf
+
+### Other contracts: BrahMos launchers, LLLR-I radars, GNSS jammers
+when: Jun–Oct 2026
+tier: C
+check: yes – one source only (MP-IDSA newsletter)
+what: The MoD signed several smaller deals: 20 Enhanced Capability GNSS jammers for the Navy from Accord Software and Systems, Bengaluru (₹449 crore, 10 June); 12 sets of 1.25 MW marine gas turbine generators from Bharat Forge (about ₹425 crore, 19 June); BrahMos fire control systems and launchers for Navy ships from BrahMos Aerospace (₹661.50 crore, 6 October); and Improved Low Level Light Weight Radars (LLLR-I) for the Army from BEL (about ₹770 crore, 21 October).
+facts: GNSS jammers ₹449 crore, Accord, 10 June · gas turbine generators ₹425 crore, Bharat Forge, 19 June · BrahMos FCS and launchers ₹661.50 crore, 6 October · LLLR-I radars ₹770 crore, BEL, 21 October 2026
+family: GNSS = Global Navigation Satellite System (GPS, NavIC) · BrahMos Aerospace is an India–Russia joint venture (Brahmaputra + Moskva) · BEL HQ Bengaluru
+likely: The contract for BrahMos fire control systems and launchers for Navy ships (October 2026) was signed with? [Ans: BrahMos Aerospace Private Limited]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf
+
+## Operations
+
+### Operation Korag: Pahalgam suspect Hashim Moosa killed in Budgam
+when: Sep 2026
+tier: A
+check: no
+what: Security forces killed Pakistani Lashkar-e-Taiba (LeT) commander Hashim Moosa (real name Mohammad Asif) in the Korag area of Yousmarg, Budgam district, Jammu and Kashmir, on the night of 29 September 2026. The joint action, named Operation Korag, was run by the Army's Chinar Corps, J&K Police and CRPF. Moosa was a key accused in the April 2025 Pahalgam attack.
+facts: Operation Korag · Yousmarg, Budgam district, J&K · 29–30 September 2026 · killed: Hashim Moosa alias Mohammad Asif, LeT · forces: Chinar Corps (15 Corps), J&K Police, CRPF · former Pakistan Army SSG commando (reported)
+family: Pahalgam attack, 22 April 2025, killed 26 people at Baisaran meadow · India answered with Operation Sindoor (7 May 2025) · Operation Mahadev (July 2025) killed three Pahalgam attackers near Srinagar · Operation Keller (Shopian, May 2025) was asked in the 2025 paper · NIA named Hafiz Saeed an accused in the Pahalgam case (July 2026)
+likely: Hashim Moosa, linked to the Pahalgam attack, was killed in September 2026 during which operation? [Ans: Operation Korag]
+src: https://organiser.org/2026/09/30/383615/bharat/pakistani-let-militant-linked-to-pahalgam-attack-hashim-moosa-killed-in-budgam-encounter-operation-korag/ | https://www.theweek.in/news/india/2026/09/30/pahalgam-attack-pakistan-terrorist-killed-budgam-encounter.amp.html | https://en.wikipedia.org/wiki/2026_in_India
+
+### Indian Navy ends its first command of Combined Task Force 154
+when: Oct 2026
+tier: A
+check: no
+what: The Indian Navy handed over command of Combined Task Force 154 (CTF 154) at Manama, Bahrain, on 14 October 2026, after an eight-month tenure that began on 11 February 2026. It was the Indian Navy's first-ever command of a task force of the Combined Maritime Forces (CMF), a US-led naval partnership of over 40 countries. CTF 154, set up in May 2023, trains partner navies in maritime security; under Commodore Milind M. Mokashi it ran over 7,800 hours of training for personnel from 39 countries.
+facts: CTF 154 · Combined Maritime Forces (HQ Manama, Bahrain) · Indian Navy's maiden CMF command · took command 11 February 2026 · handed over 14 October 2026 at Manama (about eight months) · commander Commodore Milind M. Mokashi · CTF 154 (set up May 2023) role: maritime security training and capacity building · 39 countries trained
+family: India is a CMF member · other CMF forces: CTF 150 (counter-terror), CTF 151 (anti-piracy), CTF 152 (Gulf), CTF 153 (Red Sea) · Bahrain is home of the US Fifth Fleet
+likely: In October 2026 the Indian Navy completed its first command of Combined Task Force 154. Where is the Combined Maritime Forces headquarters? [Ans: Manama, Bahrain]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-September-2026.pdf | https://www.theweek.in/news/defence/2026/10/14/what-has-the-indian-navy-achieved-during-its-command-of-combined-task-force-154-ctf-154.html | https://www.newsonair.gov.in/indian-navy-assumes-command-of-combined-task-force-154
+
+### IAF and Navy long-range anti-piracy airdrop over the Arabian Sea
+when: Nov 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter); aircraft type not named
+what: On the night of 1–2 November 2026 the IAF and the Navy flew a joint long-range airdrop mission to supply ships on anti-piracy duty in the Arabian Sea. The flight covered over 6,000 km and lasted more than eight hours, showing that the two services can work together far from home.
+facts: 1–2 November 2026 · IAF + Navy · Arabian Sea anti-piracy · over 6,000 km · over 8 hours flying · maritime airdrop
+family: Navy's 2024 Operation Sankalp rescued MV Ruen from Somali pirates with an IAF C-17 airdrop of MARCOS commandos · Indian Navy marked 50 years of Long-Range Maritime Reconnaissance (INAS 312 "Albatross", INS Hansa, Goa, 1976) on 18 November 2026
+likely: In November 2026, the IAF and Indian Navy conducted a joint long-range airdrop mission to support anti-piracy operations in which sea? [Ans: Arabian Sea]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf
+
+### Kulgam: CRPF checkpoint attack and LeT commander killed
+when: Nov 2026
+tier: C
+check: yes – one source only (Wikipedia year page); operation name not found
+what: Terrorists attacked a CRPF checkpoint in Kulgam, J&K, on 11 November 2026, injuring three jawans. On 18 November security forces killed Mohammed Lateef Bhat, a local LeT commander wanted for the attack, in an encounter near a mosque in Kulgam.
+facts: 11 November 2026 Kulgam attack · 3 CRPF jawans injured · 18 November 2026 · LeT commander Mohammed Lateef Bhat killed in Kulgam
+family: Kulgam is in south Kashmir · CRPF is India's largest CAPF; DG Gyanendra Pratap Singh (since January 2025) · Operation Akhal (Kulgam, August 2025) was a long anti-terror operation
+likely: In November 2026, an LeT commander wanted for an attack on a CRPF checkpoint was killed in which district of J&K? [Ans: Kulgam]
+src: https://en.wikipedia.org/wiki/2026_in_India
+
+## Appointments
+
+### General Dhiraj Seth becomes 31st Chief of the Army Staff
+when: Jun 2026
+tier: A
+check: no
+what: The government appointed Lt Gen Dhiraj Seth, the Vice Chief, as the next Army Chief on 13 June 2026. He took over as the 31st Chief of the Army Staff (COAS) on 30 June 2026 from General Upendra Dwivedi, who retired. Seth is from the Armoured Corps (commissioned 1986), the first officer from that arm to lead the Army since General Shankar Roychowdhury (1994–97).
+facts: Gen Dhiraj Seth · 31st COAS · took charge 30 June 2026 · succeeded Gen Upendra Dwivedi (30th) · appointed 13 June 2026 · Armoured Corps · earlier VCOAS (from 1 April 2026) and GOC-in-C Southern Command, Pune · NDA Khadakwasla alumnus
+family: Other chiefs in 2026: CDS Gen N. S. Raja Subramani (3rd CDS, from 31 May 2026; succeeded Gen Anil Chauhan); Navy Chief Adm Krishna Swaminathan (27th CNS, from 31 May 2026; succeeded Adm Dinesh K. Tripathi); IAF Chief ACM Ashutosh Dixit (29th, from 31 October 2026) · Seth visited Nepal (Aug), Russia (Sept), Czech Republic (Nov 2026)
+likely: Who took over as the 31st Chief of the Army Staff on 30 June 2026? [Ans: General Dhiraj Seth]
+src: https://pib.gov.in/PressReleasePage.aspx?PRID=2279326 | https://newsonair.gov.in/general-dhiraj-seth-takes-charge-as-31st-chief-of-the-army-staff/ | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf
+
+### Lt Gen Sandeep Jain is new Vice Chief of the Army Staff
+when: Jul 2026
+tier: B
+check: no
+what: Lt Gen Sandeep Jain took over as Vice Chief of the Army Staff (VCOAS) on 1 July 2026, filling the post left by Gen Dhiraj Seth. He had been heading the Southern Command (Pune) since 1 April 2026. He was commissioned into the Mahar Regiment in 1988.
+facts: Lt Gen Sandeep Jain · VCOAS from 1 July 2026 · earlier GOC-in-C Southern Command · Mahar Regiment (1988) · AVSM, SM
+family: Same day Air Marshal Ashutosh Dixit became Vice Chief of the Air Staff (succeeding Air Marshal Nagesh Kapoor) · Southern Command HQ Pune
+likely: Who became Vice Chief of the Army Staff on 1 July 2026? [Ans: Lt Gen Sandeep Jain]
+src: https://pib.gov.in/PressReleasePage.aspx?PRID=2279800 | https://newsonair.gov.in/lt-gen-sandeep-jain-assumes-charge-as-vice-chief-of-army-staff/
+
+### Air Chief Marshal Ashutosh Dixit: 29th Chief of the Air Staff
+when: Oct–Nov 2026
+tier: A
+check: no
+what: The government named Air Marshal Ashutosh Dixit, the Vice Chief of the Air Staff, as the 29th Chief of the Air Staff on 6 October 2026. He took charge on 31 October 2026 (formal assumption reported 1 November) from Air Chief Marshal Amar Preet Singh, who retired. His tenure runs to 31 December 2028. He unveiled "VAYU" as the IAF's guiding vision.
+facts: ACM Ashutosh Dixit · 29th CAS · appointment announced 6 October 2026 · took over 31 October 2026 · predecessor ACM A. P. Singh (28th) · tenure to 31 December 2028 · fighter pilot, commissioned 6 December 1986, over 3,500 flying hours · VCAS from 1 July 2026; earlier Chief of Integrated Defence Staff and AOC-in-C Central Air Command · vision "VAYU": Vigilance-Victory-Readiness, Aatmanirbharta, Yukti (innovation), Unity of Effort
+family: IAF founded 8 October 1932; 94th Air Force Day at Hindan, 8 October 2026 · Air Force Commanders' Conference, 12 November 2026 · current CISC Air Marshal Tejinder Singh
+likely: Who became the 29th Chief of the Air Staff of India in October 2026? [Ans: Air Chief Marshal Ashutosh Dixit]
+src: https://newsonair.gov.in/air-marshal-ashutosh-dixit-appointed-as-29th-chief-of-air-staff/ | https://ddnews.gov.in/en/air-marshal-ashutosh-dixit-appointed-next-chief-of-air-staff/ | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf
+
+### AVM Shakti Sharma: first non-medical woman two-star officer
+when: Sep 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: Air Vice Marshal Shakti Sharma became the first woman officer from a non-medical branch to reach the rank of Air Vice Marshal (a two-star rank, equal to Major General) on 1 September 2026. She became Assistant Chief of the Air Staff (Education) at Air Headquarters.
+facts: AVM Shakti Sharma · 1 September 2026 · first non-medical woman two-star officer · Assistant Chief of Air Staff (Education)
+family: Earlier women two-star officers came from the medical services (e.g., Lt Gen Madhuri Kanitkar reached three stars) · first NDA-trained women officers commissioned in 2026
+likely: Who became the first woman officer from a non-medical stream to attain the rank of Air Vice Marshal, in September 2026? [Ans: Shakti Sharma]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-September-2026.pdf
+
+### First women cadets trained at NDA commissioned as officers
+when: Jun 2026
+tier: A
+check: no
+what: The first batch of women cadets trained at the National Defence Academy (NDA), Khadakwasla, were commissioned as officers in 2026. The 17 women joined NDA in August 2022 in the 148th Course and passed out in 2025; nine went on to the Indian Military Academy (Army), three to the Indian Naval Academy (Navy) and five to the Air Force Academy. On 13 June 2026 at the Air Force Academy, Dundigal (Hyderabad), 231 flight cadets (194 men, 37 women), including those five NDA women, were commissioned into the IAF; Rajnath Singh reviewed the parade.
+facts: first NDA women batch · 17 women · 148th NDA Course, joined August 2022 · 9 Army (IMA), 3 Navy (INA Ezhimala), 5 IAF · AFA Dundigal Combined Graduation Parade 13 June 2026 · 231 flight cadets (37 women) · reviewed by Rajnath Singh
+family: Supreme Court allowed women into NDA in 2021 (Kush Kalra case) · NDA is at Khadakwasla, Pune · 151st NDA Course passed out on 28 November 2026 (369 graduating cadets)
+likely: The first batch of women cadets trained at the NDA, commissioned in 2026, belonged to which NDA course? [Ans: 148th Course]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2272587
+
+## Ministry initiatives and policy
+
+### Record defence production ₹1.78 lakh crore in 2025–26
+when: Jun–Jul 2026
+tier: A
+check: no
+what: India's defence production hit a record ₹1.78 lakh crore in 2025–26 (announced 17 June 2026), 15.6 per cent more than ₹1.54 lakh crore in 2024–25 and about four times the ₹43,746 crore of 2013–14. Public sector firms made about 76 per cent and the private sector about 24 per cent (about ₹42,000 crore). Defence exports also hit a record ₹38,424 crore in 2025–26, up 62.66 per cent from ₹23,622 crore, to more than 80 countries.
+facts: production 2025–26 ₹1.78 lakh crore · growth 15.6% · 2024–25 ₹1.54 lakh crore · 2013–14 ₹43,746 crore · public sector about 76%, private about 24% · exports 2025–26 ₹38,424 crore (record; +62.66% over ₹23,622 crore; DPSUs 54.84%, private 45.16%; to 80+ countries) · 16 DPSUs together ₹1.29 lakh crore (MP-IDSA, review of 1 September 2026)
+family: Target: ₹3 lakh crore production and ₹50,000 crore exports by 2029 · top buyers include USA, France, Armenia · 2024–25 exports were ₹23,622 crore · export figure was released on 2 April 2026, production figure on 17 June 2026
+likely: India's defence production in 2025–26 reached a record of about? [Ans: ₹1.78 lakh crore]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-July-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-September-2026.pdf | https://www.businesstoday.in/india/story/indias-defence-production-surges-to-all-time-high-to-rs-1-78-lakh-crore-537399-2026-06-17 | https://www.newsonair.gov.in/ministry-of-defence-reports-record-defence-exports-of-%E2%82%B938424-crore-in-fy-2025-26
+
+### Independence Day 2026 gallantry awards
+when: Aug 2026
+tier: A
+check: no
+what: On the eve of the 80th Independence Day, President Droupadi Murmu approved 78 gallantry awards (13 posthumous) for the armed forces and Central Armed Police Forces: 9 Kirti Chakras (7 posthumous), 1 Bar to Shaurya Chakra, 19 Shaurya Chakras (1 posthumous), 5 Bars to Sena Medal, 36 Sena Medals (Gallantry), 3 Nao Sena Medals and 5 Vayu Sena Medals. She also approved 89 Mentions-in-Despatches.
+facts: 78 gallantry awards · 13 posthumous · 9 Kirti Chakra (7 posthumous) · 19 Shaurya Chakra · 36 Sena Medal (Gallantry) · 3 Nao Sena Medal · 5 Vayu Sena Medal · 89 Mentions-in-Despatches (Army 75, Navy 4, IAF 10) · Kirti Chakra awardees include Lt Col Maneo Francis PF, Major Jitendra Rathee, Havildar Gajendra Singh; five posthumous Kirti Chakras went to Jammu and Kashmir Police personnel
+family: Peacetime gallantry order: Ashoka Chakra > Kirti Chakra > Shaurya Chakra · wartime: Param Vir Chakra > Maha Vir Chakra > Vir Chakra · Defence Investiture Ceremony 2026 (Phase I, 8 June): 7 Kirti Chakras, 15 Vir Chakras, 29 Shaurya Chakras · revamped Gallantry Awards portal launched 12 November 2026
+likely: How many Kirti Chakras were approved on the eve of Independence Day 2026? [Ans: 9 (7 posthumous)]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf | https://www.business-standard.com/india-news/president-murmu-approves-78-gallantry-awards-including-13-posthumously-126081401936_1.html
+
+### Defence Investiture Ceremony 2026 at Rashtrapati Bhavan
+when: Jun 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: At Phase I of the Defence Investiture Ceremony 2026 at Rashtrapati Bhavan on 8 June 2026, President Droupadi Murmu gave 7 Kirti Chakras (2 posthumous), 15 Vir Chakras (3 posthumous) and 29 Shaurya Chakras (1 posthumous). In Phase II on 29 June she gave 105 distinguished service awards, including 7 Sarvottam Yudh Seva Medals and 30 Param Vishisht Seva Medals.
+facts: Phase I 8 June 2026: 7 Kirti Chakra, 15 Vir Chakra, 29 Shaurya Chakra · Phase II 29 June 2026: 105 awards (7 Sarvottam Yudh Seva, 30 Param Vishisht Seva, 12 Uttam Yudh Seva, 56 Ati Vishisht Seva Medals)
+family: Vir Chakra is a wartime award (third after PVC, MVC); these were likely for Operation Sindoor (May 2025) (check) · Sarvottam Yudh Seva Medal is the top wartime distinguished service award
+likely: How many Vir Chakras were conferred at Phase I of the Defence Investiture Ceremony 2026? [Ans: 15]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf
+
+### Agniveers get a two-year extension
+when: Nov 2026
+tier: A
+check: no
+what: After four years of the Agnipath Scheme, the Union Cabinet on 4 November 2026 approved an extra two-year engagement, which Rajnath Singh called a "Second Tour of Duty", for the about 75 per cent of first-batch Agniveers not picked for regular service. After the extension they can join as regular soldiers, if willing and selected. The other 25 per cent still get regular service on merit. The extension brings higher pay, Seva Nidhi benefits and seniority provisions.
+facts: Cabinet approval 4 November 2026 · extra 2 years ("Second Tour of Duty"), so up to 6 years · for the about 75% not retained · then eligible for regular enrolment · 25% still retained on merit · reported pay about ₹43,500 and ₹47,500 a month in the two extra years (one report) · first batch about 18,000 (recruited 2022) finishes four years between November 2026 and January 2027
+family: Agnipath launched 14 June 2022; four-year service, 25% retained · Seva Nidhi = lump-sum exit package (about ₹11.7 lakh) · first Agniveers joined in early 2023, so their four years end in 2026–27
+likely: In November 2026 the Union Cabinet approved an extension of how many years for Agniveers not selected for regular service? [Ans: two years]
+src: https://en.wikipedia.org/wiki/Agnipath_Scheme | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf | https://ddnews.gov.in/en/cabinet-approves-two-year-extension-for-agniveers-opens-pathway-to-regular-service-for-all-eligible-personnel/
+
+### Rajnath Singh allows transfer of all DRDO conventional missile technology to industry
+when: Aug 2026
+tier: A
+check: no
+what: Raksha Mantri Rajnath Singh approved the Transfer of Technology (ToT) of all DRDO-developed conventional (non-nuclear) missile systems to Indian defence industry, including private firms, for production in India. It aims to grow production capacity and bring MSMEs into the missile supply chain.
+facts: approved about 26 August 2026 · all conventional missile systems · ToT to Indian industry, private included · DRDO has given over 2,300 ToTs to over 1,100 industries (VIMARSH meet, 15 September 2026)
+family: Earlier only DPSUs like BDL and BEL made missiles · VIMARSH DRDO–industry meet also launched a framework to share DRDO software source codes with licensees · DRDO set up 1958; chairman in 2026 is Defence Secretary Rajesh Kumar Singh (also Secretary DDR&D)
+likely: In August 2026, the Raksha Mantri approved transfer of technology of which DRDO systems to Indian industry? [Ans: all conventional missile systems]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf | https://drdo.gov.in/drdo/sites/default/files/publication-document/NL_Oct2026.pdf | https://en.wikipedia.org/wiki/2026_in_India
+
+### 'RAKSHA' document on defence diplomacy released
+when: Sep 2026
+tier: A
+check: no
+what: Rajnath Singh released the 'RAKSHA' document on defence diplomacy in New Delhi on 3 September 2026. It sets India's roadmap for global defence partnerships for the next ten years: more joint exercises and training, defence exports and maritime security cooperation, with India as Net Security Provider and First Responder in the Indian Ocean Region.
+facts: 'RAKSHA' document · defence diplomacy · released 3 September 2026, New Delhi · 10-year policy framework · four pillars: strategic partnerships, capacity building, indigenous defence exports, maritime security · India as Net Security Provider and First Responder in IOR · official releases give no expanded form of RAKSHA (Hindi word for protection)
+family: Joint Exercise Matrix 2025–2028 lists India's planned exercises · MAHASAGAR is India's Indian Ocean vision · Defence Secretary Rajesh Kumar Singh
+likely: The 'RAKSHA' document released by the Raksha Mantri in September 2026 deals with? [Ans: defence diplomacy]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-September-2026.pdf | https://ddnews.gov.in/en/rajnath-singh-unveils-raksha-document-outlining-indias-10-year-defence-diplomacy-roadmap/
+
+### Land Warfare Doctrine released at Army Commanders' Conference
+when: Oct 2026
+tier: A
+check: no
+what: Rajnath Singh released the Indian Army's Land Warfare Doctrine 2026, a framework to prepare the Army for new kinds of war (drones, artificial intelligence, multi-domain operations), while addressing the Army Commanders' Conference in New Delhi (21–23 October 2026) on 23 October 2026. He asked the Army to plan for the next 20–30 years and said land forces stay indispensable.
+facts: Land Warfare Doctrine (2026) · released 23 October 2026 · Army Commanders' Conference, New Delhi, 21–23 October (held twice a year) · 20–30 year vision · themes: drones and unmanned systems, AI, manned-unmanned teaming, multi-domain war · also released the annual United Nations Journal
+family: Army is in its "Decade of Transformation" (2023–2032) · earlier Land Warfare Doctrine was 2018 · Navy Commanders' Conference second edition, 29 September 2026
+likely: Which doctrine did the Raksha Mantri release at the Army Commanders' Conference in October 2026? [Ans: Land Warfare Doctrine]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf | https://newsonair.gov.in/defence-minister-rajnath-singh-releases-land-warfare-doctrine/ | https://www.theweek.in/news/defence/2026/10/23/how-will-indian-army-fight-future-wars-new-land-warfare-doctrine-offers-a-roadmap.html
+
+### Revised Delegation of Financial Powers 2026
+when: Jun 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: On 4 June 2026 Rajnath Singh approved the revised Delegation of Financial Powers (DFP) to the Defence Services. It raises spending limits so commanders can buy things faster, increases emergency purchase powers and adds powers for joint-service buying. On 29 June he released DFP to DRDO 2026 for faster research projects.
+facts: DFP 2026 approved 4 June 2026 · higher emergency procurement powers for Service commanders · new Competent Financial Authorities · DFP to DRDO 2026 released 29 June 2026
+family: DFP decides which officer can sanction how much money · 2025 was the MoD's "Year of Reforms"
+likely: What does DFP, revised by the MoD in June 2026, stand for? [Ans: Delegation of Financial Powers]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf
+
+### 250 MW solar plant on defence land at Sitapur
+when: Jun 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: Rajnath Singh approved the first large solar power project on defence land on 9 June 2026: a 250 MW solar plant with Battery Energy Storage System at Sitapur (former cantonment), Uttar Pradesh, on about 850 acres of unused defence land. NTPC will develop it.
+facts: 250 MW solar + BESS · Sitapur (ex-cantonment), Uttar Pradesh · about 850 acres · developer NTPC · approved 9 June 2026 · first large-scale solar on defence land
+family: BESS = Battery Energy Storage System · Ministry of Defence is one of India's largest landowners (about 17.9 lakh acres) · NTPC HQ New Delhi
+likely: India's first large-scale solar power project on defence land (2026) is located at? [Ans: Sitapur, Uttar Pradesh]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf
+
+### Sixth Positive Indigenisation List of 405 items
+when: Aug 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: The Department of Defence Production (DDP) notified the sixth Positive Indigenisation List (PIL) of 405 strategically important items worth about ₹3,070 crore of business. Items on a PIL must be bought only from Indian makers after a set date. It covers parts, sub-systems, spares and raw materials. The DDP also simplified the Defence Exports SOP and Open General Export Licence (OGEL).
+facts: 6th PIL · 405 items · about ₹3,070 crore business · by Department of Defence Production · items: LRUs, sub-assemblies, spares, raw materials · exports SOP and OGEL simplified
+family: Positive Indigenisation Lists started 2020 · DPSU lists are separate · srijan portal lists items for indigenisation · OGEL lets firms export some items without a fresh licence each time
+likely: The sixth Positive Indigenisation List notified in August 2026 contains how many items? [Ans: 405]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf
+
+### HQ Integrated Defence Staff marks 25 years
+when: Oct 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: Headquarters Integrated Defence Staff (HQ IDS) marked its Silver Jubilee on 1 October 2026, 25 years after it was set up on 1 October 2001. The day was observed as 'Tri-Service Day', with an event called 'Trishakti Manthan' addressed by CDS Gen N. S. Raja Subramani and CISC Air Marshal Tejinder Singh.
+facts: HQ IDS set up 1 October 2001 · Silver Jubilee 1 October 2026 · 'Tri-Service Day' · 'Trishakti Manthan' · CDS Gen N. S. Raja Subramani · CISC Air Marshal Tejinder Singh
+family: HQ IDS came from the Kargil Review Committee / Group of Ministers (2001) · CISC = Chief of Integrated Defence Staff to the Chairman, Chiefs of Staff Committee · Department of Military Affairs (DMA) created 2020, headed by CDS
+likely: HQ Integrated Defence Staff, which celebrated its Silver Jubilee in 2026, was set up in which year? [Ans: 2001]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf
+
+### IAF Dronathon 2026 at Pokhran and UAS Roadmap
+when: Sep 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: The IAF held Dronathon 2026 at Pokhran Range, Jaisalmer, from 14 to 16 September 2026, where Indian firms showed drones (UAS) and anti-drone systems (CUAS). The IAF also released its 'IAF UAS Roadmap' to guide industry on future needs.
+facts: Dronathon 2026 · Pokhran Range, Jaisalmer, Rajasthan · 14–16 September 2026 · UAS and Counter-UAS · 'IAF UAS Roadmap' released
+family: Pokhran hosted nuclear tests in 1974 (Smiling Buddha) and 1998 (Operation Shakti) · MoD consultative committee met at Jaisalmer on 3 November 2026
+likely: Where was the IAF's Dronathon 2026 held? [Ans: Pokhran Range, Jaisalmer]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-September-2026.pdf
+
+### 94th Air Force Day at Hindan
+when: Oct 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: The IAF marked its 94th anniversary on 8 October 2026 at Air Force Station Hindan, Ghaziabad. Air Chief Marshal A. P. Singh reviewed the parade; it was his last Air Force Day as chief before retiring on 31 October.
+facts: 94th Air Force Day · 8 October 2026 · Air Force Station Hindan, Ghaziabad (UP) · parade reviewed by ACM A. P. Singh
+family: IAF formed 8 October 1932 · Hindan is Asia's largest air base · Navy Day 4 December, Army Day 15 January · 2025 Air Force Day (93rd) was also at Hindan
+likely: The 94th Air Force Day (8 October 2026) was celebrated at which air station? [Ans: Hindan, Ghaziabad]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf
+
+### India–Japan: Koizumi visit, MoA on maritime security, 4th 2+2
+when: Aug–Nov 2026
+tier: A
+check: no
+what: Japan's Defence Minister Shinjiro Koizumi met Rajnath Singh in New Delhi on 20 August 2026; they signed a Memorandum of Arrangement on Maritime Security Cooperation covering maritime domain awareness, search and rescue, HADR, naval visits and ship repair. The UNICORN communications antenna was named the first India–Japan defence equipment transfer project. The fourth India–Japan 2+2 Foreign and Defence Ministerial Meeting was held in Tokyo on 19 November 2026, with a Letter of Intent letting Japanese forces use Indian firing ranges, including for surface-to-ship missile training.
+facts: Koizumi in Delhi 20 August 2026 · MoA on Maritime Security Cooperation · UNICORN antenna = first India–Japan defence equipment transfer · Defence Industry Forum to be set up · 4th 2+2 in Tokyo, 19 November 2026 (Rajnath Singh, S. Jaishankar, Koizumi, Toshimitsu Motegi) · LoI on Japanese use of Indian firing ranges · "Design with Japan, Make in India" · 8th Defence Policy Dialogue, Tokyo, 13 July 2026
+family: India–Japan exercises: Dharma Guardian (army), JAIMEX (navy), Veer Guardian (air; Japanese fighters came to India for the first time in Sept 2026), Malabar · UNICORN = Unified Complex Radio Antenna, fitted on Japan's Mogami-class frigates · India holds ministerial 2+2 dialogues with USA, Japan, Australia and Russia
+likely: The fourth India–Japan 2+2 Foreign and Defence Ministerial Meeting was held in November 2026 at which city? [Ans: Tokyo]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf | https://www.mod.go.jp/en/images/20260820_ind-j_en.pdf | https://dailypioneer.com/india/india-and-japan-agree-to-deepen-defence-cooperation
+
+### Second India–Australia Defence Ministers' Dialogue
+when: Jun 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter)
+what: Rajnath Singh and Australia's Deputy Prime Minister and Defence Minister Richard Marles co-chaired the second India–Australia Defence Ministers' Dialogue at the Manekshaw Centre, New Delhi, on 1 June 2026. They worked on a Joint Maritime Security Collaboration Roadmap. On 9 July 2026 India and Australia signed a defence and uranium export agreement (reported).
+facts: 2nd India–Australia Defence Ministers' Dialogue · 1 June 2026 · Manekshaw Centre, New Delhi · Richard Marles · Joint Maritime Security Collaboration Roadmap
+family: India–Australia Comprehensive Strategic Partnership (2020) · exercises AUSTRAHIND (army, 5th edition Oct 2026), AUSINDEX (navy), Pitch Black (Australian air exercise) · Quad member
+likely: The second India–Australia Defence Ministers' Dialogue (June 2026) was co-chaired by Rajnath Singh and? [Ans: Richard Marles]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf | https://en.wikipedia.org/wiki/2026_in_India
+
+### 13th ADMM-Plus in the Philippines
+when: Oct 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter); host city not given
+what: Rajnath Singh addressed the 13th ADMM-Plus (ASEAN Defence Ministers' Meeting-Plus) in the Philippines on 29 October 2026, stressing counter-terrorism, maritime security and freedom of navigation. On the sidelines he met US Secretary of War Pete Hegseth and Japan's Shinjiro Koizumi on 28 October. Earlier, at the SCO Council of Heads of Government in Dushanbe (19–20 October), he said there can be no double standards on terrorism.
+facts: 13th ADMM-Plus · Philippines (2026 ASEAN chair) · Rajnath Singh's address 29 October 2026 · bilaterals with Pete Hegseth (US Secretary of War) and Koizumi · SCO CHG 25th meeting, Dushanbe, 19–20 October 2026
+family: ADMM-Plus = 10/11 ASEAN states + 8 partners (India, China, Japan, South Korea, Australia, New Zealand, Russia, USA); started 2010 · US Department of Defense was renamed Department of War in 2025 · 2026 = ASEAN–India Year of Maritime Cooperation
+likely: The 13th ADMM-Plus meeting, addressed by Rajnath Singh in October 2026, was held in which country? [Ans: Philippines]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf
+
+### New defence ties: first JDC meetings with Zimbabwe, Kuwait, Morocco; first dialogue with Canada
+when: Jun–Nov 2026
+tier: C
+check: yes – one source only (MP-IDSA newsletters)
+what: India held several "first" defence meetings in 2026: the inaugural India–Zimbabwe Joint Defence Committee (JDC) in New Delhi on 4 June; the inaugural India–Kuwait JDC on 28 August; the inaugural India–Morocco JDC on 8 September; and the first India–Canada Defence Dialogue, held virtually, on 3 November 2026. The second India–Rwanda Joint Defence Cooperation Committee met on 6–7 July.
+facts: India–Zimbabwe 1st JDC 4 June 2026 · India–Kuwait 1st JDC 28 August 2026 · India–Morocco 1st JDC 8 September 2026 (from MoU of September 2025) · India–Canada 1st Defence Dialogue 3 November 2026 (virtual) · India–Rwanda 2nd JDCC 6–7 July 2026 · India–Ethiopia 2nd JDC, Addis Ababa, 28 September 2026
+family: India–Canada ties were repaired in 2025 after the 2023 row · Morocco is building a Tata WhAP armoured vehicle plant (Berrechid) · India–Philippines 6th JDCC 30 November 2026
+likely: The inaugural meeting of the India–Kuwait Joint Defence Committee was held in 2026 in which city? [Ans: New Delhi]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-June-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-September-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf
+
+### 27th Kargil Vijay Diwas at Dras
+when: Jul 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter); exact date 26 July is the standard date
+what: On the 27th Kargil Vijay Diwas (26 July 2026), Rajnath Singh paid tribute at Dras, Ladakh, to soldiers who won the 1999 Kargil War. He called it a day of inspiration for young people.
+facts: 27th Kargil Vijay Diwas · 26 July 2026 · Dras, Ladakh · Kargil War 1999 (Operation Vijay)
+family: Kargil War May–July 1999; Operation Vijay (Army), Operation Safed Sagar (IAF), Operation Talwar (Navy) · Kargil War Memorial is at Dras · Param Vir Chakra winners include Capt Vikram Batra
+likely: Kargil Vijay Diwas 2026 marked which anniversary of the Kargil victory? [Ans: 27th]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-July-2026.pdf
+
+### BRO Strategic Infrastructure Conclave
+when: Jul 2026
+tier: C
+check: yes – one source only (MP-IDSA newsletter)
+what: The Border Roads Organisation (BRO) held a Strategic Infrastructure Conclave in New Delhi on 15–16 July 2026. Rajnath Singh stressed that roads in border areas build security and support the Vibrant Villages Programme, and launched new digital project-management platforms.
+facts: BRO Strategic Infrastructure Conclave · New Delhi · 15–16 July 2026 · Vibrant Villages Programme link · digital platforms launched
+family: BRO formed 7 May 1960; under Ministry of Defence since 2015 · Vibrant Villages Programme (2023) develops villages on the northern border; VVP-II (2025) covers other borders · BRO built Atal Tunnel and Umling La road
+likely: The BRO Strategic Infrastructure Conclave in July 2026 linked border roads with which government programme? [Ans: Vibrant Villages Programme]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-July-2026.pdf
+
+### Army sportspersons at the 2026 Commonwealth Games
+when: Jul–Aug 2026
+tier: C
+check: yes – one source only (MP-IDSA newsletter)
+what: At the 2026 Commonwealth Games in Glasgow, Scotland, India won 39 medals (13 gold, 17 silver, 9 bronze). Defence personnel won 18 of them: 16 by the Army (8 gold, 7 silver, 1 bronze) and 2 by the Navy. Rajnath Singh met the Army contingent on 14 August 2026.
+facts: CWG 2026 Glasgow · India 39 medals (13 G, 17 S, 9 B) · defence personnel 18 medals · Army 16 (8 G) · Navy 2
+family: Army's Mission Olympics programme trains athletes at the Army Sports Institute, Pune · Glasgow also hosted CWG in 2014
+likely: The 2026 Commonwealth Games, where Army personnel won 16 medals, were held at? [Ans: Glasgow, Scotland]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf
+
+### 'Aparajita – Parang La 2026': NCC girls' high-altitude trek
+when: Aug 2026
+tier: C
+check: yes – one source only (MP-IDSA newsletter)
+what: Rajnath Singh flagged off the NCC's All-India Girls High Altitude Long Trek 'Aparajita – Parang La 2026' on 18 August 2026. The trek crossed Parang La pass (5,578 m), which links Spiti Valley in Himachal Pradesh with Changthang in Ladakh.
+facts: 'Aparajita – Parang La 2026' · NCC girls · flagged off 18 August 2026 · Parang La 5,578 m (18,300 ft) · Spiti (Himachal) to Changthang (Ladakh)
+family: NCC (National Cadet Corps) formed 1948; motto "Unity and Discipline"; under Ministry of Defence · India–Sri Lanka NCC cooperation MoU signed 9 September 2026
+likely: The NCC girls' trek 'Aparajita' in August 2026 crossed which pass? [Ans: Parang La]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf
+
+### Navy marks 50 years of long-range maritime reconnaissance
+when: Nov 2026
+tier: C
+check: yes – one source only (MP-IDSA newsletter)
+what: The Indian Navy marked the Golden Jubilee of its Long-Range Maritime Reconnaissance (LRMR) flying on 18 November 2026. It remembers the commissioning of naval air squadron INAS 312 'Albatross' at INS Hansa, Goa, in 1976. These patrol aircraft supported Operations Cactus, Vijay, Parakram and Sindoor.
+facts: 50 years of LRMR · 18 November 2026 · INAS 312 'Albatross' commissioned 1976 · INS Hansa, Goa · operations Cactus (Maldives 1988), Vijay, Parakram, Sindoor
+family: INAS 312 flies the P-8I Poseidon (earlier Super Constellation, Tu-142M) · INS Rajali (Arakkonam, Tamil Nadu) is the P-8I base
+likely: The Indian Navy's Long-Range Maritime Reconnaissance golden jubilee (2026) marks the 1976 commissioning of which squadron? [Ans: INAS 312 'Albatross']
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf
+
+### Swavlamban 2026 and other innovation events
+when: Sep–Nov 2026
+tier: C
+check: yes – one source only (MP-IDSA newsletters)
+what: The fifth edition of Swavlamban, the Navy's innovation and indigenisation seminar, was held in New Delhi on 26–27 October 2026; Rajnath Singh called for "Aatmanirbharta 2.0". DRDO signed its first big deep-tech Technology Development Fund (TDF) deal on 24 September with start-up Zero India for a 20 millikelvin dilution refrigerator for quantum computers. The third Delhi Defence Dialogue (MP-IDSA) was held on 3 November 2026.
+facts: Swavlamban 2026, 5th edition, 26–27 October 2026 · "Aatmanirbharta 2.0" · TDF deep-tech deal 24 September 2026 with Zero India (20 mK dilution refrigerator) under ₹500 crore deep-tech corpus · 3rd Delhi Defence Dialogue 3 November 2026 · SANKALP 2026 seminar (IAF + SIDM) on indigenisation
+family: iDEX (Innovations for Defence Excellence) launched 2018; ADITI scheme 2024 · as of March 2026, 676 start-ups in iDEX with 551 contracts · ESTIC 2026 at Bharat Mandapam, 27–29 October
+likely: Swavlamban, whose fifth edition was held in October 2026, is an innovation seminar of which service? [Ans: Indian Navy]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-September-2026.pdf | https://drdo.gov.in/drdo/sites/default/files/publication-document/NL_Nov2026.pdf
+
+### PM announces a big voluntary civil defence force
+when: Aug 2026
+tier: B
+check: yes – one source only (MP-IDSA newsletter quoting the PM's speech)
+what: In his 80th Independence Day speech on 15 August 2026, Prime Minister Narendra Modi called for India to become a global supplier of next-generation defence technology and said the government will "create a huge voluntary force of civil defence" for modern challenges.
+facts: 15 August 2026 · 80th Independence Day · PM Modi · global supplier of defence tech · huge voluntary civil defence force announced
+family: Civil Defence Act 1968; Civil Defence comes under the Ministry of Home Affairs (DG Fire Services, Civil Defence and Home Guards) · nationwide civil defence mock drills were held in May 2025 (Operation Abhyaas)
+likely: In his Independence Day 2026 speech, the PM announced the creation of a huge voluntary force for? [Ans: civil defence]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf
+
+## Paramilitary and border
+
+### ITBP gets acting chief after Shatrujeet Kapur retires
+when: Oct–Nov 2026
+tier: C
+check: yes – Wikipedia lists Sanjay Singhal as DG (additional charge) with no start date; date of change not confirmed
+what: Shatrujeet Singh Kapur, appointed Director General of the Indo-Tibetan Border Police (ITBP) in January 2026, had a term up to his retirement on 31 October 2026. ITBP is now shown as headed by Sanjay Singhal, IPS, holding additional charge. In the same January 2026 reshuffle, Praveen Kumar moved from ITBP to head the BSF up to September 2030.
+facts: ITBP DG Shatrujeet Singh Kapur, term to 31 October 2026 · now Sanjay Singhal (additional charge) · BSF DG Praveen Kumar (from January 2026, to September 2030) · CRPF DG Gyanendra Pratap Singh (from January 2025)
+family: ITBP raised 24 October 1962, guards the China border (LAC); motto "Shaurya, Dridhata, Karm Nishtha" · BSF raised 1 December 1965, guards Pakistan and Bangladesh borders · CAPFs are under the Ministry of Home Affairs
+likely: The Indo-Tibetan Border Police (ITBP) guards India's border with which country? [Ans: China]
+src: https://en.wikipedia.org/wiki/Indo-Tibetan_Border_Police | https://theprint.in/india/shatrujeet-singh-kapoor-appointed-itbp-chief-praveen-kumar-to-head-bsf/2827286 | https://en.wikipedia.org/wiki/Central_Reserve_Police_Force
+
+### Darbha Valley Naxal attack case: all 10 convicted
+when: Sep 2026
+tier: B
+check: yes – one source only (Wikipedia year page)
+what: A special NIA court in Bastar, Chhattisgarh, convicted all 10 accused in the 2013 Darbha (Jhiram) Valley Naxal attack on 5 September 2026 and gave death sentences on 16 September. The 2013 attack on a Congress convoy killed 27 people, including senior leaders.
+facts: Darbha Valley (Jhiram Ghati) attack, 25 May 2013, Bastar · 10 accused convicted 5 September 2026 · death sentences 16 September 2026 · special NIA court, Bastar
+family: Victims of 2013 included Mahendra Karma (founder of Salwa Judum) and V. C. Shukla · Government had set 31 March 2026 as the deadline to end Left-Wing Extremism · NIA formed 2009 after 26/11
+likely: In September 2026 a special NIA court convicted accused in which 2013 Naxal attack? [Ans: Darbha (Jhiram) Valley attack, Chhattisgarh]
+src: https://en.wikipedia.org/wiki/2026_in_India
+
+### Coast Guard meetings with Vietnam and Korea; 43rd Commanders' Conference
+when: Aug–Oct 2026
+tier: C
+check: yes – one source only (MP-IDSA newsletters)
+what: The Indian Coast Guard held its 7th High-Level Meeting with the Vietnam Coast Guard in Chennai on 25 August 2026 and its 14th High-Level Meeting with the Korea Coast Guard at Incheon on 14 October 2026. The 43rd ICG Commanders' Conference was held in New Delhi on 17 September 2026, addressed by Minister of State Sanjay Seth.
+facts: ICG–Vietnam CG 7th HLM, Chennai, 25 August 2026 · ICG–Korea CG 14th HLM, Incheon, 14 October 2026 · 43rd ICG Commanders' Conference, New Delhi, 17 September 2026
+family: Indian Coast Guard formed 1 February 1977 (Coast Guard Day) · DG Paramesh Sivamani · ICG also ran SAREX-2026 off Paradip and sent ICGS Shaunak on the Quad-at-Sea mission
+likely: The 14th High-Level Meeting between the Indian Coast Guard and the Korea Coast Guard (October 2026) was held at? [Ans: Incheon]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-August-2026.pdf | https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-October-2026.pdf
+
+### Rajnath Singh reviews LAC preparedness at Sukna
+when: Nov 2026
+tier: C
+check: yes – one source only (MP-IDSA newsletter)
+what: Rajnath Singh visited the Trishakti Corps (33 Corps) at Sukna, West Bengal, on 7 November 2026 to review readiness and infrastructure along the Line of Actual Control (LAC) with China, and stressed steady supplies to forward troops.
+facts: 7 November 2026 · Trishakti Corps, Sukna (near Siliguri), West Bengal · LAC preparedness · logistics to forward areas
+family: Trishakti Corps guards the Sikkim sector and the Siliguri Corridor ("Chicken's Neck") · LAC = de facto India–China boundary (about 3,488 km) · Vibrant Villages Programme along the LAC
+likely: The Trishakti Corps, visited by the Raksha Mantri in November 2026, is headquartered at? [Ans: Sukna, West Bengal]
+src: https://idsa.in/wp-content/uploads/2024/06/Defence-Newsletter-November-2026.pdf
+
+### IAF An-32 crash-lands at Jorhat
+when: Jun 2026
+tier: C
+check: yes – one source only (Wikipedia year page)
+what: An Indian Air Force Antonov An-32 transport aircraft crash-landed at Jorhat Air Force Station, Assam, on 13 June 2026, killing five of the six people on board.
+facts: An-32 · 13 June 2026 · Jorhat AFS, Assam · 5 of 6 killed
+family: An-32 is a Soviet/Ukrainian-made twin-engine transport; IAF is replacing it with the C-295 (made by Tata–Airbus at Vadodara) · an An-32 vanished over the Bay of Bengal in 2016 and one crashed in Arunachal (from Jorhat) in 2019
+likely: The IAF aircraft that crash-landed at Jorhat in June 2026 was of which type? [Ans: An-32]
+src: https://en.wikipedia.org/wiki/2026_in_India
+
+## World defence news
+
+### Valiant Shield 2026: US-led exercise in the Pacific
+when: Jun–Jul 2026
+tier: C
+check: no
+what: Valiant Shield is a US-led joint military exercise held every two years in the western Pacific. The 2026 edition began on 22 June. Australia sent a P-8A Poseidon and staff, and a New Zealand P-8A fired Harpoon missiles at a decommissioned ship in the Philippine Sea on 27 June.
+facts: Valiant Shield 2026 · US-led, biennial · began 22 June 2026, wrapped up about 1 July · western Pacific / Philippine Sea · Australia, New Zealand among partners
+family: Other big US drills: RIMPAC (Hawaii, biennial), Talisman Sabre (Australia, odd years), Red Flag (air) · Japan's Self-Defence Forces usually take part
+likely: Exercise Valiant Shield 2026 was led by which country? [Ans: USA]
+src: https://news.usni.org/2026/07/01/u-s-partners-wrap-exercise-valiant-shield | https://www.defence.gov.au/news-events/releases/2026-06-23/australia-joins-exercise-valiant-shield-26-pacific
+
+### Australia fires SM-2 from land in Taipan Strike 26
+when: Jun–Jul 2026
+tier: C
+check: no
+what: Australia tested a prototype land-based missile defence system at Woomera, South Australia, in the Taipan Strike 26 live-fire. An SM-2 missile, guided by a CEA Technologies radar and a virtual Aegis weapon system and fired from a trailer launcher called Derringer, destroyed a cruise-missile target. It was announced on 9 July 2026.
+facts: Taipan Strike 26 · Woomera, South Australia · SM-2 missile from land · CEA radar + Virtualised Aegis Weapon System · Derringer launcher · announced 9 July 2026
+family: SM-2 (Standard Missile-2) is a US Navy ship-launched air defence missile · Aegis is a US naval combat system · Australia's Army also introduced NASAMS air defence in 2026
+likely: In 2026, which country tested the SM-2 missile from a land-based launcher at Woomera? [Ans: Australia]
+src: https://www.minister.defence.gov.au/media-releases/2026-07-09/australia-achieves-landmark-prototype-missile-defence-live-fire | https://thenightly.com.au/politics/australia-reveals-secret-woomera-missile-defence-test-after-chinas-pacific-missile-launch-c-22554786
+
+### MILEX 26: EU's flagship military exercise in Spain
+when: Jun 2026
+tier: C
+check: no
+what: MILEX 26, the European Union's flagship military exercise, was held in Zaragoza, Spain, with about 2,500 soldiers from 13 EU member states. Its distinguished visitors' day was on 18 June 2026.
+facts: MILEX 26 · European Union · Zaragoza, Spain · about 2,500 troops · 13 EU member states · 18 June 2026 visitors' day
+family: EU has 27 members; EU Rapid Deployment Capability (5,000 troops) is being built under the Strategic Compass (2022) · NATO summit followed in Ankara in July
+likely: MILEX 26, the European Union's flagship military exercise, was held in which country? [Ans: Spain]
+src: https://www.eeas.europa.eu/eeas/milex-26-demonstrating-european-readiness-and-cooperation_en | https://emad.defensa.gob.es/en/prensa/noticias/2026/06/Listado/260618-ni-livex-milex26.html
+
+### Indian and Pakistani naval ships collide in the Arabian Sea
+when: Sep 2026
+tier: C
+check: yes – one source only (Wikipedia year page); ship names and place not confirmed
+what: On 15 September 2026 a Pakistan Navy vessel and an Indian Navy vessel collided in the Arabian Sea, leading both countries to lodge diplomatic protests.
+facts: 15 September 2026 · Arabian Sea · Indian Navy and Pakistan Navy ships · protests from both sides
+family: India–Pakistan maritime boundary dispute at Sir Creek (Gujarat–Sindh) · India–Pakistan ties have been frozen since the Pahalgam attack and Operation Sindoor (2025); Indus Waters Treaty kept in abeyance
+likely: In September 2026, an Indian Navy vessel collided with a vessel of which country's navy in the Arabian Sea? [Ans: Pakistan]
+src: https://en.wikipedia.org/wiki/2026_in_India
+
+### Four Indian sailors killed in attack at Odesa
+when: Jul 2026
+tier: C
+check: yes – one source only (Wikipedia year page)
+what: Four Indian seafarers on the merchant ship MV Golden Leo were killed in an attack at Odesa, Ukraine. India summoned Russia's chargé d'affaires on 21 July 2026 over the deaths.
+facts: MV Golden Leo · Odesa, Ukraine · four Indian seafarers killed · Russian envoy summoned 21 July 2026
+family: Odesa is Ukraine's main Black Sea port · Russia–Ukraine war since February 2022 · India is among the biggest suppliers of seafarers worldwide
+likely: In July 2026 India summoned the envoy of which country over the deaths of four Indian sailors at Odesa? [Ans: Russia]
+src: https://en.wikipedia.org/wiki/2026_in_India
