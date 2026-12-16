@@ -1,0 +1,552 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ASO GS Modern History Mock 03</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a reference-manual page. Masthead + drop-cap intro beside a grid-paper figure,
+   a dotted-leader table of contents, then each section as prose beside a FIG_ box of blue line art. */
+:root{
+  --bg:#fbfbfb; --paper:#ffffff; --fg:#111111; --muted:#6e6e73; --rule:#d7d7da; --grid:#eef0f6;
+  --blue:#2b4cff; --blue-soft:#e0e6ff; --on-blue:#ffffff; --warn:#b4410b;
+  --f-serif:"EB Garamond","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --f-pixel:"EB Garamond",Georgia,serif;
+}
+:root{color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{background:var(--bg);color:var(--fg);font:18px/1.8 var(--f-serif);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--fg);text-decoration:underline dotted;text-decoration-color:var(--blue);text-underline-offset:3px}
+a:hover{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-weight:400;margin:0;text-wrap:balance;line-height:1.25}
+p{margin:0}
+b,strong{font-weight:600}
+i{font-style:italic}
+
+.page{max-width:1200px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px));padding-block:40px 96px}
+.mono,.eyebrow,.chip,.yr,.chk,.seal,.fl,.fr,.fy{font-family:var(--f-mono);text-transform:uppercase;letter-spacing:.08em}
+
+/* top utility bar */
+.util{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.theme{display:flex;gap:2px}
+.theme button{border:1px solid var(--rule);background:var(--paper);padding:3px 10px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.theme button[aria-pressed="true"]{border-color:var(--blue);color:var(--blue)}
+
+/* masthead */
+.mast{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:24px 48px;align-items:end;margin-top:28px}
+.mast h1{font-family:var(--f-pixel);color:var(--blue);font-size:clamp(2.1rem,5.6vw,4.2rem);line-height:1;letter-spacing:.02em}
+.mast .tag{text-align:right;font-size:1.02rem;line-height:1.6}
+.mast .tag b{font-weight:600}
+@media (max-width:820px){.mast{grid-template-columns:1fr}.mast .tag{text-align:left}}
+.orn{margin-block:22px 8px;height:12px;color:var(--muted);overflow:hidden;white-space:nowrap;font-family:var(--f-mono);font-size:11px;letter-spacing:.3em;line-height:12px;opacity:.7}
+
+/* intro spread */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 56px;align-items:start;padding-block:32px 24px}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+.dropcap::first-letter{float:left;font-size:4.1em;line-height:.82;padding:6px 8px 0 0;font-weight:400}
+@media (min-width:900px){.hero .lead,.sh .intro p{text-align:justify;hyphens:auto}}
+.hero .lead+.lead{margin-top:16px}
+.meta{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;border:1px solid var(--rule);background:var(--paper);padding:2px 10px;font-size:11px;color:var(--fg)}
+.legend{display:grid;gap:6px;margin-top:20px;font-size:.95rem;color:var(--muted)}
+.ok{color:var(--blue);font-family:var(--f-mono)}
+.chk{display:inline-block;font-size:10px;color:var(--warn);border:1px dashed currentColor;padding:0 5px;margin-left:4px;vertical-align:2px;line-height:1.7}
+
+/* figure boxes */
+.fig{position:relative;margin:0;border:1px dashed var(--rule);background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:10px 10px;padding:30px 34px}
+.fig svg{display:block;width:100%;height:auto;max-width:100%}
+.fl,.fr,.fy{position:absolute;font-size:10px;color:var(--muted);writing-mode:vertical-rl;line-height:1}
+.fl{left:9px;top:12px;transform:rotate(180deg)}
+.fr{right:9px;top:12px}
+.fy{right:9px;bottom:12px}
+.fig svg .ln{fill:var(--paper);stroke:var(--blue);stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round}
+.fig svg .lt{fill:var(--blue-soft);stroke:var(--blue);stroke-width:1.2;stroke-linejoin:round}
+.fig svg .bl{fill:var(--blue)}
+.fig svg .nf{fill:none;stroke:var(--blue);stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.fig svg .dt{fill:none;stroke:var(--blue);stroke-width:1;stroke-dasharray:2 3}
+.fig svg .lb{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.06em;fill:var(--blue)}
+.fig svg .lbm{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.06em;fill:var(--muted)}
+.fig svg .big{font-family:var(--f-pixel);font-size:18px;fill:var(--blue)}
+
+/* contents */
+.toc{padding-block:56px 24px}
+.tochead{display:flex;align-items:center;gap:16px}
+.tochead h2{font-size:1.25rem;white-space:nowrap}
+.tochead .v{font-family:var(--f-mono);font-size:10px;color:var(--muted);align-self:flex-start}
+.tochead .line{flex:1;height:1px;background:var(--fg);min-width:20px}
+.tochead .r{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.tochead .r span{color:var(--blue)}
+.toclist{list-style:none;margin:36px 0 0;padding:0;columns:2 340px;column-gap:56px}
+.toclist li{break-inside:avoid;display:flex;align-items:baseline;gap:8px;padding:5px 0;font-size:1rem}
+.toclist .n{font-family:var(--f-mono);font-size:12px;color:var(--muted);min-width:2.4em}
+.toclist a{text-decoration:none}
+.toclist .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:16px}
+.toclist .c{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
+
+/* sections */
+section.spread{padding-block:72px 8px;scroll-margin-top:16px}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:32px 56px;align-items:start}
+@media (max-width:860px){.sh{grid-template-columns:1fr}.sh .fig{max-width:420px}}
+.sectrule{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.sectrule .line{flex:1;height:1px;background:var(--fg)}
+.eyebrow{font-size:11px;color:var(--muted)}
+.eyebrow b{color:var(--blue);font-weight:400}
+.sh h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-top:6px}
+.sh .intro{margin-top:16px;max-width:66ch}
+.sh .intro p+p{margin-top:14px}
+.sh .intro p:first-child::first-letter{float:left;font-size:3.6em;line-height:.82;padding:6px 8px 0 0}
+
+h3.sub{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:44px 0 10px;display:flex;align-items:center;gap:12px}
+h3.sub::after{content:"";flex:1;border-bottom:1px dotted var(--muted)}
+.prose{max-width:68ch}
+.prose p+p{margin-top:12px}
+
+.asked{margin-top:28px;border-top:1px solid var(--fg);border-bottom:1px solid var(--rule);padding-block:12px 14px}
+.asked h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.asked ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.asked li{font-size:1rem;padding-left:16px;position:relative}
+.asked li::before{content:"";position:absolute;left:0;top:.75em;width:5px;height:5px;background:var(--fg)}
+.yr{display:inline-block;font-size:10px;color:var(--blue);border:1px solid var(--blue);padding:0 5px;margin-right:6px;vertical-align:2px;line-height:1.7;font-variant-numeric:tabular-nums}
+
+.slips{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;margin-top:12px;border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+.slip{padding:14px 16px;min-width:0;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--paper)}
+.slip .t{font-weight:600;line-height:1.35}
+.slip .d{font-size:.95rem;margin-top:6px;line-height:1.6}
+.slip.hot .t::before{content:"";display:inline-block;width:7px;height:7px;background:var(--blue);margin-right:8px;vertical-align:2px}
+
+.rows{margin-top:10px;border-top:1px solid var(--fg)}
+.row{display:grid;grid-template-columns:minmax(150px,240px) minmax(0,1fr);gap:4px 24px;padding:10px 0;border-bottom:1px dotted var(--muted)}
+.row>div:first-child{font-weight:600}
+.row>div{min-width:0}
+@media (max-width:600px){.row{grid-template-columns:1fr}}
+.fam .row{grid-template-columns:minmax(150px,220px) minmax(0,1fr) minmax(0,1.15fr)}
+@media (max-width:760px){.fam .row{grid-template-columns:1fr}}
+.fam .head>div{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400}
+
+.trap{margin-top:24px;max-width:80ch;border:1px dashed var(--blue);background:var(--paper);padding:14px 18px;font-size:.98rem}
+.trap b:first-child{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400;margin-right:6px}
+
+.method{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;margin-top:28px;border-top:1px solid var(--fg)}
+.method .m{padding:16px 18px 16px 0;min-width:0;border-bottom:1px dotted var(--muted)}
+.method .m .big{font-family:var(--f-pixel);font-size:2rem;color:var(--blue);line-height:1}
+.method .m p{font-size:.95rem;margin-top:8px}
+
+/* flip cards */
+.likely{margin-top:40px}
+.likely h3{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.likely h3::after{content:"";flex:1;border-bottom:1px dotted var(--muted)}
+.likely .hint{font-size:.9rem;color:var(--muted);margin-top:4px}
+.deck{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:14px}
+.card{perspective:1000px;border:0;background:none;padding:0;cursor:pointer;text-align:left;min-height:210px;display:block;width:100%}
+.card .in{position:relative;display:block;width:100%;height:100%;min-height:210px;transition:transform .5s;transform-style:preserve-3d}
+.card.flip .in{transform:rotateY(180deg)}
+.card .f,.card .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:14px 16px;display:flex;flex-direction:column;gap:10px;overflow:auto}
+.card .f{background-color:var(--paper);border:1px solid var(--fg);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.card .f .n{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.card .f .q{font-size:1.02rem;line-height:1.45}
+.card .f::after{content:"TAP TO TURN \2192";position:absolute;left:16px;bottom:10px;font-family:var(--f-mono);font-size:9px;letter-spacing:.1em;color:var(--blue)}
+.card .b{background:var(--blue);color:var(--on-blue);transform:rotateY(180deg);border:1px solid var(--blue)}
+.card .b .a{font-size:1.15rem;line-height:1.35}
+.card .b .x{font-size:.92rem;line-height:1.5;opacity:.9}
+.card:hover .f{border-color:var(--blue)}
+.seal{position:absolute;right:12px;top:12px;font-size:9px;color:var(--blue);border:1px solid var(--blue);padding:1px 5px;background:var(--paper);line-height:1.5}
+.card .f .n{padding-right:96px}
+@media (prefers-reduced-motion: reduce){.card .in{transition:none}}
+
+.practice{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:32px 56px;align-items:start;margin-top:22px}
+@media (max-width:800px){.practice{grid-template-columns:1fr}}
+.practice .card{min-height:280px}.practice .card .in{min-height:280px}
+.pbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pbtns button{border:1px solid var(--fg);background:var(--paper);padding:5px 14px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border-radius:3px}
+.pbtns button.pri{border-color:var(--blue);color:var(--blue)}
+.pbtns button:hover{background:var(--blue-soft)}
+.score{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted);margin-top:10px;font-variant-numeric:tabular-nums}
+
+.check ul{columns:2 320px;column-gap:40px;padding-left:1.1em}
+.check li{break-inside:avoid;margin-bottom:6px}
+.src{font-size:.9rem;color:var(--muted)}
+.src ul{columns:3 260px;column-gap:28px;padding-left:1.1em}
+.src li{break-inside:avoid;margin-bottom:3px;overflow-wrap:anywhere}
+footer{padding-top:36px;font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+.totop{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;
+  font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--blue);background:var(--paper);border:1px solid var(--blue);padding:6px 10px;border-radius:3px}
+
+:root{--ok:#0f7a3d;--ok-soft:#e3f4ea;--warn-soft:#fbe9df;--mark:#e0a400}
+
+.wrap{max-width:980px}
+[hidden]{display:none!important}
+.intro2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;padding-block:28px 8px}
+@media (max-width:860px){.intro2{grid-template-columns:1fr}}
+.rules{margin-top:18px;border-top:1px solid var(--fg)}
+.rules div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px dotted var(--muted);font-size:.98rem}
+.rules b{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:400;color:var(--muted);padding-top:4px}
+.bp{list-style:none;margin:16px 0 0;padding:0}
+.bp li{display:flex;align-items:baseline;gap:8px;padding:4px 0;font-size:.98rem}
+.bp .n{font-family:var(--f-mono);font-size:11px;color:var(--muted);min-width:2em}
+.bp .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:12px}
+.bp .c{font-family:var(--f-mono);font-size:10px;letter-spacing:.06em;color:var(--muted);text-align:right}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{border:1px solid var(--fg);background:var(--paper);padding:8px 16px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border-radius:3px;color:var(--fg)}
+.btn.pri{border-color:var(--blue);background:var(--blue);color:var(--on-blue)}
+.btn:hover{border-color:var(--blue)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.sm{padding:5px 12px}
+/* test screen */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:15;background:var(--bg);border-bottom:1px solid var(--fg);padding:10px 0;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.top .mode{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.top .clock{font-family:var(--f-pixel);font-size:1.5rem;color:var(--blue);font-variant-numeric:tabular-nums;line-height:1}
+.top .clock.low{color:var(--warn)}
+.top .sp{flex:1}
+.top .cnt{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted)}
+.qwrap{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:28px 40px;padding-top:24px;align-items:start}
+@media (max-width:860px){.qwrap{grid-template-columns:1fr}}
+.qmeta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.qmeta .no{font-family:var(--f-pixel);font-size:1.6rem;color:var(--blue);line-height:1;margin-right:8px}
+.tag{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--rule);padding:0 6px;color:var(--muted);line-height:1.8;background:var(--paper)}
+.tag.news{border-color:var(--blue);color:var(--blue)}
+.tag.chk{border:1px dashed var(--warn);color:var(--warn)}
+.qtext{margin-top:14px;font-size:1.12rem;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
+.opts{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px}
+.opt{width:100%;text-align:left;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:start;border:1px solid var(--rule);background:var(--paper);padding:10px 12px;cursor:pointer;font:inherit;font-size:1.02rem;line-height:1.45;color:var(--fg);border-radius:2px}
+.opt:hover{border-color:var(--blue)}
+.opt .l{font-family:var(--f-mono);font-size:12px;color:var(--muted);padding-top:3px}
+.opt.sel{border-color:var(--blue);background:var(--blue-soft)}
+.opt.sel .l{color:var(--blue)}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--warn);background:var(--warn-soft)}
+.opt[disabled]{cursor:default}
+.expl{margin-top:16px;border-left:2px solid var(--blue);padding:6px 0 6px 14px;font-size:.98rem;line-height:1.6}
+.expl .v{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.expl .v.ok{color:var(--ok)} .expl .v.no{color:var(--warn)}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding-top:14px;border-top:1px dotted var(--muted)}
+.nav .sp{flex:1}
+.pal h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin-top:10px}
+.grid button{aspect-ratio:1;border:1px solid var(--rule);background:var(--paper);font-family:var(--f-mono);font-size:10px;cursor:pointer;padding:0;color:var(--muted);border-radius:2px;min-width:0}
+.grid button.ans{background:var(--blue);border-color:var(--blue);color:var(--on-blue)}
+.grid button.mk{box-shadow:inset 0 -3px 0 var(--mark)}
+.grid button.cur{outline:2px solid var(--fg);outline-offset:1px}
+.grid button.r{background:var(--ok);border-color:var(--ok);color:var(--on-blue)}
+.grid button.w{background:var(--warn);border-color:var(--warn);color:var(--on-blue)}
+.pal .key{font-size:.85rem;color:var(--muted);margin-top:10px;line-height:1.5}
+@media (max-width:860px){.grid{grid-template-columns:repeat(10,minmax(0,1fr))}}
+/* result */
+.big4{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));border-top:1px solid var(--fg);margin-top:22px}
+.big4 div{padding:14px 12px 14px 0;border-bottom:1px dotted var(--muted)}
+.big4 .b{font-family:var(--f-pixel);font-size:2rem;color:var(--blue);line-height:1}
+.big4 p{font-size:.9rem;color:var(--muted);margin-top:6px}
+.sec{margin-top:26px;border-top:1px solid var(--fg)}
+.sec .row{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,.6fr)) minmax(0,1.4fr);gap:6px 12px;padding:8px 0;border-bottom:1px dotted var(--muted);align-items:center;font-size:.95rem}
+.sec .row.h{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.sec .row .num{font-family:var(--f-mono);font-size:12px;font-variant-numeric:tabular-nums}
+.bar2{height:6px;background:var(--grid);position:relative}
+.bar2 i{position:absolute;left:0;top:0;bottom:0;background:var(--blue)}
+@media (max-width:640px){.sec .row{grid-template-columns:minmax(0,1fr) repeat(3,minmax(0,.5fr))}.sec .row .hm{display:none}}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-top:28px}
+.filters button[aria-pressed="true"]{border-color:var(--blue);color:var(--blue);background:var(--blue-soft)}
+.rv{margin-top:12px;border-top:1px solid var(--fg)}
+.rvq{padding:16px 0;border-bottom:1px dotted var(--muted)}
+.rvq .qtext{font-size:1.02rem;margin-top:8px}
+.rvq ol{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:3px;font-size:.97rem}
+.rvq li{padding-left:28px;position:relative;overflow-wrap:anywhere}
+.rvq li .l{position:absolute;left:0;font-family:var(--f-mono);font-size:11px;color:var(--muted);top:3px}
+.rvq li.ok{color:var(--ok);font-weight:600}
+.rvq li.bad{color:var(--warn);text-decoration:line-through}
+.st{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:0 6px;line-height:1.8;border:1px solid}
+.st.r{color:var(--ok)} .st.w{color:var(--warn)} .st.s{color:var(--muted)}
+
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:16;background:var(--bg)}
+.cf{position:fixed;inset:0;z-index:30;background:color-mix(in srgb,var(--fg) 35%,transparent);display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-left,0px))}
+.cf .box{background:var(--paper);border:1px solid var(--fg);max-width:420px;width:100%;padding:22px 22px 18px;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.cf .box h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400}
+.cf .box p{margin-top:10px;font-size:1.05rem;line-height:1.5}
+.cf .btns{margin-top:18px}
+body.testing .totop{display:none}
+@media (max-width:640px){
+  body{font-size:17px}
+  .util{gap:8px}
+  .mast h1{font-size:2.3rem}
+  .top{gap:6px 12px;padding:8px 0}
+  .top .mode{display:none}
+  .top .clock{font-size:1.25rem}
+  .qwrap{padding-top:16px;gap:24px}
+  .qtext{font-size:1.06rem}
+  .opt{padding:12px 10px;grid-template-columns:28px minmax(0,1fr);min-height:48px}
+  .nav{position:sticky;bottom:0;z-index:12;background:var(--bg);margin-top:16px;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .nav .sp{display:none}
+  .nav #b-prev{order:1}.nav #b-next{order:2}.nav #b-clear{order:3}.nav #b-mark{order:4}.nav #b-show{order:5;grid-column:1/-1}
+  .nav .btn{padding:10px 8px;text-align:center}
+  .nav #b-prev,.nav #b-next{padding:13px 8px;font-size:12px}
+  .grid{gap:4px}
+  .grid button{font-size:11px}
+  .rules div{grid-template-columns:1fr;gap:2px}
+  .btns .btn{flex:1 1 100%;padding:12px 16px}
+}
+.pass{margin-top:14px;border-left:2px solid var(--blue);padding:10px 14px;background:var(--paper);font-size:1rem;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
+details.pass summary{cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.qfig{margin-top:14px;border:1px dashed var(--rule);padding:12px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.qfig svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}
+.send{margin-top:24px;border:1px dashed var(--rule);padding:16px 16px 14px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.send h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400}
+.send p{margin-top:8px;font-size:1rem;line-height:1.55}
+.send .btns{margin-top:12px;align-items:center}
+.send .cmsg{font-family:var(--f-mono);font-size:11px;letter-spacing:.04em;color:var(--ok)}
+.send textarea{display:block;width:100%;box-sizing:border-box;margin-top:12px;font-family:var(--f-mono);font-size:12px;line-height:1.5;border:1px solid var(--rule);background:var(--paper);color:var(--fg);padding:10px;resize:vertical;white-space:pre-wrap;overflow-wrap:anywhere}
+</style>
+<body>
+<div class="page wrap">
+<div class="util"><span>OPSC ASO 2027 · General Studies Paper I · Modern History Mock 03</span></div>
+
+<!-- START -->
+<section class="screen" id="s-start">
+<header class="mast"><h1>GS History 03</h1>
+<p class="tag">30 questions on<br><b>British rule and the freedom struggle</b><br>from the likeliest topics.</p></header>
+<div class="orn" aria-hidden="true">· · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · ·</div>
+<div class="intro2">
+<div>
+<p class="lead dropcap">This is a 30-question mock on syllabus topic (c), British rule in India and the freedom struggle. It covers the topics the 2018, 2021 and 2025 papers return to: the press, the Acts, Congress sessions, the Viceroys, the Revolt of 1857, education commissions and the labour and left groups come two or three times each, and the other main topics once.</p>
+<p class="lead" style="margin-top:14px">Each question takes a topic the examiner has already used and asks it from a new side, and none of them repeats your earlier history sets. Every explanation says why the answer is right, which past question it grew from, and the facts that sit next to it.</p>
+<div class="rules">
+<div><b>Paper</b><span>30 questions · 27 minutes · 30 marks</span></div>
+<div><b>Marking</b><span>+1 for a right answer, −0.25 for a wrong one, 0 for a skipped one</span></div>
+<div><b>Exam mode</b><span>Timer on. No answers until you submit. The test submits itself when time runs out.</span></div>
+<div><b>Practice</b><span>No timer. The answer and a plain-English reason show as soon as you pick.</span></div>
+<div><b>After the test</b><span>Press “Copy answers” on the result page and paste the report into the chat. Claude will bring back what you got wrong or skipped.</span></div>
+<div><b>Tags</b><span><span class="tag news">2026</span> needs recent news · <span class="tag chk">Check</span> based on one news report, so confirm before the exam</span></div>
+</div>
+<div class="btns">
+<button class="btn pri" id="b-exam">Start exam mode · 27 min</button>
+<button class="btn" id="b-prac">Start practice mode</button>
+<button class="btn" id="b-resume" hidden>Resume saved attempt</button>
+</div>
+</div>
+<div>
+<div class="tochead"><h2>Blueprint.</h2><span class="line"></span><span class="r"><span>30</span> questions</span></div>
+<ol class="bp"><li><span class="n">30</span><span>Modern History</span><span class="dots"></span><span class="c"></span></li></ol>
+<p class="src" style="margin-top:14px">Topics follow the 2018, 2021 and 2025 papers, with more questions for the topics asked most often. The answer key is ours; OPSC has not published one.</p>
+</div>
+</div>
+</section>
+
+<!-- TEST -->
+<section class="screen" id="s-test" hidden>
+<div class="top">
+<span class="mode" id="t-mode">Exam mode</span>
+<span class="clock" id="t-clock">27:00</span>
+<span class="sp"></span>
+<span class="cnt" id="t-cnt">0 / 30 answered</span>
+<button class="btn sm pri" id="b-submit">Submit test</button>
+</div>
+<div class="qwrap">
+<div>
+<div class="qmeta" id="q-meta"></div>
+<div class="pass" id="q-pass" hidden></div>
+<div class="qtext" id="q-text"></div>
+<div class="qfig" id="q-fig" hidden></div>
+<ol class="opts" id="q-opts"></ol>
+<div id="q-expl"></div>
+<div class="nav">
+<button class="btn sm" id="b-prev">← Previous</button>
+<button class="btn sm" id="b-clear">Clear answer</button>
+<button class="btn sm" id="b-show" hidden>Show answer</button>
+<button class="btn sm" id="b-mark">Mark for review</button>
+<span class="sp"></span>
+<button class="btn sm pri" id="b-next">Next →</button>
+</div>
+</div>
+<aside class="pal">
+<h3>All questions</h3>
+<div class="grid" id="grid"></div>
+<p class="key">Blue = answered · yellow line = marked for review · outlined = current question.</p>
+</aside>
+</div>
+<div class="cf" id="cf" hidden role="dialog" aria-modal="true" aria-labelledby="cf-h"><div class="box"><h3 id="cf-h">Submit test</h3><p id="cf-msg"></p><div class="btns"><button class="btn pri" id="cf-yes">Submit now</button><button class="btn" id="cf-no">Keep going</button></div></div></div>
+</section>
+
+<!-- RESULT -->
+<section class="screen" id="s-result" hidden>
+<div class="sectrule" style="margin-top:28px"><span class="eyebrow">Result</span><span class="line"></span><span class="eyebrow" id="r-mode"></span></div>
+<h2 style="font-size:clamp(1.7rem,3vw,2.3rem)">Your score.</h2>
+<div class="big4" id="r-big"></div>
+<p class="prose" id="r-note" style="margin-top:16px"></p>
+<div class="send">
+<h3>Send your answers to Claude</h3>
+<p>Copy this report and paste it into the chat. It lists every wrong and skipped question with your choice and the right answer, so the next mock can bring those back.</p>
+<div class="btns"><button class="btn pri" id="b-copy">Copy answers</button><span class="cmsg" id="copy-msg" aria-live="polite"></span></div>
+<textarea id="r-copy" readonly rows="9" aria-label="Answer report"></textarea>
+</div>
+<div class="sec" id="r-sec"></div>
+<div class="filters" role="toolbar" aria-label="Review filter">
+<button class="btn sm" data-f="all" aria-pressed="true">All</button>
+<button class="btn sm" data-f="w" aria-pressed="false">Wrong</button>
+<button class="btn sm" data-f="s" aria-pressed="false">Skipped</button>
+<button class="btn sm" data-f="r" aria-pressed="false">Right</button>
+<button class="btn sm" data-f="n" aria-pressed="false">2026 news</button>
+</div>
+<div class="rv" id="r-list"></div>
+<div class="btns"><button class="btn" id="b-again">Start again</button></div>
+</section>
+
+<footer>OPSC ASO 2027 · ASO GS Modern History Mock 03 · built 16 Dec 2026 from the official syllabus and the 2018, 2021 and 2025 papers. Questions tagged Check rest on facts that could not be confirmed: check them before the exam.</footer>
+</div>
+<a class="totop" href="#">Top ↑</a>
+<script>
+var Q = [{"s": "Modern History", "q": "Which Act ended dyarchy in the provinces and proposed to bring it in at the Centre?", "o": ["Government of India Act, 1919", "Indian Councils Act, 1909", "Government of India Act, 1935", "Indian Independence Act, 1947"], "a": 2, "e": "Why: The 1935 Act gave the provinces autonomy, so dyarchy ended there. It planned dyarchy for the Centre, but that part never came into force because the princely States did not join the Federation. The trap is the 1919 Act, which started dyarchy in the provinces. Grew from: 2025 Q38 (provincial autonomy and the federal court). Family: dyarchy means dual rule, with some subjects under ministers and some under the Governor; the Federal Court began in 1937; Burma was separated from India under the same Act.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "Which one of the following statements about the Vernacular Press Act of 1878 is NOT correct?", "o": ["It applied to English newspapers as well.", "A magistrate could make a printer sign a bond.", "There was no appeal in a court against the magistrate's order.", "It was passed in the time of Lord Lytton."], "a": 0, "e": "Why: The Act was only for papers in Indian languages. English papers were left free, and that is why people hated it. It was called the 'Gagging Act'. Grew from: 2025 Q76 (the year of its repeal) and 2025 Q30 (the press curbs of 1799). Family: Lytton passed it in 1878 and Ripon repealed it in 1882. Amrita Bazar Patrika became an English paper to escape it.", "k": "not", "n": false, "c": false}, {"s": "Modern History", "q": "Who was the Governor-General of India when the Revolt of 1857 broke out?", "o": ["Lord Dalhousie", "Lord Ellenborough", "Lord Elgin", "Lord Canning"], "a": 3, "e": "Why: Lord Canning was Governor-General from 1856, so he faced the Revolt. In 1858 he also became the first Viceroy. Dalhousie is the trap: his annexations made people angry, but he had left in 1856. Grew from: 2018 Q29 (where the Revolt started) and 2025 Q45 (the first Viceroy). Family: the Universities of Calcutta, Bombay and Madras also opened in 1857 under Canning; Lord Palmerston was the British Prime Minister.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "Arrange the following battles in the order in which they were fought, earliest first:\n1. Battle of Buxar\n2. Battle of Plassey\n3. Third Battle of Panipat\n4. Battle of Wandiwash", "o": ["2, 4, 3, 1", "2, 3, 4, 1", "2, 1, 4, 3", "4, 2, 3, 1"], "a": 0, "e": "Why: Plassey was in 1757, Wandiwash in 1760, the Third Battle of Panipat in 1761 and Buxar in 1764. The close pair is Wandiwash and Panipat, only a year apart. Grew from: 2018 Q26 (Wandiwash ended the French challenge). Family: Plassey defeated Siraj-ud-Daulah, Wandiwash the French, Panipat the Marathas (by Ahmad Shah Abdali), and Buxar the joint army of Mir Qasim, Shuja-ud-Daula and Shah Alam II.", "k": "order", "n": false, "c": false}, {"s": "Modern History", "q": "Who was the first European to become President of the Indian National Congress?", "o": ["Annie Besant", "William Wedderburn", "George Yule", "A. O. Hume"], "a": 2, "e": "Why: George Yule, a Scottish merchant, presided over the Allahabad session of 1888. A. O. Hume is the trap: he founded the Congress but never became its President. Grew from: 2018 Q88 (the only session under Gandhi) and 2025 Q31 (the Karachi session). Family: W. C. Bonnerjee was the first President (1885), Badruddin Tyabji the first Muslim (1887), Annie Besant the first woman (1917) and Sarojini Naidu the first Indian woman (1925). Wedderburn presided in 1889 and 1910.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "The 10+2+3 pattern of education in India was recommended by the:", "o": ["Kothari Commission", "Radhakrishnan Commission", "Sadler Commission", "Hartog Committee"], "a": 0, "e": "Why: The Kothari Commission (1964–66) asked for one common 10+2+3 pattern in the whole country. It also wanted 6% of the national income to be spent on education. Grew from: 2025 Q81 (the order of Hunter, Sadler, Hartog and Kothari). Family: the Radhakrishnan Commission (1948) was on universities, Sadler (1917) on Calcutta University, and Hartog (1929) on waste in primary schools. The first National Policy on Education (1968) followed Kothari.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "The first Factory Act of India (1881), which limited child labour in factories, was passed in the time of:", "o": ["Lord Lytton", "Lord Lansdowne", "Lord Dufferin", "Lord Ripon"], "a": 3, "e": "Why: Lord Ripon was Viceroy from 1880 to 1884. The Act stopped the work of children below seven and limited the hours of those below twelve. Lansdowne is the trap: the second Factory Act (1891) came in his time. Grew from: 2025 Q76 (the year of the first Factory Act) and 2018 Q86 and 2025 Q10 (the Ilbert Bill under Ripon). Family: Ripon also repealed the Vernacular Press Act (1882), set up the Hunter Commission (1882) and started local self-government (1882).", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "Consider the following statements about Gopal Krishna Gokhale:\n1. Gandhi called him his political guru.\n2. He presided over the Surat session of the Congress in 1907.\n3. He founded the Servants of India Society.\nWhich of the statements given above are correct?", "o": ["Only 1 and 2", "Only 2 and 3", "Only 1 and 3", "1, 2 and 3"], "a": 2, "e": "Why: Statement 2 is wrong. Rash Behari Ghosh presided at Surat in 1907, where the Congress split. Gokhale had presided at Banaras in 1905, the same year he founded the Servants of India Society. Grew from: 2025 Q96 (true statements about Lala Lajpat Rai). Family: Gokhale was a leading Moderate and a follower of M. G. Ranade. Gandhi's political guru was Gokhale; Subhas Chandra Bose's was C. R. Das.", "k": "stmt", "n": false, "c": false}, {"s": "Modern History", "q": "The weekly 'Langal' (The Plough), the paper of the Labour Swaraj Party, was brought out in 1925 under the direction of:", "o": ["S. A. Dange", "N. M. Joshi", "M. N. Roy", "Kazi Nazrul Islam"], "a": 3, "e": "Why: The poet Kazi Nazrul Islam was one of the founders of the Labour Swaraj Party in Bengal, and Langal was its paper. Dange worked in Bombay and brought out 'The Socialist', so he is the trap. Grew from: 2025 Q97 (who was not in the Labour Swaraj Party) and 2025 Q58 (the party matched with Nazrul Islam). Family: Muzaffar Ahmed and Hemanta Kumar Sarkar were in the party too. It grew into the Workers and Peasants Party of Bengal. Langal was later renamed 'Ganavani'.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "By which treaty did the British hand over Kashmir to Gulab Singh of Jammu in 1846?", "o": ["Treaty of Amritsar", "Treaty of Gandamak", "Treaty of Sugauli", "Treaty of Lahore"], "a": 0, "e": "Why: After the First Anglo-Sikh War the Sikhs gave up Kashmir by the Treaty of Lahore (March 1846). A week later the British sold it to Gulab Singh for 75 lakh rupees by the Treaty of Amritsar. The Treaty of Lahore is the trap. Grew from: 2021 Q21 (Gulab Singh matched with Jammu). Family: another Treaty of Amritsar (1809) was signed with Ranjit Singh. Sugauli (1816) was with Nepal and Gandamak (1879) with Afghanistan.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "Match List I (Act) with List II (what it brought):\nList I\na. Regulating Act, 1773\nb. Charter Act, 1813\nc. Indian Councils Act, 1861\nd. Indian Councils Act, 1909\nList II\n1. Christian missionaries were allowed into India\n2. An Indian could join the Viceroy's Executive Council\n3. A Supreme Court at Calcutta\n4. Bombay and Madras got back the power to make laws", "o": ["a-1, b-3, c-4, d-2", "a-3, b-1, c-4, d-2", "a-3, b-4, c-1, d-2", "a-3, b-1, c-2, d-4"], "a": 1, "e": "Why: The Regulating Act led to the Supreme Court at Calcutta (1774). The Charter Act of 1813 let missionaries come and gave one lakh rupees a year for education. The Act of 1861 gave law-making power back to Bombay and Madras. After the Act of 1909, S. P. Sinha became the first Indian in the Viceroy's Executive Council. Grew from: 2025 Q76 (Acts and their years) and 2018 Q28 (the principle of elections). Family: 1833 took law-making power away from Bombay and Madras; 1909 also gave separate electorates to Muslims.", "k": "match", "n": false, "c": false}, {"s": "Modern History", "q": "Who led the march on the Dharasana Salt Works in May 1930, after Gandhi had been arrested?", "o": ["Vallabhbhai Patel", "Sarojini Naidu", "Kasturba Gandhi", "C. Rajagopalachari"], "a": 1, "e": "Why: Gandhi was arrested on 5 May 1930. Abbas Tyabji took over and was arrested too, and then Sarojini Naidu led the raid on 21 May. Rajagopalachari is the trap: he led the salt march to Vedaranyam in Tamil Nadu. Grew from: 2018 Q32 (the date Gandhi broke the salt law). Family: K. Kelappan led the salt march in Kerala; Khan Abdul Ghaffar Khan led the movement in Peshawar; in Odisha it was at Inchudi in Balasore. The American reporter Webb Miller wrote about Dharasana.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "The papers 'New India' and 'Commonweal', which spread the idea of Home Rule, were brought out by:", "o": ["Motilal Nehru", "Annie Besant", "Bipin Chandra Pal", "Bal Gangadhar Tilak"], "a": 1, "e": "Why: Annie Besant started both papers in Madras in 1914, before her Home Rule League (1916). Tilak also led a Home Rule League, but his papers were Kesari and Mahratta. Grew from: 2025 Q64 (papers and their founders) and 2021 Q28 (leaders and their papers). Family: 'Young India' belonged to Gandhi, 'The Independent' to Motilal Nehru, 'National Herald' to Jawaharlal Nehru and 'Pratap' to Ganesh Shankar Vidyarthi.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "Which one of the following pairs of Congress session and President is NOT correctly matched?", "o": ["Calcutta, 1906 – Dadabhai Naoroji", "Lucknow, 1916 – Bal Gangadhar Tilak", "Belgaum, 1924 – Mahatma Gandhi", "Banaras, 1905 – Gopal Krishna Gokhale"], "a": 1, "e": "Why: Ambika Charan Mazumdar presided at Lucknow in 1916. Tilak came back to the Congress there, but he never became its President. Grew from: 2018 Q88 (Belgaum) and 2025 Q31 (who presided at Karachi). Family: at Calcutta in 1906 Naoroji first used the word 'Swaraj' for the goal of the Congress. The Lucknow session is known for the pact with the Muslim League.", "k": "not", "n": false, "c": false}, {"s": "Modern History", "q": "Who set up a Diwani Adalat and a Faujdari Adalat in each district of Bengal in 1772?", "o": ["Lord Wellesley", "Warren Hastings", "Robert Clive", "Lord Cornwallis"], "a": 1, "e": "Why: Warren Hastings set up a Diwani Adalat for civil cases and a Faujdari Adalat for criminal cases in every district. Cornwallis is the trap: his Code came later, in 1793, and took judicial work away from the Collector. Grew from: 2021 Q24 (the order of courts from lowest to highest). Family: the top courts were the Sadr Diwani Adalat and the Sadr Nizamat Adalat. The lowest civil courts were those of the Munsif and the Sadr Amin.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "Who led the Revolt of 1857 at Allahabad?", "o": ["Nana Sahib", "Kunwar Singh", "Khan Bahadur Khan", "Maulvi Liaquat Ali"], "a": 3, "e": "Why: Maulvi Liaquat Ali was a school teacher who took charge of Allahabad in June 1857. Khan Bahadur Khan led at Bareilly, Nana Sahib at Kanpur and Kunwar Singh at Jagdishpur. Grew from: 2025 Q75 (the wrongly matched centre of the Revolt). Family: Faizabad had Maulvi Ahmadullah Shah, so keep the two Maulvis apart. Delhi had Bakht Khan, Lucknow Begum Hazrat Mahal, Baghpat Shah Mal and Sambalpur Surendra Sai.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "The Gayatri Mantra is found in the:", "o": ["Sama Veda", "Mundaka Upanishad", "Rig Veda", "Atharva Veda"], "a": 2, "e": "Why: The Gayatri Mantra is in the third Mandala (book) of the Rig Veda. It is a prayer to the sun god Savitri and is linked with the sage Vishvamitra. Grew from: 2021 Q26 ('ekam sat…', also from the Rig Veda). Family: 'Satyameva Jayate' is from the Mundaka Upanishad. The Sama Veda is the Veda of songs and the Atharva Veda has charms and cures. The Purusha Sukta is in the tenth Mandala of the Rig Veda.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "Consider the following statements about the Simon Commission:\n1. None of its members was an Indian.\n2. Lord Reading was the Viceroy when it came to India in 1928.\nWhich of the statements given above is/are correct?", "o": ["Only 1", "Only 2", "Both 1 and 2", "Neither 1 nor 2"], "a": 0, "e": "Why: All seven members were British members of Parliament, and so Indians met it with black flags and 'Simon Go Back'. Statement 2 is wrong: Lord Irwin was the Viceroy; Reading had left in 1926. Grew from: 2018 Q87 (the boycott of the Simon Commission in the order of events). Family: it was set up in November 1927 to review the Act of 1919. Clement Attlee was one of its members. The Nehru Report of 1928 was the Indian answer.", "k": "stmt", "n": false, "c": false}, {"s": "Modern History", "q": "Who was the first Secretary of State for India?", "o": ["Lord Stanley", "Charles Wood", "John Morley", "Edwin Montagu"], "a": 0, "e": "Why: The Government of India Act of 1858 made this post, and Lord Stanley was the first to hold it. Charles Wood came soon after him and is better known for the Despatch of 1854. Grew from: 2025 Q45 (firsts of British India). Family: Morley was Secretary of State for the 1909 reforms and Montagu for the 1919 reforms. The post had a Council of 15 members and ended in 1947.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "Under the Ryotwari system, the Company settled the land revenue directly with the:", "o": ["zamindar", "village community", "village headman", "individual cultivator"], "a": 3, "e": "Why: 'Ryot' means cultivator. Each ryot had his own agreement with the Government and no zamindar stood between them. Grew from: 2025 Q88 (the regions of the Ryotwari system). Family: the zamindar belongs to the Permanent Settlement (Bengal, 1793) and the village community to the Mahalwari system (the North-West). Alexander Reed and Thomas Munro built the Ryotwari system in Madras.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "Consider the following statements about 'Vande Mataram':\n1. It was adopted as the National Song on 15 August 1947.\n2. It appears in the novel 'Anandamath'.\n3. Rabindranath Tagore sang it at the Calcutta session of the Congress in 1896.\nWhich of the statements given above are correct?", "o": ["Only 1 and 2", "Only 2 and 3", "Only 1 and 3", "1, 2 and 3"], "a": 1, "e": "Why: Statement 1 is wrong. The Constituent Assembly gave it the place of National Song on 24 January 1950, the day Jana Gana Mana became the National Anthem. Bankim Chandra Chattopadhyay wrote it and put it in Anandamath (1882). Grew from: 2018 Q89 (the first hoisting of the national flag). Family: the song completed 150 years on 7 November 2025, and the celebration ran for a year. Jana Gana Mana was first sung at the Calcutta session of 1911.", "k": "stmt", "n": false, "c": false}, {"s": "Modern History", "q": "Which one of the following pairs of commission or plan and its main subject is NOT correctly matched?", "o": ["Raleigh Commission (1902) – Primary education", "Radhakrishnan Commission (1948) – University education", "Sadler Commission (1917) – Calcutta University", "Sargent Plan (1944) – Education after the War"], "a": 0, "e": "Why: The Raleigh Commission, set up by Lord Curzon, was about universities. It led to the Indian Universities Act of 1904. Primary education was the main subject of the Hunter Commission of 1882. Grew from: 2025 Q81 (the order of the commissions). Family: Wood's Despatch (1854), Hunter (1882), Raleigh (1902), Sadler (1917), Hartog (1929), Sargent (1944), Radhakrishnan (1948), Mudaliar on secondary education (1952), Kothari (1964).", "k": "not", "n": false, "c": false}, {"s": "Modern History", "q": "Who was the first President of the Ghadar Party, founded in 1913?", "o": ["Lala Har Dayal", "Kartar Singh Sarabha", "Sohan Singh Bhakna", "Rash Behari Bose"], "a": 2, "e": "Why: Sohan Singh Bhakna was its President and Lala Har Dayal its General Secretary. Har Dayal is the trap because he was the best-known leader and thinker of the party. Grew from: 2018 Q30 (the headquarters of the Ghadar Party at San Francisco). Family: the office was called Yugantar Ashram and the paper was 'Ghadar' (revolt). Kartar Singh Sarabha was hanged in 1915 in the Lahore Conspiracy Case.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "Which Act first said that no Indian should be kept out of a post under the Company because of religion, birthplace, descent or colour?", "o": ["Charter Act, 1853", "Charter Act, 1813", "Government of India Act, 1858", "Charter Act, 1833"], "a": 3, "e": "Why: Section 87 of the Charter Act of 1833 said this, but it stayed mostly on paper. The Queen's Proclamation of 1858 repeated the promise. The Act of 1853 is the trap: it opened the civil service to a competitive examination. Grew from: 2021 Q23 (the Charter Act of 1813) and 2025 Q38. Family: 1833 also made the Governor-General of Bengal the Governor-General of India (Bentinck), added a Law Member (Macaulay) and ended the Company's trade.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "Which association was formed in 1885 by Pherozeshah Mehta, K. T. Telang and Badruddin Tyabji?", "o": ["East India Association", "Bombay Presidency Association", "Poona Sarvajanik Sabha", "Madras Mahajana Sabha"], "a": 1, "e": "Why: These three leaders of Bombay formed the Bombay Presidency Association in January 1885, the year the Congress was born. Grew from: 2025 Q57 (the founder of the Central National Mohammedan Association). Family: the Poona Sarvajanik Sabha (1870) is linked with M. G. Ranade and G. V. Joshi, the East India Association (London, 1866) with Dadabhai Naoroji, and the Madras Mahajana Sabha (1884) with M. Veeraraghavachariar and G. Subramania Iyer.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "Who was the Viceroy of India when the Quit India Movement began?", "o": ["Lord Wavell", "Lord Irwin", "Lord Willingdon", "Lord Linlithgow"], "a": 3, "e": "Why: Lord Linlithgow was Viceroy from 1936 to 1943, the longest term of all. The Quit India resolution was passed on 8 August 1942. Wavell came only in October 1943. Grew from: 2018 Q86 and 2025 Q10 (the Viceroy of an event) and 2018 Q87 (the order of movements). Family: the August Offer (1940) and the Cripps Mission (1942) were also in his time. Irwin had the Dandi March (1930), Willingdon the Poona Pact (1932), and Wavell the Cabinet Mission (1946).", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "Which one of the following was NOT a part of the 'Drain of Wealth' described by Dadabhai Naoroji?", "o": ["Wages paid to Indian workers on the railways", "Savings sent home by British officers", "Home Charges paid in England", "Interest on debt owed to Britain"], "a": 0, "e": "Why: The drain was the wealth that left India and brought nothing back. Wages paid to Indian workers stayed inside the country, so they were not a part of it. Grew from: 2021 Q27 (the result of deindustrialisation). Family: Home Charges were what India paid for the India Office in London, pensions and the army. Naoroji's book is 'Poverty and Un-British Rule in India' (1901); R. C. Dutt wrote 'The Economic History of India'.", "k": "not", "n": false, "c": false}, {"s": "Modern History", "q": "Subhas Chandra Bose announced the Provisional Government of Free India (Azad Hind) at Singapore on:", "o": ["14 April 1944", "4 July 1943", "21 October 1943", "30 December 1943"], "a": 2, "e": "Why: The Provisional Government was announced on 21 October 1943. The other dates are near it: on 4 July 1943 Bose took over the Indian Independence League, on 30 December 1943 he raised the flag at Port Blair, and on 14 April 1944 the INA raised the flag at Moirang in Manipur. Grew from: 2018 Q33 (the place where it was set up). Family: the INA was first formed by Captain Mohan Singh in 1942. The INA trials took place at the Red Fort in 1945–46, and Bhulabhai Desai led the defence.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "The Social Service League, which worked for factory workers in Bombay, was founded in 1911 by:", "o": ["Lala Lajpat Rai", "G. K. Gokhale", "N. M. Joshi", "Hriday Nath Kunzru"], "a": 2, "e": "Why: N. M. Joshi founded it to give workers night schools, libraries and legal help. He later helped to start the AITUC in 1920. Kunzru founded the Seva Samiti at Allahabad (1914). Grew from: 2025 Q58 (N. M. Joshi and the Trade Union Congress; Lajpat Rai and the Servants of the People Society). Family: Gokhale founded the Servants of India Society (1905), Lajpat Rai the Servants of the People Society (1921) and Gandhi the Ahmedabad Textile Labour Association (2018 Q67).", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "The 'Ulgulan' (the Great Tumult) of 1899–1900 was led by:", "o": ["Tilka Manjhi", "Birsa Munda", "Alluri Sitarama Raju", "Sidhu and Kanhu"], "a": 1, "e": "Why: Birsa Munda led the Mundas of the Ranchi region against landlords, moneylenders and British rule. He died in Ranchi jail in June 1900. Grew from: the syllabus line on the freedom struggle; the papers have not asked a tribal revolt yet. Family: his birthday, 15 November, is Janjatiya Gaurav Divas. Sidhu and Kanhu led the Santhals (1855), Alluri Sitarama Raju the Rampa revolt (1922), and Bakshi Jagabandhu the Paika Rebellion of Odisha (1817).", "k": "one", "n": false, "c": false}];
+(function(){
+  var SK="aso-gs-history-3";
+
+  var $=function(id){return document.getElementById(id)};
+  var L="ABCD", N=Q.length, DUR=27*60;
+  var st=null, tick=null;
+  function save(){ try{localStorage.setItem(SK,JSON.stringify(st));}catch(e){} }
+  function load(){ try{var s=JSON.parse(localStorage.getItem(SK)||"null"); return s;}catch(e){return null;} }
+  function clearSave(){ try{localStorage.removeItem(SK);}catch(e){} }
+  function show(id){ ["s-start","s-test","s-result"].forEach(function(x){$(x).hidden=(x!==id);}); document.body.classList.toggle("testing",id==="s-test"); window.scrollTo(0,0); }
+  function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+
+  var saved=load();
+  if(saved && !saved.done){ $("b-resume").hidden=false; $("b-resume").textContent="Resume saved attempt ("+(saved.mode==="exam"?"exam":"practice")+")"; }
+
+  function start(mode){
+    st={mode:mode, ans:new Array(N).fill(-1), mark:new Array(N).fill(false), cur:0, left:DUR, done:false};
+    save(); openTest();
+  }
+  $("b-exam").onclick=function(){start("exam")};
+  $("b-prac").onclick=function(){start("practice")};
+  $("b-resume").onclick=function(){ st=load(); openTest(); };
+
+  function openTest(){
+    $("t-mode").textContent = st.mode==="exam" ? "Exam mode" : "Practice mode";
+    $("t-clock").hidden = st.mode!=="exam";
+    var g=$("grid"); g.innerHTML="";
+    for(var i=0;i<N;i++){ var b=document.createElement("button"); b.textContent=i+1; b.setAttribute("aria-label","Question "+(i+1)); (function(k){b.onclick=function(){go(k)}})(i); g.appendChild(b); }
+    show("s-test"); render();
+    if(tick) clearInterval(tick);
+    if(st.mode==="exam"){ tick=setInterval(function(){ st.left--; clock(); if(st.left%10===0) save(); if(st.left<=0){ finish(true); } },1000); clock(); }
+  }
+  function clock(){ var m=Math.floor(Math.max(st.left,0)/60), s=Math.max(st.left,0)%60; var c=$("t-clock"); c.textContent=(m<10?"0":"")+m+":"+(s<10?"0":"")+s; c.classList.toggle("low",st.left<300); }
+  function go(i){ st.cur=Math.max(0,Math.min(N-1,i)); save(); render(); var t=$("q-meta"); if(t.getBoundingClientRect().top<0) t.scrollIntoView({block:"start"}); }
+
+  function render(){
+    var i=st.cur, q=Q[i], a=st.ans[i], prac=st.mode==="practice"; st.rev=st.rev||{}; var rv=prac && !!st.rev[i], locked=prac && (a>=0 || rv);
+    var kind={stmt:"Statements",match:"Match the lists",order:"Arrange in order",not:"Find the odd one",fig:"Figure",one:""}[q.k];
+    $("q-meta").innerHTML='<span class="no">'+(i+1<10?"0":"")+(i+1)+'</span><span class="tag">'+esc(q.s)+'</span>'+(kind?'<span class="tag">'+kind+'</span>':'')+(q.n?'<span class="tag news">News</span>':'')+(q.c?'<span class="tag chk">Check</span>':'');
+    $("q-text").textContent=q.q; var pz=$("q-pass"); pz.hidden=!q.p; pz.textContent=q.p||""; var fz=$("q-fig"); fz.hidden=!q.f; fz.innerHTML=q.f||"";
+    var ol=$("q-opts"); ol.innerHTML="";
+    q.o.forEach(function(o,j){
+      var li=document.createElement("li"), b=document.createElement("button");
+      b.className="opt"; b.innerHTML='<span class="l">('+L[j]+')</span><span>'+esc(o)+'</span>';
+      if(a===j) b.classList.add("sel");
+      if(locked){ b.disabled=true; if(j===q.a) b.classList.add("right"); else if(j===a) b.classList.add("wrong"); }
+      b.setAttribute("aria-pressed",String(a===j));
+      b.onclick=function(){ st.ans[i]=j; save(); render(); };
+      li.appendChild(b); ol.appendChild(li);
+    });
+    $("q-expl").innerHTML = locked ? '<div class="expl"><span class="v '+(a<0?'ok">Answer ('+L[q.a]+')':a===q.a?'ok">Right':'no">Wrong · answer ('+L[q.a]+')')+'</span><p>'+esc(q.e)+'</p></div>' : "";
+    $("b-clear").disabled = locked || a<0; $("b-show").hidden = !prac || locked;
+    $("b-mark").textContent = st.mark[i] ? "Unmark" : "Mark for review";
+    $("b-prev").disabled = i===0;
+    $("b-next").textContent = i===N-1 ? "Finish →" : "Next →";
+    var n=0; st.ans.forEach(function(x){ if(x>=0) n++; });
+    $("t-cnt").textContent=n+" / "+N+" answered";
+    var bs=$("grid").children;
+    for(var k=0;k<N;k++){ var c=bs[k]; c.className=""; var x=st.ans[k];
+      if(prac && x>=0) c.classList.add(x===Q[k].a?"r":"w"); else if(x>=0) c.classList.add("ans");
+      if(st.mark[k]) c.classList.add("mk"); if(k===i) c.classList.add("cur"); }
+  }
+  $("b-prev").onclick=function(){go(st.cur-1)};
+  $("b-next").onclick=function(){ if(st.cur===N-1) askSubmit(); else go(st.cur+1); };
+  $("b-clear").onclick=function(){ st.ans[st.cur]=-1; save(); render(); };
+  $("b-show").onclick=function(){ st.rev=st.rev||{}; st.rev[st.cur]=true; save(); render(); };
+  $("b-mark").onclick=function(){ st.mark[st.cur]=!st.mark[st.cur]; save(); render(); };
+  $("b-submit").onclick=askSubmit;
+  function askSubmit(){
+    var left=st.ans.filter(function(x){return x<0}).length, mk=st.mark.filter(Boolean).length;
+    $("cf-msg").textContent = (left ? left+" question"+(left>1?"s are":" is")+" not answered. " : "All 30 questions are answered. ")+(mk? mk+" marked for review. ":"")+"Submit the test now?";
+    $("cf").hidden=false; $("cf-yes").focus();
+  }
+  $("cf-yes").onclick=function(){ $("cf").hidden=true; finish(false); };
+  $("cf-no").onclick=function(){ $("cf").hidden=true; };
+  document.addEventListener("keydown",function(e){
+    if(e.key==="Escape" && !$("cf").hidden){ $("cf").hidden=true; return; }
+    if($("s-test").hidden || !$("cf").hidden || (e.target.closest && e.target.closest("input,textarea"))) return;
+    if(e.key==="ArrowRight") go(st.cur+1); else if(e.key==="ArrowLeft") go(st.cur-1);
+    else if("1234abcd".indexOf(e.key.toLowerCase())>=0 && e.key.length===1){ var j="1234".indexOf(e.key); if(j<0) j="abcd".indexOf(e.key.toLowerCase());
+      if(!(st.mode==="practice" && st.ans[st.cur]>=0)){ st.ans[st.cur]=j; save(); render(); } }
+  });
+
+  function finish(timeUp){
+    if(tick){clearInterval(tick); tick=null;}
+    st.done=true; st.timeUp=!!timeUp; st.at=Date.now(); save();
+    var r=0,w=0,s=0, by={};
+    Q.forEach(function(q,i){ var b=by[q.s]||(by[q.s]={r:0,w:0,s:0,t:0}); b.t++;
+      if(st.ans[i]<0){s++;b.s++;} else if(st.ans[i]===q.a){r++;b.r++;} else {w++;b.w++;} });
+    var net=r-0.25*w;
+    $("r-mode").textContent=(st.mode==="exam"?"Exam mode":"Practice mode")+(timeUp?" · time ran out":"");
+    $("r-big").innerHTML='<div><div class="b">'+net.toFixed(2)+'</div><p>net marks out of 30</p></div><div><div class="b">'+r+'</div><p>right (+'+r+')</p></div><div><div class="b">'+w+'</div><p>wrong (−'+(w*0.25).toFixed(2)+')</p></div><div><div class="b">'+s+'</div><p>skipped</p></div>';
+    var acc = (r+w) ? Math.round(100*r/(r+w)) : 0;
+    $("r-note").textContent = "You attempted "+(r+w)+" question"+((r+w)===1?"":"s")+" with "+acc+"% accuracy. "+(acc>=80?"High accuracy: you can afford to attempt more questions.":acc>=60?"Good. Each wrong answer costs a quarter mark, so attempt a question only when you can rule out two options.":"Too many wrong answers. Attempt only when you can rule out at least two options; at this accuracy, guessing costs marks.")+" Revise the topic with the lowest net score first.";
+    var order=["Modern History"];
+    var h='<div class="row h"><span>Topic</span><span>Qs</span><span>Right</span><span>Wrong</span><span class="hm">Net</span><span class="hm">Net %</span></div>';
+    order.forEach(function(k){ var b=by[k]; if(!b) return; var n=b.r-0.25*b.w, p=Math.max(0,Math.round(100*n/b.t));
+      h+='<div class="row"><span>'+k+'</span><span class="num">'+b.t+'</span><span class="num">'+b.r+'</span><span class="num">'+b.w+'</span><span class="num hm">'+n.toFixed(2)+'</span><span class="hm"><span class="bar2"><i style="width:'+p+'%"></i></span></span></div>'; });
+    $("r-sec").innerHTML=h;
+    $("r-copy").value=report(r,w,s,net,by,order); $("copy-msg").textContent="";
+    review("all"); show("s-result");
+  }
+  function one(i){ return String(Q[i].q).replace(/\s*\n\s*/g," / ").replace(/\s+/g," ").trim(); }
+  function report(r,w,s,net,by,order){
+    var d=new Date(st.at||Date.now()), out=[];
+    out.push("ASO GS MODERN HISTORY MOCK 03 — MY ANSWERS");
+    out.push((st.mode==="exam"?"Exam mode":"Practice mode")+(st.timeUp?" (time ran out)":"")+" · "+d.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}));
+    out.push("Net "+net.toFixed(2)+" / "+N+" · Right "+r+" · Wrong "+w+" · Skipped "+s);
+    out.push("Please bring my wrong and skipped questions back in the next mock.");
+    out.push("");
+    out.push("BY TOPIC (right / wrong / skipped of total)");
+    order.forEach(function(k){ var b=by[k]; if(b) out.push("- "+k+": "+b.r+" / "+b.w+" / "+b.s+" of "+b.t); });
+    var W=[],S=[],M=[],RR=[];
+    Q.forEach(function(q,i){ var a=st.ans[i]; if(a<0) S.push(i); else if(a!==q.a) W.push(i); else { RR.push(i+1); if(st.mark[i]) M.push(i); } });
+    function line(i,withPick){ var q=Q[i], a=st.ans[i], h="Q"+(i+1)+" ["+q.s+"]";
+      if(withPick) h+=" — I chose ("+L[a]+") "+q.o[a]+"; answer ("+L[q.a]+") "+q.o[q.a];
+      else h+=" — answer ("+L[q.a]+") "+q.o[q.a];
+      return h+"\n   "+one(i); }
+    out.push(""); out.push("WRONG ("+W.length+")"); W.forEach(function(i){ out.push(line(i,true)); });
+    out.push(""); out.push("SKIPPED ("+S.length+")"); S.forEach(function(i){ out.push(line(i,false)); });
+    if(M.length){ out.push(""); out.push("RIGHT BUT MARKED FOR REVIEW — maybe guessed ("+M.length+")"); M.forEach(function(i){ out.push(line(i,false)); }); }
+    out.push(""); out.push("RIGHT ("+RR.length+"): "+(RR.join(", ")||"none"));
+    return out.join("\n");
+  }
+  $("b-copy").onclick=function(){
+    var t=$("r-copy"), msg=$("copy-msg"), txt=t.value;
+    function fallback(){ t.focus(); t.select(); t.setSelectionRange(0,txt.length); var ok=false; try{ ok=document.execCommand("copy"); }catch(e){}
+      msg.textContent = ok ? "Copied. Paste it into the chat." : "Your browser blocked copying. The text below is selected: copy it by hand."; }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(function(){ msg.textContent="Copied. Paste it into the chat."; }, fallback); }
+    else fallback();
+  };
+  function review(f){
+    document.querySelectorAll(".filters button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.f===f));});
+    var out="";
+    Q.forEach(function(q,i){ var a=st.ans[i], k=a<0?"s":(a===q.a?"r":"w");
+      if(f!=="all" && !(f===k || (f==="n" && q.n))) return;
+      var lis=q.o.map(function(o,j){ return '<li class="'+(j===q.a?"ok":(j===a?"bad":""))+'"><span class="l">('+L[j]+')</span>'+esc(o)+'</li>'; }).join("");
+      out+='<div class="rvq"><div class="qmeta"><span class="no" style="font-size:1.1rem">'+(i+1)+'</span><span class="st '+k+'">'+({r:"Right",w:"Wrong",s:"Skipped"})[k]+'</span><span class="tag">'+esc(q.s)+'</span>'+(q.n?'<span class="tag news">News</span>':'')+(q.c?'<span class="tag chk">Check</span>':'')+'</div>'+(q.p?'<details class="pass"><summary>Passage</summary>'+esc(q.p)+'</details>':'')+'<div class="qtext">'+esc(q.q)+'</div>'+(q.f?'<div class="qfig">'+q.f+'</div>':'')+'<ol>'+lis+'</ol><div class="expl"><p>'+esc(q.e)+'</p></div></div>';
+    });
+    $("r-list").innerHTML = out || '<p class="src" style="padding:16px 0">Nothing in this group.</p>';
+  }
+  document.querySelectorAll(".filters button").forEach(function(b){ b.onclick=function(){review(b.dataset.f)}; });
+  $("b-again").onclick=function(){ clearSave(); $("b-resume").hidden=true; show("s-start"); };
+})();
+</script>
+<script src="../../assets/pen-scroll.js?v=8" defer></script>
+</body>
