@@ -1,0 +1,552 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ASO GS Defence Mock 03</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a reference-manual page. Masthead + drop-cap intro beside a grid-paper figure,
+   a dotted-leader table of contents, then each section as prose beside a FIG_ box of blue line art. */
+:root{
+  --bg:#fbfbfb; --paper:#ffffff; --fg:#111111; --muted:#6e6e73; --rule:#d7d7da; --grid:#eef0f6;
+  --blue:#2b4cff; --blue-soft:#e0e6ff; --on-blue:#ffffff; --warn:#b4410b;
+  --f-serif:"EB Garamond","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --f-pixel:"EB Garamond",Georgia,serif;
+}
+:root{color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{background:var(--bg);color:var(--fg);font:18px/1.8 var(--f-serif);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--fg);text-decoration:underline dotted;text-decoration-color:var(--blue);text-underline-offset:3px}
+a:hover{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-weight:400;margin:0;text-wrap:balance;line-height:1.25}
+p{margin:0}
+b,strong{font-weight:600}
+i{font-style:italic}
+
+.page{max-width:1200px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px));padding-block:40px 96px}
+.mono,.eyebrow,.chip,.yr,.chk,.seal,.fl,.fr,.fy{font-family:var(--f-mono);text-transform:uppercase;letter-spacing:.08em}
+
+/* top utility bar */
+.util{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.theme{display:flex;gap:2px}
+.theme button{border:1px solid var(--rule);background:var(--paper);padding:3px 10px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.theme button[aria-pressed="true"]{border-color:var(--blue);color:var(--blue)}
+
+/* masthead */
+.mast{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:24px 48px;align-items:end;margin-top:28px}
+.mast h1{font-family:var(--f-pixel);color:var(--blue);font-size:clamp(2.1rem,5.6vw,4.2rem);line-height:1;letter-spacing:.02em}
+.mast .tag{text-align:right;font-size:1.02rem;line-height:1.6}
+.mast .tag b{font-weight:600}
+@media (max-width:820px){.mast{grid-template-columns:1fr}.mast .tag{text-align:left}}
+.orn{margin-block:22px 8px;height:12px;color:var(--muted);overflow:hidden;white-space:nowrap;font-family:var(--f-mono);font-size:11px;letter-spacing:.3em;line-height:12px;opacity:.7}
+
+/* intro spread */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 56px;align-items:start;padding-block:32px 24px}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+.dropcap::first-letter{float:left;font-size:4.1em;line-height:.82;padding:6px 8px 0 0;font-weight:400}
+@media (min-width:900px){.hero .lead,.sh .intro p{text-align:justify;hyphens:auto}}
+.hero .lead+.lead{margin-top:16px}
+.meta{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;border:1px solid var(--rule);background:var(--paper);padding:2px 10px;font-size:11px;color:var(--fg)}
+.legend{display:grid;gap:6px;margin-top:20px;font-size:.95rem;color:var(--muted)}
+.ok{color:var(--blue);font-family:var(--f-mono)}
+.chk{display:inline-block;font-size:10px;color:var(--warn);border:1px dashed currentColor;padding:0 5px;margin-left:4px;vertical-align:2px;line-height:1.7}
+
+/* figure boxes */
+.fig{position:relative;margin:0;border:1px dashed var(--rule);background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:10px 10px;padding:30px 34px}
+.fig svg{display:block;width:100%;height:auto;max-width:100%}
+.fl,.fr,.fy{position:absolute;font-size:10px;color:var(--muted);writing-mode:vertical-rl;line-height:1}
+.fl{left:9px;top:12px;transform:rotate(180deg)}
+.fr{right:9px;top:12px}
+.fy{right:9px;bottom:12px}
+.fig svg .ln{fill:var(--paper);stroke:var(--blue);stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round}
+.fig svg .lt{fill:var(--blue-soft);stroke:var(--blue);stroke-width:1.2;stroke-linejoin:round}
+.fig svg .bl{fill:var(--blue)}
+.fig svg .nf{fill:none;stroke:var(--blue);stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.fig svg .dt{fill:none;stroke:var(--blue);stroke-width:1;stroke-dasharray:2 3}
+.fig svg .lb{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.06em;fill:var(--blue)}
+.fig svg .lbm{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.06em;fill:var(--muted)}
+.fig svg .big{font-family:var(--f-pixel);font-size:18px;fill:var(--blue)}
+
+/* contents */
+.toc{padding-block:56px 24px}
+.tochead{display:flex;align-items:center;gap:16px}
+.tochead h2{font-size:1.25rem;white-space:nowrap}
+.tochead .v{font-family:var(--f-mono);font-size:10px;color:var(--muted);align-self:flex-start}
+.tochead .line{flex:1;height:1px;background:var(--fg);min-width:20px}
+.tochead .r{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.tochead .r span{color:var(--blue)}
+.toclist{list-style:none;margin:36px 0 0;padding:0;columns:2 340px;column-gap:56px}
+.toclist li{break-inside:avoid;display:flex;align-items:baseline;gap:8px;padding:5px 0;font-size:1rem}
+.toclist .n{font-family:var(--f-mono);font-size:12px;color:var(--muted);min-width:2.4em}
+.toclist a{text-decoration:none}
+.toclist .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:16px}
+.toclist .c{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
+
+/* sections */
+section.spread{padding-block:72px 8px;scroll-margin-top:16px}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:32px 56px;align-items:start}
+@media (max-width:860px){.sh{grid-template-columns:1fr}.sh .fig{max-width:420px}}
+.sectrule{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.sectrule .line{flex:1;height:1px;background:var(--fg)}
+.eyebrow{font-size:11px;color:var(--muted)}
+.eyebrow b{color:var(--blue);font-weight:400}
+.sh h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-top:6px}
+.sh .intro{margin-top:16px;max-width:66ch}
+.sh .intro p+p{margin-top:14px}
+.sh .intro p:first-child::first-letter{float:left;font-size:3.6em;line-height:.82;padding:6px 8px 0 0}
+
+h3.sub{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:44px 0 10px;display:flex;align-items:center;gap:12px}
+h3.sub::after{content:"";flex:1;border-bottom:1px dotted var(--muted)}
+.prose{max-width:68ch}
+.prose p+p{margin-top:12px}
+
+.asked{margin-top:28px;border-top:1px solid var(--fg);border-bottom:1px solid var(--rule);padding-block:12px 14px}
+.asked h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.asked ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.asked li{font-size:1rem;padding-left:16px;position:relative}
+.asked li::before{content:"";position:absolute;left:0;top:.75em;width:5px;height:5px;background:var(--fg)}
+.yr{display:inline-block;font-size:10px;color:var(--blue);border:1px solid var(--blue);padding:0 5px;margin-right:6px;vertical-align:2px;line-height:1.7;font-variant-numeric:tabular-nums}
+
+.slips{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;margin-top:12px;border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+.slip{padding:14px 16px;min-width:0;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--paper)}
+.slip .t{font-weight:600;line-height:1.35}
+.slip .d{font-size:.95rem;margin-top:6px;line-height:1.6}
+.slip.hot .t::before{content:"";display:inline-block;width:7px;height:7px;background:var(--blue);margin-right:8px;vertical-align:2px}
+
+.rows{margin-top:10px;border-top:1px solid var(--fg)}
+.row{display:grid;grid-template-columns:minmax(150px,240px) minmax(0,1fr);gap:4px 24px;padding:10px 0;border-bottom:1px dotted var(--muted)}
+.row>div:first-child{font-weight:600}
+.row>div{min-width:0}
+@media (max-width:600px){.row{grid-template-columns:1fr}}
+.fam .row{grid-template-columns:minmax(150px,220px) minmax(0,1fr) minmax(0,1.15fr)}
+@media (max-width:760px){.fam .row{grid-template-columns:1fr}}
+.fam .head>div{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400}
+
+.trap{margin-top:24px;max-width:80ch;border:1px dashed var(--blue);background:var(--paper);padding:14px 18px;font-size:.98rem}
+.trap b:first-child{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400;margin-right:6px}
+
+.method{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;margin-top:28px;border-top:1px solid var(--fg)}
+.method .m{padding:16px 18px 16px 0;min-width:0;border-bottom:1px dotted var(--muted)}
+.method .m .big{font-family:var(--f-pixel);font-size:2rem;color:var(--blue);line-height:1}
+.method .m p{font-size:.95rem;margin-top:8px}
+
+/* flip cards */
+.likely{margin-top:40px}
+.likely h3{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.likely h3::after{content:"";flex:1;border-bottom:1px dotted var(--muted)}
+.likely .hint{font-size:.9rem;color:var(--muted);margin-top:4px}
+.deck{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:14px}
+.card{perspective:1000px;border:0;background:none;padding:0;cursor:pointer;text-align:left;min-height:210px;display:block;width:100%}
+.card .in{position:relative;display:block;width:100%;height:100%;min-height:210px;transition:transform .5s;transform-style:preserve-3d}
+.card.flip .in{transform:rotateY(180deg)}
+.card .f,.card .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:14px 16px;display:flex;flex-direction:column;gap:10px;overflow:auto}
+.card .f{background-color:var(--paper);border:1px solid var(--fg);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.card .f .n{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.card .f .q{font-size:1.02rem;line-height:1.45}
+.card .f::after{content:"TAP TO TURN \2192";position:absolute;left:16px;bottom:10px;font-family:var(--f-mono);font-size:9px;letter-spacing:.1em;color:var(--blue)}
+.card .b{background:var(--blue);color:var(--on-blue);transform:rotateY(180deg);border:1px solid var(--blue)}
+.card .b .a{font-size:1.15rem;line-height:1.35}
+.card .b .x{font-size:.92rem;line-height:1.5;opacity:.9}
+.card:hover .f{border-color:var(--blue)}
+.seal{position:absolute;right:12px;top:12px;font-size:9px;color:var(--blue);border:1px solid var(--blue);padding:1px 5px;background:var(--paper);line-height:1.5}
+.card .f .n{padding-right:96px}
+@media (prefers-reduced-motion: reduce){.card .in{transition:none}}
+
+.practice{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:32px 56px;align-items:start;margin-top:22px}
+@media (max-width:800px){.practice{grid-template-columns:1fr}}
+.practice .card{min-height:280px}.practice .card .in{min-height:280px}
+.pbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pbtns button{border:1px solid var(--fg);background:var(--paper);padding:5px 14px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border-radius:3px}
+.pbtns button.pri{border-color:var(--blue);color:var(--blue)}
+.pbtns button:hover{background:var(--blue-soft)}
+.score{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted);margin-top:10px;font-variant-numeric:tabular-nums}
+
+.check ul{columns:2 320px;column-gap:40px;padding-left:1.1em}
+.check li{break-inside:avoid;margin-bottom:6px}
+.src{font-size:.9rem;color:var(--muted)}
+.src ul{columns:3 260px;column-gap:28px;padding-left:1.1em}
+.src li{break-inside:avoid;margin-bottom:3px;overflow-wrap:anywhere}
+footer{padding-top:36px;font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+.totop{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;
+  font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--blue);background:var(--paper);border:1px solid var(--blue);padding:6px 10px;border-radius:3px}
+
+:root{--ok:#0f7a3d;--ok-soft:#e3f4ea;--warn-soft:#fbe9df;--mark:#e0a400}
+
+.wrap{max-width:980px}
+[hidden]{display:none!important}
+.intro2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;padding-block:28px 8px}
+@media (max-width:860px){.intro2{grid-template-columns:1fr}}
+.rules{margin-top:18px;border-top:1px solid var(--fg)}
+.rules div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px dotted var(--muted);font-size:.98rem}
+.rules b{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:400;color:var(--muted);padding-top:4px}
+.bp{list-style:none;margin:16px 0 0;padding:0}
+.bp li{display:flex;align-items:baseline;gap:8px;padding:4px 0;font-size:.98rem}
+.bp .n{font-family:var(--f-mono);font-size:11px;color:var(--muted);min-width:2em}
+.bp .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:12px}
+.bp .c{font-family:var(--f-mono);font-size:10px;letter-spacing:.06em;color:var(--muted);text-align:right}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{border:1px solid var(--fg);background:var(--paper);padding:8px 16px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border-radius:3px;color:var(--fg)}
+.btn.pri{border-color:var(--blue);background:var(--blue);color:var(--on-blue)}
+.btn:hover{border-color:var(--blue)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.sm{padding:5px 12px}
+/* test screen */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:15;background:var(--bg);border-bottom:1px solid var(--fg);padding:10px 0;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.top .mode{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.top .clock{font-family:var(--f-pixel);font-size:1.5rem;color:var(--blue);font-variant-numeric:tabular-nums;line-height:1}
+.top .clock.low{color:var(--warn)}
+.top .sp{flex:1}
+.top .cnt{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted)}
+.qwrap{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:28px 40px;padding-top:24px;align-items:start}
+@media (max-width:860px){.qwrap{grid-template-columns:1fr}}
+.qmeta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.qmeta .no{font-family:var(--f-pixel);font-size:1.6rem;color:var(--blue);line-height:1;margin-right:8px}
+.tag{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--rule);padding:0 6px;color:var(--muted);line-height:1.8;background:var(--paper)}
+.tag.news{border-color:var(--blue);color:var(--blue)}
+.tag.chk{border:1px dashed var(--warn);color:var(--warn)}
+.qtext{margin-top:14px;font-size:1.12rem;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
+.opts{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px}
+.opt{width:100%;text-align:left;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:start;border:1px solid var(--rule);background:var(--paper);padding:10px 12px;cursor:pointer;font:inherit;font-size:1.02rem;line-height:1.45;color:var(--fg);border-radius:2px}
+.opt:hover{border-color:var(--blue)}
+.opt .l{font-family:var(--f-mono);font-size:12px;color:var(--muted);padding-top:3px}
+.opt.sel{border-color:var(--blue);background:var(--blue-soft)}
+.opt.sel .l{color:var(--blue)}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--warn);background:var(--warn-soft)}
+.opt[disabled]{cursor:default}
+.expl{margin-top:16px;border-left:2px solid var(--blue);padding:6px 0 6px 14px;font-size:.98rem;line-height:1.6}
+.expl .v{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.expl .v.ok{color:var(--ok)} .expl .v.no{color:var(--warn)}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding-top:14px;border-top:1px dotted var(--muted)}
+.nav .sp{flex:1}
+.pal h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin-top:10px}
+.grid button{aspect-ratio:1;border:1px solid var(--rule);background:var(--paper);font-family:var(--f-mono);font-size:10px;cursor:pointer;padding:0;color:var(--muted);border-radius:2px;min-width:0}
+.grid button.ans{background:var(--blue);border-color:var(--blue);color:var(--on-blue)}
+.grid button.mk{box-shadow:inset 0 -3px 0 var(--mark)}
+.grid button.cur{outline:2px solid var(--fg);outline-offset:1px}
+.grid button.r{background:var(--ok);border-color:var(--ok);color:var(--on-blue)}
+.grid button.w{background:var(--warn);border-color:var(--warn);color:var(--on-blue)}
+.pal .key{font-size:.85rem;color:var(--muted);margin-top:10px;line-height:1.5}
+@media (max-width:860px){.grid{grid-template-columns:repeat(10,minmax(0,1fr))}}
+/* result */
+.big4{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));border-top:1px solid var(--fg);margin-top:22px}
+.big4 div{padding:14px 12px 14px 0;border-bottom:1px dotted var(--muted)}
+.big4 .b{font-family:var(--f-pixel);font-size:2rem;color:var(--blue);line-height:1}
+.big4 p{font-size:.9rem;color:var(--muted);margin-top:6px}
+.sec{margin-top:26px;border-top:1px solid var(--fg)}
+.sec .row{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,.6fr)) minmax(0,1.4fr);gap:6px 12px;padding:8px 0;border-bottom:1px dotted var(--muted);align-items:center;font-size:.95rem}
+.sec .row.h{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.sec .row .num{font-family:var(--f-mono);font-size:12px;font-variant-numeric:tabular-nums}
+.bar2{height:6px;background:var(--grid);position:relative}
+.bar2 i{position:absolute;left:0;top:0;bottom:0;background:var(--blue)}
+@media (max-width:640px){.sec .row{grid-template-columns:minmax(0,1fr) repeat(3,minmax(0,.5fr))}.sec .row .hm{display:none}}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-top:28px}
+.filters button[aria-pressed="true"]{border-color:var(--blue);color:var(--blue);background:var(--blue-soft)}
+.rv{margin-top:12px;border-top:1px solid var(--fg)}
+.rvq{padding:16px 0;border-bottom:1px dotted var(--muted)}
+.rvq .qtext{font-size:1.02rem;margin-top:8px}
+.rvq ol{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:3px;font-size:.97rem}
+.rvq li{padding-left:28px;position:relative;overflow-wrap:anywhere}
+.rvq li .l{position:absolute;left:0;font-family:var(--f-mono);font-size:11px;color:var(--muted);top:3px}
+.rvq li.ok{color:var(--ok);font-weight:600}
+.rvq li.bad{color:var(--warn);text-decoration:line-through}
+.st{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:0 6px;line-height:1.8;border:1px solid}
+.st.r{color:var(--ok)} .st.w{color:var(--warn)} .st.s{color:var(--muted)}
+
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:16;background:var(--bg)}
+.cf{position:fixed;inset:0;z-index:30;background:color-mix(in srgb,var(--fg) 35%,transparent);display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-left,0px))}
+.cf .box{background:var(--paper);border:1px solid var(--fg);max-width:420px;width:100%;padding:22px 22px 18px;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.cf .box h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400}
+.cf .box p{margin-top:10px;font-size:1.05rem;line-height:1.5}
+.cf .btns{margin-top:18px}
+body.testing .totop{display:none}
+@media (max-width:640px){
+  body{font-size:17px}
+  .util{gap:8px}
+  .mast h1{font-size:2.3rem}
+  .top{gap:6px 12px;padding:8px 0}
+  .top .mode{display:none}
+  .top .clock{font-size:1.25rem}
+  .qwrap{padding-top:16px;gap:24px}
+  .qtext{font-size:1.06rem}
+  .opt{padding:12px 10px;grid-template-columns:28px minmax(0,1fr);min-height:48px}
+  .nav{position:sticky;bottom:0;z-index:12;background:var(--bg);margin-top:16px;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .nav .sp{display:none}
+  .nav #b-prev{order:1}.nav #b-next{order:2}.nav #b-clear{order:3}.nav #b-mark{order:4}.nav #b-show{order:5;grid-column:1/-1}
+  .nav .btn{padding:10px 8px;text-align:center}
+  .nav #b-prev,.nav #b-next{padding:13px 8px;font-size:12px}
+  .grid{gap:4px}
+  .grid button{font-size:11px}
+  .rules div{grid-template-columns:1fr;gap:2px}
+  .btns .btn{flex:1 1 100%;padding:12px 16px}
+}
+.pass{margin-top:14px;border-left:2px solid var(--blue);padding:10px 14px;background:var(--paper);font-size:1rem;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
+details.pass summary{cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.qfig{margin-top:14px;border:1px dashed var(--rule);padding:12px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.qfig svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}
+.send{margin-top:24px;border:1px dashed var(--rule);padding:16px 16px 14px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.send h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400}
+.send p{margin-top:8px;font-size:1rem;line-height:1.55}
+.send .btns{margin-top:12px;align-items:center}
+.send .cmsg{font-family:var(--f-mono);font-size:11px;letter-spacing:.04em;color:var(--ok)}
+.send textarea{display:block;width:100%;box-sizing:border-box;margin-top:12px;font-family:var(--f-mono);font-size:12px;line-height:1.5;border:1px solid var(--rule);background:var(--paper);color:var(--fg);padding:10px;resize:vertical;white-space:pre-wrap;overflow-wrap:anywhere}
+</style>
+<body>
+<div class="page wrap">
+<div class="util"><span>OPSC ASO 2027 · General Studies Paper I · Defence Mock 03</span></div>
+
+<!-- START -->
+<section class="screen" id="s-start">
+<header class="mast"><h1>GS Defence 03</h1>
+<p class="tag">30 questions on<br><b>defence and the armed forces</b><br>drawn by probability.</p></header>
+<div class="orn" aria-hidden="true">· · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · ·</div>
+<div class="intro2">
+<div>
+<p class="lead dropcap">This is a 30-question mock on syllabus topic (h), defence and the Indian armed forces. Defence grew from 8 questions in 2018 to 13 in 2025, so it is one of the best places to score. The topics were drawn by how often the 2018, 2021 and 2025 papers used them: operations, exercises, aircraft and ships, and the service chiefs come most.</p>
+<p class="lead" style="margin-top:14px">Most questions rest on the news of 2026, and the rest are fixed facts. One is an exact past question, from 2021. The others ask an old topic from a side your earlier defence sets did not use. Every explanation gives the reason, the past question it grew from, and the facts that sit next to it.</p>
+<div class="rules">
+<div><b>Paper</b><span>30 questions · 27 minutes · 30 marks</span></div>
+<div><b>Marking</b><span>+1 for a right answer, −0.25 for a wrong one, 0 for a skipped one</span></div>
+<div><b>Exam mode</b><span>Timer on. No answers until you submit. The test submits itself when time runs out.</span></div>
+<div><b>Practice</b><span>No timer. The answer and a plain-English reason show as soon as you pick.</span></div>
+<div><b>After the test</b><span>Press “Copy answers” on the result page and paste the report into the chat. Claude will bring back what you got wrong or skipped.</span></div>
+<div><b>Tags</b><span><span class="tag news">2026</span> needs recent news · <span class="tag chk">Check</span> based on one news report, so confirm before the exam</span></div>
+</div>
+<div class="btns">
+<button class="btn pri" id="b-exam">Start exam mode · 27 min</button>
+<button class="btn" id="b-prac">Start practice mode</button>
+<button class="btn" id="b-resume" hidden>Resume saved attempt</button>
+</div>
+</div>
+<div>
+<div class="tochead"><h2>Blueprint.</h2><span class="line"></span><span class="r"><span>30</span> questions</span></div>
+<ol class="bp"><li><span class="n">30</span><span>Defence</span><span class="dots"></span><span class="c"></span></li></ol>
+<p class="src" style="margin-top:14px">Topics were drawn by probability from the 2018, 2021 and 2025 papers. The answer key is ours; OPSC has not published one.</p>
+</div>
+</div>
+</section>
+
+<!-- TEST -->
+<section class="screen" id="s-test" hidden>
+<div class="top">
+<span class="mode" id="t-mode">Exam mode</span>
+<span class="clock" id="t-clock">27:00</span>
+<span class="sp"></span>
+<span class="cnt" id="t-cnt">0 / 30 answered</span>
+<button class="btn sm pri" id="b-submit">Submit test</button>
+</div>
+<div class="qwrap">
+<div>
+<div class="qmeta" id="q-meta"></div>
+<div class="pass" id="q-pass" hidden></div>
+<div class="qtext" id="q-text"></div>
+<div class="qfig" id="q-fig" hidden></div>
+<ol class="opts" id="q-opts"></ol>
+<div id="q-expl"></div>
+<div class="nav">
+<button class="btn sm" id="b-prev">← Previous</button>
+<button class="btn sm" id="b-clear">Clear answer</button>
+<button class="btn sm" id="b-show" hidden>Show answer</button>
+<button class="btn sm" id="b-mark">Mark for review</button>
+<span class="sp"></span>
+<button class="btn sm pri" id="b-next">Next →</button>
+</div>
+</div>
+<aside class="pal">
+<h3>All questions</h3>
+<div class="grid" id="grid"></div>
+<p class="key">Blue = answered · yellow line = marked for review · outlined = current question.</p>
+</aside>
+</div>
+<div class="cf" id="cf" hidden role="dialog" aria-modal="true" aria-labelledby="cf-h"><div class="box"><h3 id="cf-h">Submit test</h3><p id="cf-msg"></p><div class="btns"><button class="btn pri" id="cf-yes">Submit now</button><button class="btn" id="cf-no">Keep going</button></div></div></div>
+</section>
+
+<!-- RESULT -->
+<section class="screen" id="s-result" hidden>
+<div class="sectrule" style="margin-top:28px"><span class="eyebrow">Result</span><span class="line"></span><span class="eyebrow" id="r-mode"></span></div>
+<h2 style="font-size:clamp(1.7rem,3vw,2.3rem)">Your score.</h2>
+<div class="big4" id="r-big"></div>
+<p class="prose" id="r-note" style="margin-top:16px"></p>
+<div class="send">
+<h3>Send your answers to Claude</h3>
+<p>Copy this report and paste it into the chat. It lists every wrong and skipped question with your choice and the right answer, so the next mock can bring those back.</p>
+<div class="btns"><button class="btn pri" id="b-copy">Copy answers</button><span class="cmsg" id="copy-msg" aria-live="polite"></span></div>
+<textarea id="r-copy" readonly rows="9" aria-label="Answer report"></textarea>
+</div>
+<div class="sec" id="r-sec"></div>
+<div class="filters" role="toolbar" aria-label="Review filter">
+<button class="btn sm" data-f="all" aria-pressed="true">All</button>
+<button class="btn sm" data-f="w" aria-pressed="false">Wrong</button>
+<button class="btn sm" data-f="s" aria-pressed="false">Skipped</button>
+<button class="btn sm" data-f="r" aria-pressed="false">Right</button>
+<button class="btn sm" data-f="n" aria-pressed="false">2026 news</button>
+</div>
+<div class="rv" id="r-list"></div>
+<div class="btns"><button class="btn" id="b-again">Start again</button></div>
+</section>
+
+<footer>OPSC ASO 2027 · ASO GS Defence Mock 03 · built 18 Dec 2026 from the official syllabus and the 2018, 2021 and 2025 papers. Questions tagged Check rest on facts that could not be confirmed: check them before the exam.</footer>
+</div>
+<a class="totop" href="#">Top ↑</a>
+<script>
+var Q = [{"s": "Defence", "q": "'Operation Talwar', carried out during the Kargil War of 1999, was the operation of the:", "o": ["Indian Army", "Indian Air Force", "Border Security Force", "Indian Navy"], "a": 3, "e": "Why: The Navy moved its ships into the Arabian Sea in Operation Talwar and put pressure on Pakistan's sea trade, above all near Karachi. The trap is that the Army and the Air Force had their own names for the same war. Grew from: the operations family, 2025 Q20 (Zero Line) and Q50 (Keller). Family: in the Kargil War the Army ran Operation Vijay and the Air Force ran Operation Safed Sagar. Kargil Vijay Diwas is 26 July, and the memorial is at Dras, Ladakh.", "k": "one", "n": false, "c": false}, {"s": "Defence", "q": "CINBAX-II, held at Kampong Speu in May 2026, was a joint army exercise between India and:", "o": ["Indonesia", "Vietnam", "Malaysia", "Cambodia"], "a": 3, "e": "Why: CINBAX is the India–Cambodia army exercise, and Kampong Speu is a province of Cambodia. The first edition was held at Pune in December 2024. The other three options are also ASEAN partners, which is the trap. Grew from: 2021 Q20 and 2025 Q90 (partner of Dharma Guardian). Family: VINBAX is with Vietnam, Garuda Shakti with Indonesia, Harimau Shakti with Malaysia and Maitree with Thailand.", "k": "one", "n": true, "c": false}, {"s": "Defence", "q": "General Dhiraj Seth, who became the 31st Chief of the Army Staff on 30 June 2026, comes from which arm of the Army?", "o": ["Regiment of Artillery", "Infantry", "Corps of Engineers", "Armoured Corps"], "a": 3, "e": "Why: General Seth was commissioned into the 2nd Lancers, a tank regiment of the Armoured Corps. He is the first Army Chief from this arm since General Shankar Roychowdhury (1994–97). Grew from: 2021 Q82 (present Chief of Air Staff). Family: he succeeded General Upendra Dwivedi. Before that he was Vice Chief of the Army Staff and head of the Southern Command, Pune. The CDS is General N. S. Raja Subramani and the Navy Chief is Admiral Krishna Swaminathan.", "k": "one", "n": true, "c": false}, {"s": "Defence", "q": "Consider the following statements about the International Fleet Review held in India in February 2026:\n1. The fleet was reviewed by the Prime Minister.\n2. It was the third International Fleet Review hosted by India.\n3. Its theme was 'United Through Oceans'.\nWhich of the statements given above is/are correct?", "o": ["Only 1 and 2", "Only 2 and 3", "Only 1 and 3", "1, 2 and 3"], "a": 1, "e": "Why: Statement 1 is wrong. President Droupadi Murmu reviewed the fleet on 18 February, because the President is the Supreme Commander of the armed forces. Statements 2 and 3 are right. Grew from: 2025 Q4 (statements on TROPEX-25). Family: India's first International Fleet Review was at Mumbai in 2001 and the second at Visakhapatnam in 2016. The 2026 review was also at Visakhapatnam, together with Exercise MILAN. A President's Fleet Review, with Indian ships only, is held once in each President's term.", "k": "stmt", "n": true, "c": false}, {"s": "Defence", "q": "'Steel Dome', a project to join many air-defence systems into one shield, belongs to which country?", "o": ["Poland", "South Korea", "Türkiye", "Israel"], "a": 2, "e": "Why: Steel Dome (Çelik Kubbe in Turkish) is the layered air-defence project of Türkiye, approved in 2024. The trap is Israel, whose system is the Iron Dome. Grew from: 2025 Q9 (Golden Dome, USA). Family: Golden Dome is the planned shield of the United States. Iron Dome, David's Sling and Arrow belong to Israel. India's own planned shield is Mission Sudarshan Chakra, announced on 15 August 2025.", "k": "one", "n": true, "c": false}, {"s": "Defence", "q": "'Project Dantak' of the Border Roads Organisation builds and looks after roads in which country?", "o": ["Nepal", "Bhutan", "Afghanistan", "Myanmar"], "a": 1, "e": "Why: Project Dantak was set up in 1961 to build roads in Bhutan, and it still works there. It also built Paro airport. Grew from: 2021 Q89 (Sela Tunnel, Border Roads Organisation). Family: the BRO was formed on 7 May 1960 and is under the Ministry of Defence. Its other projects include Himank in Ladakh, Beacon in Kashmir and Vartak in Arunachal Pradesh. In Afghanistan the BRO built the Zaranj–Delaram highway, which is why that option tempts.", "k": "one", "n": false, "c": false}, {"s": "Defence", "q": "INS Taragiri, commissioned at Visakhapatnam in April 2026, is a stealth frigate built under:", "o": ["Project 75", "Project 15B", "Project 28", "Project 17A"], "a": 3, "e": "Why: INS Taragiri is the fourth ship of the Nilgiri class, which is built under Project 17A. Mazagon Dock in Mumbai built it. Grew from: the weapons and platforms family, 2021 Q85 and Q87. Family: Project 75 is the Kalvari (Scorpene) submarines, Project 15B is the Visakhapatnam-class destroyers, and Project 28 is the Kamorta-class anti-submarine ships. Project 17A has seven frigates: Nilgiri, Udaygiri, Himgiri, Taragiri, Dunagiri, Mahendragiri and Vindhyagiri.", "k": "one", "n": true, "c": false}, {"s": "Defence", "q": "Consider the following statements about security operations of 2025:\n1. In Operation Mahadev, the terrorists behind the Pahalgam attack were killed near Srinagar.\n2. Operation Black Forest was carried out against Maoists in the Karregutta hills.\n3. Operation Akhal took place in Manipur.\nWhich of the statements given above is/are correct?", "o": ["Only 1 and 2", "Only 2 and 3", "Only 1 and 3", "1, 2 and 3"], "a": 0, "e": "Why: Statement 3 is wrong, because Operation Akhal (August 2025) was in Kulgam district of Jammu and Kashmir. Operation Mahadev ended on 28 July 2025 near Srinagar. Operation Black Forest was fought on the Chhattisgarh–Telangana border in April and May 2025. Grew from: 2025 Q50 (statements on Operation Keller). Family: Operation Keller was in Shopian in May 2025. Operation Korag in Budgam killed Hashim Moosa in September 2026. Match each name with its district, because that is how the examiner sets the trap.", "k": "stmt", "n": true, "c": false}, {"s": "Defence", "q": "A Lieutenant Commander in the Indian Navy is equal in rank to which officer of the Indian Air Force?", "o": ["Squadron Leader", "Wing Commander", "Flight Lieutenant", "Group Captain"], "a": 0, "e": "Why: A Lieutenant Commander, a Squadron Leader and an Army Major all hold the same rank. The word 'Lieutenant' pulls you towards Flight Lieutenant, but that rank equals an Army Captain. Grew from: 2021 Q90 (Squadron Leader equals Major). Family: Navy Lieutenant = Captain = Flight Lieutenant; Commander = Lieutenant Colonel = Wing Commander; Navy Captain = Colonel = Group Captain; Vice Admiral = Lieutenant General = Air Marshal.", "k": "one", "n": false, "c": false}, {"s": "Defence", "q": "The 'RAKSHA' document, released by the Defence Minister in September 2026, sets out India's ten-year plan for:", "o": ["Nuclear weapons", "Cantonment land", "Defence diplomacy", "Recruitment of Agniveers"], "a": 2, "e": "Why: The RAKSHA document is a ten-year policy for defence diplomacy, which means working with friendly countries through exercises, training, exports and maritime security. Rajnath Singh released it in New Delhi on 3 September 2026. Grew from: 2025 Q13 (Bharat Ranbhoomi Darshan). Family: it calls India a 'Net Security Provider' and 'First Responder' in the Indian Ocean Region. The Army's own document of October 2026 was the Land Warfare Doctrine. The Defence Ministry named 2025 its 'Year of Reforms'.", "k": "one", "n": true, "c": false}, {"s": "Defence", "q": "QUAD comprises of the following countries:", "o": ["Russia, UK, France, India and Australia", "USA, India, Japan and Australia", "USA, UK, Japan and India", "UK, Japan, India and Australia"], "a": 1, "e": "Past question (2021 Q83), asked again. Why: The Quad (Quadrilateral Security Dialogue) has four members: India, the United States, Japan and Australia. The United Kingdom is in AUKUS, not in the Quad, and that is the trap in the other options. Grew from: this is the exact question of 2021 Q83. Family: the same four navies hold Exercise Malabar. AUKUS is Australia, the United Kingdom and the United States. The Quad idea began in 2007 and was revived in 2017.", "k": "one", "n": false, "c": false}, {"s": "Defence", "q": "Consider the following statements about the Agni-4 missile, test-fired in August 2026:\n1. The launch was carried out by the Strategic Forces Command.\n2. It is a liquid-fuelled missile.\nWhich of the statements given above is/are correct?", "o": ["Only 1", "Only 2", "Both 1 and 2", "Neither 1 nor 2"], "a": 0, "e": "Why: Statement 1 is right, because the Strategic Forces Command handles India's nuclear-capable missiles. Statement 2 is wrong: Agni-4 is a two-stage missile that runs on solid fuel, so it can be fired quickly. Grew from: 2025 Q36 (statements on Pralay). Family: Agni-4 is surface-to-surface with a range of about 4,000 km. Agni-1 reaches about 700 km, Agni-2 about 2,000 km, Agni-3 about 3,000 km and Agni-5 more than 5,000 km. The older Prithvi missile used liquid fuel.", "k": "stmt", "n": true, "c": false}, {"s": "Defence", "q": "Exercise 'Cyclone', held at Anshas in April 2026, is a joint special forces exercise of India and:", "o": ["Saudi Arabia", "Oman", "United Arab Emirates", "Egypt"], "a": 3, "e": "Why: Cyclone is the India–Egypt special forces exercise. The fourth edition was held at Anshas in Egypt from 9 to 17 April 2026. Grew from: 2025 Q90 (partner of Dharma Guardian). Family: the trap is 'Desert Cyclone', which is an India–UAE army exercise. Other special forces exercises are Vajra Prahar (USA), KHANJAR (Kyrgyzstan) and Garuda Shakti (Indonesia). Al Najah is the army exercise with Oman.", "k": "one", "n": true, "c": false}, {"s": "Defence", "q": "Match List I (Aircraft used by India) with List II (Country where it was developed):\nList I: a. Su-30  b. C-295  c. P-8I  d. Mirage 2000\nList II: 1. United States  2. France  3. Russia  4. Spain", "o": ["a-3, b-4, c-1, d-2", "a-2, b-4, c-1, d-3", "a-3, b-1, c-4, d-2", "a-4, b-3, c-1, d-2"], "a": 0, "e": "Why: The Su-30 fighter is Russian, the C-295 transport plane was developed in Spain (now part of Airbus), the P-8I sea patrol plane is made by Boeing of the United States, and the Mirage 2000 is by Dassault of France. Grew from: 2018 Q57 (Rafale from France) and 2021 Q87 (S-400 from Russia). Family: India's Su-30MKI is built by HAL at Nashik under licence. The C-295 is also assembled at Vadodara by Tata and Airbus. The Apache, Chinook and C-17 come from the United States.", "k": "match", "n": true, "c": false}, {"s": "Defence", "q": "To whom did Lieutenant General A. A. K. Niazi of Pakistan surrender at Dhaka on 16 December 1971?", "o": ["General Sam Manekshaw", "Lieutenant General J. F. R. Jacob", "Lieutenant General Jagjit Singh Aurora", "General K. S. Thimayya"], "a": 2, "e": "Why: Lieutenant General Jagjit Singh Aurora led the Eastern Command and accepted the surrender for the joint forces of India and Bangladesh. Sam Manekshaw was the Army Chief, but he was not at Dhaka. Jacob was Aurora's chief of staff and arranged the terms. Grew from: the people family, 2021 Q84 (Missile Woman of India). Family: 16 December is Vijay Diwas. About 93,000 Pakistani soldiers surrendered. Manekshaw became India's first Field Marshal in 1973.", "k": "one", "n": false, "c": false}, {"s": "Defence", "q": "Consider the following statements about the scramjet engine:\n1. In it, the air stays faster than sound while the fuel burns.\n2. It must carry its own supply of oxygen.\n3. In May 2026, DRDO ran a scramjet combustor on the ground for 1,200 seconds.\nWhich of the statements given above is/are correct?", "o": ["Only 1 and 2", "Only 2 and 3", "Only 1 and 3", "1, 2 and 3"], "a": 2, "e": "Why: Statement 2 is wrong. A scramjet takes oxygen from the air around it, and that makes the missile lighter; a rocket carries its own. Statement 1 is the meaning of 'supersonic combustion'. Statement 3 is the test of 9 May 2026 at DRDL, Hyderabad. Grew from: 2025 Q51 (scramjet tested by DRDO). Family: in a ramjet the air slows below the speed of sound before the fuel burns. A scramjet cannot start from rest, so a booster rocket pushes it first. Scramjets are used in hypersonic cruise missiles, which fly above Mach 5.", "k": "stmt", "n": true, "c": false}, {"s": "Defence", "q": "Who took over as the Vice Chief of the Army Staff on 1 July 2026?", "o": ["Lieutenant General Pushpendra Singh", "Lieutenant General Sandeep Jain", "Air Marshal Nagesh Kapoor", "Air Marshal Tejinder Singh"], "a": 1, "e": "Why: Lieutenant General Sandeep Jain filled the post when General Dhiraj Seth became the Army Chief. He had been head of the Southern Command at Pune. Two options are Air Force officers, so they can be ruled out by rank. Grew from: 2021 Q82 (present Chief of Air Staff). Family: learn the vice chiefs, because they often become chiefs. Dhiraj Seth was Vice Chief of the Army, and Ashutosh Dixit was Vice Chief of the Air Staff before he became Air Chief on 31 October 2026.", "k": "one", "n": true, "c": false}, {"s": "Defence", "q": "In February 2026 the Defence Acquisition Council cleared six more P-8I aircraft. For which service are they meant?", "o": ["Indian Coast Guard", "Indian Air Force", "Indian Army", "Indian Navy"], "a": 3, "e": "Why: The P-8I is the Navy's long-range patrol aircraft. It watches the sea and hunts submarines. Boeing of the United States makes it. Grew from: 2021 Q88 (aircraft cleared by the Defence Acquisition Council). Family: the council is headed by the Defence Minister, and its first approval is called 'Acceptance of Necessity'. On the same day it cleared 114 Rafale jets for the Air Force. The Navy's P-8I squadron is at INS Rajali, Arakkonam, in Tamil Nadu.", "k": "one", "n": true, "c": false}, {"s": "Defence", "q": "Which one of the following pairs (air-defence system – country that developed it) is NOT correctly matched?", "o": ["HQ-9 – China", "Patriot – United States", "IRIS-T SLM – France", "S-500 – Russia"], "a": 2, "e": "Why: IRIS-T SLM is made in Germany by the company Diehl. It became known when Germany gave it to Ukraine. The other three pairs are right. Grew from: 2025 Q9 (Golden Dome) and 2021 Q87 (S-400). Family: France and Italy together make the SAMP/T. Pakistan uses the Chinese HQ-9, which was in the news during Operation Sindoor. India uses the Russian S-400, the MR-SAM made with Israel, and its own Akash.", "k": "not", "n": true, "c": false}, {"s": "Defence", "q": "The 78th Army Day parade, on 15 January 2026, was held in which city?", "o": ["Jaipur", "Pune", "Lucknow", "Bengaluru"], "a": 0, "e": "Why: The 2026 parade was held in Jaipur, on a city road. It was the first Army Day parade held outside a cantonment. The other three cities hosted earlier ones: Bengaluru in 2023, Lucknow in 2024 and Pune in 2025. Grew from: 2018 Q10 (a year named by the Army). Family: Army Day marks 15 January 1949, when General K. M. Cariappa became the first Indian Commander-in-Chief. Jaipur is the headquarters of the South Western Command. The Army named 2026 the 'Year of Networking and Data Centricity'.", "k": "one", "n": true, "c": false}, {"s": "Defence", "q": "The Counter Insurgency and Jungle Warfare School of the Indian Army is located at Vairengte in:", "o": ["Meghalaya", "Nagaland", "Assam", "Mizoram"], "a": 3, "e": "Why: Vairengte is a town in Mizoram, close to the Assam border. The school trains soldiers for guerrilla war, and its motto is 'Fight the guerrilla like a guerrilla'. Grew from: 2018 Q58 and 2021 Q81 (place of the Indian National Defence University). Family: the High Altitude Warfare School is at Gulmarg, the Infantry School at Mhow, the Indian Military Academy at Dehradun and the Indian Naval Academy at Ezhimala.", "k": "one", "n": false, "c": false}, {"s": "Defence", "q": "The 16th edition of Vajra Prahar, the India–USA special forces exercise, was held in early 2026 at Bakloh. In which State is Bakloh?", "o": ["Assam", "Himachal Pradesh", "Uttarakhand", "Rajasthan"], "a": 1, "e": "Why: Bakloh is in the Chamba district of Himachal Pradesh, and the Army's Special Forces Training School is there. The other States hosted other exercises of 2026, so they look likely. Grew from: 2018 Q12 (in which State was Gandiv Vijay held). Family: Yudh Abhyas 2026 was at Auli (Uttarakhand) and Mahajan (Rajasthan), Dharma Guardian 2026 at Chaubattia (Uttarakhand) and KHANJAR 2026 at Missamari (Assam).", "k": "one", "n": true, "c": false}, {"s": "Defence", "q": "INS Sanshodhak, commissioned by the Prime Minister at Kolkata in June 2026, is a:", "o": ["Stealth frigate", "Survey vessel", "Submarine", "Aircraft carrier"], "a": 1, "e": "Why: INS Sanshodhak is a large survey vessel. Such ships measure the sea bed and help make charts for safe sailing. Its name means 'researcher'. INS Dunagiri, commissioned on the same day, is the stealth frigate, and that is the trap. Grew from: the weapons and platforms family, 2021 Q85 (helicopter at INS Utkrosh). Family: the third ship of that day was INS Agray, an anti-submarine craft. All three were built by Garden Reach Shipbuilders, Kolkata. The other survey ships of this class are Sandhayak, Nirdeshak and Ikshak.", "k": "one", "n": true, "c": false}, {"s": "Defence", "q": "The ninth Conclave of Chiefs of the Indian Ocean Naval Symposium (IONS) was held in February 2026 at:", "o": ["Goa", "Mumbai", "Kochi", "Visakhapatnam"], "a": 3, "e": "Why: The navy chiefs met at Visakhapatnam on 20 February 2026, at the same time as Exercise MILAN. Kochi and Mumbai are the other two big naval headquarters, so they are the natural wrong choices. Grew from: 2018 Q3 (city of the Air Force Commanders' Conference). Family: the Indian Navy started IONS in 2008 as a forum of the navies of the Indian Ocean. The Joint Commanders' Conference of May 2026 was at Jaipur, and the Army and Navy commanders met in New Delhi.", "k": "one", "n": true, "c": false}, {"s": "Defence", "q": "Which Article of the North Atlantic Treaty says that an attack on one NATO member is an attack on all?", "o": ["Article 10", "Article 5", "Article 3", "Article 8"], "a": 1, "e": "Why: Article 5 is the promise of collective defence. It has been used only once, after the attacks of 11 September 2001 on the United States. Grew from: the alliances family, 2021 Q83 (the Quad). Family: NATO was formed in 1949 and its headquarters is at Brussels. It has 32 members; Finland joined in 2023 and Sweden in 2024. Article 10 is about inviting new members. The Quad has no such promise.", "k": "one", "n": false, "c": false}, {"s": "Defence", "q": "Which of the following countries did NOT fly its aircraft in Exercise Tarang Shakti 2026, hosted by the Indian Air Force?", "o": ["Japan", "United States", "France", "United Arab Emirates"], "a": 0, "e": "Why: Japan's fighters were at Jodhpur just before this, for Exercise Veer Guardian (9 to 22 September), but Japan was not among the flying countries of Tarang Shakti. France sent Rafales, the UAE sent F-16s and the United States sent F-35s. Grew from: 2025 Q7 (country that did not take part in Sea Dragon). Family: seven foreign air forces took part, the other four being Australia, Bangladesh, Germany and Sri Lanka. The first Tarang Shakti was in 2024, at Sulur and Jodhpur.", "k": "not", "n": true, "c": false}, {"s": "Defence", "q": "'Operation Sagar Bandhu' was India's relief mission to Sri Lanka after which cyclone?", "o": ["Dana", "Montha", "Ditwah", "Remal"], "a": 2, "e": "Why: Cyclone Ditwah hit Sri Lanka in late November 2025, and India sent ships, aircraft and rescue teams in Operation Sagar Bandhu. The other three are also recent Bay of Bengal cyclones: Montha (October 2025, Andhra Pradesh), Dana (October 2024, Odisha) and Remal (May 2024, Bangladesh and West Bengal). Grew from: the operations family, 2025 Q20 (Operation Zero Line). Family: Operation Brahma (2025) helped Myanmar after an earthquake. Operation Dost (2023) helped Türkiye and Syria. Operation Maitri (2015) helped Nepal.", "k": "one", "n": true, "c": false}, {"s": "Defence", "q": "The headquarters of the Andaman and Nicobar Command is at Port Blair. In September 2024 this city was renamed:", "o": ["Shaheed Dweep", "Netaji Subhas Puram", "Sri Vijaya Puram", "Swaraj Dweep"], "a": 2, "e": "Why: Port Blair became Sri Vijaya Puram in September 2024. Shaheed Dweep and Swaraj Dweep are also new names in the Andamans, but they belong to islands renamed in 2018, so they are the trap. Grew from: 2025 Q14 (Fort William and other new names). Family: Neil Island became Shaheed Dweep, Havelock Island became Swaraj Dweep and Ross Island became Netaji Subhas Chandra Bose Dweep. The Andaman and Nicobar Command (2001) is India's first tri-service command.", "k": "one", "n": true, "c": false}, {"s": "Defence", "q": "The 'Bhairav' battalions, first seen in public at the Army Day parade of January 2026, are:", "o": ["Light commando units", "Tank units", "Missile units", "Army medical units"], "a": 0, "e": "Why: Bhairav battalions are small, fast commando units raised after Operation Sindoor. They stand between the normal infantry and the Para Special Forces, and are meant for quick strikes. Grew from: the Defence Ministry initiatives family, 2025 Q13. Family: the Army's other new units are the Rudra brigades (all arms together), Ashni platoons (drones), Shaktibaan regiments (artillery with drones) and Divyastra batteries. The Bhairav battalion also marched on Republic Day 2026.", "k": "one", "n": true, "c": false}, {"s": "Defence", "q": "Paramesh Sivamani, in the news in 2026, is the Director General of the:", "o": ["National Security Guard", "Indian Coast Guard", "Border Security Force", "Indo-Tibetan Border Police"], "a": 1, "e": "Why: Paramesh Sivamani is the 26th Director General of the Indian Coast Guard. The other three forces are under the Home Ministry and are normally led by officers of the Indian Police Service. Grew from: 2021 Q82 (present Chief of Air Staff). Family: the Coast Guard works under the Ministry of Defence, under the Coast Guard Act of 1978. Its motto is 'Vayam Rakshamah' (We Protect). In October 2026 it held the search and rescue exercise SAREX off Paradip, Odisha, for the first time.", "k": "one", "n": true, "c": false}];
+(function(){
+  var SK="aso-gs-defence-3";
+
+  var $=function(id){return document.getElementById(id)};
+  var L="ABCD", N=Q.length, DUR=27*60;
+  var st=null, tick=null;
+  function save(){ try{localStorage.setItem(SK,JSON.stringify(st));}catch(e){} }
+  function load(){ try{var s=JSON.parse(localStorage.getItem(SK)||"null"); return s;}catch(e){return null;} }
+  function clearSave(){ try{localStorage.removeItem(SK);}catch(e){} }
+  function show(id){ ["s-start","s-test","s-result"].forEach(function(x){$(x).hidden=(x!==id);}); document.body.classList.toggle("testing",id==="s-test"); window.scrollTo(0,0); }
+  function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+
+  var saved=load();
+  if(saved && !saved.done){ $("b-resume").hidden=false; $("b-resume").textContent="Resume saved attempt ("+(saved.mode==="exam"?"exam":"practice")+")"; }
+
+  function start(mode){
+    st={mode:mode, ans:new Array(N).fill(-1), mark:new Array(N).fill(false), cur:0, left:DUR, done:false};
+    save(); openTest();
+  }
+  $("b-exam").onclick=function(){start("exam")};
+  $("b-prac").onclick=function(){start("practice")};
+  $("b-resume").onclick=function(){ st=load(); openTest(); };
+
+  function openTest(){
+    $("t-mode").textContent = st.mode==="exam" ? "Exam mode" : "Practice mode";
+    $("t-clock").hidden = st.mode!=="exam";
+    var g=$("grid"); g.innerHTML="";
+    for(var i=0;i<N;i++){ var b=document.createElement("button"); b.textContent=i+1; b.setAttribute("aria-label","Question "+(i+1)); (function(k){b.onclick=function(){go(k)}})(i); g.appendChild(b); }
+    show("s-test"); render();
+    if(tick) clearInterval(tick);
+    if(st.mode==="exam"){ tick=setInterval(function(){ st.left--; clock(); if(st.left%10===0) save(); if(st.left<=0){ finish(true); } },1000); clock(); }
+  }
+  function clock(){ var m=Math.floor(Math.max(st.left,0)/60), s=Math.max(st.left,0)%60; var c=$("t-clock"); c.textContent=(m<10?"0":"")+m+":"+(s<10?"0":"")+s; c.classList.toggle("low",st.left<300); }
+  function go(i){ st.cur=Math.max(0,Math.min(N-1,i)); save(); render(); var t=$("q-meta"); if(t.getBoundingClientRect().top<0) t.scrollIntoView({block:"start"}); }
+
+  function render(){
+    var i=st.cur, q=Q[i], a=st.ans[i], prac=st.mode==="practice"; st.rev=st.rev||{}; var rv=prac && !!st.rev[i], locked=prac && (a>=0 || rv);
+    var kind={stmt:"Statements",match:"Match the lists",order:"Arrange in order",not:"Find the odd one",fig:"Figure",one:""}[q.k];
+    $("q-meta").innerHTML='<span class="no">'+(i+1<10?"0":"")+(i+1)+'</span><span class="tag">'+esc(q.s)+'</span>'+(kind?'<span class="tag">'+kind+'</span>':'')+(q.n?'<span class="tag news">News</span>':'')+(q.c?'<span class="tag chk">Check</span>':'');
+    $("q-text").textContent=q.q; var pz=$("q-pass"); pz.hidden=!q.p; pz.textContent=q.p||""; var fz=$("q-fig"); fz.hidden=!q.f; fz.innerHTML=q.f||"";
+    var ol=$("q-opts"); ol.innerHTML="";
+    q.o.forEach(function(o,j){
+      var li=document.createElement("li"), b=document.createElement("button");
+      b.className="opt"; b.innerHTML='<span class="l">('+L[j]+')</span><span>'+esc(o)+'</span>';
+      if(a===j) b.classList.add("sel");
+      if(locked){ b.disabled=true; if(j===q.a) b.classList.add("right"); else if(j===a) b.classList.add("wrong"); }
+      b.setAttribute("aria-pressed",String(a===j));
+      b.onclick=function(){ st.ans[i]=j; save(); render(); };
+      li.appendChild(b); ol.appendChild(li);
+    });
+    $("q-expl").innerHTML = locked ? '<div class="expl"><span class="v '+(a<0?'ok">Answer ('+L[q.a]+')':a===q.a?'ok">Right':'no">Wrong · answer ('+L[q.a]+')')+'</span><p>'+esc(q.e)+'</p></div>' : "";
+    $("b-clear").disabled = locked || a<0; $("b-show").hidden = !prac || locked;
+    $("b-mark").textContent = st.mark[i] ? "Unmark" : "Mark for review";
+    $("b-prev").disabled = i===0;
+    $("b-next").textContent = i===N-1 ? "Finish →" : "Next →";
+    var n=0; st.ans.forEach(function(x){ if(x>=0) n++; });
+    $("t-cnt").textContent=n+" / "+N+" answered";
+    var bs=$("grid").children;
+    for(var k=0;k<N;k++){ var c=bs[k]; c.className=""; var x=st.ans[k];
+      if(prac && x>=0) c.classList.add(x===Q[k].a?"r":"w"); else if(x>=0) c.classList.add("ans");
+      if(st.mark[k]) c.classList.add("mk"); if(k===i) c.classList.add("cur"); }
+  }
+  $("b-prev").onclick=function(){go(st.cur-1)};
+  $("b-next").onclick=function(){ if(st.cur===N-1) askSubmit(); else go(st.cur+1); };
+  $("b-clear").onclick=function(){ st.ans[st.cur]=-1; save(); render(); };
+  $("b-show").onclick=function(){ st.rev=st.rev||{}; st.rev[st.cur]=true; save(); render(); };
+  $("b-mark").onclick=function(){ st.mark[st.cur]=!st.mark[st.cur]; save(); render(); };
+  $("b-submit").onclick=askSubmit;
+  function askSubmit(){
+    var left=st.ans.filter(function(x){return x<0}).length, mk=st.mark.filter(Boolean).length;
+    $("cf-msg").textContent = (left ? left+" question"+(left>1?"s are":" is")+" not answered. " : "All 30 questions are answered. ")+(mk? mk+" marked for review. ":"")+"Submit the test now?";
+    $("cf").hidden=false; $("cf-yes").focus();
+  }
+  $("cf-yes").onclick=function(){ $("cf").hidden=true; finish(false); };
+  $("cf-no").onclick=function(){ $("cf").hidden=true; };
+  document.addEventListener("keydown",function(e){
+    if(e.key==="Escape" && !$("cf").hidden){ $("cf").hidden=true; return; }
+    if($("s-test").hidden || !$("cf").hidden || (e.target.closest && e.target.closest("input,textarea"))) return;
+    if(e.key==="ArrowRight") go(st.cur+1); else if(e.key==="ArrowLeft") go(st.cur-1);
+    else if("1234abcd".indexOf(e.key.toLowerCase())>=0 && e.key.length===1){ var j="1234".indexOf(e.key); if(j<0) j="abcd".indexOf(e.key.toLowerCase());
+      if(!(st.mode==="practice" && st.ans[st.cur]>=0)){ st.ans[st.cur]=j; save(); render(); } }
+  });
+
+  function finish(timeUp){
+    if(tick){clearInterval(tick); tick=null;}
+    st.done=true; st.timeUp=!!timeUp; st.at=Date.now(); save();
+    var r=0,w=0,s=0, by={};
+    Q.forEach(function(q,i){ var b=by[q.s]||(by[q.s]={r:0,w:0,s:0,t:0}); b.t++;
+      if(st.ans[i]<0){s++;b.s++;} else if(st.ans[i]===q.a){r++;b.r++;} else {w++;b.w++;} });
+    var net=r-0.25*w;
+    $("r-mode").textContent=(st.mode==="exam"?"Exam mode":"Practice mode")+(timeUp?" · time ran out":"");
+    $("r-big").innerHTML='<div><div class="b">'+net.toFixed(2)+'</div><p>net marks out of 30</p></div><div><div class="b">'+r+'</div><p>right (+'+r+')</p></div><div><div class="b">'+w+'</div><p>wrong (−'+(w*0.25).toFixed(2)+')</p></div><div><div class="b">'+s+'</div><p>skipped</p></div>';
+    var acc = (r+w) ? Math.round(100*r/(r+w)) : 0;
+    $("r-note").textContent = "You attempted "+(r+w)+" question"+((r+w)===1?"":"s")+" with "+acc+"% accuracy. "+(acc>=80?"High accuracy: you can afford to attempt more questions.":acc>=60?"Good. Each wrong answer costs a quarter mark, so attempt a question only when you can rule out two options.":"Too many wrong answers. Attempt only when you can rule out at least two options; at this accuracy, guessing costs marks.")+" Revise the topic with the lowest net score first.";
+    var order=["Defence"];
+    var h='<div class="row h"><span>Topic</span><span>Qs</span><span>Right</span><span>Wrong</span><span class="hm">Net</span><span class="hm">Net %</span></div>';
+    order.forEach(function(k){ var b=by[k]; if(!b) return; var n=b.r-0.25*b.w, p=Math.max(0,Math.round(100*n/b.t));
+      h+='<div class="row"><span>'+k+'</span><span class="num">'+b.t+'</span><span class="num">'+b.r+'</span><span class="num">'+b.w+'</span><span class="num hm">'+n.toFixed(2)+'</span><span class="hm"><span class="bar2"><i style="width:'+p+'%"></i></span></span></div>'; });
+    $("r-sec").innerHTML=h;
+    $("r-copy").value=report(r,w,s,net,by,order); $("copy-msg").textContent="";
+    review("all"); show("s-result");
+  }
+  function one(i){ return String(Q[i].q).replace(/\s*\n\s*/g," / ").replace(/\s+/g," ").trim(); }
+  function report(r,w,s,net,by,order){
+    var d=new Date(st.at||Date.now()), out=[];
+    out.push("ASO GS DEFENCE MOCK 03 — MY ANSWERS");
+    out.push((st.mode==="exam"?"Exam mode":"Practice mode")+(st.timeUp?" (time ran out)":"")+" · "+d.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}));
+    out.push("Net "+net.toFixed(2)+" / "+N+" · Right "+r+" · Wrong "+w+" · Skipped "+s);
+    out.push("Please bring my wrong and skipped questions back in the next mock.");
+    out.push("");
+    out.push("BY TOPIC (right / wrong / skipped of total)");
+    order.forEach(function(k){ var b=by[k]; if(b) out.push("- "+k+": "+b.r+" / "+b.w+" / "+b.s+" of "+b.t); });
+    var W=[],S=[],M=[],RR=[];
+    Q.forEach(function(q,i){ var a=st.ans[i]; if(a<0) S.push(i); else if(a!==q.a) W.push(i); else { RR.push(i+1); if(st.mark[i]) M.push(i); } });
+    function line(i,withPick){ var q=Q[i], a=st.ans[i], h="Q"+(i+1)+" ["+q.s+"]";
+      if(withPick) h+=" — I chose ("+L[a]+") "+q.o[a]+"; answer ("+L[q.a]+") "+q.o[q.a];
+      else h+=" — answer ("+L[q.a]+") "+q.o[q.a];
+      return h+"\n   "+one(i); }
+    out.push(""); out.push("WRONG ("+W.length+")"); W.forEach(function(i){ out.push(line(i,true)); });
+    out.push(""); out.push("SKIPPED ("+S.length+")"); S.forEach(function(i){ out.push(line(i,false)); });
+    if(M.length){ out.push(""); out.push("RIGHT BUT MARKED FOR REVIEW — maybe guessed ("+M.length+")"); M.forEach(function(i){ out.push(line(i,false)); }); }
+    out.push(""); out.push("RIGHT ("+RR.length+"): "+(RR.join(", ")||"none"));
+    return out.join("\n");
+  }
+  $("b-copy").onclick=function(){
+    var t=$("r-copy"), msg=$("copy-msg"), txt=t.value;
+    function fallback(){ t.focus(); t.select(); t.setSelectionRange(0,txt.length); var ok=false; try{ ok=document.execCommand("copy"); }catch(e){}
+      msg.textContent = ok ? "Copied. Paste it into the chat." : "Your browser blocked copying. The text below is selected: copy it by hand."; }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(function(){ msg.textContent="Copied. Paste it into the chat."; }, fallback); }
+    else fallback();
+  };
+  function review(f){
+    document.querySelectorAll(".filters button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.f===f));});
+    var out="";
+    Q.forEach(function(q,i){ var a=st.ans[i], k=a<0?"s":(a===q.a?"r":"w");
+      if(f!=="all" && !(f===k || (f==="n" && q.n))) return;
+      var lis=q.o.map(function(o,j){ return '<li class="'+(j===q.a?"ok":(j===a?"bad":""))+'"><span class="l">('+L[j]+')</span>'+esc(o)+'</li>'; }).join("");
+      out+='<div class="rvq"><div class="qmeta"><span class="no" style="font-size:1.1rem">'+(i+1)+'</span><span class="st '+k+'">'+({r:"Right",w:"Wrong",s:"Skipped"})[k]+'</span><span class="tag">'+esc(q.s)+'</span>'+(q.n?'<span class="tag news">News</span>':'')+(q.c?'<span class="tag chk">Check</span>':'')+'</div>'+(q.p?'<details class="pass"><summary>Passage</summary>'+esc(q.p)+'</details>':'')+'<div class="qtext">'+esc(q.q)+'</div>'+(q.f?'<div class="qfig">'+q.f+'</div>':'')+'<ol>'+lis+'</ol><div class="expl"><p>'+esc(q.e)+'</p></div></div>';
+    });
+    $("r-list").innerHTML = out || '<p class="src" style="padding:16px 0">Nothing in this group.</p>';
+  }
+  document.querySelectorAll(".filters button").forEach(function(b){ b.onclick=function(){review(b.dataset.f)}; });
+  $("b-again").onclick=function(){ clearSave(); $("b-resume").hidden=true; show("s-start"); };
+})();
+</script>
+<script src="../../assets/pen-scroll.js?v=8" defer></script>
+</body>
