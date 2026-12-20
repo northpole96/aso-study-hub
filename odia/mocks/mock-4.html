@@ -1,0 +1,552 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ASO Odia Mock 04</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a reference-manual page. Masthead + drop-cap intro beside a grid-paper figure,
+   a dotted-leader table of contents, then each section as prose beside a FIG_ box of blue line art. */
+:root{
+  --bg:#fbfbfb; --paper:#ffffff; --fg:#111111; --muted:#6e6e73; --rule:#d7d7da; --grid:#eef0f6;
+  --blue:#2b4cff; --blue-soft:#e0e6ff; --on-blue:#ffffff; --warn:#b4410b;
+  --f-serif:"EB Garamond","Noto Sans Oriya","Kohinoor Odia","Odia Sangam MN","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --f-pixel:"EB Garamond",Georgia,serif;
+}
+:root{color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{background:var(--bg);color:var(--fg);font:18px/1.8 var(--f-serif);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--fg);text-decoration:underline dotted;text-decoration-color:var(--blue);text-underline-offset:3px}
+a:hover{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-weight:400;margin:0;text-wrap:balance;line-height:1.25}
+p{margin:0}
+b,strong{font-weight:600}
+i{font-style:italic}
+
+.page{max-width:1200px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px));padding-block:40px 96px}
+.mono,.eyebrow,.chip,.yr,.chk,.seal,.fl,.fr,.fy{font-family:var(--f-mono);text-transform:uppercase;letter-spacing:.08em}
+
+/* top utility bar */
+.util{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.theme{display:flex;gap:2px}
+.theme button{border:1px solid var(--rule);background:var(--paper);padding:3px 10px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.theme button[aria-pressed="true"]{border-color:var(--blue);color:var(--blue)}
+
+/* masthead */
+.mast{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:24px 48px;align-items:end;margin-top:28px}
+.mast h1{font-family:var(--f-pixel);color:var(--blue);font-size:clamp(2.1rem,5.6vw,4.2rem);line-height:1;letter-spacing:.02em}
+.mast .tag{text-align:right;font-size:1.02rem;line-height:1.6}
+.mast .tag b{font-weight:600}
+@media (max-width:820px){.mast{grid-template-columns:1fr}.mast .tag{text-align:left}}
+.orn{margin-block:22px 8px;height:12px;color:var(--muted);overflow:hidden;white-space:nowrap;font-family:var(--f-mono);font-size:11px;letter-spacing:.3em;line-height:12px;opacity:.7}
+
+/* intro spread */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 56px;align-items:start;padding-block:32px 24px}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+.dropcap::first-letter{float:left;font-size:4.1em;line-height:.82;padding:6px 8px 0 0;font-weight:400}
+@media (min-width:900px){.hero .lead,.sh .intro p{text-align:justify;hyphens:auto}}
+.hero .lead+.lead{margin-top:16px}
+.meta{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;border:1px solid var(--rule);background:var(--paper);padding:2px 10px;font-size:11px;color:var(--fg)}
+.legend{display:grid;gap:6px;margin-top:20px;font-size:.95rem;color:var(--muted)}
+.ok{color:var(--blue);font-family:var(--f-mono)}
+.chk{display:inline-block;font-size:10px;color:var(--warn);border:1px dashed currentColor;padding:0 5px;margin-left:4px;vertical-align:2px;line-height:1.7}
+
+/* figure boxes */
+.fig{position:relative;margin:0;border:1px dashed var(--rule);background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:10px 10px;padding:30px 34px}
+.fig svg{display:block;width:100%;height:auto;max-width:100%}
+.fl,.fr,.fy{position:absolute;font-size:10px;color:var(--muted);writing-mode:vertical-rl;line-height:1}
+.fl{left:9px;top:12px;transform:rotate(180deg)}
+.fr{right:9px;top:12px}
+.fy{right:9px;bottom:12px}
+.fig svg .ln{fill:var(--paper);stroke:var(--blue);stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round}
+.fig svg .lt{fill:var(--blue-soft);stroke:var(--blue);stroke-width:1.2;stroke-linejoin:round}
+.fig svg .bl{fill:var(--blue)}
+.fig svg .nf{fill:none;stroke:var(--blue);stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.fig svg .dt{fill:none;stroke:var(--blue);stroke-width:1;stroke-dasharray:2 3}
+.fig svg .lb{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.06em;fill:var(--blue)}
+.fig svg .lbm{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.06em;fill:var(--muted)}
+.fig svg .big{font-family:var(--f-pixel);font-size:18px;fill:var(--blue)}
+
+/* contents */
+.toc{padding-block:56px 24px}
+.tochead{display:flex;align-items:center;gap:16px}
+.tochead h2{font-size:1.25rem;white-space:nowrap}
+.tochead .v{font-family:var(--f-mono);font-size:10px;color:var(--muted);align-self:flex-start}
+.tochead .line{flex:1;height:1px;background:var(--fg);min-width:20px}
+.tochead .r{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.tochead .r span{color:var(--blue)}
+.toclist{list-style:none;margin:36px 0 0;padding:0;columns:2 340px;column-gap:56px}
+.toclist li{break-inside:avoid;display:flex;align-items:baseline;gap:8px;padding:5px 0;font-size:1rem}
+.toclist .n{font-family:var(--f-mono);font-size:12px;color:var(--muted);min-width:2.4em}
+.toclist a{text-decoration:none}
+.toclist .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:16px}
+.toclist .c{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
+
+/* sections */
+section.spread{padding-block:72px 8px;scroll-margin-top:16px}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:32px 56px;align-items:start}
+@media (max-width:860px){.sh{grid-template-columns:1fr}.sh .fig{max-width:420px}}
+.sectrule{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.sectrule .line{flex:1;height:1px;background:var(--fg)}
+.eyebrow{font-size:11px;color:var(--muted)}
+.eyebrow b{color:var(--blue);font-weight:400}
+.sh h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-top:6px}
+.sh .intro{margin-top:16px;max-width:66ch}
+.sh .intro p+p{margin-top:14px}
+.sh .intro p:first-child::first-letter{float:left;font-size:3.6em;line-height:.82;padding:6px 8px 0 0}
+
+h3.sub{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:44px 0 10px;display:flex;align-items:center;gap:12px}
+h3.sub::after{content:"";flex:1;border-bottom:1px dotted var(--muted)}
+.prose{max-width:68ch}
+.prose p+p{margin-top:12px}
+
+.asked{margin-top:28px;border-top:1px solid var(--fg);border-bottom:1px solid var(--rule);padding-block:12px 14px}
+.asked h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.asked ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.asked li{font-size:1rem;padding-left:16px;position:relative}
+.asked li::before{content:"";position:absolute;left:0;top:.75em;width:5px;height:5px;background:var(--fg)}
+.yr{display:inline-block;font-size:10px;color:var(--blue);border:1px solid var(--blue);padding:0 5px;margin-right:6px;vertical-align:2px;line-height:1.7;font-variant-numeric:tabular-nums}
+
+.slips{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;margin-top:12px;border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+.slip{padding:14px 16px;min-width:0;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--paper)}
+.slip .t{font-weight:600;line-height:1.35}
+.slip .d{font-size:.95rem;margin-top:6px;line-height:1.6}
+.slip.hot .t::before{content:"";display:inline-block;width:7px;height:7px;background:var(--blue);margin-right:8px;vertical-align:2px}
+
+.rows{margin-top:10px;border-top:1px solid var(--fg)}
+.row{display:grid;grid-template-columns:minmax(150px,240px) minmax(0,1fr);gap:4px 24px;padding:10px 0;border-bottom:1px dotted var(--muted)}
+.row>div:first-child{font-weight:600}
+.row>div{min-width:0}
+@media (max-width:600px){.row{grid-template-columns:1fr}}
+.fam .row{grid-template-columns:minmax(150px,220px) minmax(0,1fr) minmax(0,1.15fr)}
+@media (max-width:760px){.fam .row{grid-template-columns:1fr}}
+.fam .head>div{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400}
+
+.trap{margin-top:24px;max-width:80ch;border:1px dashed var(--blue);background:var(--paper);padding:14px 18px;font-size:.98rem}
+.trap b:first-child{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400;margin-right:6px}
+
+.method{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;margin-top:28px;border-top:1px solid var(--fg)}
+.method .m{padding:16px 18px 16px 0;min-width:0;border-bottom:1px dotted var(--muted)}
+.method .m .big{font-family:var(--f-pixel);font-size:2rem;color:var(--blue);line-height:1}
+.method .m p{font-size:.95rem;margin-top:8px}
+
+/* flip cards */
+.likely{margin-top:40px}
+.likely h3{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.likely h3::after{content:"";flex:1;border-bottom:1px dotted var(--muted)}
+.likely .hint{font-size:.9rem;color:var(--muted);margin-top:4px}
+.deck{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:14px}
+.card{perspective:1000px;border:0;background:none;padding:0;cursor:pointer;text-align:left;min-height:210px;display:block;width:100%}
+.card .in{position:relative;display:block;width:100%;height:100%;min-height:210px;transition:transform .5s;transform-style:preserve-3d}
+.card.flip .in{transform:rotateY(180deg)}
+.card .f,.card .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:14px 16px;display:flex;flex-direction:column;gap:10px;overflow:auto}
+.card .f{background-color:var(--paper);border:1px solid var(--fg);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.card .f .n{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.card .f .q{font-size:1.02rem;line-height:1.45}
+.card .f::after{content:"TAP TO TURN \2192";position:absolute;left:16px;bottom:10px;font-family:var(--f-mono);font-size:9px;letter-spacing:.1em;color:var(--blue)}
+.card .b{background:var(--blue);color:var(--on-blue);transform:rotateY(180deg);border:1px solid var(--blue)}
+.card .b .a{font-size:1.15rem;line-height:1.35}
+.card .b .x{font-size:.92rem;line-height:1.5;opacity:.9}
+.card:hover .f{border-color:var(--blue)}
+.seal{position:absolute;right:12px;top:12px;font-size:9px;color:var(--blue);border:1px solid var(--blue);padding:1px 5px;background:var(--paper);line-height:1.5}
+.card .f .n{padding-right:96px}
+@media (prefers-reduced-motion: reduce){.card .in{transition:none}}
+
+.practice{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:32px 56px;align-items:start;margin-top:22px}
+@media (max-width:800px){.practice{grid-template-columns:1fr}}
+.practice .card{min-height:280px}.practice .card .in{min-height:280px}
+.pbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pbtns button{border:1px solid var(--fg);background:var(--paper);padding:5px 14px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border-radius:3px}
+.pbtns button.pri{border-color:var(--blue);color:var(--blue)}
+.pbtns button:hover{background:var(--blue-soft)}
+.score{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted);margin-top:10px;font-variant-numeric:tabular-nums}
+
+.check ul{columns:2 320px;column-gap:40px;padding-left:1.1em}
+.check li{break-inside:avoid;margin-bottom:6px}
+.src{font-size:.9rem;color:var(--muted)}
+.src ul{columns:3 260px;column-gap:28px;padding-left:1.1em}
+.src li{break-inside:avoid;margin-bottom:3px;overflow-wrap:anywhere}
+footer{padding-top:36px;font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+.totop{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;
+  font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--blue);background:var(--paper);border:1px solid var(--blue);padding:6px 10px;border-radius:3px}
+
+:root{--ok:#0f7a3d;--ok-soft:#e3f4ea;--warn-soft:#fbe9df;--mark:#e0a400}
+
+.wrap{max-width:980px}
+[hidden]{display:none!important}
+.intro2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;padding-block:28px 8px}
+@media (max-width:860px){.intro2{grid-template-columns:1fr}}
+.rules{margin-top:18px;border-top:1px solid var(--fg)}
+.rules div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px dotted var(--muted);font-size:.98rem}
+.rules b{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:400;color:var(--muted);padding-top:4px}
+.bp{list-style:none;margin:16px 0 0;padding:0}
+.bp li{display:flex;align-items:baseline;gap:8px;padding:4px 0;font-size:.98rem}
+.bp .n{font-family:var(--f-mono);font-size:11px;color:var(--muted);min-width:2em}
+.bp .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:12px}
+.bp .c{font-family:var(--f-mono);font-size:10px;letter-spacing:.06em;color:var(--muted);text-align:right}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{border:1px solid var(--fg);background:var(--paper);padding:8px 16px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border-radius:3px;color:var(--fg)}
+.btn.pri{border-color:var(--blue);background:var(--blue);color:var(--on-blue)}
+.btn:hover{border-color:var(--blue)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.sm{padding:5px 12px}
+/* test screen */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:15;background:var(--bg);border-bottom:1px solid var(--fg);padding:10px 0;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.top .mode{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.top .clock{font-family:var(--f-pixel);font-size:1.5rem;color:var(--blue);font-variant-numeric:tabular-nums;line-height:1}
+.top .clock.low{color:var(--warn)}
+.top .sp{flex:1}
+.top .cnt{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted)}
+.qwrap{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:28px 40px;padding-top:24px;align-items:start}
+@media (max-width:860px){.qwrap{grid-template-columns:1fr}}
+.qmeta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.qmeta .no{font-family:var(--f-pixel);font-size:1.6rem;color:var(--blue);line-height:1;margin-right:8px}
+.tag{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--rule);padding:0 6px;color:var(--muted);line-height:1.8;background:var(--paper)}
+.tag.news{border-color:var(--blue);color:var(--blue)}
+.tag.chk{border:1px dashed var(--warn);color:var(--warn)}
+.qtext{margin-top:14px;font-size:1.12rem;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
+.opts{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px}
+.opt{width:100%;text-align:left;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:start;border:1px solid var(--rule);background:var(--paper);padding:10px 12px;cursor:pointer;font:inherit;font-size:1.02rem;line-height:1.45;color:var(--fg);border-radius:2px}
+.opt:hover{border-color:var(--blue)}
+.opt .l{font-family:var(--f-mono);font-size:12px;color:var(--muted);padding-top:3px}
+.opt.sel{border-color:var(--blue);background:var(--blue-soft)}
+.opt.sel .l{color:var(--blue)}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--warn);background:var(--warn-soft)}
+.opt[disabled]{cursor:default}
+.expl{margin-top:16px;border-left:2px solid var(--blue);padding:6px 0 6px 14px;font-size:.98rem;line-height:1.6}
+.expl .v{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.expl .v.ok{color:var(--ok)} .expl .v.no{color:var(--warn)}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding-top:14px;border-top:1px dotted var(--muted)}
+.nav .sp{flex:1}
+.pal h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin-top:10px}
+.grid button{aspect-ratio:1;border:1px solid var(--rule);background:var(--paper);font-family:var(--f-mono);font-size:10px;cursor:pointer;padding:0;color:var(--muted);border-radius:2px;min-width:0}
+.grid button.ans{background:var(--blue);border-color:var(--blue);color:var(--on-blue)}
+.grid button.mk{box-shadow:inset 0 -3px 0 var(--mark)}
+.grid button.cur{outline:2px solid var(--fg);outline-offset:1px}
+.grid button.r{background:var(--ok);border-color:var(--ok);color:var(--on-blue)}
+.grid button.w{background:var(--warn);border-color:var(--warn);color:var(--on-blue)}
+.pal .key{font-size:.85rem;color:var(--muted);margin-top:10px;line-height:1.5}
+@media (max-width:860px){.grid{grid-template-columns:repeat(10,minmax(0,1fr))}}
+/* result */
+.big4{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));border-top:1px solid var(--fg);margin-top:22px}
+.big4 div{padding:14px 12px 14px 0;border-bottom:1px dotted var(--muted)}
+.big4 .b{font-family:var(--f-pixel);font-size:2rem;color:var(--blue);line-height:1}
+.big4 p{font-size:.9rem;color:var(--muted);margin-top:6px}
+.sec{margin-top:26px;border-top:1px solid var(--fg)}
+.sec .row{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,.6fr)) minmax(0,1.4fr);gap:6px 12px;padding:8px 0;border-bottom:1px dotted var(--muted);align-items:center;font-size:.95rem}
+.sec .row.h{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.sec .row .num{font-family:var(--f-mono);font-size:12px;font-variant-numeric:tabular-nums}
+.bar2{height:6px;background:var(--grid);position:relative}
+.bar2 i{position:absolute;left:0;top:0;bottom:0;background:var(--blue)}
+@media (max-width:640px){.sec .row{grid-template-columns:minmax(0,1fr) repeat(3,minmax(0,.5fr))}.sec .row .hm{display:none}}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-top:28px}
+.filters button[aria-pressed="true"]{border-color:var(--blue);color:var(--blue);background:var(--blue-soft)}
+.rv{margin-top:12px;border-top:1px solid var(--fg)}
+.rvq{padding:16px 0;border-bottom:1px dotted var(--muted)}
+.rvq .qtext{font-size:1.02rem;margin-top:8px}
+.rvq ol{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:3px;font-size:.97rem}
+.rvq li{padding-left:28px;position:relative;overflow-wrap:anywhere}
+.rvq li .l{position:absolute;left:0;font-family:var(--f-mono);font-size:11px;color:var(--muted);top:3px}
+.rvq li.ok{color:var(--ok);font-weight:600}
+.rvq li.bad{color:var(--warn);text-decoration:line-through}
+.st{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:0 6px;line-height:1.8;border:1px solid}
+.st.r{color:var(--ok)} .st.w{color:var(--warn)} .st.s{color:var(--muted)}
+
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:16;background:var(--bg)}
+.cf{position:fixed;inset:0;z-index:30;background:color-mix(in srgb,var(--fg) 35%,transparent);display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-left,0px))}
+.cf .box{background:var(--paper);border:1px solid var(--fg);max-width:420px;width:100%;padding:22px 22px 18px;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.cf .box h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400}
+.cf .box p{margin-top:10px;font-size:1.05rem;line-height:1.5}
+.cf .btns{margin-top:18px}
+body.testing .totop{display:none}
+@media (max-width:640px){
+  body{font-size:17px}
+  .util{gap:8px}
+  .mast h1{font-size:2.3rem}
+  .top{gap:6px 12px;padding:8px 0}
+  .top .mode{display:none}
+  .top .clock{font-size:1.25rem}
+  .qwrap{padding-top:16px;gap:24px}
+  .qtext{font-size:1.06rem}
+  .opt{padding:12px 10px;grid-template-columns:28px minmax(0,1fr);min-height:48px}
+  .nav{position:sticky;bottom:0;z-index:12;background:var(--bg);margin-top:16px;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .nav .sp{display:none}
+  .nav #b-prev{order:1}.nav #b-next{order:2}.nav #b-clear{order:3}.nav #b-mark{order:4}.nav #b-show{order:5;grid-column:1/-1}
+  .nav .btn{padding:10px 8px;text-align:center}
+  .nav #b-prev,.nav #b-next{padding:13px 8px;font-size:12px}
+  .grid{gap:4px}
+  .grid button{font-size:11px}
+  .rules div{grid-template-columns:1fr;gap:2px}
+  .btns .btn{flex:1 1 100%;padding:12px 16px}
+}
+.pass{margin-top:14px;border-left:2px solid var(--blue);padding:10px 14px;background:var(--paper);font-size:1rem;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
+details.pass summary{cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.qfig{margin-top:14px;border:1px dashed var(--rule);padding:12px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.qfig svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}
+.send{margin-top:24px;border:1px dashed var(--rule);padding:16px 16px 14px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.send h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400}
+.send p{margin-top:8px;font-size:1rem;line-height:1.55}
+.send .btns{margin-top:12px;align-items:center}
+.send .cmsg{font-family:var(--f-mono);font-size:11px;letter-spacing:.04em;color:var(--ok)}
+.send textarea{display:block;width:100%;box-sizing:border-box;margin-top:12px;font-family:var(--f-mono);font-size:12px;line-height:1.5;border:1px solid var(--rule);background:var(--paper);color:var(--fg);padding:10px;resize:vertical;white-space:pre-wrap;overflow-wrap:anywhere}
+</style>
+<body>
+<div class="page wrap">
+<div class="util"><span>OPSC ASO 2027 · Paper III (B) · ଓଡ଼ିଆ · Mock 04</span></div>
+
+<!-- START -->
+<section class="screen" id="s-start">
+<header class="mast"><h1>Odia Mock 04</h1>
+<p class="tag">100 Odia questions drawn by probability<br>from the <b>2018, 2021 and 2025</b> papers.</p></header>
+<div class="orn" aria-hidden="true">· · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · ·</div>
+<div class="intro2">
+<div>
+<p class="lead dropcap">This is the fourth full Odia paper: 100 questions in the order of the real booklet (correct spelling, synonyms, antonyms, then subject-verb relation, tense, verb and adverb, then sentence rewriting and one passage). Four are exact past questions: 2021 Q6, 2025 Q67, 2018 Q33 and 2018 Q66.</p>
+<p class="lead" style="margin-top:14px">The words and pairs are new, so none repeats Odia Mock 01, 02 or 03. The wrong options are closer to the right one than before: they look alike, or they are right for a different question. The passage is about Utkalamani Gopabandhu Das.</p>
+<div class="rules">
+<div><b>Paper</b><span>100 questions · 45 minutes · 100 marks</span></div>
+<div><b>Marking</b><span>+1 for a right answer, −0.25 for a wrong one, 0 for a skipped one</span></div>
+<div><b>Exam mode</b><span>Timer on. No answers until you submit. The test submits itself when time runs out.</span></div>
+<div><b>Practice</b><span>No timer. The answer and a plain-English reason show as soon as you pick.</span></div>
+<div><b>After the test</b><span>Press “Copy answers” on the result page and paste the report into the chat. Claude will bring back what you got wrong or skipped.</span></div>
+<div><b>Tags</b><span><span class="tag news">2026</span> needs recent news · <span class="tag chk">Check</span> based on one news report, so confirm before the exam</span></div>
+</div>
+<div class="btns">
+<button class="btn pri" id="b-exam">Start exam mode · 45 min</button>
+<button class="btn" id="b-prac">Start practice mode</button>
+<button class="btn" id="b-resume" hidden>Resume saved attempt</button>
+</div>
+</div>
+<div>
+<div class="tochead"><h2>Blueprint.</h2><span class="line"></span><span class="r"><span>100</span> questions</span></div>
+<ol class="bp"><li><span class="n">13</span><span>Spelling</span><span class="dots"></span><span class="c"></span></li><li><span class="n">13</span><span>Synonyms</span><span class="dots"></span><span class="c"></span></li><li><span class="n">12</span><span>Antonyms</span><span class="dots"></span><span class="c"></span></li><li><span class="n">31</span><span>Verb</span><span class="dots"></span><span class="c"></span></li><li><span class="n">08</span><span>Tense</span><span class="dots"></span><span class="c"></span></li><li><span class="n">03</span><span>Adverb</span><span class="dots"></span><span class="c"></span></li><li><span class="n">09</span><span>Subject-verb</span><span class="dots"></span><span class="c"></span></li><li><span class="n">05</span><span>Passage</span><span class="dots"></span><span class="c"></span></li><li><span class="n">06</span><span>Sentence rewriting</span><span class="dots"></span><span class="c"></span></li></ol>
+<p class="src" style="margin-top:14px">Topic counts follow the 2018, 2021 and 2025 Odia papers with 2018 and 2021 at full weight (the pattern years) and 2025 at 0.7. Questions outside the printed syllabus (noun, pronoun, sandhi) are left out. The key is mine, except for the past questions, which use the Udyam book&#x27;s key.</p>
+</div>
+</div>
+</section>
+
+<!-- TEST -->
+<section class="screen" id="s-test" hidden>
+<div class="top">
+<span class="mode" id="t-mode">Exam mode</span>
+<span class="clock" id="t-clock">45:00</span>
+<span class="sp"></span>
+<span class="cnt" id="t-cnt">0 / 100 answered</span>
+<button class="btn sm pri" id="b-submit">Submit test</button>
+</div>
+<div class="qwrap">
+<div>
+<div class="qmeta" id="q-meta"></div>
+<div class="pass" id="q-pass" hidden></div>
+<div class="qtext" id="q-text"></div>
+<div class="qfig" id="q-fig" hidden></div>
+<ol class="opts" id="q-opts"></ol>
+<div id="q-expl"></div>
+<div class="nav">
+<button class="btn sm" id="b-prev">← Previous</button>
+<button class="btn sm" id="b-clear">Clear answer</button>
+<button class="btn sm" id="b-show" hidden>Show answer</button>
+<button class="btn sm" id="b-mark">Mark for review</button>
+<span class="sp"></span>
+<button class="btn sm pri" id="b-next">Next →</button>
+</div>
+</div>
+<aside class="pal">
+<h3>All questions</h3>
+<div class="grid" id="grid"></div>
+<p class="key">Blue = answered · yellow line = marked for review · outlined = current question.</p>
+</aside>
+</div>
+<div class="cf" id="cf" hidden role="dialog" aria-modal="true" aria-labelledby="cf-h"><div class="box"><h3 id="cf-h">Submit test</h3><p id="cf-msg"></p><div class="btns"><button class="btn pri" id="cf-yes">Submit now</button><button class="btn" id="cf-no">Keep going</button></div></div></div>
+</section>
+
+<!-- RESULT -->
+<section class="screen" id="s-result" hidden>
+<div class="sectrule" style="margin-top:28px"><span class="eyebrow">Result</span><span class="line"></span><span class="eyebrow" id="r-mode"></span></div>
+<h2 style="font-size:clamp(1.7rem,3vw,2.3rem)">Your score.</h2>
+<div class="big4" id="r-big"></div>
+<p class="prose" id="r-note" style="margin-top:16px"></p>
+<div class="send">
+<h3>Send your answers to Claude</h3>
+<p>Copy this report and paste it into the chat. It lists every wrong and skipped question with your choice and the right answer, so the next mock can bring those back.</p>
+<div class="btns"><button class="btn pri" id="b-copy">Copy answers</button><span class="cmsg" id="copy-msg" aria-live="polite"></span></div>
+<textarea id="r-copy" readonly rows="9" aria-label="Answer report"></textarea>
+</div>
+<div class="sec" id="r-sec"></div>
+<div class="filters" role="toolbar" aria-label="Review filter">
+<button class="btn sm" data-f="all" aria-pressed="true">All</button>
+<button class="btn sm" data-f="w" aria-pressed="false">Wrong</button>
+<button class="btn sm" data-f="s" aria-pressed="false">Skipped</button>
+<button class="btn sm" data-f="r" aria-pressed="false">Right</button>
+<button class="btn sm" data-f="n" aria-pressed="false">2026 news</button>
+</div>
+<div class="rv" id="r-list"></div>
+<div class="btns"><button class="btn" id="b-again">Start again</button></div>
+</section>
+
+<footer>OPSC ASO 2027 · ASO Odia Mock 04 · built 20 Dec 2026 from the official syllabus and the 2018, 2021 and 2025 papers. Questions tagged Check rest on facts that could not be confirmed: check them before the exam.</footer>
+</div>
+<a class="totop" href="#">Top ↑</a>
+<script>
+var Q = [{"s": "Spelling", "q": "ଠିକ୍ ଶବ୍ଦ (ଉତ୍ତର) ଚିହ୍ନଟ କର ।", "o": ["ମୂହୂର୍ତ୍ତ", "ମୂହୁର୍ତ୍ତ", "ମୁହୁର୍ତ୍ତ", "ମୁହୂର୍ତ୍ତ"], "a": 3, "e": "‘ମୁହୂର୍ତ୍ତ’ ଠିକ୍ । ପ୍ରଥମ ‘ମୁ’ ହ୍ରସ୍ୱ, ଦ୍ୱିତୀୟ ‘ହୂ’ ଦୀର୍ଘ । ମନେ ରଖ: ଆଗେ ଛୋଟ, ପରେ ବଡ଼ ।", "k": "one", "n": false, "c": false}, {"s": "Spelling", "q": "ଠିକ୍ ଶବ୍ଦ (ଉତ୍ତର) ଚିହ୍ନଟ କର ।", "o": ["ପିପୀଳିକା", "ପୀପୀଳିକା", "ପୀପିଳିକା", "ପିପିଳିକା"], "a": 0, "e": "‘ପିପୀଳିକା’ (ପିମ୍ପୁଡ଼ି) ଠିକ୍ । କେବଳ ମଝି ‘ପୀ’ ଦୀର୍ଘ; ‘ପି’ ଓ ‘ଳି’ ହ୍ରସ୍ୱ ।", "k": "one", "n": false, "c": false}, {"s": "Spelling", "q": "ଠିକ୍ ଶବ୍ଦ (ଉତ୍ତର) ଚିହ୍ନଟ କର ।", "o": ["ଶୁଶ୍ରୁଷା", "ସୁଶ୍ରୂଷା", "ଶୁଶୃଷା", "ଶୁଶ୍ରୂଷା"], "a": 3, "e": "‘ଶୁଶ୍ରୂଷା’ (ସେବା) ଠିକ୍ । ପ୍ରଥମ ଦୁଇଟି ତାଲବ୍ୟ ‘ଶ’, ଶେଷରେ ମୂର୍ଦ୍ଧନ୍ୟ ‘ଷ’ ଓ ‘ଶ୍ରୂ’ ଦୀର୍ଘ ।", "k": "one", "n": false, "c": false}, {"s": "Spelling", "q": "ଠିକ୍ ଶବ୍ଦ (ଉତ୍ତର) ଚିହ୍ନଟ କର ।", "o": ["ବାଲ୍ମୀକୀ", "ବାଲ୍ମିକି", "ବାଲ୍ମୀକି", "ବାଲ୍ମିକୀ"], "a": 2, "e": "‘ବାଲ୍ମୀକି’ ଠିକ୍ । ‘ମୀ’ ଦୀର୍ଘ, ‘କି’ ହ୍ରସ୍ୱ । ଏହା ‘ବଲ୍ମୀକ’ (ଉଇ ହୁଙ୍କା) ଶବ୍ଦରୁ ଆସିଛି ।", "k": "one", "n": false, "c": false}, {"s": "Spelling", "q": "ଠିକ୍ ଶବ୍ଦ (ଉତ୍ତର) ଚିହ୍ନଟ କର ।", "o": ["ଯୁଧିଷ୍ଠୀର", "ଯୁଧିଷ୍ଠିର", "ଯୁଧିଷ୍ଟିର", "ଯୁଧୀଷ୍ଠିର"], "a": 1, "e": "‘ଯୁଧିଷ୍ଠିର’ ଠିକ୍ (ଯୁଧି + ସ୍ଥିର: ଯୁଦ୍ଧରେ ସ୍ଥିର) । ‘ସ୍ଥ’ ବଦଳି ‘ଷ୍ଠ’ ହୋଇଛି, ‘ଷ୍ଟ’ ନୁହେଁ; ଦୁଇଟି ଇ-କାର ହ୍ରସ୍ୱ ।", "k": "one", "n": false, "c": false}, {"s": "Spelling", "q": "ଠିକ୍ ଶବ୍ଦ (ଉତ୍ତର) ଚିହ୍ନଟ କର ।", "o": ["କନିଷ୍ଠ", "କନୀଷ୍ଠ", "କଣିଷ୍ଠ", "କନିଷ୍ଟ"], "a": 0, "e": "‘କନିଷ୍ଠ’ (ସବୁଠୁ ସାନ) ଠିକ୍ । ‘ଇଷ୍ଠ’ ପ୍ରତ୍ୟୟରେ ସବୁବେଳେ ‘ଷ୍ଠ’ ଲାଗେ: ଜ୍ୟେଷ୍ଠ, ଶ୍ରେଷ୍ଠ, ବଳିଷ୍ଠ ।", "k": "one", "n": false, "c": false}, {"s": "Spelling", "q": "ଠିକ୍ ଶବ୍ଦ (ଉତ୍ତର) ଚିହ୍ନଟ କର ।", "o": ["ଜ୍ୟୋତ୍ସ୍ନା", "ଜ୍ୟୋସ୍ତ୍ନା", "ଜ୍ୟୋତ୍ସନା", "ଜୋତ୍ସ୍ନା"], "a": 0, "e": "‘ଜ୍ୟୋତ୍ସ୍ନା’ (ଜହ୍ନ ଆଲୁଅ) ଠିକ୍ । ‘ଜ୍ୟୋତି’ ପରି ‘ଜ୍ୟୋ’ ଓ ପରେ ତିନି ଅକ୍ଷରର ଯୁକ୍ତାକ୍ଷର ତ୍ + ସ୍ + ନ ।", "k": "one", "n": false, "c": false}, {"s": "Spelling", "q": "ଠିକ୍ ଶବ୍ଦ (ଉତ୍ତର) ଚିହ୍ନଟ କର ।", "o": ["ଉଜ୍ୱଳ", "ଉଜ୍ଜ୍ୱଳ", "ଉଜ୍ଜଳ", "ଉଜ୍ଜ୍ୱଲ"], "a": 1, "e": "‘ଉଜ୍ଜ୍ୱଳ’ ଠିକ୍ (ଉତ୍ + ଜ୍ୱଳ) । ‘ତ୍’ ବଦଳି ‘ଜ୍’ ହେବାରୁ ଦୁଇଟି ‘ଜ’ ଓ ତା’ ସହ ‘ୱ’ ଲାଗେ; ଶେଷରେ ‘ଳ’ ।", "k": "one", "n": false, "c": false}, {"s": "Spelling", "q": "ଠିକ୍ ଶବ୍ଦ (ଉତ୍ତର) ଚିହ୍ନଟ କର ।", "o": ["ସାନ୍ତ୍ୱନା", "ସାନ୍ତନା", "ସାନ୍ତ୍ୱଣା", "ସ୍ୱାନ୍ତନା"], "a": 0, "e": "‘ସାନ୍ତ୍ୱନା’ ଠିକ୍ । ‘ୱ’ ‘ନ୍ତ’ ତଳେ ଲାଗେ, ‘ସ’ ତଳେ ନୁହେଁ; ଶେଷରେ ଦନ୍ତ୍ୟ ‘ନ’ ।", "k": "one", "n": false, "c": false}, {"s": "Spelling", "q": "ଠିକ୍ ଶବ୍ଦ (ଉତ୍ତର) ଚିହ୍ନଟ କର ।", "o": ["ଶାରୀରିକ", "ଶାରୀରୀକ", "ଶାରିରୀକ", "ଶାରିରିକ"], "a": 0, "e": "‘ଶାରୀରିକ’ ଠିକ୍ (ଶରୀର + ଇକ) । ‘ଶରୀର’ର ଦୀର୍ଘ ‘ରୀ’ ରହେ ଓ ‘ଇକ’ ପ୍ରତ୍ୟୟର ‘ରି’ ହ୍ରସ୍ୱ ।", "k": "one", "n": false, "c": false}, {"s": "Spelling", "q": "ଠିକ୍ ଶବ୍ଦ (ଉତ୍ତର) ଚିହ୍ନଟ କର ।", "o": ["ନିରୀକ୍ଷନ", "ନିରୀକ୍ଷଣ", "ନୀରିକ୍ଷଣ", "ନିରିକ୍ଷଣ"], "a": 1, "e": "‘ନିରୀକ୍ଷଣ’ (ଭଲ ଭାବେ ଦେଖିବା) ଠିକ୍ (ନିଃ + ଈକ୍ଷଣ) । ‘ଈକ୍ଷ୍’ ଧାତୁର ‘ଈ’ ଦୀର୍ଘ, ତେଣୁ ‘ରୀ’; ‘କ୍ଷ’ ପରେ ମୂର୍ଦ୍ଧନ୍ୟ ‘ଣ’ ।", "k": "one", "n": false, "c": false}, {"s": "Spelling", "q": "ଠିକ୍ ଶବ୍ଦ (ଉତ୍ତର) ଚିହ୍ନଟ କର ।", "o": ["ପ୍ରତିଦ୍ୱନ୍ଦ୍ୱୀତା", "ପ୍ରତୀଦ୍ୱନ୍ଦ୍ୱିତା", "ପ୍ରତିଦ୍ୱନ୍ଦିତା", "ପ୍ରତିଦ୍ୱନ୍ଦ୍ୱିତା"], "a": 3, "e": "‘ପ୍ରତିଦ୍ୱନ୍ଦ୍ୱିତା’ ଠିକ୍ । ‘ପ୍ରତିଦ୍ୱନ୍ଦ୍ୱୀ’ରେ ଦୀର୍ଘ ଈ, କିନ୍ତୁ ‘ତା’ ଲାଗିଲେ ହ୍ରସ୍ୱ ‘ଇ’ ହୁଏ । ଦୁଇଟି ଯାକ ‘ଦ’ ସହ ‘ୱ’ ଅଛି (ଦ୍ୱନ୍ଦ୍ୱ) ।", "k": "one", "n": false, "c": false}, {"s": "Spelling", "q": "ଠିକ୍ ଶବ୍ଦ (ଉତ୍ତର) ଚିହ୍ନଟ କର ।", "o": ["ପୂଜାଷ୍ପଦ", "ପୂଜ୍ୟଷ୍ପଦ", "ପୂଜ୍ୟାସ୍ପଦ", "ପୂଜାସ୍ପଦ"], "a": 3, "e": "Past question (2021 Q6), asked again. ‘ପୂଜାସ୍ପଦ’ ଠିକ୍ (ପୂଜା + ଆସ୍ପଦ: ପୂଜା ପାଇବାର ପାତ୍ର) । ଦନ୍ତ୍ୟ ‘ସ୍ପ’ ଲାଗେ, ‘ଷ୍ପ’ ନୁହେଁ । ସେହିପରି: ଶ୍ରଦ୍ଧାସ୍ପଦ, ସ୍ନେହାସ୍ପଦ । ଏହା ୨୦୨୧ Q6 ର ଅବିକଳ ପ୍ରଶ୍ନ ।", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "‘ପଥର’ର ପ୍ରତିଶବ୍ଦ :", "o": ["ଉପଳ", "ଉତ୍ପଳ", "ଉରଗ", "ଉଦକ"], "a": 0, "e": "‘ଉପଳ’ ପଥର । ପାଷାଣ, ପ୍ରସ୍ତର, ଶିଳା ମଧ୍ୟ ପଥର । ଫାନ୍ଦ: ଉତ୍ପଳ = ପଦ୍ମ/କଇଁ, ଉଦକ = ପାଣି, ଉରଗ = ସାପ ।", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "‘କାର୍ତ୍ତିକେୟ’ର ପ୍ରତିଶବ୍ଦ :", "o": ["ଦଶାନନ", "ଷଡ଼ାନନ", "ଗଜାନନ", "ପଞ୍ଚାନନ"], "a": 1, "e": "‘ଷଡ଼ାନନ’ (ଛଅ ମୁହଁ) କାର୍ତ୍ତିକେୟ । ପଞ୍ଚାନନ = ଶିବ, ଗଜାନନ = ଗଣେଶ, ଦଶାନନ = ରାବଣ । ସ୍କନ୍ଦ, କୁମାର ମଧ୍ୟ କାର୍ତ୍ତିକେୟ ।", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "‘ବେଙ୍ଗ’ର ପ୍ରତିଶବ୍ଦ :", "o": ["ଦ୍ୱିରେଫ", "ଦର୍ଦ୍ଦୁର", "ଦନ୍ତୀ", "ଦ୍ୱିରଦ"], "a": 1, "e": "‘ଦର୍ଦ୍ଦୁର’ ବେଙ୍ଗ । ମଣ୍ଡୂକ, ଭେକ ମଧ୍ୟ ବେଙ୍ଗ । ଦ୍ୱିରଦ ଓ ଦନ୍ତୀ = ହାତୀ, ଦ୍ୱିରେଫ = ଭଅଁର ।", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "‘କୋଇଲି’ର ପ୍ରତିଶବ୍ଦ :", "o": ["ପିକ", "ଶୁକ", "କାକ", "ବକ"], "a": 0, "e": "‘ପିକ’ କୋଇଲି । କୋକିଳ, ପରଭୃତ ମଧ୍ୟ କୋଇଲି । ବକ = ବଗ, ଶୁକ = ଶୁଆ, କାକ = କାଉ ।", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "‘ମାଙ୍କଡ଼’ର ପ୍ରତିଶବ୍ଦ :", "o": ["ମୃଗାଙ୍କ", "ଶାଖାମୃଗ", "କସ୍ତୁରୀମୃଗ", "ମୃଗରାଜ"], "a": 1, "e": "‘ଶାଖାମୃଗ’ (ଡାଳରେ ବୁଲୁଥିବା ପଶୁ) ମାଙ୍କଡ଼ । ବାନର, କପି, ମର୍କଟ ମଧ୍ୟ ମାଙ୍କଡ଼ । ମୃଗରାଜ = ସିଂହ, କସ୍ତୁରୀମୃଗ = ଏକ ହରିଣ, ମୃଗାଙ୍କ = ଚନ୍ଦ୍ର ।", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "‘ଦେବତା’ର ପ୍ରତିଶବ୍ଦ :", "o": ["ନିର୍ଝର", "ନିଶାଚର", "ନିର୍ଜର", "ନୀରଦ"], "a": 2, "e": "‘ନିର୍ଜର’ (ଯାହାର ଜରା ବା ବୁଢ଼ାପଣ ନାହିଁ) ଦେବତା । ଅମର, ସୁର, ତ୍ରିଦଶ ମଧ୍ୟ ଦେବତା । ଫାନ୍ଦ: ନିର୍ଝର = ଝରଣା । ନିଶାଚର = ରାକ୍ଷସ, ନୀରଦ = ମେଘ ।", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "‘ଗଧ’ର ପ୍ରତିଶବ୍ଦ :", "o": ["ବୃଷଭ", "ରାସଭ", "ଶରଭ", "କରଭ"], "a": 1, "e": "‘ରାସଭ’ ଗଧ । ଗର୍ଦ୍ଦଭ, ଖର ମଧ୍ୟ ଗଧ । ବୃଷଭ = ଷଣ୍ଢ, କରଭ = ହାତୀ ବା ଓଟର ଛୁଆ, ଶରଭ = ପୁରାଣର ଏକ ପଶୁ ।", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "‘ଘର’ର ପ୍ରତିଶବ୍ଦ :", "o": ["ବଳୟ", "ମଳୟ", "ପ୍ରଳୟ", "ନିଳୟ"], "a": 3, "e": "‘ନିଳୟ’ ଘର । ଆଳୟ, ସଦ୍ମ, ଭବନ, ଗୃହ ମଧ୍ୟ ଘର । ମଳୟ = ଦକ୍ଷିଣା ପବନ, ପ୍ରଳୟ = ଧ୍ୱଂସ, ବଳୟ = ଗୋଲାକାର ଘେର ବା ବାଳା ।", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "‘ମାଛ’ର ପ୍ରତିଶବ୍ଦ :", "o": ["ମୃଗ", "ମଧୁପ", "ମରାଳ", "ମୀନ"], "a": 3, "e": "‘ମୀନ’ ମାଛ । ମତ୍ସ୍ୟ, ଝଷ ମଧ୍ୟ ମାଛ । ମୃଗ = ହରିଣ, ମଧୁପ = ଭଅଁର, ମରାଳ = ହଂସ ।", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "‘କିରଣ’ର ପ୍ରତିଶବ୍ଦ :", "o": ["ଅଶ୍ୱ", "ଅଂଶ", "ଅଂଶୁ", "ଅଶ୍ରୁ"], "a": 2, "e": "‘ଅଂଶୁ’ କିରଣ । ରଶ୍ମି, କର, ମୟୂଖ ମଧ୍ୟ କିରଣ । ତେଣୁ ସୂର୍ଯ୍ୟ ‘ଅଂଶୁମାଳୀ’ ଓ ଚନ୍ଦ୍ର ‘ସୁଧାଂଶୁ’ । ଅଶ୍ରୁ = ଲୁହ, ଅଂଶ = ଭାଗ, ଅଶ୍ୱ = ଘୋଡ଼ା ।", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "‘କୁମ୍ଭୀର’ର ପ୍ରତିଶବ୍ଦ :", "o": ["ନକ୍ର", "ତକ୍ର", "କୂର୍ମ", "ଚକ୍ର"], "a": 0, "e": "‘ନକ୍ର’ କୁମ୍ଭୀର । ଚକ୍ର = ଚକ, ତକ୍ର = ଘୋଳ ଦହି, କୂର୍ମ = କଇଁଛ ।", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "‘ବନ୍ଧୁ’ର ପ୍ରତିଶବ୍ଦ :", "o": ["ସୁହୃଦ", "ସାରଥି", "ସପତ୍ନ", "ସହୋଦର"], "a": 0, "e": "‘ସୁହୃଦ’ (ଭଲ ହୃଦୟ ଥିବା) ବନ୍ଧୁ । ମିତ୍ର, ସଖା ମଧ୍ୟ ବନ୍ଧୁ । ସହୋଦର = ନିଜ ଭାଇ, ସପତ୍ନ = ଶତ୍ରୁ, ସାରଥି = ରଥ ଚାଳକ ।", "k": "one", "n": false, "c": false}, {"s": "Synonyms", "q": "‘କାମଦେବ’ର ପ୍ରତିଶବ୍ଦ :", "o": ["ମନ୍ମଥ", "ମାରୁତ", "ମହେଶ", "ମନ୍ଦର"], "a": 0, "e": "‘ମନ୍ମଥ’ କାମଦେବ । ମଦନ, କନ୍ଦର୍ପ, ଅନଙ୍ଗ ମଧ୍ୟ କାମଦେବ । ମନ୍ଦର = ସମୁଦ୍ର ମନ୍ଥନର ପର୍ବତ, ମାରୁତ = ପବନ, ମହେଶ = ଶିବ ।", "k": "one", "n": false, "c": false}, {"s": "Antonyms", "q": "‘ଅନୁରାଗ’ର ବିପରୀତ :", "o": ["ଅନୁରକ୍ତି", "ସରାଗ", "ପରାଗ", "ବିରାଗ"], "a": 3, "e": "ଅନୁରାଗ = ସ୍ନେହ, ଆସକ୍ତି; ବିରାଗ = ଅନାସକ୍ତି । ସରାଗ ଓ ଅନୁରକ୍ତି ସମାନ ଅର୍ଥର, ପରାଗ = ଫୁଲର ରେଣୁ ।", "k": "one", "n": false, "c": false}, {"s": "Antonyms", "q": "‘ନିଦା’ର ବିପରୀତ :", "o": ["ଫମ୍ପା", "ଭାରି", "ଟାଣ", "ଓଜନିଆ"], "a": 0, "e": "ନିଦା = ଭିତର ଭର୍ତ୍ତି; ଫମ୍ପା = ଭିତର ଖାଲି । ଉଦାହରଣ: ନିଦା ସୁନା, ଫମ୍ପା ବାଉଁଶ । ଏହା ଦେଶୀ ଯୋଡ଼ି ।", "k": "one", "n": false, "c": false}, {"s": "Antonyms", "q": "‘ସୁଲଭ’ର ବିପରୀତ :", "o": ["ଅସୁଲଭ", "ନିର୍ଲଭ", "ଉପଲବ୍ଧ", "ଦୁର୍ଲଭ"], "a": 3, "e": "ସୁଲଭ = ସହଜରେ ମିଳୁଥିବା; ଦୁର୍ଲଭ = କଷ୍ଟରେ ମିଳୁଥିବା । ‘ସୁ’ର ଓଲଟା ‘ଦୁଃ/ଦୁର୍’: ସୁଗମ-ଦୁର୍ଗମ, ସୁଦିନ-ଦୁର୍ଦ୍ଦିନ ।", "k": "one", "n": false, "c": false}, {"s": "Antonyms", "q": "‘ଚିକ୍କଣ’ର ବିପରୀତ :", "o": ["ଖଦଡ଼ା", "ଚକଚକିଆ", "ପିଚ୍ଛିଳ", "ନରମ"], "a": 0, "e": "ଚିକ୍କଣର ଦେଶୀ ବିପରୀତ ଖଦଡ଼ା (ଯେପରି ଖଦଡ଼ା କାନ୍ଥ) । ସଂସ୍କୃତ ଯୋଡ଼ି ମସୃଣ-ବନ୍ଧୁର ୨୦୨୧ Q25 ରେ ଆସିଥିଲା ।", "k": "one", "n": false, "c": false}, {"s": "Antonyms", "q": "‘ସ୍ଥୂଳ’ର ବିପରୀତ :", "o": ["ବିଶାଳ", "ସୂକ୍ଷ୍ମ", "ପୃଥୁଳ", "ଦୀର୍ଘ"], "a": 1, "e": "ସ୍ଥୂଳ = ମୋଟା; ସୂକ୍ଷ୍ମ = ଅତି ସରୁ । ପୃଥୁଳ ସମାନ ଅର୍ଥର, ବିଶାଳ = ବଡ଼, ଦୀର୍ଘ = ଲମ୍ବା (ବିପରୀତ ହ୍ରସ୍ୱ) ।", "k": "one", "n": false, "c": false}, {"s": "Antonyms", "q": "‘କଞ୍ଚା’ର ବିପରୀତ :", "o": ["ପାଚିଲା", "ସବୁଜ", "ଡାଆଁସିଆ", "ଖଟା"], "a": 0, "e": "କଞ୍ଚା ଫଳର ବିପରୀତ ପାଚିଲା ଫଳ । ଖଟା ସ୍ୱାଦ ଓ ସବୁଜ ରଙ୍ଗ; ଡାଆଁସିଆ = ଅଧା ପାଚିଲା ।", "k": "one", "n": false, "c": false}, {"s": "Antonyms", "q": "‘ସନ୍ଧି’ର ବିପରୀତ :", "o": ["ସଂଯୋଗ", "ମିତ୍ରତା", "ସମାସ", "ବିଗ୍ରହ"], "a": 3, "e": "ରାଜନୀତିରେ ସନ୍ଧି = ମିଳାମିଶା, ବିଗ୍ରହ = ଯୁଦ୍ଧ, ବିବାଦ (‘ସନ୍ଧି-ବିଗ୍ରହ’) । ମିତ୍ରତା ଓ ସଂଯୋଗ ସମାନ ଭାବର; ସମାସ ବ୍ୟାକରଣର ଅନ୍ୟ ବିଷୟ ।", "k": "one", "n": false, "c": false}, {"s": "Antonyms", "q": "‘ଆବିର୍ଭାବ’ର ବିପରୀତ :", "o": ["ତିରୋଭାବ", "ପ୍ରାଦୁର୍ଭାବ", "ପ୍ରଭାବ", "ଅଭାବ"], "a": 0, "e": "ଆବିର୍ଭାବ = ପ୍ରକଟ ହେବା; ତିରୋଭାବ = ଅଦୃଶ୍ୟ ହେବା । ପ୍ରାଦୁର୍ଭାବ = ଦେଖାଦେବା, ତେଣୁ ଏହା ସମାନ ଅର୍ଥର ଫାନ୍ଦ ।", "k": "one", "n": false, "c": false}, {"s": "Antonyms", "q": "‘ସରସ’ର ବିପରୀତ :", "o": ["ନୀରସ", "ଅସରସ", "ରସିକ", "ସୁରସ"], "a": 0, "e": "ସରସ = ରସ ଥିବା; ନୀରସ = ରସ ନ ଥିବା (ନିଃ + ରସ) । ‘ନିଃ’ର ବିସର୍ଗ ‘ର’ ଆଗରେ ଲୋପ ପାଇଲେ ‘ନୀ’ ଦୀର୍ଘ ହୁଏ: ନୀରସ, ନୀରୋଗ ।", "k": "one", "n": false, "c": false}, {"s": "Antonyms", "q": "‘ଚଲାଖ’ର ବିପରୀତ :", "o": ["ସିଆଣା", "ଧୂର୍ତ୍ତ", "ବୋକା", "ଚତୁର"], "a": 2, "e": "ଚଲାଖ = ଚତୁର; ବିପରୀତ ବୋକା । ଚତୁର, ଧୂର୍ତ୍ତ ଓ ସିଆଣା ଚଲାଖର ପାଖାପାଖି ଅର୍ଥର ।", "k": "one", "n": false, "c": false}, {"s": "Antonyms", "q": "‘କୃତଜ୍ଞ’ର ବିପରୀତ :", "o": ["କୃତବିଦ୍ୟ", "କୃତକାର୍ଯ୍ୟ", "କୃତାର୍ଥ", "କୃତଘ୍ନ"], "a": 3, "e": "କୃତଜ୍ଞ = ଉପକାର ମନେ ରଖୁଥିବା; କୃତଘ୍ନ = ଉପକାର ଭୁଲି ଅପକାର କରୁଥିବା । କୃତାର୍ଥ = ଧନ୍ୟ, କୃତବିଦ୍ୟ = ବିଦ୍ୱାନ, କୃତକାର୍ଯ୍ୟ = ସଫଳ ।", "k": "one", "n": false, "c": false}, {"s": "Antonyms", "q": "‘ଅନୁକୂଳ’ର ବିପରୀତ :", "o": ["ଅନନୁକୂଳ", "ଦୁକୂଳ", "ପ୍ରତିକୂଳ", "ଉପକୂଳ"], "a": 2, "e": "ଅନୁକୂଳ = ସପକ୍ଷରେ; ପ୍ରତିକୂଳ = ବିରୋଧରେ । ‘ଅନୁ’ର ଓଲଟା ‘ପ୍ରତି’ । ଉପକୂଳ = ସମୁଦ୍ର କୂଳ, ଦୁକୂଳ = ପାଟ ଲୁଗା । ପ୍ରଚଳିତ ଯୋଡ଼ି ‘ଅନୁକୂଳ-ପ୍ରତିକୂଳ’, ‘ଅନନୁକୂଳ’ ନୁହେଁ ।", "k": "one", "n": false, "c": false}, {"s": "Subject-verb", "q": "‘ଦୟାଳୁ ରାଜା ପ୍ରଜାମାନଙ୍କୁ ଧନ ଦେଲେ’ — ଏହି ବାକ୍ୟର ସଂପୂର୍ଣ୍ଣ ଉଦ୍ଦେଶ୍ୟ ଅଂଶ କେଉଁଟି ?", "o": ["ପ୍ରଜାମାନଙ୍କୁ", "ଦୟାଳୁ ରାଜା", "ଧନ ଦେଲେ", "ପ୍ରଜାମାନଙ୍କୁ ଧନ"], "a": 1, "e": "ଯାହା ବିଷୟରେ କୁହାଯାଏ ତାହା ଉଦ୍ଦେଶ୍ୟ । ଏଠାରେ କଥା ରାଜାଙ୍କ ବିଷୟରେ, ଓ ‘ଦୟାଳୁ’ ରାଜାଙ୍କ ବିଶେଷଣ, ତେଣୁ ସେ ମଧ୍ୟ ଉଦ୍ଦେଶ୍ୟ ଅଂଶରେ । ବାକି ଅଂଶ ବିଧେୟ ।", "k": "one", "n": false, "c": false}, {"s": "Subject-verb", "q": "ମୁଁ ଓ ମୋ ଭାଇ କାଲି କଟକ ______ । (ସାଧାରଣ ଅତୀତ) ଠିକ୍ କ୍ରିୟାପଦଟି ବାଛ :", "o": ["ଗଲେ", "ଗଲା", "ଗଲି", "ଗଲୁ"], "a": 3, "e": "‘ମୁଁ’ ସହ ଆଉ ଜଣେ ମିଶିଲେ କର୍ତ୍ତା ‘ଆମେ’ ପରି ହୁଏ: ପ୍ରଥମ ପୁରୁଷ ବହୁବଚନ, ତେଣୁ ‘ଗଲୁ’ । ‘ମୁଁ’ ଏକା ହେଲେ ‘ଗଲି’ ।", "k": "one", "n": false, "c": false}, {"s": "Subject-verb", "q": "‘ମାଳୀ ବଗିଚାର ଫୁଲ ତୋଳୁଛି’ — ‘ବଗିଚାର’ ପଦଟିର ଅନ୍ୱୟ (ସମ୍ପର୍କ) କେଉଁ ପଦ ସହିତ ଅଛି ?", "o": ["ମାଳୀ", "ଫୁଲ", "ତୋଳୁଛି", "କୌଣସି ପଦ ସହିତ ନୁହେଁ"], "a": 1, "e": "‘ବଗିଚାର’ ସମ୍ବନ୍ଧ ପଦ (‘ର’ ବିଭକ୍ତି) । ଏହା କ୍ରିୟା ସହ ନୁହେଁ, ପର ବିଶେଷ୍ୟ ‘ଫୁଲ’ ସହ ଯୋଡ଼ାହୁଏ । ୨୦୨୧ Q66 ଓ ୨୦୨୫ Q69 ଏହି ନିୟମ ପଚାରିଥିଲେ ।", "k": "one", "n": false, "c": false}, {"s": "Subject-verb", "q": "‘ଖେଳିଲୁ’ କ୍ରିୟାପଦଟି କେଉଁ ଦୁଇ କର୍ତ୍ତା ସହିତ ବ୍ୟବହାର ହୋଇପାରେ ?", "o": ["‘ତୁମେ’ ଓ ‘ସେମାନେ’", "‘ମୁଁ’ ଓ ‘ସେ’", "‘ଆପଣ’ ଓ ‘ମୁଁ’", "‘ଆମେ’ ଓ ‘ତୁ’"], "a": 3, "e": "ଆମେ ଖେଳିଲୁ (ପ୍ରଥମ ପୁରୁଷ ବହୁବଚନ), ତୁ ଖେଳିଲୁ (ଦ୍ୱିତୀୟ ପୁରୁଷ ଏକବଚନ) । ସେହିପରି ‘ଖେଳୁଛି’ ମୁଁ ଓ ସେ ଦୁହିଁଙ୍କ ପାଇଁ (୨୦୨୧ Q63) ।", "k": "one", "n": false, "c": false}, {"s": "Subject-verb", "q": "ବିଧେୟ ଅଂଶର ପ୍ରଧାନ ପଦ ସାଧାରଣତଃ କେଉଁଟି ?", "o": ["ସମ୍ବୋଧନ ପଦ", "ସମାପିକା କ୍ରିୟା", "ସମ୍ବନ୍ଧ ପଦ", "କର୍ତ୍ତା ପଦ"], "a": 1, "e": "ଉଦ୍ଦେଶ୍ୟ ବିଷୟରେ ଯାହା କୁହାଯାଏ ତାହା ବିଧେୟ, ଓ ତାହା ସମାପିକା କ୍ରିୟା ଦ୍ୱାରା ସଂପୂର୍ଣ୍ଣ ହୁଏ । କର୍ତ୍ତା ପଦ ଉଦ୍ଦେଶ୍ୟର ପ୍ରଧାନ ପଦ ।", "k": "one", "n": false, "c": false}, {"s": "Subject-verb", "q": "ନିମ୍ନରୁ କେଉଁ ଯୋଡ଼ିଟି ଭୁଲ୍ ?", "o": ["ତୁମେ — ଖେଳିଲ", "ମୁଁ — ଖେଳିଲି", "ତୁ — ଖେଳିଲ", "ସେମାନେ — ଖେଳିଲେ"], "a": 2, "e": "‘ତୁ’ ସହ ‘ଖେଳିଲୁ’ ହେବ; ‘ଖେଳିଲ’ ‘ତୁମେ’ ପାଇଁ । ଅତୀତର ଶେଷ: ମୁଁ -ଇ, ଆମେ/ତୁ -ଉ, ତୁମେ -ଅ, ସେ -ଆ, ସେମାନେ/ଆପଣ -ଏ ।", "k": "one", "n": false, "c": false}, {"s": "Subject-verb", "q": "‘ଗାୟକ ଗୀତ ଗାଇଲେ’ — ଏଠାରେ ‘ଗାୟକ’ ବଦଳରେ ‘ଗାୟିକା’ ଲେଖିଲେ କ୍ରିୟାପଦଟି କ’ଣ ହେବ ?", "o": ["ଗାଇଲା", "ଗାଇଲୀ", "ଗାଇଲି", "ଗାଇଲେ"], "a": 3, "e": "ଓଡ଼ିଆ କ୍ରିୟା କର୍ତ୍ତାର ଲିଙ୍ଗ ଅନୁସାରେ ବଦଳେ ନାହିଁ (୨୦୧୮ Q9, ୨୦୨୧ Q39) । ତେଣୁ ‘ଗାଇଲେ’ ସେହିପରି ରହିବ । ‘ଗାଇଲୀ’ ନାମରେ କୌଣସି ରୂପ ନାହିଁ ।", "k": "one", "n": false, "c": false}, {"s": "Subject-verb", "q": "ତୁ ଏତେ ଡେରିରେ କାହିଁକି ______ ? (ସାଧାରଣ ଅତୀତ) ଠିକ୍ କ୍ରିୟାପଦଟି ବାଛ :", "o": ["ଆସିଲ", "ଆସିଲା", "ଆସିଲୁ", "ଆସିଲେ"], "a": 2, "e": "କର୍ତ୍ତା ‘ତୁ’ (ଦ୍ୱିତୀୟ ପୁରୁଷ ଏକବଚନ) ସହ ‘-ଉ’: ଆସିଲୁ । ତୁମେ ଆସିଲ, ସେ ଆସିଲା, ଆପଣ ଆସିଲେ ।", "k": "one", "n": false, "c": false}, {"s": "Subject-verb", "q": "ନିମ୍ନରୁ କେଉଁ ବାକ୍ୟରେ ସମ୍ବନ୍ଧ ପଦ ଅଛି ?", "o": ["ସେ ଗାଁକୁ ଗଲା ।", "ସେ ଗାଁରୁ ଆସିଲା ।", "ଗାଁର ପୋଖରୀ ଶୁଖିଗଲା ।", "ଗାଁରେ ପୋଖରୀ ଅଛି ।"], "a": 2, "e": "‘ର’ ବିଭକ୍ତି ଥିବା ‘ଗାଁର’ ସମ୍ବନ୍ଧ ପଦ; ଏହା ‘ପୋଖରୀ’ ସହ ଯୋଡ଼ା, କ୍ରିୟା ସହ ନୁହେଁ । ‘ଗାଁରେ’, ‘ଗାଁକୁ’, ‘ଗାଁରୁ’ର କ୍ରିୟା ସହ ସିଧା ସମ୍ପର୍କ ଅଛି ।", "k": "one", "n": false, "c": false}, {"s": "Tense", "q": "‘ଯାଉଥିଲି’ କ୍ରିୟାପଦରେ କେଉଁ ପ୍ରତ୍ୟୟଟି କାମ ଚାଲିଥିବା (ଅସଂପନ୍ନ) ଭାବ ଦେଖାଏ ?", "o": ["ଇ", "ଥା", "ଉ", "ଇଲ୍"], "a": 2, "e": "ଯାଉଥିଲି = ଯା + ଉ + ଥା + ଇଲ୍ + ଇ । ‘ଉ’ = ଅସଂପନ୍ନ (ଚାଲିଛି), ‘ଇଲ୍’ = ଅତୀତ, ଶେଷ ‘ଇ’ = ମୁଁ, ‘ଥା’ = ସହାୟକ ଧାତୁ । ସଂପନ୍ନ ହେଲେ ‘ଉ’ ବଦଳରେ ‘ଇ’: ଯାଇଥିଲି ।", "k": "one", "n": false, "c": false}, {"s": "Tense", "q": "‘ସେ ଏ ପର୍ଯ୍ୟନ୍ତ ଭାତ ଖାଇନାହିଁ’ — କ୍ରିୟାପଦଟି କେଉଁ କାଳର ନାସ୍ତ୍ୟର୍ଥକ ରୂପ ?", "o": ["ଅସଂପନ୍ନ ବର୍ତ୍ତମାନ", "ସାଧାରଣ ଅତୀତ", "ସଂପନ୍ନ ବର୍ତ୍ତମାନ", "ସଂପନ୍ନ ଅତୀତ"], "a": 2, "e": "‘ଖାଇଛି’ (ସଂପନ୍ନ ବର୍ତ୍ତମାନ) ର ନାସ୍ତି ରୂପ ‘ଖାଇନାହିଁ’ । ଖାଉଛି → ଖାଉନାହିଁ, ଖାଇଲା → ଖାଇଲା ନାହିଁ, ଖାଇଥିଲା → ଖାଇନଥିଲା ।", "k": "one", "n": false, "c": false}, {"s": "Tense", "q": "‘ମୁଁ କାଲି ଯାଇଥିଲି’ ଓ ‘ମୁଁ କାଲି ଯିବି’ — ଏହି ଦୁଇ ବାକ୍ୟର କାଳ ଅଲଗା ବୋଲି କେଉଁଥିରୁ ଜଣାପଡ଼େ ?", "o": ["କର୍ତ୍ତା ପଦରୁ", "କ୍ରିୟାପଦରୁ", "‘କାଲି’ ଶବ୍ଦରୁ", "କର୍ତ୍ତାର ବଚନରୁ"], "a": 1, "e": "‘କାଲି’ ଓ ‘ମୁଁ’ ଦୁଇ ବାକ୍ୟରେ ସମାନ । କେବଳ କ୍ରିୟାପଦ ବଦଳିଛି: ଯାଇଥିଲି (ଅତୀତ), ଯିବି (ଭବିଷ୍ୟତ) । କାଳର ସୂଚନା କ୍ରିୟାପଦରୁ ମିଳେ (୨୦୧୮ Q28) ।", "k": "one", "n": false, "c": false}, {"s": "Tense", "q": "‘ଶୁଣ୍’ ଧାତୁର ସଂପନ୍ନ ଅତୀତ କାଳ ପ୍ରଥମ ପୁରୁଷ ବହୁବଚନର ରୂପ ______ ।", "o": ["ଶୁଣିଲୁ", "ଶୁଣିଥିଲି", "ଶୁଣୁଥିଲୁ", "ଶୁଣିଥିଲୁ"], "a": 3, "e": "ଆମେ ଶୁଣିଥିଲୁ: ‘ଇ’ = ସଂପନ୍ନ, ‘ଥିଲ୍’ = ଅତୀତ, ‘ଉ’ = ଆମେ । ଶୁଣୁଥିଲୁ = ଅସଂପନ୍ନ ଅତୀତ, ଶୁଣିଲୁ = ସାଧାରଣ ଅତୀତ, ଶୁଣିଥିଲି = ଏକବଚନ (ମୁଁ) ।", "k": "one", "n": false, "c": false}, {"s": "Tense", "q": "‘ସୂର୍ଯ୍ୟ ପୂର୍ବ ଦିଗରେ ଉଦୟ ହୁଅନ୍ତି’ — ଏପରି ସବୁବେଳେ ସତ ଥିବା କଥା କେଉଁ କାଳରେ କୁହାଯାଏ ?", "o": ["ସାଧାରଣ ବର୍ତ୍ତମାନ", "ସାଧାରଣ ଭବିଷ୍ୟତ", "ସଂପନ୍ନ ବର୍ତ୍ତମାନ", "ଅସଂପନ୍ନ ବର୍ତ୍ତମାନ"], "a": 0, "e": "ନିତ୍ୟ ସତ୍ୟ ଓ ଅଭ୍ୟାସ ସାଧାରଣ ବର୍ତ୍ତମାନରେ କୁହାଯାଏ; ଏହାକୁ ନିତ୍ୟପ୍ରବୃତ୍ତ ବର୍ତ୍ତମାନ ମଧ୍ୟ କୁହାଯାଏ । ‘ପବନ ବହେ’ (୨୦୧୮ Q53) ଏହି କାଳର ।", "k": "one", "n": false, "c": false}, {"s": "Tense", "q": "‘ଲେଖିଛି’ କ୍ରିୟାପଦର ଠିକ୍ ବିଶ୍ଳେଷଣ କେଉଁଟି ?", "o": ["ଲେଖ୍ + ଉ + ଅଛ୍ + ଇ", "ଲେଖ୍ + ଇବ୍ + ଇ", "ଲେଖ୍ + ଇଲ୍ + ଇ", "ଲେଖ୍ + ଇ + ଅଛ୍ + ଇ"], "a": 3, "e": "ଲେଖିଛି = ଲେଖି + ଅଛି: ‘ଇ’ = ସଂପନ୍ନ, ‘ଅଛ୍’ = ବର୍ତ୍ତମାନର ସହାୟକ ଧାତୁ, ଶେଷ ‘ଇ’ = ବିଭକ୍ତି । ଅନ୍ୟ ତିନିଟି: ଲେଖୁଛି, ଲେଖିଲି, ଲେଖିବି ।", "k": "one", "n": false, "c": false}, {"s": "Tense", "q": "ଯେଉଁ କାମ ଆରମ୍ଭ ହୋଇଛି ମାତ୍ର ଏବେ ବି ଚାଲିଛି, ତାହା କେଉଁ କାଳରେ କୁହାଯାଏ ?", "o": ["ସାଧାରଣ ଅତୀତ", "ସଂପନ୍ନ ଅତୀତ", "ସଂପନ୍ନ ବର୍ତ୍ତମାନ", "ଅସଂପନ୍ନ ବର୍ତ୍ତମାନ"], "a": 3, "e": "କାମ ସରିନାହିଁ, ତେଣୁ ‘ଅସଂପନ୍ନ’; ଏବେ ଚାଲିଛି, ତେଣୁ ‘ବର୍ତ୍ତମାନ’: ସେ ପଢ଼ୁଛି । କାମ ସରିଥିଲେ ‘ସେ ପଢ଼ିଛି’ (ସଂପନ୍ନ ବର୍ତ୍ତମାନ) ।", "k": "one", "n": false, "c": false}, {"s": "Tense", "q": "ଠିକ୍ ସମୟରେ ବର୍ଷା ହେଲେ ଫସଲ ଭଲ ______ । (ସମ୍ଭାବ୍ୟ ଭବିଷ୍ୟତ) ଠିକ୍ କ୍ରିୟାପଦଟି ବାଛ :", "o": ["ହୁଅନ୍ତା", "ହୋଇଛି", "ହେଲା", "ହେଉଛି"], "a": 0, "e": "‘ଅନ୍ତା’ ସମ୍ଭାବ୍ୟ ଭବିଷ୍ୟତର ପ୍ରତ୍ୟୟ (୨୦୨୧ Q81): ହୁଅନ୍ତା, ଯାଆନ୍ତା, କରନ୍ତା । ହେଲା = ଅତୀତ; ହେଉଛି, ହୋଇଛି = ବର୍ତ୍ତମାନ ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘ଲେଖିଦେଇଥିଲା’ କ୍ରିୟାପଦରେ କେତୋଟି ଧାତୁ ରହିଛି ?", "o": ["ଚାରୋଟି", "ତିନୋଟି", "ଗୋଟିଏ", "ଦୁଇଟି"], "a": 1, "e": "ଲେଖ୍ + ଦେ + ଥା = ତିନୋଟି । ‘ଲେଖ୍’ ମୁଖ୍ୟ, ‘ଦେ’ ସାହାଯ୍ୟକାରୀ, ‘ଥା’ ସହାୟକ । ୨୦୨୫ Q42 ରେ ‘ଖାଇଦେଇ ଯାଆନ୍ତୁ’ର ଧାତୁ ସଂଖ୍ୟା ପଚରାଯାଇଥିଲା ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘ସେମାନେ ସାଧୁ ଲୋକ, ଚୋର ______ ।’ ଠିକ୍ ନାସ୍ତ୍ୟର୍ଥକ ପଦଟି ବାଛ :", "o": ["ନାହିଁ", "ନୁହନ୍ତି", "ନୁହେଁ", "ନାହାନ୍ତି"], "a": 1, "e": "‘ସେମାନେ ଚୋର ଅଟନ୍ତି’ର ନାସ୍ତି ‘ନୁହନ୍ତି’ । ‘ନୁହେଁ’ ଏକବଚନ (ସେ ଚୋର ନୁହେଁ) । ‘ନାହାନ୍ତି’ ଅର୍ଥ ଉପସ୍ଥିତ ନାହାନ୍ତି (ଘରେ ନାହାନ୍ତି) ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘ନାଚିବା’ କ୍ରିୟାର ମୂଳ ସଂସ୍କୃତ ଧାତୁ କେଉଁଟି ?", "o": ["ନୀ", "ନଦ୍", "ନମ୍", "ନୃତ୍"], "a": 3, "e": "ନୃତ୍ → ନାଚ୍ (ନୃତ୍ୟ, ନର୍ତ୍ତକୀ ମଧ୍ୟ ଏଥିରୁ) । ନଦ୍ = ଶବ୍ଦ କରିବା, ନମ୍ = ନଇଁବା, ନୀ = ନେବା ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘ଶୁଣିଲେ’ କ୍ରିୟାପଦର ଧାତୁ, ବିକରଣ ଓ ବିଭକ୍ତି କ୍ରମରେ ବିଶ୍ଳେଷଣ କର :", "o": ["ଶୁଣ୍ + ଇଲ୍ + ଆ", "ଶୁଣ୍ + ଇଲ୍ + ଏ", "ଶୁଣି + ଲ୍ + ଏ", "ଶୁଣ୍ + ଇବ୍ + ଏ"], "a": 1, "e": "ଧାତୁ ଶୁଣ୍, ଅତୀତର ବିକରଣ ଇଲ୍, ବିଭକ୍ତି ଏ (ସେମାନେ/ଆପଣ) । ଇବ୍ + ଏ = ଶୁଣିବେ; ଇଲ୍ + ଆ = ଶୁଣିଲା । ବିକରଣ ‘ଇବ୍’ ୨୦୨୧ Q71 ରେ ଆସିଥିଲା ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘ସେ ବଜାର ଯାଇ ପରିବା କିଣି ଘରକୁ ଫେରିଲା’ — ଏହି ବାକ୍ୟରେ କେତୋଟି ଅସମାପିକା କ୍ରିୟା ଅଛି ?", "o": ["ଦୁଇଟି", "ତିନୋଟି", "ଗୋଟିଏ", "ଗୋଟିଏ ମଧ୍ୟ ନାହିଁ"], "a": 0, "e": "‘ଯାଇ’ ଓ ‘କିଣି’ ଅସମାପିକା (‘ଇ’ରେ ଶେଷ) । ‘ଫେରିଲା’ ସମାପିକା, ଏହା ବାକ୍ୟ ଶେଷ କରେ । ସରଳ ବାକ୍ୟରେ ସମାପିକା ଗୋଟିଏ, ଅସମାପିକା ଅନେକ ହୋଇପାରେ ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘ହୁଗୁଳେଇବା’ କ୍ରିୟାପଦଟି ______ ପଦରୁ ଗଠିତ ।", "o": ["ବଚନ", "ବିଶେଷ୍ୟ", "ବିଶେଷଣ", "ସର୍ବନାମ"], "a": 2, "e": "Past question (2025 Q67), asked again. ‘ହୁଗୁଳେଇବା’ ବିଶେଷଣ ‘ହୁଗୁଳା’ (ଢିଲା) ରୁ ଗଠିତ ନାମଧାତୁ । ସେହିପରି ଖନା → ଖନେଇବା । ଏହା ୨୦୨୫ Q67 ର ଅବିକଳ ପ୍ରଶ୍ନ ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "ନିମ୍ନରୁ କେଉଁ ବାକ୍ୟରେ କ୍ରିୟାପଦଟି ଅକର୍ମକ ?", "o": ["ଛେଳି ପତ୍ର ଖାଉଛି ।", "ପିଲାଟି ଫୁଲ ତୋଳୁଛି ।", "ଗଛରୁ ପତ୍ର ଝଡ଼ୁଛି ।", "ମାଳୀ ଗଛ କାଟୁଛି ।"], "a": 2, "e": "‘ଝଡ଼ୁଛି’ର କର୍ମ ନାହିଁ; ‘ପତ୍ର’ ଏଠାରେ କର୍ତ୍ତା, କାରଣ ପତ୍ର ନିଜେ ଝଡ଼ୁଛି । ଦ୍ୱିତୀୟ ବାକ୍ୟରେ ‘ପତ୍ର’ କର୍ମ (କ’ଣ ଖାଉଛି ? ପତ୍ର) । ସ୍ଥାନ ନୁହେଁ, କାମ ଦେଖ ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘ମାଲିକ ଶ୍ରମିକ ଦ୍ୱାରା ଘର ତୋଳାଇଲେ’ — ଏହି ବାକ୍ୟରେ ପ୍ରଯୋଜ୍ୟ କର୍ତ୍ତା (ଯିଏ ପ୍ରକୃତରେ କାମ କଲା) କିଏ ?", "o": ["ଶ୍ରମିକ", "ଘର", "ତୋଳାଇଲେ", "ମାଲିକ"], "a": 0, "e": "ଯିଏ କରାଏ ସେ ପ୍ରଯୋଜକ କର୍ତ୍ତା (ମାଲିକ); ଯାହା ଦ୍ୱାରା କରାଯାଏ ସେ ପ୍ରଯୋଜ୍ୟ କର୍ତ୍ତା (ଶ୍ରମିକ) । ୨୦୨୧ Q33 ରେ ‘ପ୍ରଯୋଜକ’ ପଚରାଯାଇଥିଲା; ଏହା ତାହାର ଅନ୍ୟ ପଟ ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘ଗମନ କଲେ’ ଏକ ମିଶ୍ର କ୍ରିୟା । ଏହାର ଅମିଶ୍ର ରୂପ କେଉଁଟି ?", "o": ["ଯିବା କଲେ", "ଗଲେ", "ଗତ ହେଲେ", "ଗମନ କରାଇଲେ"], "a": 1, "e": "ଅମିଶ୍ର କ୍ରିୟା ଗୋଟିଏ ପଦରେ ପ୍ରକାଶ ପାଏ: ଗମନ କଲେ → ଗଲେ; ଭୋଜନ କଲେ → ଖାଇଲେ । ବାକି ତିନିଟିରେ ଦୁଇଟି ପଦ ଅଛି, ତେଣୁ ମିଶ୍ର । (୨୦୨୫ Q43: ହଁ, ବଦଳାଯାଇପାରେ ।)", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘କରିବି’ କ୍ରିୟାପଦର ଶେଷ ‘ଇ’ ବିଭକ୍ତିରୁ କ’ଣ ଜଣାପଡ଼େ ?", "o": ["ଦ୍ୱିତୀୟ ପୁରୁଷ ଏକବଚନ", "ପ୍ରଥମ ପୁରୁଷ ବହୁବଚନ", "ପ୍ରଥମ ପୁରୁଷ ଏକବଚନ", "ତୃତୀୟ ପୁରୁଷ ଏକବଚନ"], "a": 2, "e": "କରିବି = କର୍ + ଇବ୍ + ଇ; ଶେଷ ‘ଇ’ = ମୁଁ । ଆମେ/ତୁ କରିବୁ, ତୁମେ/ସେ କରିବ, ସେମାନେ କରିବେ ।", "k": "one", "n": false, "c": false}, {"s": "Adverb", "q": "ନିମ୍ନରୁ କେଉଁ ବାକ୍ୟରେ ‘ଚଞ୍ଚଳ’ ଏକ କ୍ରିୟା ବିଶେଷଣ ?", "o": ["ଚଞ୍ଚଳ ପିଲାଟି ପଡ଼ିଗଲା ।", "ଚଞ୍ଚଳ ମନ ସ୍ଥିର ହୁଏ ନାହିଁ ।", "ପିଲାଟି ବଡ଼ ଚଞ୍ଚଳ ।", "ସେ ଚଞ୍ଚଳ ଫେରିଆସିଲା ।"], "a": 3, "e": "‘କିପରି ଫେରିଲା ?’ର ଉତ୍ତର ‘ଚଞ୍ଚଳ’ (ଶୀଘ୍ର), ତେଣୁ ଏହା କ୍ରିୟାର ବିଶେଷଣ । ବାକି ତିନିଟିରେ ଏହା ‘ପିଲା’ ବା ‘ମନ’ର ବିଶେଷଣ । ଏକା ଶବ୍ଦର କାମ ବାକ୍ୟ ଦେଖି ସ୍ଥିର ହୁଏ ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘ମୋଟା ହେବା’ ବଦଳରେ ଗୋଟିଏ ପଦରେ କେଉଁ ନାମଧାତୁ କ୍ରିୟା ବ୍ୟବହାର କରାଯାଇପାରେ ?", "o": ["ମୋଟା କରିବା", "ମୋଟେଇବା", "ମୋଟା ହୋଇଯିବା", "ମୋଟା ହେଉଥିବା"], "a": 1, "e": "ବିଶେଷଣ ‘ମୋଟା’ ନିଜେ କ୍ରିୟା ହୋଇ ‘ମୋଟେଇବା’ ହୁଏ । ‘କର’ ବା ‘ହେ’ ଅଲଗା ରହିଲେ ତାହା ମିଶ୍ର କ୍ରିୟା, ନାମଧାତୁ ନୁହେଁ ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘ଯାଇନଥିଲା’ କ୍ରିୟାପଦରେ ନାସ୍ତ୍ୟର୍ଥକ ‘ନ’ କେଉଁ ସ୍ଥାନରେ ବସିଛି ?", "o": ["କ୍ରିୟାପଦର ଶେଷରେ", "ମୁଖ୍ୟ କ୍ରିୟା ଓ ସହାୟକ କ୍ରିୟା ମଝିରେ", "ମୁଖ୍ୟ କ୍ରିୟାର ଆଗରେ", "ବିକରଣ ଓ ବିଭକ୍ତି ମଝିରେ"], "a": 1, "e": "ଯାଇ + ନ + ଥିଲା: ମୁଖ୍ୟ କ୍ରିୟା ‘ଯାଇ’ ଓ ସହାୟକ ‘ଥିଲା’ ମଝିରେ ‘ନ’ । ‘ଖାଉନଥିବି’ (୨୦୧୮ Q49) ମଧ୍ୟ ଏହିପରି । ‘ନ ଯାଇ’ରେ ‘ନ’ ଆଗରେ ବସେ ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "ନିମ୍ନରୁ କେଉଁ କ୍ରିୟାପଦରେ କାଳସୂଚକ ବିକରଣ (ଇଲ୍ ବା ଇବ୍) ନାହିଁ ?", "o": ["ପଢ଼ିଲା", "ପଢ଼ିଲେ", "ପଢ଼େ", "ପଢ଼ିବ"], "a": 2, "e": "ପଢ଼େ = ପଢ଼୍ + ଏ: କେବଳ ଧାତୁ ଓ ବିଭକ୍ତି, ତେଣୁ ଏକକ କ୍ରିୟା (୨୦୧୮ Q55) । ପଢ଼ିଲା ଓ ପଢ଼ିଲେରେ ‘ଇଲ୍’, ପଢ଼ିବରେ ‘ଇବ୍’ ଅଛି ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "ନିମ୍ନରୁ କେଉଁ ବାକ୍ୟରେ ‘ଦେଲା’ ଏକ ସାହାଯ୍ୟକାରୀ କ୍ରିୟା ?", "o": ["ସେ ମୋତେ କଲମଟିଏ ଦେଲା ।", "ସେ କବାଟଟି ଖୋଲିଦେଲା ।", "ସେ ପ୍ରଶ୍ନର ଉତ୍ତର ଦେଲା ।", "ସେ ଭିକାରିକୁ ପଇସା ଦେଲା ।"], "a": 1, "e": "‘ଖୋଲିଦେଲା’ରେ ମୁଖ୍ୟ କାମ ଖୋଲିବା; ‘ଦେଲା’ କେବଳ କାମ ସରିବା ଭାବ ଯୋଡ଼େ । ବାକି ବାକ୍ୟରେ ‘ଦେଲା’ ନିଜ ଅର୍ଥରେ ଅଛି । ‘ଖାଇଦେଲା’ ୨୦୧୮ Q41 ରେ ଆସିଥିଲା ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘ସୂର୍ଯ୍ୟ ଉଠନ୍ତେ ଅନ୍ଧାର ଦୂର ହେଲା’ ପରି ବାକ୍ୟରେ ‘-ଅନ୍ତେ’ ଯୁକ୍ତ ଅସମାପିକା କେଉଁ ଅର୍ଥ ଦିଏ ?", "o": ["କାମଟି ନ ହୋଇ", "କାମଟି କରାଇ", "କାମଟି କରିବା ପାଇଁ", "ଯେତେବେଳେ କାମଟି ହେଲା"], "a": 3, "e": "‘ଉଠନ୍ତେ’ = ଯେତେବେଳେ ଉଠିଲା । ‘-ଅନ୍ତେ’ ସମୟ ଦେଖାଏ ଓ ବାକ୍ୟ ଶେଷ କରେ ନାହିଁ, ତେଣୁ ଅସମାପିକା; ‘କହନ୍ତେ’ ୨୦୧୮ Q39 ରେ ଆସିଥିଲା । ‘ପାଇଁ’ ଅର୍ଥ ‘ଉଠିବାକୁ’ ଦିଏ ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "______ ଏକ ଅକର୍ମକ କ୍ରିୟା ।", "o": ["ମାରିବା", "ପଢ଼ିବା", "କାଶିବା", "ଦଳିବା"], "a": 2, "e": "Past question (2018 Q33), asked again. କ’ଣ କାଶିବା ? ଉତ୍ତର ନାହିଁ, ତେଣୁ କର୍ମ ନାହିଁ: ଅକର୍ମକ । ପଢ଼ିବା (ବହି), ଦଳିବା (ମାଟି) ଓ ମାରିବାର କର୍ମ ଅଛି । ଏହା ୨୦୧୮ Q33 ର ଅବିକଳ ପ୍ରଶ୍ନ; ସମାନ ଧାଡ଼ି ୨୦୨୫ Q54 ରେ ଫେରିଥିଲା ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "ଅକର୍ମକ କ୍ରିୟାକୁ ପ୍ରେରଣାର୍ଥକ କଲେ (ଯେପରି ‘ଶୋଏ’ରୁ ‘ଶୁଆଏ’) ତାହା ସାଧାରଣତଃ ______ ହୋଇଯାଏ ।", "o": ["ଅକର୍ମକ", "ନାମଧାତୁ", "ଅସମାପିକା", "ସକର୍ମକ"], "a": 3, "e": "ପିଲା ଶୋଏ (କର୍ମ ନାହିଁ) → ମା ପିଲାକୁ ଶୁଆଏ (କର୍ମ ‘ପିଲାକୁ’) । କାମ ଅନ୍ୟ ଜଣଙ୍କ ଉପରେ ପଡ଼ିବାରୁ କ୍ରିୟାଟି ସକର୍ମକ ହୁଏ ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "ନିମ୍ନରୁ କେଉଁ ନାମଧାତୁଟି ବିଶେଷଣ ଶବ୍ଦରୁ ଗଠିତ ?", "o": ["ଛୋଟେଇବା", "ଅଙ୍କୁରିବା", "ଗୋଇଠେଇବା", "ବେତେଇବା"], "a": 0, "e": "‘ଛୋଟ’ ବିଶେଷଣ, ତେଣୁ ଛୋଟେଇବା ବିଶେଷଣରୁ । ଗୋଇଠା, ବେତ ଓ ଅଙ୍କୁର ବିଶେଷ୍ୟ । ମୂଳ ଶବ୍ଦ କାଢ଼ି ପଚାର: ଏହା ଜିନିଷର ନାମ ନା ଗୁଣ ?", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘ତୁ ଏଠାକୁ ______ ।’ (ଅନୁଜ୍ଞା) ଠିକ୍ କ୍ରିୟାପଦଟି ବାଛ :", "o": ["ଆସୁ", "ଆସନ୍ତୁ", "ଆ", "ଆସ"], "a": 2, "e": "ଅନୁଜ୍ଞାରେ: ତୁ ଆ, ତୁମେ ଆସ, ଆପଣ ଆସନ୍ତୁ, ସେ ଆସୁ । ‘ତୁ’ ସହ ଧାତୁର ଛୋଟ ରୂପ ଲାଗେ, ବିଭକ୍ତି ଶୁଣାଯାଏ ନାହିଁ ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "ନିମ୍ନରୁ କେଉଁଟି ସାଧ୍ୟ କ୍ରିୟା (ଯେଉଁଥିରୁ କାଳ, ପୁରୁଷ ଓ ବଚନ ଜଣାପଡ଼େ) ?", "o": ["ଖେଳୁଛନ୍ତି", "ଖେଳିବା", "ହସିବା", "ପଠନ"], "a": 0, "e": "‘ଖେଳୁଛନ୍ତି’: ବର୍ତ୍ତମାନ, ତୃତୀୟ ପୁରୁଷ, ବହୁବଚନ । ଖେଳିବା, ହସିବା ଓ ପଠନ କେବଳ କାମର ନାମ, ତେଣୁ ସିଦ୍ଧ କ୍ରିୟା (୨୦୨୧ Q46) । ସାଧ୍ୟ ୨୦୨୫ Q31 ରେ ଆସିଥିଲା ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘ପିଲାଟି କାନ୍ଦୁ କାନ୍ଦୁ ଶୋଇପଡ଼ିଲା’ — ‘କାନ୍ଦୁ କାନ୍ଦୁ’ କେଉଁ ପ୍ରକାର କ୍ରିୟା ?", "o": ["ଅସଂପନ୍ନ ସୂଚକ ସମାପିକା କ୍ରିୟା", "ସଂପନ୍ନ ସୂଚକ ଅସମାପିକା କ୍ରିୟା", "ଅସଂପନ୍ନ ସୂଚକ ଅସମାପିକା କ୍ରିୟା", "ସଂପନ୍ନ ସୂଚକ ସମାପିକା କ୍ରିୟା"], "a": 2, "e": "‘ଉ’ = କାମ ଚାଲିଛି (ଅସଂପନ୍ନ), ଓ ଏହା ବାକ୍ୟ ଶେଷ କରେ ନାହିଁ (ଅସମାପିକା) । ‘ଦେଖି’ ପରି ‘ଇ’ ରୂପ ସଂପନ୍ନ ସୂଚକ (୨୦୧୮ Q45) ।", "k": "one", "n": false, "c": false}, {"s": "Adverb", "q": "‘ସେ ପ୍ରତିଦିନ ବଗିଚାରେ ବୁଲେ’ — ‘ପ୍ରତିଦିନ’ କେଉଁ ପ୍ରକାର କ୍ରିୟା ବିଶେଷଣ ?", "o": ["ସ୍ଥାନବାଚକ", "କାଳବାଚକ", "ରୀତିବାଚକ", "ପରିମାଣବାଚକ"], "a": 1, "e": "‘କେବେ ବୁଲେ ?’ର ଉତ୍ତର ‘ପ୍ରତିଦିନ’, ତେଣୁ କାଳବାଚକ । କେଉଁଠି = ସ୍ଥାନବାଚକ, କିପରି = ରୀତିବାଚକ, କେତେ = ପରିମାଣବାଚକ ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘ଜାଣିବା’ କ୍ରିୟାର ମୂଳ ସଂସ୍କୃତ ଧାତୁ କେଉଁଟି ?", "o": ["ଜି", "ଜପ୍", "ଜନ୍", "ଜ୍ଞା"], "a": 3, "e": "ଜ୍ଞା → ଜାଣ୍ (ଜ୍ଞାନ, ଜ୍ଞାତ, ଅଜ୍ଞ ମଧ୍ୟ ଏଥିରୁ) । ଜନ୍ = ଜନ୍ମ ହେବା, ଜି = ଜିତିବା, ଜପ୍ = ଜପ କରିବା ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "ନିମ୍ନରୁ କେଉଁ ବାକ୍ୟରେ ଦ୍ୱିକର୍ମକ କ୍ରିୟା ଅଛି ?", "o": ["ଅଜା ଖବରକାଗଜ ପଢ଼ିଲେ ।", "ଅଜା ନାତିକୁ ଗପ କହିଲେ ।", "ଅଜା ବଗିଚାରେ ବୁଲିଲେ ।", "ଅଜା ସକାଳେ ଉଠିଲେ ।"], "a": 1, "e": "କ’ଣ କହିଲେ ? ଗପ (ମୁଖ୍ୟ କର୍ମ) । କାହାକୁ ? ନାତିକୁ (ଗୌଣ କର୍ମ) । ‘ପଢ଼ିଲେ’ର ଗୋଟିଏ କର୍ମ; ‘ବୁଲିଲେ’ ଓ ‘ଉଠିଲେ’ ଅକର୍ମକ ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘ଖେଳିଲେ’ ଓ ‘ଖେଳିବେ’ — ଏହି ଦୁଇ କ୍ରିୟାପଦ ମଧ୍ୟରେ କେବଳ କେଉଁ କଥାଟି ଅଲଗା ?", "o": ["ବଚନ", "ପୁରୁଷ", "କାଳ", "ଧାତୁ"], "a": 2, "e": "ଖେଳ୍ + ଇଲ୍ + ଏ ଓ ଖେଳ୍ + ଇବ୍ + ଏ: ଧାତୁ ଓ ବିଭକ୍ତି ସମାନ, କେବଳ ବିକରଣ ବଦଳିଛି । ବିକରଣ କାଳ ଦେଖାଏ; ବିଭକ୍ତି ପୁରୁଷ ଓ ବଚନ ଦେଖାଏ ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "ନିମ୍ନରୁ କେଉଁଟି ପ୍ରେରଣାର୍ଥକ କ୍ରିୟା ଥିବା ବାକ୍ୟ ?", "o": ["ଶିଷ୍ୟମାନେ ମଞ୍ଚରେ ନାଚୁଛନ୍ତି ।", "ଗୁରୁ ଶିଷ୍ୟମାନଙ୍କ ନାଚ ଦେଖୁଛନ୍ତି ।", "ଗୁରୁ ଶିଷ୍ୟମାନଙ୍କୁ ନଚାଉଛନ୍ତି ।", "ଗୁରୁ ନାଚ କରୁଛନ୍ତି ।"], "a": 2, "e": "ଗୁରୁ ନିଜେ ନାଚୁନାହାନ୍ତି, ଅନ୍ୟକୁ ନଚାଉଛନ୍ତି: ନାଚ୍ → ନଚା । ‘ନାଚ କରୁଛନ୍ତି’ ମିଶ୍ର କ୍ରିୟା; ବାକି ଦୁଇଟି ସାଧାରଣ କ୍ରିୟା ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "______ ଏକ ସାହାଯ୍ୟକାରୀ କ୍ରିୟା ।", "o": ["ଖାଉଅଛି", "ଖାଇ ସାରିଲା", "ଖାଇଲା", "ଖାଇଥିବ"], "a": 1, "e": "Past question (2018 Q66), asked again. ‘ଖାଇ ସାରିଲା’ରେ ‘ସାରିଲା’ ମୁଖ୍ୟ କ୍ରିୟା ‘ଖାଇ’କୁ କାମ ସରିବା ଭାବ ଦିଏ, ତେଣୁ ସାହାଯ୍ୟକାରୀ କ୍ରିୟା ଏଥିରେ ଅଛି । ‘ଅଛି’ ଓ ‘ଥିବ’ ସହାୟକ କ୍ରିୟା । ଏହା ୨୦୧୮ Q66 ର ଅବିକଳ ପ୍ରଶ୍ନ ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "ନିମ୍ନରୁ କେଉଁଟି ଅସଂପୂର୍ଣ୍ଣ ବାକ୍ୟ, କାରଣ ଏଥିରେ ସମାପିକା କ୍ରିୟା ନାହିଁ ?", "o": ["ପିଲାମାନେ ଖେଳ ସାରି ଘରକୁ ଫେରି", "ପିଲାମାନେ ଖେଳନ୍ତି", "ପିଲାମାନେ ଖେଳ ସାରି ଫେରିଲେ", "ପିଲାମାନେ ଘରକୁ ଫେରୁଛନ୍ତି"], "a": 0, "e": "‘ସାରି’ ଓ ‘ଫେରି’ ଦୁହେଁ ଅସମାପିକା, ତେଣୁ ବାକ୍ୟ ଶେଷ ହେଲା ନାହିଁ । ଫେରିଲେ, ଫେରୁଛନ୍ତି, ଖେଳନ୍ତି ସମାପିକା । ସମାପିକା ବିନା ବାକ୍ୟ ପୂରା ହୁଏ ନାହିଁ ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘ରଙ୍ଗେଇବା’ କ୍ରିୟାପଦଟି କେଉଁ ଶବ୍ଦରୁ ଗଠିତ ନାମଧାତୁ ?", "o": ["‘ରାଙ୍ଗି’ ଅସମାପିକା କ୍ରିୟା", "‘ରଙ୍ଗରେ’ କ୍ରିୟା ବିଶେଷଣ", "‘ରଙ୍ଗ’ ବିଶେଷ୍ୟ", "‘ରଙ୍ଗିନ’ ବିଶେଷଣ"], "a": 2, "e": "‘ରଙ୍ଗ’ ଏକ ଜିନିଷର ନାମ (ବିଶେଷ୍ୟ); ‘-ଏଇବା’ ଲାଗି ରଙ୍ଗେଇବା । ସେହିପରି ହାତ → ହାତେଇବା । ‘ଅଟକିବା’ ୨୦୧୮ Q54 ରେ ମୂଳ ଶବ୍ଦ ପଚାରିଥିଲା ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘ଘରେ ଏବେ କେହି ______ ।’ ଠିକ୍ ନାସ୍ତ୍ୟର୍ଥକ ପଦଟି ବାଛ :", "o": ["ନୁହନ୍ତି", "ନୁହେଁ", "ନ", "ନାହାନ୍ତି"], "a": 3, "e": "‘ଅଛନ୍ତି’ (ଉପସ୍ଥିତ)ର ନାସ୍ତି ‘ନାହାନ୍ତି’ । ‘ଅଟନ୍ତି’ (ହେବା)ର ନାସ୍ତି ‘ନୁହନ୍ତି’ । ‘ନ’ ଏକା ବସେ ନାହିଁ, କ୍ରିୟା ସହ ଲାଗେ ।", "k": "one", "n": false, "c": false}, {"s": "Adverb", "q": "‘ଯତ୍ନ’ ଶବ୍ଦରୁ ଗଠିତ କ୍ରିୟା ବିଶେଷଣଟି ଚିହ୍ନଟ କର :", "o": ["ଅଯତ୍ନ", "ଯତ୍ନଶୀଳ", "ଯତ୍ନବାନ", "ଯତ୍ନପୂର୍ବକ"], "a": 3, "e": "‘ସେ ଯତ୍ନପୂର୍ବକ ପଢ଼ିଲା’: କିପରି ପଢ଼ିଲା ? ଯତ୍ନପୂର୍ବକ । ‘ପୂର୍ବକ’ ଲାଗିଲେ କ୍ରିୟା ବିଶେଷଣ ହୁଏ । ଯତ୍ନଶୀଳ ଓ ଯତ୍ନବାନ ବିଶେଷଣ, ଅଯତ୍ନ ବିଶେଷ୍ୟ ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "ମୂଳ ଧାତୁ ଓ ତାହାର ପ୍ରେରଣାର୍ଥକ ରୂପ: କେଉଁ ଯୋଡ଼ିଟି ଭୁଲ୍ ?", "o": ["ବସ୍ — ବସା", "ଦେଖ୍ — ଦେଖା", "ଯା — ଯାଇ", "କର୍ — କରା"], "a": 2, "e": "‘ଯାଇ’ ଅସମାପିକା ରୂପ, ପ୍ରେରଣାର୍ଥକ ନୁହେଁ । ‘ଆ’ ଲାଗିଲେ ପ୍ରେରଣାର୍ଥକ ହୁଏ: କରା, ବସା, ଦେଖା (୨୦୧୮ Q30: ‘ଆ’ ଓ ‘ଏ’) ।", "k": "one", "n": false, "c": false}, {"s": "Verb", "q": "‘ଯା’ ଧାତୁର ଅତୀତ ରୂପ ‘ଗଲା’ ଅନ୍ୟ ଏକ ସଂସ୍କୃତ ଧାତୁରୁ ଆସିଛି । ସେହି ଧାତୁଟି କେଉଁଟି ?", "o": ["ଗ୍ରହ୍", "ଗଣ୍", "ଗମ୍", "ଗୈ"], "a": 2, "e": "ଗମ୍ (ଗତ) → ଗଲା । ‘ଯା’ର ଅତୀତ ଅନ୍ୟ ଧାତୁରୁ ଆସୁଥିବାରୁ ‘ଯା’କୁ ଅପୂର୍ଣ୍ଣରୂପ ଧାତୁ କୁହାଯାଏ (୨୦୧୮ Q38, ୨୦୨୫ Q39) । ଗୈ = ଗାଇବା, ଗଣ୍ = ଗଣିବା, ଗ୍ରହ୍ = ଧରିବା ।", "k": "one", "n": false, "c": false}, {"s": "Sentence rewriting", "q": "ଆଳସ୍ୟ ଯୋଗୁଁ ସେ ବିଫଳ ହେଲା — ଏହାର ପୁନର୍ବିନ୍ୟସ୍ତ ଜଟିଳ ବାକ୍ୟଟି ଚିହ୍ନଟ କର ।", "o": ["ସେ ଆଳସ୍ୟ କଲା ଏବଂ ବିଫଳ ହେଲା ।", "ଯେହେତୁ ସେ ଆଳସ୍ୟ କଲା, ତେଣୁ ସେ ବିଫଳ ହେଲା ।", "ଆଳସ୍ୟ କରି ସେ ବିଫଳ ହେଲା ।", "ଯଦିଓ ସେ ଆଳସ୍ୟ କଲା, ତଥାପି ସେ ବିଫଳ ହେଲା ନାହିଁ ।"], "a": 1, "e": "କାରଣ ବୁଝାଉଥିବା ‘ଯୋଗୁଁ’ ଜଟିଳ ବାକ୍ୟରେ ‘ଯେହେତୁ… ତେଣୁ’ ହୁଏ । ‘ଏବଂ’ ବାକ୍ୟଟି ଯୌଗିକ, ‘କରି’ ବାକ୍ୟଟି ସରଳ; ଶେଷଟି ଜଟିଳ, କିନ୍ତୁ ଅର୍ଥ ଓଲଟା ।", "k": "one", "n": false, "c": false}, {"s": "Sentence rewriting", "q": "ଘଣ୍ଟି ବାଜିଲା ଓ ପିଲାମାନେ ବାହାରିଗଲେ — ଏହାର ପୁନର୍ବିନ୍ୟସ୍ତ ଜଟିଳ ବାକ୍ୟଟି ଚିହ୍ନଟ କର ।", "o": ["ଘଣ୍ଟି ବାଜିବାରୁ ପିଲାମାନେ ବାହାରିଗଲେ ।", "ଘଣ୍ଟି ବାଜନ୍ତେ ପିଲାମାନେ ବାହାରିଗଲେ ।", "ଯେତେବେଳେ ଘଣ୍ଟି ବାଜିଲା, ସେତେବେଳେ ପିଲାମାନେ ବାହାରିଗଲେ ।", "ଘଣ୍ଟି ବାଜିଲା ଏବଂ ପିଲାମାନେ ବାହାରିଗଲେ ।"], "a": 2, "e": "ଜଟିଳ ବାକ୍ୟରେ ‘ଯେତେବେଳେ… ସେତେବେଳେ’ ପରି ଯୋଡ଼ି ଥାଏ । ‘ବାଜନ୍ତେ’ ଓ ‘ବାଜିବାରୁ’ ବାକ୍ୟରେ ଗୋଟିଏ ସମାପିକା, ତେଣୁ ସରଳ; ‘ଏବଂ’ ଥିଲେ ଯୌଗିକ । ୨୦୨୫ Q73 ପରି ।", "k": "one", "n": false, "c": false}, {"s": "Sentence rewriting", "q": "‘ଦୟାକରି ଏଠାରେ ଜୋତା ଖୋଲନ୍ତୁ ।’ — ଏହା କେଉଁ ପ୍ରକାରର ବାକ୍ୟ ?", "o": ["ପ୍ରଶ୍ନସୂଚକ", "ବିସ୍ମୟସୂଚକ", "ଆଦେଶାତ୍ମକ", "କାମନାମୂଳକ"], "a": 2, "e": "ଆଦେଶ, ଉପଦେଶ ଓ ଅନୁରୋଧ ସବୁ ଆଦେଶାତ୍ମକ ବାକ୍ୟ । ଫାନ୍ଦ: ‘-ଅନ୍ତୁ’ କାମନାରେ ମଧ୍ୟ ଲାଗେ (‘ଭଗବାନ ମଙ୍ଗଳ କରନ୍ତୁ’), କିନ୍ତୁ ଏଠାରେ ଶ୍ରୋତାଙ୍କୁ କାମ କରିବାକୁ କୁହାଯାଇଛି ।", "k": "one", "n": false, "c": false}, {"s": "Sentence rewriting", "q": "‘ଅତିଥିମାନେ ଆସିଲେ, କିନ୍ତୁ କିଛି ଖାଇଲେ ନାହିଁ ।’ — ଗଠନ ଅନୁସାରେ ଏହା କେଉଁ ପ୍ରକାରର ବାକ୍ୟ ?", "o": ["ଆଦେଶାତ୍ମକ ବାକ୍ୟ", "ଯୌଗିକ ବାକ୍ୟ", "ଜଟିଳ ବାକ୍ୟ", "ସରଳ ବାକ୍ୟ"], "a": 1, "e": "ଦୁଇଟି ସ୍ୱାଧୀନ ବାକ୍ୟ ‘କିନ୍ତୁ’ ଦ୍ୱାରା ଯୋଡ଼ା, ତେଣୁ ଯୌଗିକ । ଓ, ଏବଂ, କିନ୍ତୁ, ମାତ୍ର, କିମ୍ବା = ଯୌଗିକ; ଯେ-ସେ, ଯଦି-ତେବେ = ଜଟିଳ ।", "k": "one", "n": false, "c": false}, {"s": "Sentence rewriting", "q": "ଶିକ୍ଷକ ମୋତେ ପଚାରିଲେ, “ତୁମେ କେଉଁଠାରେ ରୁହ ?” — ଏହାର ପରୋକ୍ଷ ଉକ୍ତିଟି ଚିହ୍ନଟ କର ।", "o": ["ଶିକ୍ଷକ ମୋତେ ପଚାରିଲେ ଯେ ମୁଁ କେଉଁଠାରେ ରୁହେ ।", "ଶିକ୍ଷକ ମୋତେ ପଚାରିଲେ ଯେ ତୁମେ କେଉଁଠାରେ ରୁହ ।", "ଶିକ୍ଷକ ମୋତେ ପଚାରିଲେ ଯେ ସେ କେଉଁଠାରେ ରୁହନ୍ତି ।", "ଶିକ୍ଷକ ମୋତେ ପଚାରିଲେ, “ମୁଁ କେଉଁଠାରେ ରୁହେ ?”"], "a": 0, "e": "ପ୍ରଶ୍ନ ‘ମୋତେ’ କରାଯାଇଛି, ତେଣୁ ‘ତୁମେ’ ବଦଳି ‘ମୁଁ’ ହେବ । ଉଦ୍ଧୃତି ଚିହ୍ନ ଉଠି ‘ଯେ’ ଆସିବ (୨୦୨୫ Q89) । ଶେଷ ବିକଳ୍ପରେ ଉଦ୍ଧୃତି ଚିହ୍ନ ଅଛି, ତେଣୁ ତାହା ପ୍ରତ୍ୟକ୍ଷ ଉକ୍ତି ।", "k": "one", "n": false, "c": false}, {"s": "Sentence rewriting", "q": "‘ମା କହିଲେ ଯେ ସେ ଥକି ଯାଇଛନ୍ତି ।’ (‘ସେ’ = ମା) — ଏହାର ପ୍ରତ୍ୟକ୍ଷ ଉକ୍ତିଟି ଚିହ୍ନଟ କର ।", "o": ["ମା କହିଲେ, “ସେ ଥକି ଯାଇଛନ୍ତି ।”", "ମା କହିଲେ, “ତୁମେ ଥକି ଯାଇଛ ।”", "ମା କହିଲେ ଯେ ମୁଁ ଥକି ଯାଇଛି ।", "ମା କହିଲେ, “ମୁଁ ଥକି ଯାଇଛି ।”"], "a": 3, "e": "ବକ୍ତା ନିଜ କଥା କହିଲେ ପ୍ରତ୍ୟକ୍ଷ ଉକ୍ତିରେ ‘ମୁଁ’ ହୁଏ ଓ କ୍ରିୟା ମଧ୍ୟ ବଦଳେ: ଯାଇଛନ୍ତି → ଯାଇଛି । ଏହା ୨୦୨୫ Q88 ନିୟମର ଓଲଟା ଦିଗ । ଶେଷ ବିକଳ୍ପରେ ‘ଯେ’ ଥିବାରୁ ପରୋକ୍ଷ ଉକ୍ତି ।", "k": "one", "n": false, "c": false}, {"s": "Passage", "q": "ଅନୁଚ୍ଛେଦ ପଢ଼ି ଉତ୍ତର ଦିଅ । ଗୋପବନ୍ଧୁ କାହିଁକି ଗଛ ତଳେ ପାଠ ପଢ଼ାଇବାର ବ୍ୟବସ୍ଥା କରିଥିଲେ ?", "o": ["ଗାଁଲୋକେ ଦାବି କରିଥିବାରୁ", "ପ୍ରକୃତି କୋଳରେ ପିଲାଙ୍କ ମନ ମୁକ୍ତ ହୁଏ ବୋଲି", "କୋଠାଘର ତିଆରି ପାଇଁ ଅର୍ଥ ନ ଥିବାରୁ", "ସରକାରଙ୍କ ନିର୍ଦ୍ଦେଶ ଥିବାରୁ"], "a": 1, "e": "ଅନୁଚ୍ଛେଦ କହେ: ସେ ବିଶ୍ୱାସ କରୁଥିଲେ ଯେ ପ୍ରକୃତି କୋଳରେ ଶିକ୍ଷା ଦେଲେ ପିଲାଙ୍କ ମନ ମୁକ୍ତ ହୁଏ, ‘ତେଣୁ’ ବନବିଦ୍ୟାଳୟ ଗଢ଼ିଲେ । ଅନ୍ୟ କାରଣ ଅନୁଚ୍ଛେଦରେ ନାହିଁ ।", "k": "one", "n": false, "c": false, "p": "ଉତ୍କଳମଣି ଗୋପବନ୍ଧୁ ଦାସ ପୁରୀ ଜିଲ୍ଲାର ସୁଆଣ୍ଡୋ ଗାଁରେ ଜନ୍ମଗ୍ରହଣ କରିଥିଲେ । ସେ ବିଶ୍ୱାସ କରୁଥିଲେ ଯେ ପ୍ରକୃତି କୋଳରେ ଶିକ୍ଷା ଦେଲେ ପିଲାଙ୍କ ମନ ମୁକ୍ତ ହୁଏ । ତେଣୁ ସେ ସାକ୍ଷୀଗୋପାଳ ନିକଟରେ ସତ୍ୟବାଦୀ ବନବିଦ୍ୟାଳୟ ଗଢ଼ିଲେ । ସେଠାରେ ବକୁଳ ଓ ଛୁରିଅନା ଗଛ ତଳେ ପାଠ ପଢ଼ା ହେଉଥିଲା । ବିଭିନ୍ନ ଜାତିର ପିଲା ଏକାଠି ବସି ଖାଉଥିଲେ । ସେତେବେଳର ସମାଜରେ ଏହା ସାହସର କଥା ଥିଲା, ତେଣୁ ଅନେକ ଲୋକ ଏହାର ବିରୋଧ କରିଥିଲେ । କିନ୍ତୁ ଗୋପବନ୍ଧୁ ନିଜ ପଥରୁ ହଟି ନ ଥିଲେ ।\n\nବନ୍ୟା ଓ ଦୁର୍ଭିକ୍ଷ ପଡ଼ିଲେ ସେ ନିଜ ସୁଖଦୁଃଖ ଭୁଲି ପୀଡ଼ିତ ଲୋକଙ୍କ ପାଖକୁ ଧାଇଁ ଯାଉଥିଲେ । ଲୋକଙ୍କ ଦୁଃଖକୁ ସରକାରଙ୍କ ପାଖରେ ପହଞ୍ଚାଇବା ଓ ଜନମତ ଗଢ଼ିବା ପାଇଁ ସେ ୧୯୧୯ ମସିହାରେ ‘ସମାଜ’ ଖବରକାଗଜ ଆରମ୍ଭ କଲେ । ଜେଲରେ ଥିବାବେଳେ ମଧ୍ୟ ତାଙ୍କ କଲମ ବନ୍ଦ ହୋଇ ନ ଥିଲା; ସେଠାରେ ସେ କବିତା ଲେଖୁଥିଲେ । ତାଙ୍କ ମତରେ ଦେଶର ମାଟିରେ ନିଜ ଦେହ ମିଶିଯାଉ ଓ ଦେଶବାସୀ ତା’ ଉପରେ ଆଗକୁ ଚାଲନ୍ତୁ, ଏହାଠାରୁ ବଡ଼ ସୌଭାଗ୍ୟ ଆଉ ନାହିଁ ।"}, {"s": "Passage", "q": "ଅନୁଚ୍ଛେଦ ପଢ଼ି ଉତ୍ତର ଦିଅ । ଅନେକ ଲୋକ ବନବିଦ୍ୟାଳୟର କେଉଁ କଥାକୁ ବିରୋଧ କରିଥିଲେ ?", "o": ["ବିଭିନ୍ନ ଜାତିର ପିଲା ଏକାଠି ଖାଇବା", "ଖବରକାଗଜ ପ୍ରକାଶ କରିବା", "ଗଛ ତଳେ ପାଠ ପଢ଼ାଇବା", "କବିତା ଲେଖିବା"], "a": 0, "e": "‘ବିଭିନ୍ନ ଜାତିର ପିଲା ଏକାଠି ବସି ଖାଉଥିଲେ… ତେଣୁ ଅନେକ ଲୋକ ଏହାର ବିରୋଧ କରିଥିଲେ ।’ ‘ଏହା’ ଶବ୍ଦଟି ଠିକ୍ ପୂର୍ବ କଥାକୁ ବୁଝାଏ ।", "k": "one", "n": false, "c": false, "p": "ଉତ୍କଳମଣି ଗୋପବନ୍ଧୁ ଦାସ ପୁରୀ ଜିଲ୍ଲାର ସୁଆଣ୍ଡୋ ଗାଁରେ ଜନ୍ମଗ୍ରହଣ କରିଥିଲେ । ସେ ବିଶ୍ୱାସ କରୁଥିଲେ ଯେ ପ୍ରକୃତି କୋଳରେ ଶିକ୍ଷା ଦେଲେ ପିଲାଙ୍କ ମନ ମୁକ୍ତ ହୁଏ । ତେଣୁ ସେ ସାକ୍ଷୀଗୋପାଳ ନିକଟରେ ସତ୍ୟବାଦୀ ବନବିଦ୍ୟାଳୟ ଗଢ଼ିଲେ । ସେଠାରେ ବକୁଳ ଓ ଛୁରିଅନା ଗଛ ତଳେ ପାଠ ପଢ଼ା ହେଉଥିଲା । ବିଭିନ୍ନ ଜାତିର ପିଲା ଏକାଠି ବସି ଖାଉଥିଲେ । ସେତେବେଳର ସମାଜରେ ଏହା ସାହସର କଥା ଥିଲା, ତେଣୁ ଅନେକ ଲୋକ ଏହାର ବିରୋଧ କରିଥିଲେ । କିନ୍ତୁ ଗୋପବନ୍ଧୁ ନିଜ ପଥରୁ ହଟି ନ ଥିଲେ ।\n\nବନ୍ୟା ଓ ଦୁର୍ଭିକ୍ଷ ପଡ଼ିଲେ ସେ ନିଜ ସୁଖଦୁଃଖ ଭୁଲି ପୀଡ଼ିତ ଲୋକଙ୍କ ପାଖକୁ ଧାଇଁ ଯାଉଥିଲେ । ଲୋକଙ୍କ ଦୁଃଖକୁ ସରକାରଙ୍କ ପାଖରେ ପହଞ୍ଚାଇବା ଓ ଜନମତ ଗଢ଼ିବା ପାଇଁ ସେ ୧୯୧୯ ମସିହାରେ ‘ସମାଜ’ ଖବରକାଗଜ ଆରମ୍ଭ କଲେ । ଜେଲରେ ଥିବାବେଳେ ମଧ୍ୟ ତାଙ୍କ କଲମ ବନ୍ଦ ହୋଇ ନ ଥିଲା; ସେଠାରେ ସେ କବିତା ଲେଖୁଥିଲେ । ତାଙ୍କ ମତରେ ଦେଶର ମାଟିରେ ନିଜ ଦେହ ମିଶିଯାଉ ଓ ଦେଶବାସୀ ତା’ ଉପରେ ଆଗକୁ ଚାଲନ୍ତୁ, ଏହାଠାରୁ ବଡ଼ ସୌଭାଗ୍ୟ ଆଉ ନାହିଁ ।"}, {"s": "Passage", "q": "ଅନୁଚ୍ଛେଦ ପଢ଼ି ଉତ୍ତର ଦିଅ । ‘ସମାଜ’ ଖବରକାଗଜ ଆରମ୍ଭ କରିବାର ଉଦ୍ଦେଶ୍ୟ କ’ଣ ଥିଲା ?", "o": ["ଲୋକଙ୍କ ଦୁଃଖ ସରକାରଙ୍କୁ ଜଣାଇବା ଓ ଜନମତ ଗଢ଼ିବା", "ବନବିଦ୍ୟାଳୟର ପ୍ରଚାର କରିବା", "ନିଜ କବିତା ପ୍ରକାଶ କରିବା", "ବିଦ୍ୟାଳୟ ପାଇଁ ଅର୍ଥ ସଂଗ୍ରହ କରିବା"], "a": 0, "e": "ଦ୍ୱିତୀୟ ପରିଚ୍ଛେଦରେ ସିଧା ଲେଖାଅଛି । ବାକି ବିକଳ୍ପରେ ଅନୁଚ୍ଛେଦର ଅନ୍ୟ ଶବ୍ଦ (କବିତା, ବିଦ୍ୟାଳୟ) ମିଶାଯାଇ ଫାନ୍ଦ କରାଯାଇଛି ।", "k": "one", "n": false, "c": false, "p": "ଉତ୍କଳମଣି ଗୋପବନ୍ଧୁ ଦାସ ପୁରୀ ଜିଲ୍ଲାର ସୁଆଣ୍ଡୋ ଗାଁରେ ଜନ୍ମଗ୍ରହଣ କରିଥିଲେ । ସେ ବିଶ୍ୱାସ କରୁଥିଲେ ଯେ ପ୍ରକୃତି କୋଳରେ ଶିକ୍ଷା ଦେଲେ ପିଲାଙ୍କ ମନ ମୁକ୍ତ ହୁଏ । ତେଣୁ ସେ ସାକ୍ଷୀଗୋପାଳ ନିକଟରେ ସତ୍ୟବାଦୀ ବନବିଦ୍ୟାଳୟ ଗଢ଼ିଲେ । ସେଠାରେ ବକୁଳ ଓ ଛୁରିଅନା ଗଛ ତଳେ ପାଠ ପଢ଼ା ହେଉଥିଲା । ବିଭିନ୍ନ ଜାତିର ପିଲା ଏକାଠି ବସି ଖାଉଥିଲେ । ସେତେବେଳର ସମାଜରେ ଏହା ସାହସର କଥା ଥିଲା, ତେଣୁ ଅନେକ ଲୋକ ଏହାର ବିରୋଧ କରିଥିଲେ । କିନ୍ତୁ ଗୋପବନ୍ଧୁ ନିଜ ପଥରୁ ହଟି ନ ଥିଲେ ।\n\nବନ୍ୟା ଓ ଦୁର୍ଭିକ୍ଷ ପଡ଼ିଲେ ସେ ନିଜ ସୁଖଦୁଃଖ ଭୁଲି ପୀଡ଼ିତ ଲୋକଙ୍କ ପାଖକୁ ଧାଇଁ ଯାଉଥିଲେ । ଲୋକଙ୍କ ଦୁଃଖକୁ ସରକାରଙ୍କ ପାଖରେ ପହଞ୍ଚାଇବା ଓ ଜନମତ ଗଢ଼ିବା ପାଇଁ ସେ ୧୯୧୯ ମସିହାରେ ‘ସମାଜ’ ଖବରକାଗଜ ଆରମ୍ଭ କଲେ । ଜେଲରେ ଥିବାବେଳେ ମଧ୍ୟ ତାଙ୍କ କଲମ ବନ୍ଦ ହୋଇ ନ ଥିଲା; ସେଠାରେ ସେ କବିତା ଲେଖୁଥିଲେ । ତାଙ୍କ ମତରେ ଦେଶର ମାଟିରେ ନିଜ ଦେହ ମିଶିଯାଉ ଓ ଦେଶବାସୀ ତା’ ଉପରେ ଆଗକୁ ଚାଲନ୍ତୁ, ଏହାଠାରୁ ବଡ଼ ସୌଭାଗ୍ୟ ଆଉ ନାହିଁ ।"}, {"s": "Passage", "q": "ଅନୁଚ୍ଛେଦ ପଢ଼ି ଉତ୍ତର ଦିଅ । ଅନୁଚ୍ଛେଦ ଅନୁସାରେ କେଉଁ ଉକ୍ତିଟି ଠିକ୍ ନୁହେଁ ?", "o": ["ସେ ଜେଲରେ କବିତା ଲେଖୁଥିଲେ ।", "ବିଦ୍ୟାଳୟଟି ସାକ୍ଷୀଗୋପାଳ ନିକଟରେ ଥିଲା ।", "ସେ ବନ୍ୟା ପୀଡ଼ିତଙ୍କ ପାଖକୁ ଯାଉଥିଲେ ।", "ବିରୋଧ ଯୋଗୁଁ ସେ ନିଜ ପଥ ବଦଳାଇଥିଲେ ।"], "a": 3, "e": "ଅନୁଚ୍ଛେଦ କହେ: ‘ଗୋପବନ୍ଧୁ ନିଜ ପଥରୁ ହଟି ନ ଥିଲେ ।’ ତେଣୁ ପଥ ବଦଳାଇବା କଥା ଭୁଲ୍ । ପ୍ରଶ୍ନରେ ‘ନୁହେଁ’ ଶବ୍ଦଟି ଦେଖିବାକୁ ଭୁଲ ନାହିଁ ।", "k": "one", "n": false, "c": false, "p": "ଉତ୍କଳମଣି ଗୋପବନ୍ଧୁ ଦାସ ପୁରୀ ଜିଲ୍ଲାର ସୁଆଣ୍ଡୋ ଗାଁରେ ଜନ୍ମଗ୍ରହଣ କରିଥିଲେ । ସେ ବିଶ୍ୱାସ କରୁଥିଲେ ଯେ ପ୍ରକୃତି କୋଳରେ ଶିକ୍ଷା ଦେଲେ ପିଲାଙ୍କ ମନ ମୁକ୍ତ ହୁଏ । ତେଣୁ ସେ ସାକ୍ଷୀଗୋପାଳ ନିକଟରେ ସତ୍ୟବାଦୀ ବନବିଦ୍ୟାଳୟ ଗଢ଼ିଲେ । ସେଠାରେ ବକୁଳ ଓ ଛୁରିଅନା ଗଛ ତଳେ ପାଠ ପଢ଼ା ହେଉଥିଲା । ବିଭିନ୍ନ ଜାତିର ପିଲା ଏକାଠି ବସି ଖାଉଥିଲେ । ସେତେବେଳର ସମାଜରେ ଏହା ସାହସର କଥା ଥିଲା, ତେଣୁ ଅନେକ ଲୋକ ଏହାର ବିରୋଧ କରିଥିଲେ । କିନ୍ତୁ ଗୋପବନ୍ଧୁ ନିଜ ପଥରୁ ହଟି ନ ଥିଲେ ।\n\nବନ୍ୟା ଓ ଦୁର୍ଭିକ୍ଷ ପଡ଼ିଲେ ସେ ନିଜ ସୁଖଦୁଃଖ ଭୁଲି ପୀଡ଼ିତ ଲୋକଙ୍କ ପାଖକୁ ଧାଇଁ ଯାଉଥିଲେ । ଲୋକଙ୍କ ଦୁଃଖକୁ ସରକାରଙ୍କ ପାଖରେ ପହଞ୍ଚାଇବା ଓ ଜନମତ ଗଢ଼ିବା ପାଇଁ ସେ ୧୯୧୯ ମସିହାରେ ‘ସମାଜ’ ଖବରକାଗଜ ଆରମ୍ଭ କଲେ । ଜେଲରେ ଥିବାବେଳେ ମଧ୍ୟ ତାଙ୍କ କଲମ ବନ୍ଦ ହୋଇ ନ ଥିଲା; ସେଠାରେ ସେ କବିତା ଲେଖୁଥିଲେ । ତାଙ୍କ ମତରେ ଦେଶର ମାଟିରେ ନିଜ ଦେହ ମିଶିଯାଉ ଓ ଦେଶବାସୀ ତା’ ଉପରେ ଆଗକୁ ଚାଲନ୍ତୁ, ଏହାଠାରୁ ବଡ଼ ସୌଭାଗ୍ୟ ଆଉ ନାହିଁ ।"}, {"s": "Passage", "q": "ଅନୁଚ୍ଛେଦ ପଢ଼ି ଉତ୍ତର ଦିଅ । ଅନୁଚ୍ଛେଦର ଶେଷ ବାକ୍ୟରୁ ଗୋପବନ୍ଧୁଙ୍କର କେଉଁ ଗୁଣ ପ୍ରକାଶ ପାଏ ?", "o": ["ମୃତ୍ୟୁକୁ ଭୟ", "ପ୍ରକୃତି ପ୍ରେମ", "ଦେଶ ପାଇଁ ଆତ୍ମତ୍ୟାଗ", "ଯଶ ପାଇବାର ଇଚ୍ଛା"], "a": 2, "e": "ନିଜ ଦେହ ଦେଶର ମାଟିରେ ମିଶିଯାଉ ଓ ଦେଶବାସୀ ଆଗକୁ ଚାଲନ୍ତୁ: ଏହା ଆତ୍ମତ୍ୟାଗର ଭାବ । ଅନୁମାନ ପ୍ରଶ୍ନ, ଯେପରି ୨୦୨୫ Q94 । ପ୍ରକୃତି ପ୍ରେମ ପ୍ରଥମ ପରିଚ୍ଛେଦର କଥା ।", "k": "one", "n": false, "c": false, "p": "ଉତ୍କଳମଣି ଗୋପବନ୍ଧୁ ଦାସ ପୁରୀ ଜିଲ୍ଲାର ସୁଆଣ୍ଡୋ ଗାଁରେ ଜନ୍ମଗ୍ରହଣ କରିଥିଲେ । ସେ ବିଶ୍ୱାସ କରୁଥିଲେ ଯେ ପ୍ରକୃତି କୋଳରେ ଶିକ୍ଷା ଦେଲେ ପିଲାଙ୍କ ମନ ମୁକ୍ତ ହୁଏ । ତେଣୁ ସେ ସାକ୍ଷୀଗୋପାଳ ନିକଟରେ ସତ୍ୟବାଦୀ ବନବିଦ୍ୟାଳୟ ଗଢ଼ିଲେ । ସେଠାରେ ବକୁଳ ଓ ଛୁରିଅନା ଗଛ ତଳେ ପାଠ ପଢ଼ା ହେଉଥିଲା । ବିଭିନ୍ନ ଜାତିର ପିଲା ଏକାଠି ବସି ଖାଉଥିଲେ । ସେତେବେଳର ସମାଜରେ ଏହା ସାହସର କଥା ଥିଲା, ତେଣୁ ଅନେକ ଲୋକ ଏହାର ବିରୋଧ କରିଥିଲେ । କିନ୍ତୁ ଗୋପବନ୍ଧୁ ନିଜ ପଥରୁ ହଟି ନ ଥିଲେ ।\n\nବନ୍ୟା ଓ ଦୁର୍ଭିକ୍ଷ ପଡ଼ିଲେ ସେ ନିଜ ସୁଖଦୁଃଖ ଭୁଲି ପୀଡ଼ିତ ଲୋକଙ୍କ ପାଖକୁ ଧାଇଁ ଯାଉଥିଲେ । ଲୋକଙ୍କ ଦୁଃଖକୁ ସରକାରଙ୍କ ପାଖରେ ପହଞ୍ଚାଇବା ଓ ଜନମତ ଗଢ଼ିବା ପାଇଁ ସେ ୧୯୧୯ ମସିହାରେ ‘ସମାଜ’ ଖବରକାଗଜ ଆରମ୍ଭ କଲେ । ଜେଲରେ ଥିବାବେଳେ ମଧ୍ୟ ତାଙ୍କ କଲମ ବନ୍ଦ ହୋଇ ନ ଥିଲା; ସେଠାରେ ସେ କବିତା ଲେଖୁଥିଲେ । ତାଙ୍କ ମତରେ ଦେଶର ମାଟିରେ ନିଜ ଦେହ ମିଶିଯାଉ ଓ ଦେଶବାସୀ ତା’ ଉପରେ ଆଗକୁ ଚାଲନ୍ତୁ, ଏହାଠାରୁ ବଡ଼ ସୌଭାଗ୍ୟ ଆଉ ନାହିଁ ।"}];
+(function(){
+  var SK="aso-odia-mock-2027-4";
+
+  var $=function(id){return document.getElementById(id)};
+  var L="ABCD", N=Q.length, DUR=45*60;
+  var st=null, tick=null;
+  function save(){ try{localStorage.setItem(SK,JSON.stringify(st));}catch(e){} }
+  function load(){ try{var s=JSON.parse(localStorage.getItem(SK)||"null"); return s;}catch(e){return null;} }
+  function clearSave(){ try{localStorage.removeItem(SK);}catch(e){} }
+  function show(id){ ["s-start","s-test","s-result"].forEach(function(x){$(x).hidden=(x!==id);}); document.body.classList.toggle("testing",id==="s-test"); window.scrollTo(0,0); }
+  function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+
+  var saved=load();
+  if(saved && !saved.done){ $("b-resume").hidden=false; $("b-resume").textContent="Resume saved attempt ("+(saved.mode==="exam"?"exam":"practice")+")"; }
+
+  function start(mode){
+    st={mode:mode, ans:new Array(N).fill(-1), mark:new Array(N).fill(false), cur:0, left:DUR, done:false};
+    save(); openTest();
+  }
+  $("b-exam").onclick=function(){start("exam")};
+  $("b-prac").onclick=function(){start("practice")};
+  $("b-resume").onclick=function(){ st=load(); openTest(); };
+
+  function openTest(){
+    $("t-mode").textContent = st.mode==="exam" ? "Exam mode" : "Practice mode";
+    $("t-clock").hidden = st.mode!=="exam";
+    var g=$("grid"); g.innerHTML="";
+    for(var i=0;i<N;i++){ var b=document.createElement("button"); b.textContent=i+1; b.setAttribute("aria-label","Question "+(i+1)); (function(k){b.onclick=function(){go(k)}})(i); g.appendChild(b); }
+    show("s-test"); render();
+    if(tick) clearInterval(tick);
+    if(st.mode==="exam"){ tick=setInterval(function(){ st.left--; clock(); if(st.left%10===0) save(); if(st.left<=0){ finish(true); } },1000); clock(); }
+  }
+  function clock(){ var m=Math.floor(Math.max(st.left,0)/60), s=Math.max(st.left,0)%60; var c=$("t-clock"); c.textContent=(m<10?"0":"")+m+":"+(s<10?"0":"")+s; c.classList.toggle("low",st.left<300); }
+  function go(i){ st.cur=Math.max(0,Math.min(N-1,i)); save(); render(); var t=$("q-meta"); if(t.getBoundingClientRect().top<0) t.scrollIntoView({block:"start"}); }
+
+  function render(){
+    var i=st.cur, q=Q[i], a=st.ans[i], prac=st.mode==="practice"; st.rev=st.rev||{}; var rv=prac && !!st.rev[i], locked=prac && (a>=0 || rv);
+    var kind={stmt:"Statements",match:"Match the lists",order:"Arrange in order",not:"Find the odd one",fig:"Figure",one:""}[q.k];
+    $("q-meta").innerHTML='<span class="no">'+(i+1<10?"0":"")+(i+1)+'</span><span class="tag">'+esc(q.s)+'</span>'+(kind?'<span class="tag">'+kind+'</span>':'')+(q.n?'<span class="tag news">News</span>':'')+(q.c?'<span class="tag chk">Check</span>':'');
+    $("q-text").textContent=q.q; var pz=$("q-pass"); pz.hidden=!q.p; pz.textContent=q.p||""; var fz=$("q-fig"); fz.hidden=!q.f; fz.innerHTML=q.f||"";
+    var ol=$("q-opts"); ol.innerHTML="";
+    q.o.forEach(function(o,j){
+      var li=document.createElement("li"), b=document.createElement("button");
+      b.className="opt"; b.innerHTML='<span class="l">('+L[j]+')</span><span>'+esc(o)+'</span>';
+      if(a===j) b.classList.add("sel");
+      if(locked){ b.disabled=true; if(j===q.a) b.classList.add("right"); else if(j===a) b.classList.add("wrong"); }
+      b.setAttribute("aria-pressed",String(a===j));
+      b.onclick=function(){ st.ans[i]=j; save(); render(); };
+      li.appendChild(b); ol.appendChild(li);
+    });
+    $("q-expl").innerHTML = locked ? '<div class="expl"><span class="v '+(a<0?'ok">Answer ('+L[q.a]+')':a===q.a?'ok">Right':'no">Wrong · answer ('+L[q.a]+')')+'</span><p>'+esc(q.e)+'</p></div>' : "";
+    $("b-clear").disabled = locked || a<0; $("b-show").hidden = !prac || locked;
+    $("b-mark").textContent = st.mark[i] ? "Unmark" : "Mark for review";
+    $("b-prev").disabled = i===0;
+    $("b-next").textContent = i===N-1 ? "Finish →" : "Next →";
+    var n=0; st.ans.forEach(function(x){ if(x>=0) n++; });
+    $("t-cnt").textContent=n+" / "+N+" answered";
+    var bs=$("grid").children;
+    for(var k=0;k<N;k++){ var c=bs[k]; c.className=""; var x=st.ans[k];
+      if(prac && x>=0) c.classList.add(x===Q[k].a?"r":"w"); else if(x>=0) c.classList.add("ans");
+      if(st.mark[k]) c.classList.add("mk"); if(k===i) c.classList.add("cur"); }
+  }
+  $("b-prev").onclick=function(){go(st.cur-1)};
+  $("b-next").onclick=function(){ if(st.cur===N-1) askSubmit(); else go(st.cur+1); };
+  $("b-clear").onclick=function(){ st.ans[st.cur]=-1; save(); render(); };
+  $("b-show").onclick=function(){ st.rev=st.rev||{}; st.rev[st.cur]=true; save(); render(); };
+  $("b-mark").onclick=function(){ st.mark[st.cur]=!st.mark[st.cur]; save(); render(); };
+  $("b-submit").onclick=askSubmit;
+  function askSubmit(){
+    var left=st.ans.filter(function(x){return x<0}).length, mk=st.mark.filter(Boolean).length;
+    $("cf-msg").textContent = (left ? left+" question"+(left>1?"s are":" is")+" not answered. " : "All 100 questions are answered. ")+(mk? mk+" marked for review. ":"")+"Submit the test now?";
+    $("cf").hidden=false; $("cf-yes").focus();
+  }
+  $("cf-yes").onclick=function(){ $("cf").hidden=true; finish(false); };
+  $("cf-no").onclick=function(){ $("cf").hidden=true; };
+  document.addEventListener("keydown",function(e){
+    if(e.key==="Escape" && !$("cf").hidden){ $("cf").hidden=true; return; }
+    if($("s-test").hidden || !$("cf").hidden || (e.target.closest && e.target.closest("input,textarea"))) return;
+    if(e.key==="ArrowRight") go(st.cur+1); else if(e.key==="ArrowLeft") go(st.cur-1);
+    else if("1234abcd".indexOf(e.key.toLowerCase())>=0 && e.key.length===1){ var j="1234".indexOf(e.key); if(j<0) j="abcd".indexOf(e.key.toLowerCase());
+      if(!(st.mode==="practice" && st.ans[st.cur]>=0)){ st.ans[st.cur]=j; save(); render(); } }
+  });
+
+  function finish(timeUp){
+    if(tick){clearInterval(tick); tick=null;}
+    st.done=true; st.timeUp=!!timeUp; st.at=Date.now(); save();
+    var r=0,w=0,s=0, by={};
+    Q.forEach(function(q,i){ var b=by[q.s]||(by[q.s]={r:0,w:0,s:0,t:0}); b.t++;
+      if(st.ans[i]<0){s++;b.s++;} else if(st.ans[i]===q.a){r++;b.r++;} else {w++;b.w++;} });
+    var net=r-0.25*w;
+    $("r-mode").textContent=(st.mode==="exam"?"Exam mode":"Practice mode")+(timeUp?" · time ran out":"");
+    $("r-big").innerHTML='<div><div class="b">'+net.toFixed(2)+'</div><p>net marks out of 100</p></div><div><div class="b">'+r+'</div><p>right (+'+r+')</p></div><div><div class="b">'+w+'</div><p>wrong (−'+(w*0.25).toFixed(2)+')</p></div><div><div class="b">'+s+'</div><p>skipped</p></div>';
+    var acc = (r+w) ? Math.round(100*r/(r+w)) : 0;
+    $("r-note").textContent = "You attempted "+(r+w)+" question"+((r+w)===1?"":"s")+" with "+acc+"% accuracy. "+(acc>=80?"High accuracy: you can afford to attempt more questions.":acc>=60?"Good. Each wrong answer costs a quarter mark, so attempt a question only when you can rule out two options.":"Too many wrong answers. Attempt only when you can rule out at least two options; at this accuracy, guessing costs marks.")+" Revise the topic with the lowest net score first.";
+    var order=["Spelling", "Synonyms", "Antonyms", "Verb", "Tense", "Adverb", "Subject-verb", "Passage", "Sentence rewriting"];
+    var h='<div class="row h"><span>Topic</span><span>Qs</span><span>Right</span><span>Wrong</span><span class="hm">Net</span><span class="hm">Net %</span></div>';
+    order.forEach(function(k){ var b=by[k]; if(!b) return; var n=b.r-0.25*b.w, p=Math.max(0,Math.round(100*n/b.t));
+      h+='<div class="row"><span>'+k+'</span><span class="num">'+b.t+'</span><span class="num">'+b.r+'</span><span class="num">'+b.w+'</span><span class="num hm">'+n.toFixed(2)+'</span><span class="hm"><span class="bar2"><i style="width:'+p+'%"></i></span></span></div>'; });
+    $("r-sec").innerHTML=h;
+    $("r-copy").value=report(r,w,s,net,by,order); $("copy-msg").textContent="";
+    review("all"); show("s-result");
+  }
+  function one(i){ return String(Q[i].q).replace(/\s*\n\s*/g," / ").replace(/\s+/g," ").trim(); }
+  function report(r,w,s,net,by,order){
+    var d=new Date(st.at||Date.now()), out=[];
+    out.push("ASO ODIA MOCK 04 — MY ANSWERS");
+    out.push((st.mode==="exam"?"Exam mode":"Practice mode")+(st.timeUp?" (time ran out)":"")+" · "+d.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}));
+    out.push("Net "+net.toFixed(2)+" / "+N+" · Right "+r+" · Wrong "+w+" · Skipped "+s);
+    out.push("Please bring my wrong and skipped questions back in the next mock.");
+    out.push("");
+    out.push("BY TOPIC (right / wrong / skipped of total)");
+    order.forEach(function(k){ var b=by[k]; if(b) out.push("- "+k+": "+b.r+" / "+b.w+" / "+b.s+" of "+b.t); });
+    var W=[],S=[],M=[],RR=[];
+    Q.forEach(function(q,i){ var a=st.ans[i]; if(a<0) S.push(i); else if(a!==q.a) W.push(i); else { RR.push(i+1); if(st.mark[i]) M.push(i); } });
+    function line(i,withPick){ var q=Q[i], a=st.ans[i], h="Q"+(i+1)+" ["+q.s+"]";
+      if(withPick) h+=" — I chose ("+L[a]+") "+q.o[a]+"; answer ("+L[q.a]+") "+q.o[q.a];
+      else h+=" — answer ("+L[q.a]+") "+q.o[q.a];
+      return h+"\n   "+one(i); }
+    out.push(""); out.push("WRONG ("+W.length+")"); W.forEach(function(i){ out.push(line(i,true)); });
+    out.push(""); out.push("SKIPPED ("+S.length+")"); S.forEach(function(i){ out.push(line(i,false)); });
+    if(M.length){ out.push(""); out.push("RIGHT BUT MARKED FOR REVIEW — maybe guessed ("+M.length+")"); M.forEach(function(i){ out.push(line(i,false)); }); }
+    out.push(""); out.push("RIGHT ("+RR.length+"): "+(RR.join(", ")||"none"));
+    return out.join("\n");
+  }
+  $("b-copy").onclick=function(){
+    var t=$("r-copy"), msg=$("copy-msg"), txt=t.value;
+    function fallback(){ t.focus(); t.select(); t.setSelectionRange(0,txt.length); var ok=false; try{ ok=document.execCommand("copy"); }catch(e){}
+      msg.textContent = ok ? "Copied. Paste it into the chat." : "Your browser blocked copying. The text below is selected: copy it by hand."; }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(function(){ msg.textContent="Copied. Paste it into the chat."; }, fallback); }
+    else fallback();
+  };
+  function review(f){
+    document.querySelectorAll(".filters button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.f===f));});
+    var out="";
+    Q.forEach(function(q,i){ var a=st.ans[i], k=a<0?"s":(a===q.a?"r":"w");
+      if(f!=="all" && !(f===k || (f==="n" && q.n))) return;
+      var lis=q.o.map(function(o,j){ return '<li class="'+(j===q.a?"ok":(j===a?"bad":""))+'"><span class="l">('+L[j]+')</span>'+esc(o)+'</li>'; }).join("");
+      out+='<div class="rvq"><div class="qmeta"><span class="no" style="font-size:1.1rem">'+(i+1)+'</span><span class="st '+k+'">'+({r:"Right",w:"Wrong",s:"Skipped"})[k]+'</span><span class="tag">'+esc(q.s)+'</span>'+(q.n?'<span class="tag news">News</span>':'')+(q.c?'<span class="tag chk">Check</span>':'')+'</div>'+(q.p?'<details class="pass"><summary>Passage</summary>'+esc(q.p)+'</details>':'')+'<div class="qtext">'+esc(q.q)+'</div>'+(q.f?'<div class="qfig">'+q.f+'</div>':'')+'<ol>'+lis+'</ol><div class="expl"><p>'+esc(q.e)+'</p></div></div>';
+    });
+    $("r-list").innerHTML = out || '<p class="src" style="padding:16px 0">Nothing in this group.</p>';
+  }
+  document.querySelectorAll(".filters button").forEach(function(b){ b.onclick=function(){review(b.dataset.f)}; });
+  $("b-again").onclick=function(){ clearSave(); $("b-resume").hidden=true; show("s-start"); };
+})();
+</script>
+<script src="../../assets/pen-scroll.js?v=8" defer></script>
+</body>
