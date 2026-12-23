@@ -1,5 +1,5 @@
 """Polity 500: the 500 polity and governance questions most likely to come in the January 2027 ASO exam, in rank order.
-Picked fresh from the official syllabus and the raw 2018, 2021 and 2025 papers (23 Dec 2026). Built by build_polity500.py.
+Picked fresh from the official syllabus and the raw 2018, 2021 and 2025 papers (23 Dec 2026). Built by build_bank500.py.
 q(topic, grew-from papers, question, [options], index of the right option, explanation, 2026 news?)  The order of the lines IS the rank."""
 Q = []
 def q(t, src, s, o, a, e, new=False): Q.append(dict(t=t, src=src, q=s, o=o, a=a, e=e, new=new))

@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Polity 500 · by priority</title>
+<title>__NAME__ · by priority</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -67,9 +67,9 @@ input[type=search]{border:1px solid var(--rule);background:var(--paper);padding:
 textarea{width:100%;height:150px;margin-top:10px;border:1px solid var(--rule);background:var(--paper);font:12px/1.5 var(--mono);padding:10px}
 </style></head>
 <body><main class="page">
-<header><span class="eyebrow">General Awareness · <b>Constitution and Governance</b></span><h1>Polity 500</h1>
-<p class="lead">These are the 500 polity and governance questions most likely to come in the January 2027 ASO exam. Question 1 is the most likely and question 500 the least. They were picked by reading the official syllabus and the 2018, 2021 and 2025 papers again from the start.</p>
-<p>Each question shows the past question it grew from. The rank is a careful guess from past papers, not a promise.</p></header>
+<header><span class="eyebrow">General Awareness · <b>__EYEBROW__</b></span><h1>__NAME__</h1>
+<p class="lead">__LEAD__</p>
+<p>__NOTE__</p></header>
 <div class="tiers">
 <div><span class="lab" style="margin:0">1–100</span><b>Most likely</b><span>Learn these first, and revise them in the last week.</span></div>
 <div><span class="lab" style="margin:0">101–250</span><b>Very likely</b><span>The next facts beside questions already asked.</span></div>
@@ -83,7 +83,7 @@ textarea{width:100%;height:150px;margin-top:10px;border:1px solid var(--rule);ba
 <span class="lab">Priority</span><div class="row" id="tier"></div>
 <span class="lab">Type</span><div class="row" id="kind"></div>
 <span class="lab">My answers</span><div class="row" id="mine"></div>
-<label><span class="lab" style="margin-top:12px">Search</span><input type="search" id="find" placeholder="Governor, Article 21, 42nd…"></label>
+<label><span class="lab" style="margin-top:12px">Search</span><input type="search" id="find" placeholder="__FIND__"></label>
 </section>
 <div class="bar"><span class="stat" id="stat"></span><span class="row"><button class="chip" id="v-list">List</button><button class="chip" id="v-one">One by one</button></span></div>
 <section id="list"></section>
@@ -93,7 +93,7 @@ textarea{width:100%;height:150px;margin-top:10px;border:1px solid var(--rule);ba
 <textarea id="box" readonly hidden aria-label="My wrong answers"></textarea>
 </main>
 <script>
-var D=__DATA__,TOPICS=__TOPICS__,KEY="aso-polity-500",PKEY=KEY+"-view",L="ABCD";
+var D=__DATA__,TOPICS=__TOPICS__,KEY="__KEY__",PKEY=KEY+"-view",L="ABCD";
 var TIER=[["1","1–100",1,100,"Most likely"],["2","101–250",101,250,"Very likely"],["3","251–400",251,400,"Likely"],["4","401–500",401,500,"Possible"]];
 var TN={};TOPICS.forEach(function(t){TN[t[0]]=t[1]});
 D.forEach(function(d){d.p=d.n<=100?1:d.n<=250?2:d.n<=400?3:4;d.m=Math.random()});
@@ -115,7 +115,7 @@ function pickList(){
 }
 function card(d){
   var a=A[d.n],done=a!==undefined,T=TIER[d.p-1];
-  var h='<article class="q" data-n="'+d.n+'"><div class="meta"><span class="num">'+d.n+'</span><span class="tag t'+d.p+'">'+T[4]+'</span><span class="tag">'+esc(TN[d.t])+'</span>'+(d.w?'<span class="tag new">2026 news</span>':'')+'</div><div class="txt">'+esc(d.q)+'</div><div class="opts">';
+  var h='<article class="q" data-n="'+d.n+'"><div class="meta"><span class="num">'+d.n+'</span><span class="tag t'+d.p+'">'+T[4]+'</span><span class="tag">'+esc(TN[d.t])+'</span>'+(d.w?'<span class="tag new">__TAG__</span>':'')+'</div><div class="txt">'+esc(d.q)+'</div><div class="opts">';
   d.o.forEach(function(o,i){h+='<button class="opt'+(done?(i===d.a?" ok":i===a?" no":""):"")+'" data-i="'+i+'"'+(done?" disabled":"")+'><i>'+L[i]+'</i><span>'+esc(o)+'</span></button>'});
   h+='</div>';
   if(done) h+='<div class="why">'+esc(d.e)+'<span class="from">'+(d.s.length?"Grew from "+d.s.join(" · "):"Core syllabus fact, not asked in 2018, 2021 or 2025")+'</span></div>';
@@ -130,7 +130,7 @@ function chips(id,key,items){$(id).innerHTML=items.map(function(x){return '<butt
   $(id).onclick=function(e){var b=e.target.closest(".chip");if(!b)return;V[key]=b.dataset.v;refresh()}}
 function controls(){
   chips("tier","tier",[["","All 500"]].concat(TIER.map(function(t){return [t[0],t[1]]})));
-  chips("kind","kind",[["","All"],["one","One line"],["not","Which is not"],["state","Statements and match"]]);
+  chips("kind","kind",[["","All"]].concat(__KINDS__));
   chips("mine","mine",[["","All"],["new","Not done"],["bad","Wrong or shown"]]);
   $("topic").innerHTML='<option value="">All topics</option>'+TOPICS.map(function(t){return '<option value="'+t[0]+'">'+esc(t[1])+" ("+D.filter(function(d){return d.t===t[0]}).length+')</option>'}).join("");
   $("topic").value=V.topic;$("sort").value=V.sort;
@@ -162,7 +162,7 @@ document.addEventListener("keydown",function(e){
   if(i>=0&&k.length===1&&q)answer(q,+q.dataset.n,i);else if(k==="arrowright"||(k==="enter"&&e.target.tagName!=="BUTTON"))go(1);else if(k==="arrowleft")go(-1)});
 $("copy").onclick=function(){
   var w=D.filter(function(d){return A[d.n]!==undefined&&!right(d)}),n=Object.keys(A).length;
-  var t=["Polity 500 · "+n+" done, "+(n-w.length)+" right, "+w.length+" wrong or shown"].concat(w.map(function(d){
+  var t=["__NAME__ · "+n+" done, "+(n-w.length)+" right, "+w.length+" wrong or shown"].concat(w.map(function(d){
     return "\nQ"+d.n+" · "+TN[d.t]+"\n"+d.q+"\n  My pick: "+(A[d.n]<0?"(answer shown)":d.o[A[d.n]])+"\n  Right: "+d.o[d.a]})).join("\n");
   $("box").value=t;$("box").hidden=false;$("msg").textContent=w.length+" questions in the report";
   if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){$("msg").textContent="Copied "+w.length+" questions"},function(){$("box").select()})};
