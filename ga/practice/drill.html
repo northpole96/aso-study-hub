@@ -29,6 +29,9 @@ footer{flex:none;border-top:1px solid var(--rule);padding-bottom:env(safe-area-i
 #next{background:var(--blue);border-color:var(--blue);color:#fff}.nav:active:not([disabled]){background:var(--soft);border-color:var(--blue);color:var(--blue)}#next:active:not([disabled]){background:#1c36c4;color:#fff}
 .nav[disabled]{opacity:.3;cursor:default}
 @media(max-width:600px){.in{padding:0 14px}main .in{padding-top:16px}.q{font-size:22px}.opts{margin-top:16px}.opt{font-size:19px;min-height:54px;padding:10px 14px}body{font-size:19px}}
+/* short phones (iPhone SE in Safari): the line of why must show above the buttons without scrolling */
+@media(max-width:600px) and (max-height:640px){header .in{height:50px}select{height:38px;font-size:17px}main .in{padding-top:10px;padding-bottom:12px}.q{font-size:20px;line-height:1.28}.opts{gap:6px;margin-top:10px}.opt{min-height:46px;padding:6px 12px;font-size:18px;line-height:1.2}
+.why{margin-top:10px;font-size:17px;line-height:1.32}footer .in{padding-top:7px;padding-bottom:7px}.nav{height:54px}}
 </style></head>
 <body>
 <header><div class="in"><select id="pick" aria-label="Subject"></select><span id="n"></span></div></header>
