@@ -319,7 +319,7 @@ var R = [
  {t:"English Weak Spots 1", f:"english/guides/weak-spots-1.html", s:"guide", p:"EN", y:"ENGW1", x:"8 small guides from the Mock 07 mistakes"},
  {t:"English Weak Spots 2", f:"english/guides/weak-spots-2.html", s:"guide", p:"EN", y:"ENGW2", x:"10 short rules from the Mock 09 mistakes"},
 
- {t:"ASO Drill · 1,750 questions", f:DR, s:"mock", p:"GA", g:"Revise", n:1750, y:"DRL", main:1, x:"10 subjects · most likely first · remembers what you miss"},
+ {t:"ASO Drill · 1,750 questions", f:DR, s:"mock", p:"GA", g:"Revise", n:1750, y:"DRL", main:1, x:"10 subjects · most likely first"},
  {t:"Revise · endless questions", f:"revise.html", s:"mock", p:"GA", g:"Revise", n:2018, y:"REV", main:1, x:"2,018 GA + news MCQs · new every 2nd"},
 
  {t:"English Mock 01", f:"english/mocks/mock-1.html", s:"mock", p:"EN", g:"English mocks", k:"aso-english-mock-2027-1", n:100, y:"M01"},
@@ -638,11 +638,9 @@ function trend(sid,fig){
   return '<div class="fig"><span class="m cap">'+S.name+' · net score, %</span><div class="chart"><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+S.name+' test scores">'+g+body+'</svg><div class="tip"></div></div></div>';
 }
 
-/* questions answered at least once in ASO Drill, which keeps its answers under its own key */
-function drillSeen(){var s=load("aso-drill"),m={}; ((s&&s.log)||[]).forEach(function(a){m[a.q]=1}); return Object.keys(m).length}
 /* what to do next, in order */
 function nextList(){
-  var L=[["ASO Drill: today's questions",openHref(DR,titleOf(DR)),drillSeen()+"/1,750 seen"],["Revise: endless GA questions",openHref("revise.html","Revise · endless questions"),"new every 2nd"]];
+  var L=[["ASO Drill: likely GA questions",openHref(DR,titleOf(DR)),"1,750 Q"],["Revise: endless GA questions",openHref("revise.html","Revise · endless questions"),"new every 2nd"]];
   R.forEach(function(r,i){ if(r.k&&status(i)==="prog"&&L.length<3) L.push(["Finish "+r.t,openHref(r.f,r.t),SC[i].q.answered+"/"+SC[i].q.total]) });
   R.forEach(function(r,i){ if(r.s==="mock"&&r.main&&status(i)==="new") L.push(["Take "+r.t,openHref(r.f,r.t),r.n+" Q"]) });
   var en=R.filter(function(r){return r.g==="English mocks"}), last=en[en.length-1];

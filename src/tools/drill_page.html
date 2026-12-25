@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>ASO Drill</title>
+<meta name="description" content="1,750 likely General Awareness questions for the OPSC ASO exam, most likely first.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{--bg:#fbfbfb;--paper:#fff;--fg:#111;--muted:#66666b;--rule:#d7d7da;--blue:#2b4cff;--soft:#e0e6ff;--ok:#12794a;--oks:#dff2e8;--bad:#b4410b;--bads:#fbe6d9;
+--serif:"EB Garamond",Georgia,serif;--mono:"IBM Plex Mono",Menlo,monospace;color-scheme:light}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;overflow:hidden}
+body{display:flex;flex-direction:column;height:100vh;height:100dvh;background:var(--bg);color:var(--fg);font:20px/1.45 var(--serif);-webkit-font-smoothing:antialiased}
+button,select{font:inherit;color:inherit;border-radius:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+:focus{outline:none}:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.in{width:100%;max-width:900px;margin:0 auto;padding:0 20px}
+header{flex:none;border-bottom:1px solid var(--rule)}header .in{display:flex;align-items:center;gap:16px;height:60px}
+select{flex:1;min-width:0;max-width:420px;height:44px;border:1px solid var(--rule);background:var(--paper);padding:0 10px;font-size:18px}
+#n{margin-left:auto;font:14px var(--mono);color:var(--muted);white-space:nowrap}#n b{color:var(--fg);font-weight:500}
+main{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}main .in{padding-top:24px;padding-bottom:28px}
+.check{display:inline-block;border:1px dashed var(--bad);color:var(--bad);font:12px var(--mono);letter-spacing:.06em;padding:2px 8px;margin-bottom:10px}
+.q{font-size:25px;line-height:1.35;white-space:pre-line;overflow-wrap:anywhere}
+.opts{display:grid;gap:10px;margin-top:22px}
+.opt{display:flex;gap:14px;align-items:center;width:100%;text-align:left;border:1px solid var(--rule);background:var(--paper);padding:12px 16px;min-height:60px;cursor:pointer;font-size:21px;line-height:1.25;overflow-wrap:anywhere}
+.opt i{font:500 15px var(--mono);color:var(--blue)}.opt[disabled]{color:inherit;cursor:default}
+.opt:active:not([disabled]){background:var(--soft);border-color:var(--blue)}
+.opt.ok{border-color:var(--ok);background:var(--oks);box-shadow:inset 4px 0 var(--ok)}.opt.no{border-color:var(--bad);background:var(--bads);box-shadow:inset 4px 0 var(--bad)}.opt.ok i{color:var(--ok)}.opt.no i{color:var(--bad)}
+.why{margin:18px 0 0}.why b{font-weight:600}.good{color:var(--ok)}.miss{color:var(--bad)}
+footer{flex:none;border-top:1px solid var(--rule);padding-bottom:env(safe-area-inset-bottom)}footer .in{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding-top:10px;padding-bottom:10px}
+.nav{height:64px;border:1px solid var(--fg);background:var(--paper);font:500 17px var(--mono);cursor:pointer}
+#next{background:var(--blue);border-color:var(--blue);color:#fff}.nav:active:not([disabled]){background:var(--soft);border-color:var(--blue);color:var(--blue)}#next:active:not([disabled]){background:#1c36c4;color:#fff}
+.nav[disabled]{opacity:.3;cursor:default}
+@media(max-width:600px){.in{padding:0 14px}main .in{padding-top:16px}.q{font-size:22px}.opts{margin-top:16px}.opt{font-size:19px;min-height:54px;padding:10px 14px}body{font-size:19px}}
+</style></head>
+<body>
+<header><div class="in"><select id="pick" aria-label="Subject"></select><span id="n"></span></div></header>
+<main id="main"><div class="in" id="box"></div></main>
+<footer data-pen="off"><div class="in"><button class="nav" id="back" type="button">← Back</button><button class="nav" id="next" type="button">Next →</button></div></footer>
+<script>
+/*BANK*/
+</script>
+<script>
+(function () {
+  var $ = function (i) { return document.getElementById(i); }, KEY = "aso-drill-place", place = {}, got = {}, size = {}, list, i, set;
+  try { place = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}   /* only the question number you stopped at in each subject, no answers */
+  function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  BANK.forEach(function (d) { size[d.b] = (size[d.b] || 0) + 1; });
+  /* most likely first; with all subjects together a place counts as a share of its own subject */
+  var ALL = BANK.slice().sort(function (a, b) { return (a.n - .5) / size[a.b] - (b.n - .5) / size[b.b] || (a.b < b.b ? -1 : 1); });
+  $("pick").innerHTML = '<option value="">All subjects</option>' + BANKS.map(function (b) { return '<optgroup label="' + b.name + '"><option value="' + b.id + '">' + b.name + ": all</option>" +
+    b.topics.map(function (t) { return '<option value="' + b.id + t[0] + '">' + esc(t[1]) + "</option>"; }).join("") + "</optgroup>"; }).join("");
+
+  /* options are mixed, the same way every time; "1 and 2 only" kinds keep their order */
+  function order(d) {
+    var o = [0, 1, 2, 3], h = 2166136261, k, j, x; if (d.fix) return o;
+    for (k = 0; k < d.id.length; k++) h = Math.imul(h ^ d.id.charCodeAt(k), 16777619);
+    for (k = 3; k > 0; k--) { h = Math.imul(h ^ (h >>> 15), 2246822507) + 1 | 0; j = ((h ^ (h >>> 13)) >>> 0) % (k + 1); x = o[k]; o[k] = o[j]; o[j] = x; }
+    return o;
+  }
+  function draw() {
+    var d = list[i], g = got[d.id], done = g !== undefined;
+    $("n").innerHTML = "<b>" + (i + 1).toLocaleString("en-GB") + "</b> of " + list.length.toLocaleString("en-GB");
+    $("box").innerHTML = (d.tag ? '<span class="check">' + esc(d.tag) + "</span>" : "") + '<div class="q">' + esc(d.q) + '</div><div class="opts">' + order(d).map(function (x, k) {
+      return '<button type="button" class="opt' + (done ? x === d.a ? " ok" : x === g ? " no" : "" : "") + '" data-o="' + x + '"' + (done ? " disabled" : "") + "><i>" + "ABCD"[k] + "</i><span>" + esc(d.o[x]) + "</span></button>"; }).join("") + "</div>" +
+      (done ? '<p class="why" role="status"><b class="' + (g === d.a ? 'good">Right.' : 'miss">Wrong.') + "</b> " + esc(d.e) + "</p>" : "");
+    $("back").disabled = !i; $("next").disabled = i === list.length - 1;
+  }
+  function step(k) { if (!list[i + k]) return; i += k; $("main").scrollTop = 0; draw(); place[set] = list[i].id; try { localStorage.setItem(KEY, JSON.stringify(place)); } catch (e) {} }
+  function open(v) {
+    set = v; list = ALL.filter(function (d) { return !v || v === d.b || v === d.b + d.t; });
+    i = Math.max(0, list.map(function (d) { return d.id; }).indexOf(place[v])); $("main").scrollTop = 0; draw();
+  }
+  $("back").onclick = function () { step(-1); }; $("next").onclick = function () { step(1); };
+  $("box").onclick = function (e) { var b = e.target.closest(".opt"); if (!b || b.disabled) return; got[list[i].id] = +b.dataset.o; draw(); };
+  $("pick").onchange = function () { open(this.value); };
+  /* a link such as drill.html#pfr opens that topic, drill.html#p the whole subject */
+  function link() { var p = $("pick"), h = location.hash.slice(1); p.value = h; if (p.value !== h) p.value = ""; open(p.value); }
+  window.addEventListener("hashchange", link); link();
+})();
+</script>
+<!--PEN-->
+</body></html>
