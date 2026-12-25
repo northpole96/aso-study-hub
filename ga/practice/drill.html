@@ -50,7 +50,7 @@ window.BANK=[{"id":"p1","b":"p","n":1,"t":"amd","q":"Which Constitutional Amendm
   /* most likely first; with all subjects together a place counts as a share of its own subject */
   var ALL = BANK.slice().sort(function (a, b) { return (a.n - .5) / size[a.b] - (b.n - .5) / size[b.b] || (a.b < b.b ? -1 : 1); });
   $("pick").innerHTML = '<option value="">All subjects</option>' + BANKS.map(function (b) { return '<optgroup label="' + b.name + '"><option value="' + b.id + '">' + b.name + ": all</option>" +
-    (size[b.id] >= 500 ? [100, 200].map(function (k) { return '<option value="' + b.id + k + '">' + b.name + ": top " + k + "</option>"; }).join("") : "") +   /* the most likely ones of the two big subjects */
+    (size[b.id] >= 500 ? [100, 200].map(function (k) { return '<option value="' + b.id + k + '">' + b.name + ": selected " + k + "</option>"; }).join("") : "") +   /* the most likely ones of the two big subjects */
     b.topics.map(function (t) { return '<option value="' + b.id + t[0] + '">' + esc(t[1]) + "</option>"; }).join("") + "</optgroup>"; }).join("");
 
   /* options are mixed, the same way every time; "1 and 2 only" kinds keep their order */
@@ -76,7 +76,7 @@ window.BANK=[{"id":"p1","b":"p","n":1,"t":"amd","q":"Which Constitutional Amendm
   $("back").onclick = function () { step(-1); }; $("next").onclick = function () { step(1); };
   $("box").onclick = function (e) { var b = e.target.closest(".opt"); if (!b || b.disabled) return; got[list[i].id] = +b.dataset.o; draw(); };
   $("pick").onchange = function () { open(this.value); };
-  /* a link such as drill.html#pfr opens that topic, drill.html#p the whole subject, drill.html#p100 its top 100 */
+  /* a link such as drill.html#pfr opens that topic, drill.html#p the whole subject, drill.html#p100 its selected 100 (the first 100 by rank) */
   function link() { var p = $("pick"), h = location.hash.slice(1); p.value = h; if (p.value !== h) p.value = ""; open(p.value); }
   window.addEventListener("hashchange", link); link();
 })();
