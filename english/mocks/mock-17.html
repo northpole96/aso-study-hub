@@ -1,0 +1,551 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ASO English Mock 17</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a reference-manual page. Masthead + drop-cap intro beside a grid-paper figure,
+   a dotted-leader table of contents, then each section as prose beside a FIG_ box of blue line art. */
+:root{
+  --bg:#fbfbfb; --paper:#ffffff; --fg:#111111; --muted:#6e6e73; --rule:#d7d7da; --grid:#eef0f6;
+  --blue:#2b4cff; --blue-soft:#e0e6ff; --on-blue:#ffffff; --warn:#b4410b;
+  --f-serif:"EB Garamond","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --f-pixel:"EB Garamond",Georgia,serif;
+}
+:root{color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{background:var(--bg);color:var(--fg);font:18px/1.8 var(--f-serif);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--fg);text-decoration:underline dotted;text-decoration-color:var(--blue);text-underline-offset:3px}
+a:hover{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-weight:400;margin:0;text-wrap:balance;line-height:1.25}
+p{margin:0}
+b,strong{font-weight:600}
+i{font-style:italic}
+
+.page{max-width:1200px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px));padding-block:40px 96px}
+.mono,.eyebrow,.chip,.yr,.chk,.seal,.fl,.fr,.fy{font-family:var(--f-mono);text-transform:uppercase;letter-spacing:.08em}
+
+/* top utility bar */
+.util{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.theme{display:flex;gap:2px}
+.theme button{border:1px solid var(--rule);background:var(--paper);padding:3px 10px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.theme button[aria-pressed="true"]{border-color:var(--blue);color:var(--blue)}
+
+/* masthead */
+.mast{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:24px 48px;align-items:end;margin-top:28px}
+.mast h1{font-family:var(--f-pixel);color:var(--blue);font-size:clamp(2.1rem,5.6vw,4.2rem);line-height:1;letter-spacing:.02em}
+.mast .tag{text-align:right;font-size:1.02rem;line-height:1.6}
+.mast .tag b{font-weight:600}
+@media (max-width:820px){.mast{grid-template-columns:1fr}.mast .tag{text-align:left}}
+.orn{margin-block:22px 8px;height:12px;color:var(--muted);overflow:hidden;white-space:nowrap;font-family:var(--f-mono);font-size:11px;letter-spacing:.3em;line-height:12px;opacity:.7}
+
+/* intro spread */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 56px;align-items:start;padding-block:32px 24px}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+.dropcap::first-letter{float:left;font-size:4.1em;line-height:.82;padding:6px 8px 0 0;font-weight:400}
+@media (min-width:900px){.hero .lead,.sh .intro p{text-align:justify;hyphens:auto}}
+.hero .lead+.lead{margin-top:16px}
+.meta{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;border:1px solid var(--rule);background:var(--paper);padding:2px 10px;font-size:11px;color:var(--fg)}
+.legend{display:grid;gap:6px;margin-top:20px;font-size:.95rem;color:var(--muted)}
+.ok{color:var(--blue);font-family:var(--f-mono)}
+.chk{display:inline-block;font-size:10px;color:var(--warn);border:1px dashed currentColor;padding:0 5px;margin-left:4px;vertical-align:2px;line-height:1.7}
+
+/* figure boxes */
+.fig{position:relative;margin:0;border:1px dashed var(--rule);background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:10px 10px;padding:30px 34px}
+.fig svg{display:block;width:100%;height:auto;max-width:100%}
+.fl,.fr,.fy{position:absolute;font-size:10px;color:var(--muted);writing-mode:vertical-rl;line-height:1}
+.fl{left:9px;top:12px;transform:rotate(180deg)}
+.fr{right:9px;top:12px}
+.fy{right:9px;bottom:12px}
+.fig svg .ln{fill:var(--paper);stroke:var(--blue);stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round}
+.fig svg .lt{fill:var(--blue-soft);stroke:var(--blue);stroke-width:1.2;stroke-linejoin:round}
+.fig svg .bl{fill:var(--blue)}
+.fig svg .nf{fill:none;stroke:var(--blue);stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.fig svg .dt{fill:none;stroke:var(--blue);stroke-width:1;stroke-dasharray:2 3}
+.fig svg .lb{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.06em;fill:var(--blue)}
+.fig svg .lbm{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.06em;fill:var(--muted)}
+.fig svg .big{font-family:var(--f-pixel);font-size:18px;fill:var(--blue)}
+
+/* contents */
+.toc{padding-block:56px 24px}
+.tochead{display:flex;align-items:center;gap:16px}
+.tochead h2{font-size:1.25rem;white-space:nowrap}
+.tochead .v{font-family:var(--f-mono);font-size:10px;color:var(--muted);align-self:flex-start}
+.tochead .line{flex:1;height:1px;background:var(--fg);min-width:20px}
+.tochead .r{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.tochead .r span{color:var(--blue)}
+.toclist{list-style:none;margin:36px 0 0;padding:0;columns:2 340px;column-gap:56px}
+.toclist li{break-inside:avoid;display:flex;align-items:baseline;gap:8px;padding:5px 0;font-size:1rem}
+.toclist .n{font-family:var(--f-mono);font-size:12px;color:var(--muted);min-width:2.4em}
+.toclist a{text-decoration:none}
+.toclist .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:16px}
+.toclist .c{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
+
+/* sections */
+section.spread{padding-block:72px 8px;scroll-margin-top:16px}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:32px 56px;align-items:start}
+@media (max-width:860px){.sh{grid-template-columns:1fr}.sh .fig{max-width:420px}}
+.sectrule{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.sectrule .line{flex:1;height:1px;background:var(--fg)}
+.eyebrow{font-size:11px;color:var(--muted)}
+.eyebrow b{color:var(--blue);font-weight:400}
+.sh h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-top:6px}
+.sh .intro{margin-top:16px;max-width:66ch}
+.sh .intro p+p{margin-top:14px}
+.sh .intro p:first-child::first-letter{float:left;font-size:3.6em;line-height:.82;padding:6px 8px 0 0}
+
+h3.sub{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:44px 0 10px;display:flex;align-items:center;gap:12px}
+h3.sub::after{content:"";flex:1;border-bottom:1px dotted var(--muted)}
+.prose{max-width:68ch}
+.prose p+p{margin-top:12px}
+
+.asked{margin-top:28px;border-top:1px solid var(--fg);border-bottom:1px solid var(--rule);padding-block:12px 14px}
+.asked h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.asked ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.asked li{font-size:1rem;padding-left:16px;position:relative}
+.asked li::before{content:"";position:absolute;left:0;top:.75em;width:5px;height:5px;background:var(--fg)}
+.yr{display:inline-block;font-size:10px;color:var(--blue);border:1px solid var(--blue);padding:0 5px;margin-right:6px;vertical-align:2px;line-height:1.7;font-variant-numeric:tabular-nums}
+
+.slips{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;margin-top:12px;border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+.slip{padding:14px 16px;min-width:0;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--paper)}
+.slip .t{font-weight:600;line-height:1.35}
+.slip .d{font-size:.95rem;margin-top:6px;line-height:1.6}
+.slip.hot .t::before{content:"";display:inline-block;width:7px;height:7px;background:var(--blue);margin-right:8px;vertical-align:2px}
+
+.rows{margin-top:10px;border-top:1px solid var(--fg)}
+.row{display:grid;grid-template-columns:minmax(150px,240px) minmax(0,1fr);gap:4px 24px;padding:10px 0;border-bottom:1px dotted var(--muted)}
+.row>div:first-child{font-weight:600}
+.row>div{min-width:0}
+@media (max-width:600px){.row{grid-template-columns:1fr}}
+.fam .row{grid-template-columns:minmax(150px,220px) minmax(0,1fr) minmax(0,1.15fr)}
+@media (max-width:760px){.fam .row{grid-template-columns:1fr}}
+.fam .head>div{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400}
+
+.trap{margin-top:24px;max-width:80ch;border:1px dashed var(--blue);background:var(--paper);padding:14px 18px;font-size:.98rem}
+.trap b:first-child{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400;margin-right:6px}
+
+.method{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;margin-top:28px;border-top:1px solid var(--fg)}
+.method .m{padding:16px 18px 16px 0;min-width:0;border-bottom:1px dotted var(--muted)}
+.method .m .big{font-family:var(--f-pixel);font-size:2rem;color:var(--blue);line-height:1}
+.method .m p{font-size:.95rem;margin-top:8px}
+
+/* flip cards */
+.likely{margin-top:40px}
+.likely h3{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.likely h3::after{content:"";flex:1;border-bottom:1px dotted var(--muted)}
+.likely .hint{font-size:.9rem;color:var(--muted);margin-top:4px}
+.deck{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:14px}
+.card{perspective:1000px;border:0;background:none;padding:0;cursor:pointer;text-align:left;min-height:210px;display:block;width:100%}
+.card .in{position:relative;display:block;width:100%;height:100%;min-height:210px;transition:transform .5s;transform-style:preserve-3d}
+.card.flip .in{transform:rotateY(180deg)}
+.card .f,.card .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:14px 16px;display:flex;flex-direction:column;gap:10px;overflow:auto}
+.card .f{background-color:var(--paper);border:1px solid var(--fg);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.card .f .n{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.card .f .q{font-size:1.02rem;line-height:1.45}
+.card .f::after{content:"TAP TO TURN \2192";position:absolute;left:16px;bottom:10px;font-family:var(--f-mono);font-size:9px;letter-spacing:.1em;color:var(--blue)}
+.card .b{background:var(--blue);color:var(--on-blue);transform:rotateY(180deg);border:1px solid var(--blue)}
+.card .b .a{font-size:1.15rem;line-height:1.35}
+.card .b .x{font-size:.92rem;line-height:1.5;opacity:.9}
+.card:hover .f{border-color:var(--blue)}
+.seal{position:absolute;right:12px;top:12px;font-size:9px;color:var(--blue);border:1px solid var(--blue);padding:1px 5px;background:var(--paper);line-height:1.5}
+.card .f .n{padding-right:96px}
+@media (prefers-reduced-motion: reduce){.card .in{transition:none}}
+
+.practice{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:32px 56px;align-items:start;margin-top:22px}
+@media (max-width:800px){.practice{grid-template-columns:1fr}}
+.practice .card{min-height:280px}.practice .card .in{min-height:280px}
+.pbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pbtns button{border:1px solid var(--fg);background:var(--paper);padding:5px 14px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border-radius:3px}
+.pbtns button.pri{border-color:var(--blue);color:var(--blue)}
+.pbtns button:hover{background:var(--blue-soft)}
+.score{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted);margin-top:10px;font-variant-numeric:tabular-nums}
+
+.check ul{columns:2 320px;column-gap:40px;padding-left:1.1em}
+.check li{break-inside:avoid;margin-bottom:6px}
+.src{font-size:.9rem;color:var(--muted)}
+.src ul{columns:3 260px;column-gap:28px;padding-left:1.1em}
+.src li{break-inside:avoid;margin-bottom:3px;overflow-wrap:anywhere}
+footer{padding-top:36px;font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+.totop{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;
+  font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--blue);background:var(--paper);border:1px solid var(--blue);padding:6px 10px;border-radius:3px}
+
+:root{--ok:#0f7a3d;--ok-soft:#e3f4ea;--warn-soft:#fbe9df;--mark:#e0a400}
+
+.wrap{max-width:980px}
+[hidden]{display:none!important}
+.intro2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;padding-block:28px 8px}
+@media (max-width:860px){.intro2{grid-template-columns:1fr}}
+.rules{margin-top:18px;border-top:1px solid var(--fg)}
+.rules div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px dotted var(--muted);font-size:.98rem}
+.rules b{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:400;color:var(--muted);padding-top:4px}
+.bp{list-style:none;margin:16px 0 0;padding:0}
+.bp li{display:flex;align-items:baseline;gap:8px;padding:4px 0;font-size:.98rem}
+.bp .n{font-family:var(--f-mono);font-size:11px;color:var(--muted);min-width:2em}
+.bp .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:12px}
+.bp .c{font-family:var(--f-mono);font-size:10px;letter-spacing:.06em;color:var(--muted);text-align:right}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{border:1px solid var(--fg);background:var(--paper);padding:8px 16px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border-radius:3px;color:var(--fg)}
+.btn.pri{border-color:var(--blue);background:var(--blue);color:var(--on-blue)}
+.btn:hover{border-color:var(--blue)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.sm{padding:5px 12px}
+/* test screen */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:15;background:var(--bg);border-bottom:1px solid var(--fg);padding:10px 0;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.top .mode{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.top .clock{font-family:var(--f-pixel);font-size:1.5rem;color:var(--blue);font-variant-numeric:tabular-nums;line-height:1}
+.top .clock.low{color:var(--warn)}
+.top .sp{flex:1}
+.top .cnt{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted)}
+.qwrap{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:28px 40px;padding-top:24px;align-items:start}
+@media (max-width:860px){.qwrap{grid-template-columns:1fr}}
+.qmeta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.qmeta .no{font-family:var(--f-pixel);font-size:1.6rem;color:var(--blue);line-height:1;margin-right:8px}
+.tag{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--rule);padding:0 6px;color:var(--muted);line-height:1.8;background:var(--paper)}
+.tag.news{border-color:var(--blue);color:var(--blue)}
+.tag.chk{border:1px dashed var(--warn);color:var(--warn)}
+.qtext{margin-top:14px;font-size:1.12rem;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
+.opts{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px}
+.opt{width:100%;text-align:left;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:start;border:1px solid var(--rule);background:var(--paper);padding:10px 12px;cursor:pointer;font:inherit;font-size:1.02rem;line-height:1.45;color:var(--fg);border-radius:2px}
+.opt:hover{border-color:var(--blue)}
+.opt .l{font-family:var(--f-mono);font-size:12px;color:var(--muted);padding-top:3px}
+.opt.sel{border-color:var(--blue);background:var(--blue-soft)}
+.opt.sel .l{color:var(--blue)}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--warn);background:var(--warn-soft)}
+.opt[disabled]{cursor:default}
+.expl{margin-top:16px;border-left:2px solid var(--blue);padding:6px 0 6px 14px;font-size:.98rem;line-height:1.6}
+.expl .v{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.expl .v.ok{color:var(--ok)} .expl .v.no{color:var(--warn)}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding-top:14px;border-top:1px dotted var(--muted)}
+.nav .sp{flex:1}
+.pal h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin-top:10px}
+.grid button{aspect-ratio:1;border:1px solid var(--rule);background:var(--paper);font-family:var(--f-mono);font-size:10px;cursor:pointer;padding:0;color:var(--muted);border-radius:2px;min-width:0}
+.grid button.ans{background:var(--blue);border-color:var(--blue);color:var(--on-blue)}
+.grid button.mk{box-shadow:inset 0 -3px 0 var(--mark)}
+.grid button.cur{outline:2px solid var(--fg);outline-offset:1px}
+.grid button.r{background:var(--ok);border-color:var(--ok);color:var(--on-blue)}
+.grid button.w{background:var(--warn);border-color:var(--warn);color:var(--on-blue)}
+.pal .key{font-size:.85rem;color:var(--muted);margin-top:10px;line-height:1.5}
+@media (max-width:860px){.grid{grid-template-columns:repeat(10,minmax(0,1fr))}}
+/* result */
+.big4{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));border-top:1px solid var(--fg);margin-top:22px}
+.big4 div{padding:14px 12px 14px 0;border-bottom:1px dotted var(--muted)}
+.big4 .b{font-family:var(--f-pixel);font-size:2rem;color:var(--blue);line-height:1}
+.big4 p{font-size:.9rem;color:var(--muted);margin-top:6px}
+.sec{margin-top:26px;border-top:1px solid var(--fg)}
+.sec .row{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,.6fr)) minmax(0,1.4fr);gap:6px 12px;padding:8px 0;border-bottom:1px dotted var(--muted);align-items:center;font-size:.95rem}
+.sec .row.h{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.sec .row .num{font-family:var(--f-mono);font-size:12px;font-variant-numeric:tabular-nums}
+.bar2{height:6px;background:var(--grid);position:relative}
+.bar2 i{position:absolute;left:0;top:0;bottom:0;background:var(--blue)}
+@media (max-width:640px){.sec .row{grid-template-columns:minmax(0,1fr) repeat(3,minmax(0,.5fr))}.sec .row .hm{display:none}}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-top:28px}
+.filters button[aria-pressed="true"]{border-color:var(--blue);color:var(--blue);background:var(--blue-soft)}
+.rv{margin-top:12px;border-top:1px solid var(--fg)}
+.rvq{padding:16px 0;border-bottom:1px dotted var(--muted)}
+.rvq .qtext{font-size:1.02rem;margin-top:8px}
+.rvq ol{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:3px;font-size:.97rem}
+.rvq li{padding-left:28px;position:relative;overflow-wrap:anywhere}
+.rvq li .l{position:absolute;left:0;font-family:var(--f-mono);font-size:11px;color:var(--muted);top:3px}
+.rvq li.ok{color:var(--ok);font-weight:600}
+.rvq li.bad{color:var(--warn);text-decoration:line-through}
+.st{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:0 6px;line-height:1.8;border:1px solid}
+.st.r{color:var(--ok)} .st.w{color:var(--warn)} .st.s{color:var(--muted)}
+
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:16;background:var(--bg)}
+.cf{position:fixed;inset:0;z-index:30;background:color-mix(in srgb,var(--fg) 35%,transparent);display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-left,0px))}
+.cf .box{background:var(--paper);border:1px solid var(--fg);max-width:420px;width:100%;padding:22px 22px 18px;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.cf .box h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400}
+.cf .box p{margin-top:10px;font-size:1.05rem;line-height:1.5}
+.cf .btns{margin-top:18px}
+body.testing .totop{display:none}
+@media (max-width:640px){
+  body{font-size:17px}
+  .util{gap:8px}
+  .mast h1{font-size:2.3rem}
+  .top{gap:6px 12px;padding:8px 0}
+  .top .mode{display:none}
+  .top .clock{font-size:1.25rem}
+  .qwrap{padding-top:16px;gap:24px}
+  .qtext{font-size:1.06rem}
+  .opt{padding:12px 10px;grid-template-columns:28px minmax(0,1fr);min-height:48px}
+  .nav{position:sticky;bottom:0;z-index:12;background:var(--bg);margin-top:16px;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .nav .sp{display:none}
+  .nav #b-prev{order:1}.nav #b-next{order:2}.nav #b-clear{order:3}.nav #b-mark{order:4}.nav #b-show{order:5;grid-column:1/-1}
+  .nav .btn{padding:10px 8px;text-align:center}
+  .nav #b-prev,.nav #b-next{padding:13px 8px;font-size:12px}
+  .grid{gap:4px}
+  .grid button{font-size:11px}
+  .rules div{grid-template-columns:1fr;gap:2px}
+  .btns .btn{flex:1 1 100%;padding:12px 16px}
+}
+.pass{margin-top:14px;border-left:2px solid var(--blue);padding:10px 14px;background:var(--paper);font-size:1rem;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
+details.pass summary{cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.qfig{margin-top:14px;border:1px dashed var(--rule);padding:12px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.qfig svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}
+.send{margin-top:24px;border:1px dashed var(--rule);padding:16px 16px 14px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.send h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400}
+.send p{margin-top:8px;font-size:1rem;line-height:1.55}
+.send .btns{margin-top:12px;align-items:center}
+.send .cmsg{font-family:var(--f-mono);font-size:11px;letter-spacing:.04em;color:var(--ok)}
+.send textarea{display:block;width:100%;box-sizing:border-box;margin-top:12px;font-family:var(--f-mono);font-size:12px;line-height:1.5;border:1px solid var(--rule);background:var(--paper);color:var(--fg);padding:10px;resize:vertical;white-space:pre-wrap;overflow-wrap:anywhere}
+</style>
+<body>
+<div class="page wrap">
+<div class="util"><span>OPSC ASO 2027 · English Paper III · Mock 17</span></div>
+
+<!-- START -->
+<section class="screen" id="s-start">
+<header class="mast"><h1>English Mock 17</h1>
+<p class="tag">100 questions, chosen only by<br><b>how likely they are to come</b>.</p></header>
+<div class="orn" aria-hidden="true">· · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · ·</div>
+<div class="intro2">
+<div>
+<p class="lead dropcap">All 400 English questions of 2015, 2018, 2021 and 2025 were sorted by the exact rule they test. OPSC changes the shape of the paper every time, but the rules stay: by our sorting, about 84 of every 100 questions in the last two papers tested a rule that an older paper had already asked. This mock is built on those rules.</p>
+<p class="lead" style="margin-top:14px">The number of questions per topic is the average of all four papers, with more weight on 2021 and 2025, kept to the official syllabus list (the one voice question counts under Verb). Three questions are exact past ones. For most grammar questions, the explanation shows where the same family was asked before.</p>
+<div class="rules">
+<div><b>Paper</b><span>100 questions · 60 minutes · 100 marks</span></div>
+<div><b>Marking</b><span>+1 for a right answer, −0.25 for a wrong one, 0 for a skipped one</span></div>
+<div><b>Exam mode</b><span>Timer on. No answers until you submit. The test submits itself when time runs out.</span></div>
+<div><b>Practice</b><span>No timer. The answer and a plain-English reason show as soon as you pick.</span></div>
+<div><b>After the test</b><span>Press “Copy answers” on the result page and paste the report into the chat. Claude will bring back what you got wrong or skipped.</span></div>
+<div><b>Time</b><span>The real Paper III gives 2 hours for 200 questions (English and Odia), so English gets one hour.</span></div>
+</div>
+<div class="btns">
+<button class="btn pri" id="b-exam">Start exam mode · 60 min</button>
+<button class="btn" id="b-prac">Start practice mode</button>
+<button class="btn" id="b-resume" hidden>Resume saved attempt</button>
+</div>
+</div>
+<div>
+<div class="tochead"><h2>Blueprint.</h2><span class="line"></span><span class="r"><span>100</span> questions</span></div>
+<ol class="bp"><li><span class="n">64</span><span>Fill in the blanks</span><span class="dots"></span><span class="c"></span></li><li><span class="n">06</span><span>Synonyms and antonyms</span><span class="dots"></span><span class="c"></span></li><li><span class="n">08</span><span>Error spotting and improvement</span><span class="dots"></span><span class="c"></span></li><li><span class="n">08</span><span>Rearrange sentence parts</span><span class="dots"></span><span class="c"></span></li><li><span class="n">04</span><span>Rearrange a paragraph</span><span class="dots"></span><span class="c"></span></li><li><span class="n">10</span><span>Comprehension, two passages</span><span class="dots"></span><span class="c"></span></li></ol>
+<p class="src" style="margin-top:14px">The 64 blanks: vocabulary 15, prepositions 12, tenses 10, agreement 8, adverbs and degree 6, articles 6, verb forms 4, linking words 3.</p>
+</div>
+</div>
+</section>
+
+<!-- TEST -->
+<section class="screen" id="s-test" hidden>
+<div class="top">
+<span class="mode" id="t-mode">Exam mode</span>
+<span class="clock" id="t-clock">60:00</span>
+<span class="sp"></span>
+<span class="cnt" id="t-cnt">0 / 100 answered</span>
+<button class="btn sm pri" id="b-submit">Submit test</button>
+</div>
+<div class="qwrap">
+<div>
+<div class="qmeta" id="q-meta"></div>
+<div class="pass" id="q-pass" hidden></div>
+<div class="qtext" id="q-text"></div>
+<div class="qfig" id="q-fig" hidden></div>
+<ol class="opts" id="q-opts"></ol>
+<div id="q-expl"></div>
+<div class="nav">
+<button class="btn sm" id="b-prev">← Previous</button>
+<button class="btn sm" id="b-clear">Clear answer</button>
+<button class="btn sm" id="b-show" hidden>Show answer</button>
+<button class="btn sm" id="b-mark">Mark for review</button>
+<span class="sp"></span>
+<button class="btn sm pri" id="b-next">Next →</button>
+</div>
+</div>
+<aside class="pal">
+<h3>All questions</h3>
+<div class="grid" id="grid"></div>
+<p class="key">Blue = answered · yellow line = marked for review · outlined = current question.</p>
+</aside>
+</div>
+<div class="cf" id="cf" hidden role="dialog" aria-modal="true" aria-labelledby="cf-h"><div class="box"><h3 id="cf-h">Submit test</h3><p id="cf-msg"></p><div class="btns"><button class="btn pri" id="cf-yes">Submit now</button><button class="btn" id="cf-no">Keep going</button></div></div></div>
+</section>
+
+<!-- RESULT -->
+<section class="screen" id="s-result" hidden>
+<div class="sectrule" style="margin-top:28px"><span class="eyebrow">Result</span><span class="line"></span><span class="eyebrow" id="r-mode"></span></div>
+<h2 style="font-size:clamp(1.7rem,3vw,2.3rem)">Your score.</h2>
+<div class="big4" id="r-big"></div>
+<p class="prose" id="r-note" style="margin-top:16px"></p>
+<div class="send">
+<h3>Send your answers to Claude</h3>
+<p>Copy this report and paste it into the chat. It lists every wrong and skipped question with your choice and the right answer, so the next mock can bring those back.</p>
+<div class="btns"><button class="btn pri" id="b-copy">Copy answers</button><span class="cmsg" id="copy-msg" aria-live="polite"></span></div>
+<textarea id="r-copy" readonly rows="9" aria-label="Answer report"></textarea>
+</div>
+<div class="sec" id="r-sec"></div>
+<div class="filters" role="toolbar" aria-label="Review filter">
+<button class="btn sm" data-f="all" aria-pressed="true">All</button>
+<button class="btn sm" data-f="w" aria-pressed="false">Wrong</button>
+<button class="btn sm" data-f="s" aria-pressed="false">Skipped</button>
+<button class="btn sm" data-f="r" aria-pressed="false">Right</button>
+</div>
+<div class="rv" id="r-list"></div>
+<div class="btns"><button class="btn" id="b-again">Start again</button></div>
+</section>
+
+<footer>OPSC ASO 2027 · ASO English Mock 17 · built 27 Dec 2026 from the official syllabus and the 2015, 2018, 2021 and 2025 papers.</footer>
+</div>
+<a class="totop" href="#">Top ↑</a>
+<script>
+var Q = [{"s": "Vocabulary", "d": "Fill in the blank", "q": "The ____ of drinking water forced the villagers to walk five kilometres every day.", "o": ["supply", "purity", "abundance", "scarcity"], "a": 3, "e": "Scarcity = shortage. People walk far for water only when there is too little of it nearby. Abundance is the opposite: more than enough."}, {"s": "Subject–verb agreement", "d": "Fill in the blank", "q": "More than half of the students ____ absent yesterday because of the rain.", "o": ["has been", "was", "were", "is"], "a": 2, "e": "With half, most, some or a fraction, look at the noun after 'of'. Students is plural, so 'were'. Half of the milk was … Same family in past papers: 2021 Q91; 2015 Q32."}, {"s": "Connectors & inversion", "d": "Fill in the blank", "q": "____ his old age, the farmer still works in the field all day.", "o": ["Despite", "Because", "Although", "However"], "a": 0, "e": "Despite is followed by a noun (his old age). Although is followed by a clause: although he is old. Same family in past papers: 2025 Q22, Q33, Q52; 2021 Q26; 2018 Q6; 2015 Q46, Q47, Q48 and 2 more."}, {"s": "Adverb", "d": "Fill in the blank", "q": "These mangoes taste so ____ that I have bought two more kilos.", "o": ["sweeten", "sweet", "sweetness", "sweetly"], "a": 1, "e": "After taste, smell, look, feel, sound and seem, use an adjective, because it describes the mangoes and not the action. Same family in past papers: 2025 Q12, Q19, Q41 and 3 more; 2015 Q30."}, {"s": "Articles", "d": "Fill in the blank", "q": "She is ____ only doctor in the whole village.", "o": ["a", "an", "the", "no article"], "a": 2, "e": "When 'only' means there is just one, use 'the': the only doctor, the first, the last, the best. 'An' is the trap, because 'only' starts with a vowel sound. Same family in past papers: 2025 Q24; 2021 Q63, Q65, Q68; 2015 Q52, Q55."}, {"s": "Adverb", "d": "Fill in the blank", "q": "Of the two brothers, Rohan is the ____.", "o": ["taller", "tall", "tallest", "most tall"], "a": 0, "e": "For two people or things use the comparative: the taller of the two. The superlative is for three or more. Same family in past papers: 2025 Q4, Q32, Q61; 2018 Q27; 2015 Q29."}, {"s": "Vocabulary", "d": "Fill in the blank", "q": "His ____ explanation left the students more confused than before.", "o": ["lucid", "simple", "vague", "precise"], "a": 2, "e": "Vague = not clear. The clue is 'more confused'. Lucid, precise and simple explanations all help people to understand."}, {"s": "Preposition", "d": "Fill in the blank", "q": "The train passed ____ a long tunnel before it reached the station.", "o": ["along", "over", "through", "across"], "a": 2, "e": "Through = in at one end and out at the other. Across = from one side to the other of something open, like a road or a river. Same family in past papers: 2021 Q25, Q38; 2018 Q39, Q62; 2015 Q25."}, {"s": "Tenses", "d": "Fill in the blank", "q": "If you ____ me about your problem earlier, I would have helped you.", "o": ["had told", "told", "have told", "would tell"], "a": 0, "e": "'Would have helped' in one part needs 'had + past participle' in the 'if' part (third conditional). 'Would' never comes in the 'if' part here. Same family in past papers: 2025 Q13; 2015 Q12."}, {"s": "Subject–verb agreement", "d": "Fill in the blank", "q": "Twenty years ____ a long time to wait for justice.", "o": ["is", "are", "have been", "were"], "a": 0, "e": "A length of time, a distance or a sum of money is taken as one amount, so it is singular. 2021 Q88 (measles is) tested the same idea: plural in look, singular in number. Time, distance and money are the likely next form."}, {"s": "Articles", "d": "Fill in the blank", "q": "The cashier was sent to ____ prison for stealing government money.", "o": ["a", "an", "the", "no article"], "a": 3, "e": "Prison, hospital, school, college, court and bed take no article when used for their main purpose. He went there as a prisoner. A visitor goes to the prison. Same family in past papers: 2021 Q66, Q70, Q71."}, {"s": "Verb", "d": "Fill in the blank", "q": "She is not used to ____ in such a cold place.", "o": ["lived", "have lived", "live", "living"], "a": 3, "e": "Be used to = be accustomed to, and it takes -ing. Do not mix it with 'used to live' (a past habit). Same family in past papers: 2025 Q6, Q48; 2021 Q6, Q23, Q35 and 3 more; 2018 Q36, Q44, Q45."}, {"s": "Vocabulary", "d": "Fill in the blank", "q": "The report was so ____ that the officer did not need to ask for any further details.", "o": ["incomplete", "sketchy", "brief", "comprehensive"], "a": 3, "e": "Comprehensive = covering everything. A sketchy, brief or incomplete report would make the officer ask for more."}, {"s": "Subject–verb agreement", "d": "Fill in the blank", "q": "None of us ____ to change the schedule unless some of you ____ it inconvenient for some reason.", "o": ["want, finds", "want, found", "wants, find", "wanted, find"], "a": 2, "e": "In formal English 'none of us' takes a singular verb (wants), and 'some of you' is plural (find). This is an exact past question (2018 Q91). 2018 Q52 and 2025 Q39 and Q65 are the same family."}, {"s": "Verb", "d": "Fill in the blank", "q": "The sky is perfectly clear today, so you ____ carry an umbrella.", "o": ["can't", "mustn't", "couldn't", "needn't"], "a": 3, "e": "Needn't = it is not necessary. Mustn't = it is forbidden, and nobody forbids an umbrella. 2015 Q2 asked about 'need' as a modal; 2021 Q2 (mustn't walk on grass) and Q29 (shouldn't go out without an umbrella) are the same family."}, {"s": "Subject–verb agreement", "d": "Fill in the blank", "q": "The teacher rather than the students ____ to be congratulated.", "o": ["were", "are", "is", "have"], "a": 2, "e": "With rather than, as well as, along with and together with, the verb follows the first subject: the teacher is. This is an exact past question (2015 Q34). 2021 Q86 and 2025 Q9 tested the same rule."}, {"s": "Preposition", "d": "Fill in the blank", "q": "My grandfather prefers reading the newspaper ____ watching television.", "o": ["than", "from", "to", "for"], "a": 2, "e": "Prefer one thing to another, never 'than'. Senior, junior, superior and inferior take 'to' in the same way. 2021 Q36 (senior to me) tested the same trap: 'to', not 'than'."}, {"s": "Subject–verb agreement", "d": "Fill in the blank", "q": "Not only the children but also their mother ____ ill since Monday.", "o": ["have been", "were", "are", "has been"], "a": 3, "e": "With not only … but also, neither … nor and either … or, the verb follows the nearer subject: their mother has been. The nearer-subject rule was asked in 2025 Q65 (neither … nor). 'Not only … but also' is the likely next form."}, {"s": "Vocabulary", "d": "Fill in the blank", "q": "The leaders of the two countries will ____ talks in New Delhi next week.", "o": ["make", "say", "do", "hold"], "a": 3, "e": "Fixed pair: hold talks, hold a meeting, hold an election. We do not say 'do talks' or 'make talks'. Same family in past papers: 2018 Q19, Q40, Q41 and 2 more."}, {"s": "Tenses", "d": "Fill in the blank", "q": "The Supreme Court ____ its verdict in that case in 2019.", "o": ["delivered", "had delivered", "delivers", "has delivered"], "a": 0, "e": "A finished past date (in 2019) takes the simple past. The present perfect never goes with a finished date. Same family in past papers: 2025 Q63; 2018 Q63, Q73."}, {"s": "Verb", "d": "Fill in the blank", "q": "The stolen jewellery ____ by the police yesterday.", "o": ["is recovered", "has been recovered", "was recovered", "recovered"], "a": 2, "e": "The jewellery did not act; the police did, so the verb is passive. 'Yesterday' needs the simple past: was recovered. Same family in past papers: 2021 Q1, Q30, Q33; 2018 Q8, Q50."}, {"s": "Tenses", "d": "Fill in the blank", "q": "The Chief Minister ____ the flood-hit villages at the moment.", "o": ["visited", "visits", "was visiting", "is visiting"], "a": 3, "e": "'At the moment' = right now, so use the present continuous. Same family in past papers: 2021 Q75; 2015 Q8."}, {"s": "Subject–verb agreement", "d": "Fill in the blank", "q": "The use of mobile phones ____ been banned in the examination hall.", "o": ["were", "are", "have", "has"], "a": 3, "e": "Find the real subject: 'the use', singular. 'Phones' only stands near the verb to mislead you. Same family in past papers: 2025 Q35, Q53; 2021 Q89; 2015 Q35."}, {"s": "Preposition", "d": "Fill in the blank", "q": "He waited at the station ____ midnight, but nobody came.", "o": ["since", "by", "in", "until"], "a": 3, "e": "Until = up to that point, for an action that goes on (waiting). By midnight = not later than midnight, for an action that is done once. Same family in past papers: 2021 Q60, Q62; 2018 Q37."}, {"s": "Adverb", "d": "Fill in the blank", "q": "Scarcely had the doctor left the ward ____ the patient fainted again.", "o": ["that", "when", "than", "then"], "a": 1, "e": "Scarcely … when, hardly … when, but no sooner … than. Same family in past papers: 2025 Q8, Q11, Q21 and 1 more."}, {"s": "Connectors & inversion", "d": "Fill in the blank", "q": "The main road was under water. ____, all the schools were closed for two days.", "o": ["However", "Moreover", "Otherwise", "Consequently"], "a": 3, "e": "Consequently = as a result. However shows a contrast, moreover adds a point, and otherwise means 'if not'. Same family in past papers: 2025 Q22, Q33, Q52; 2021 Q26; 2018 Q6; 2015 Q46, Q47, Q48 and 2 more."}, {"s": "Preposition", "d": "Fill in the blank", "q": "Choose the matching prepositions to complete the phrases:\n(I) Capable ___ hard work\n(II) Addicted ___ drugs\n(III) Familiar ___ the rules\n(IV) Rely ___ his word\n(V) Refrain ___ smoking\nPrepositions: (i) on (ii) of (iii) from (iv) to (v) with", "o": ["I-v, II-iv, III-ii, IV-iii, V-i", "I-ii, II-iv, III-v, IV-i, V-iii", "I-ii, II-v, III-iv, IV-i, V-iii", "I-iv, II-ii, III-v, IV-iii, V-i"], "a": 1, "e": "Capable of, addicted to, familiar with, rely on, refrain from. Start with the one you are surest of and cut the options. Same family in past papers: 2021 Q9; 2018 Q87."}, {"s": "Vocabulary", "d": "Fill in the blank", "q": "Despite repeated failures, the young scientist remained ____ and finally completed her experiment.", "o": ["disheartened", "resolute", "hesitant", "hopeless"], "a": 1, "e": "Resolute = firm and determined. 'Despite' tells you that the failures did not weaken her. The other three show loss of courage."}, {"s": "Subject–verb agreement", "d": "Fill in the blank", "q": "Every one of these old letters ____ a story of its own.", "o": ["are telling", "tell", "tells", "have told"], "a": 2, "e": "Every one of, each of and one of take a singular verb, although the noun after 'of' is plural. Same family in past papers: 2025 Q55; 2021 Q24."}, {"s": "Preposition", "d": "Fill in the blank", "q": "The scheme was started with a view ____ helping small farmers.", "o": ["to", "of", "in", "for"], "a": 0, "e": "Fixed phrase: with a view to + -ing = with the aim of. Same family in past papers: 2021 Q5, Q55; 2015 Q23."}, {"s": "Adverb", "d": "Fill in the blank", "q": "The auditor checked the accounts ____ and found a small mistake.", "o": ["carefully", "care", "careless", "careful"], "a": 0, "e": "An adverb tells how he checked. Careful and careless are adjectives, and care is a noun. Same family in past papers: 2025 Q12, Q19, Q41 and 3 more; 2015 Q30."}, {"s": "Vocabulary", "d": "Fill in the blank", "q": "The bamboo bridge is only a ____ arrangement; a concrete one will be built next year.", "o": ["perfect", "temporary", "lasting", "permanent"], "a": 1, "e": "Temporary = for a short time. The clue is that a concrete bridge will replace it next year."}, {"s": "Tenses", "d": "Fill in the blank", "q": "My grandmother ____ this medicine for ten years, and she still takes it every night.", "o": ["takes", "has been taking", "was taking", "is taking"], "a": 1, "e": "'For ten years' and still going on: present perfect continuous. 'Is taking' cannot show how long. Same family in past papers: 2021 Q11; 2018 Q3, Q14, Q34 and 1 more."}, {"s": "Preposition", "d": "Fill in the blank", "q": "The engineers ____ a safety test before the bridge was opened to the public.", "o": ["carried out", "carried off", "carried away", "carried on"], "a": 0, "e": "Carry out = do or complete a task. Carry on = continue, and it does not fit a test done once before the opening. Same family in past papers: 2025 Q18, Q54, Q60; 2021 Q34; 2018 Q25, Q55; 2015 Q61, Q62, Q63 and 2 more."}, {"s": "Vocabulary", "d": "Fill in the blank", "q": "The parents expressed their deep ____ to the doctors who had saved their son's life.", "o": ["contempt", "gratitude", "resentment", "anxiety"], "a": 1, "e": "Gratitude = thankfulness. Resentment = anger at unfair treatment. Contempt = no respect at all."}, {"s": "Preposition", "d": "Fill in the blank", "q": "He congratulated me ____ my success, but he was jealous ____ my promotion and never spoke ____ it again.", "o": ["at, from, about", "for, with, on", "on, with, for", "on, of, about"], "a": 3, "e": "Congratulate someone on something, jealous of something, speak about something. Same family in past papers: 2021 Q7; 2018 Q48, Q78, Q86."}, {"s": "Tenses", "d": "Fill in the blank", "q": "The price of onions ____ twice since last month.", "o": ["rises", "rose", "had risen", "has risen"], "a": 3, "e": "'Since' plus a starting point, with a result up to now: present perfect. Rise, rose, risen. Same family in past papers: 2025 Q23; 2021 Q74; 2018 Q15, Q61."}, {"s": "Subject–verb agreement", "d": "Fill in the blank", "q": "The number of women in the police force ____ still very small.", "o": ["have", "are", "is", "were"], "a": 2, "e": "'The number of' is one figure, so it is singular. 'A number of' = many, so it is plural. Same family in past papers: 2025 Q20."}, {"s": "Adverb", "d": "Fill in the blank", "q": "Never before ____ our district seen such heavy rain in December.", "o": ["did", "is", "have", "has"], "a": 3, "e": "When never, seldom, hardly or little opens the sentence, the helping verb comes before the subject. 'Seen' needs has or have, and 'our district' is singular. Same family in past papers: 2025 Q8, Q11, Q21 and 1 more."}, {"s": "Tenses", "d": "Fill in the blank", "q": "My little sister wishes she ____ fly like a bird.", "o": ["could", "may", "will", "can"], "a": 0, "e": "'Wish' takes a past form for something that is not real now: could, not can. In the same way: I wish I knew, I wish I were. Same family in past papers: 2025 Q1, Q38; 2018 Q54, Q74; 2015 Q11, Q14."}, {"s": "Vocabulary", "d": "Fill in the blank", "q": "The two accounts of the accident were so ____ that the police could not decide whom to believe.", "o": ["consistent", "contradictory", "similar", "identical"], "a": 1, "e": "Contradictory = saying opposite things. If the two accounts agreed (identical, similar, consistent), there would be no doubt."}, {"s": "Preposition", "d": "Fill in the blank", "q": "Cholera ____ in the area soon after the flood.", "o": ["broke out", "broke off", "broke down", "broke into"], "a": 0, "e": "Break out = begin suddenly (disease, fire, war). Break down = stop working. Break into = enter by force. Break off = end suddenly. Same family in past papers: 2025 Q18, Q54, Q60; 2021 Q34; 2018 Q25, Q55; 2015 Q61, Q62, Q63 and 2 more."}, {"s": "Vocabulary", "d": "Fill in the blank", "q": "When asked about the missing files, the clerk gave an ____ answer and quickly changed the subject.", "o": ["evasive", "honest", "elaborate", "accurate"], "a": 0, "e": "Evasive = avoiding a direct answer. The clue is 'quickly changed the subject'. Elaborate = full of detail."}, {"s": "Preposition", "d": "Fill in the blank", "q": "The new traffic rules have resulted ____ a sharp fall in road accidents.", "o": ["with", "to", "in", "from"], "a": 2, "e": "Result in = cause. Result from = be caused by. The rules caused the fall, so 'in'. Same family in past papers: 2025 Q14, Q42, Q64; 2021 Q57, Q58, Q59; 2015 Q16, Q17, Q18 and 3 more."}, {"s": "Vocabulary", "d": "Fill in the blank", "q": "The new manager is so ____ that he never listens to the advice of his juniors.", "o": ["modest", "humble", "arrogant", "considerate"], "a": 2, "e": "Arrogant = too proud, thinking oneself better than others. Humble and modest are its opposites. Considerate = careful about others' feelings."}, {"s": "Tenses", "d": "Fill in the blank", "q": "I recognised him at once because I ____ him before.", "o": ["had met", "meet", "will meet", "have met"], "a": 0, "e": "The meeting happened before 'recognised', which is already past, so it goes one step further back: had met. Same family in past papers: 2025 Q10, Q27; 2021 Q32, Q73; 2018 Q99; 2015 Q10."}, {"s": "Articles", "d": "Fill in the blank", "q": "My cousin is ____ M.Sc. student at Utkal University.", "o": ["a", "an", "the", "no article"], "a": 1, "e": "Go by the sound, not the letter. M is said as 'em', which starts with a vowel sound. In the same way: an MLA, an MP, an SI, but a UPSC officer. Same family in past papers: 2025 Q31, Q57; 2021 Q64, Q67, Q69 and 1 more; 2018 Q94; 2015 Q51, Q54."}, {"s": "Vocabulary", "d": "Fill in the blank", "q": "The evidence against the accused was so ____ that the court set him free.", "o": ["flimsy", "convincing", "overwhelming", "solid"], "a": 0, "e": "Flimsy = weak and easy to reject. With convincing, solid or overwhelming (very strong) evidence, the court would have punished him."}, {"s": "Connectors & inversion", "d": "Fill in the blank", "q": "You cannot enter the examination hall ____ you show your admit card.", "o": ["if", "whereas", "because", "unless"], "a": 3, "e": "Unless = if … not: you cannot enter if you do not show your card. Same family in past papers: 2025 Q22, Q33, Q52; 2021 Q26; 2018 Q6; 2015 Q46, Q47, Q48 and 2 more."}, {"s": "Tenses", "d": "Fill in the blank", "q": "He talks as if he ____ the owner of the company, though he is only a clerk.", "o": ["is", "were", "has been", "will be"], "a": 1, "e": "'As if' for something untrue takes 'were' with every subject, as in 'if I were you'. He is a clerk, so he is not the owner. Same family in past papers: 2025 Q1, Q38; 2018 Q54, Q74; 2015 Q11, Q14."}, {"s": "Vocabulary", "d": "Fill in the blank", "q": "The Collector ____ the villagers that relief would reach them by evening.", "o": ["insured", "secured", "ensured", "assured"], "a": 3, "e": "Assure a person = promise, to remove doubt. Ensure a thing = make certain that it happens (no person after it). Insure = cover by insurance. 2021 Q49 (consent / consensus) tested look-alike words in the same way."}, {"s": "Adverb", "d": "Fill in the blank", "q": "He has worked ____ all his life, so he deserves this award.", "o": ["hard", "harden", "hardly", "hardness"], "a": 0, "e": "Hard is both adjective and adverb: work hard. Hardly = almost not, which gives the opposite meaning. Same family in past papers: 2018 Q29."}, {"s": "Preposition", "d": "Fill in the blank", "q": "The company ____ his application because he had no experience.", "o": ["turned over", "turned up", "turned down", "turned into"], "a": 2, "e": "Turn down = refuse. Turn up = arrive. Turn into = become. Turn over = move to the other side. Same family in past papers: 2025 Q18, Q54, Q60; 2021 Q34; 2018 Q25, Q55; 2015 Q61, Q62, Q63 and 2 more."}, {"s": "Vocabulary", "d": "Fill in the blank", "q": "The new flyover is expected to ____ the traffic problem, which had become unbearable in the city.", "o": ["prolong", "intensify", "alleviate", "aggravate"], "a": 2, "e": "Alleviate = make a problem less severe. Aggravate and intensify = make it worse, and aggravate is the trap because it looks similar. Prolong = make it last longer."}, {"s": "Verb", "d": "Fill in the blank", "q": "The teacher did not let us ____ our phones in the class.", "o": ["to use", "using", "used", "use"], "a": 3, "e": "Let and make + person + base form, without 'to'. Allow takes 'to': did not allow us to use. Asked as 2018 Q53 (let their students leave) and 2015 Q5 (made him go)."}, {"s": "Articles", "d": "Fill in the blank", "q": "Only ____ cynic would argue with ____ statement that most people learn their native language with ____ fair degree of success.", "o": ["the, a, a", "a, the, the", "the, the, a", "a, the, a"], "a": 3, "e": "A cynic = any cynic. The statement = the one explained by 'that …'. A fair degree = fixed phrase. This is an exact past question (2018 Q94)."}, {"s": "Tenses", "d": "Fill in the blank", "q": "I shall send the file to you as soon as the Secretary ____ it.", "o": ["will sign", "signs", "would sign", "signed"], "a": 1, "e": "After when, till, until, before and as soon as, a future action takes the simple present, not 'will'. Same family in past papers: 2015 Q7, Q13."}, {"s": "Preposition", "d": "Fill in the blank", "q": "Odisha is rich ____ minerals such as iron ore and bauxite.", "o": ["of", "by", "in", "from"], "a": 2, "e": "Rich in, poor in, deficient in: all three take 'in'. Same family in past papers: 2021 Q53, Q54, Q56 and 1 more; 2018 Q5, Q28; 2015 Q19, Q20."}, {"s": "Tenses", "d": "Fill in the blank", "q": "The thieves ____ with the cash before the police arrived.", "o": ["had escaped", "will escape", "escape", "have escaped"], "a": 0, "e": "Two past actions: the escape came first, so it takes the past perfect (had + past participle). The later one (arrived) stays in the simple past. Same family in past papers: 2025 Q10, Q27; 2021 Q32, Q73; 2018 Q99; 2015 Q10."}, {"s": "Articles", "d": "Fill in the blank", "q": "There is only ____ milk left in the jug, so please buy a packet.", "o": ["few", "many", "a few", "a little"], "a": 3, "e": "Milk is uncountable, so 'a little'. Few, a few and many go with things you can count. Same family in past papers: 2018 Q16, Q38, Q51 and 1 more; 2015 Q53."}, {"s": "Vocabulary", "d": "Fill in the blank", "q": "The old couple were so ____ that no traveller ever left their house without a meal.", "o": ["hospitable", "hostile", "suspicious", "miserly"], "a": 0, "e": "Hospitable = friendly and generous to guests. Hostile = unfriendly. Miserly = unwilling to spend or give."}, {"s": "Preposition", "d": "Fill in the blank", "q": "The rebels finally surrendered ____ the police last night.", "o": ["for", "with", "to", "at"], "a": 2, "e": "Surrender to, yield to, concede to, submit to: all take 'to' for the side that wins. Same family in past papers: 2025 Q14, Q42, Q64; 2021 Q57, Q58, Q59; 2015 Q16, Q17, Q18 and 3 more."}, {"s": "Articles", "d": "Fill in the blank", "q": "The Collector made ____ useful suggestion at the meeting.", "o": ["a", "an", "the", "no article"], "a": 0, "e": "Useful starts with a 'yoo' sound, which is a consonant sound: a useful suggestion, a university, a European. Same family in past papers: 2025 Q31, Q57; 2021 Q64, Q67, Q69 and 1 more; 2018 Q94; 2015 Q51, Q54."}, {"s": "Vocabulary", "d": "Fill in the blank", "q": "The jury praised the young artist for the ____ of her work.", "o": ["originality", "original", "originally", "originate"], "a": 0, "e": "After 'the' and before 'of' we need a noun, and originality is the noun. Original is an adjective, originally is an adverb, originate is a verb. Same family in past papers: 2018 Q13, Q20, Q31 and 4 more; 2015 Q97, Q98, Q99 and 1 more."}, {"s": "Synonyms", "d": "Word meaning", "q": "What is the synonym of REMORSE?", "o": ["Regret", "Pride", "Anger", "Relief"], "a": 0, "e": "Remorse = deep regret for something wrong that you did. Remorse was the answer to 2025 Q45. A word the examiner likes can return as a direct question."}, {"s": "Synonyms", "d": "Word meaning", "q": "The minister's visit has been (deferred) till next month. The word in bracket means:", "o": ["Confirmed", "Postponed", "Shortened", "Cancelled"], "a": 1, "e": "Defer = move to a later time. Cancelled is the trap: the visit will still take place, only later."}, {"s": "Synonyms", "d": "Word meaning", "q": "Find the two words that are most nearly the same or opposite in meaning:\n(I) Lethargy (II) Courage (III) Sluggishness (IV) Honesty", "o": ["(I)–(II)", "(II)–(IV)", "(I)–(III)", "(III)–(IV)"], "a": 2, "e": "Lethargy = sluggishness: lack of energy. Courage and honesty are both good qualities, but they do not mean the same."}, {"s": "Antonyms", "d": "Word meaning", "q": "Choose the word most opposite in meaning to DISCORD:", "o": ["Conflict", "Noise", "Harmony", "Anger"], "a": 2, "e": "Discord = disagreement, lack of peace between people. Harmony is its opposite. Conflict is a synonym."}, {"s": "Antonyms", "d": "Word meaning", "q": "Choose the word most opposite in meaning to MEDIOCRE:", "o": ["Average", "Outstanding", "Ordinary", "Medium"], "a": 1, "e": "Mediocre = only average, not very good. Outstanding = much better than others. Mediocre was the answer to 2025 Q46. A word the examiner likes can return as a direct question."}, {"s": "Antonyms", "d": "Word meaning", "q": "Choose the word most opposite in meaning to APATHY:", "o": ["Enthusiasm", "Laziness", "Indifference", "Sorrow"], "a": 0, "e": "Apathy = lack of interest or concern. It was in the 2018 passage and in the options of 2025 Q45. Indifference is its synonym."}, {"s": "Error spotting", "d": "Incorrect segment", "q": "Identify the incorrect segment in the sentence:\nHe told [me] that there [was] many reasons [for] his [sudden] decision.", "o": ["me", "was", "for", "sudden"], "a": 1, "e": "In 'there is / there are' the real subject comes after the verb. 'Many reasons' is plural, so 'there were'. Same family in past papers: 2025 Q65, Q67, Q68 and 1 more."}, {"s": "Error spotting", "d": "Incorrect segment", "q": "Identify the incorrect segment in the sentence:\nYou [will] certainly [get] a good rank [in] the examination if you [will work] hard.", "o": ["will", "get", "in", "will work"], "a": 3, "e": "In a first conditional, 'will' stays in the main part only: if you work hard, you will get a good rank. Same family in past papers: 2025 Q66, Q70; 2021 Q13; 2018 Q18; 2015 Q43."}, {"s": "Error spotting", "d": "Incorrect segment", "q": "Identify the incorrect segment in the sentence:\nYesterday the Chief Minister [has inaugurated] the new hospital [in the presence of] [a large] crowd [in] Sambalpur.", "o": ["has inaugurated", "in the presence of", "a large", "in"], "a": 0, "e": "'Yesterday' is a finished time, so the simple past: inaugurated. Same family in past papers: 2025 Q66, Q70; 2021 Q13; 2018 Q18; 2015 Q43."}, {"s": "Error spotting", "d": "Incorrect segment", "q": "Identify the incorrect segment in the sentence:\nThe officer called [his staff] on Monday [and] [discussed about] the plan [in detail].", "o": ["his staff", "and", "discussed about", "in detail"], "a": 2, "e": "Discuss takes no preposition: discuss the plan. The same goes for enter, reach, resemble, marry and order. Same family in past papers: 2021 Q36, Q37, Q40; 2015 Q38, Q40."}, {"s": "Error spotting", "d": "Incorrect segment", "q": "Identify the incorrect segment in the sentence:\n[Neither] of the two roads [leading] to the village [are] safe for heavy vehicles [during] the rains.", "o": ["Neither", "leading", "are", "during"], "a": 2, "e": "'Neither of' takes a singular verb: neither of the two roads is safe. 'Roads' only stands in between. Same family in past papers: 2025 Q65, Q67, Q68 and 1 more."}, {"s": "Error spotting", "d": "Incorrect segment", "q": "Identify the incorrect segment in the sentence:\nNo sooner [did] the bell [ring] [when] the children [ran] out of the class.", "o": ["did", "ring", "when", "ran"], "a": 2, "e": "No sooner … than. 'When' goes with hardly and scarcely. Same family in past papers: 2015 Q45."}, {"s": "Error spotting", "d": "Improve the sentence", "q": "Choose how the part in brackets can be improved:\nHe is (too weak that he cannot) walk without help.", "o": ["so weak that he can", "so weak that he cannot", "very weak that he cannot", "No improvement"], "a": 1, "e": "So … that he cannot, or too … to: too weak to walk. The two patterns must not be mixed. Same family in past papers: 2021 Q12; 2015 Q42, Q44."}, {"s": "Error spotting", "d": "Improve the sentence", "q": "Choose how the part in brackets can be improved:\nRohan is (taller than any boy) in his class.", "o": ["more taller than any boy", "taller than any other boy", "tallest than any other boy", "No improvement"], "a": 1, "e": "Rohan is one of the boys in his class, so 'any other' keeps him from being compared with himself. Same family in past papers: 2021 Q16; 2018 Q10."}, {"s": "Sentence rearrangement", "d": "Sentence parts", "q": "Rearrange the four parts marked P, Q, R and S to make a correct sentence:\n(P) at the request\n(Q) the old bridge\n(R) of the villagers\n(S) was repaired", "o": ["QPSR", "PSQR", "QRPS", "QSPR"], "a": 3, "e": "QSPR: The old bridge was repaired at the request of the villagers. 'At the request' must be followed by 'of the villagers', which tells whose request it was."}, {"s": "Sentence rearrangement", "d": "Sentence parts", "q": "Rearrange the four parts marked P, Q, R and S to make a correct sentence:\n(P) understood the point\n(Q) that the speaker made\n(R) hardly anyone\n(S) in the audience", "o": ["RSPQ", "SQPR", "PRSQ", "RQPS"], "a": 0, "e": "RSPQ: Hardly anyone in the audience understood the point that the speaker made. 'In the audience' tells who, and 'that the speaker made' must stand next to 'the point'."}, {"s": "Sentence rearrangement", "d": "Sentence parts", "q": "Rearrange the four parts marked P, Q, R and S to make a correct sentence:\n(P) her studies\n(Q) she has been working\n(R) since she completed\n(S) in this bank", "o": ["PQSR", "RQSP", "QSRP", "QPRS"], "a": 2, "e": "QSRP: She has been working in this bank since she completed her studies. 'Completed' needs an object, so 'her studies' must come right after it."}, {"s": "Sentence rearrangement", "d": "Sentence parts", "q": "Rearrange the four parts marked P, Q, R and S to make a correct sentence:\n(P) their homes\n(Q) were forced to leave\n(R) because of the flood\n(S) the villagers", "o": ["SRPQ", "SQPR", "PQSR", "RQSP"], "a": 1, "e": "SQPR: The villagers were forced to leave their homes because of the flood. Who? What happened? What did they leave? Why? Homes cannot be forced to leave the villagers."}, {"s": "Sentence rearrangement", "d": "Sentence parts", "q": "Rearrange the four parts marked P, Q, R and S to make a correct sentence:\n(P) from the market\n(Q) when I returned\n(R) I was surprised\n(S) to find the door open", "o": ["SPRQ", "RSQP", "RPQS", "QSRP"], "a": 1, "e": "RSQP: I was surprised to find the door open when I returned from the market. Surprised to find something. 'Returned' must be followed by 'from the market'."}, {"s": "Sentence rearrangement", "d": "Sentence parts", "q": "Rearrange the four parts marked P, Q, R and S to make a correct sentence:\n(P) but also gives\n(Q) house owners certain rights\n(R) not only protects tenants\n(S) the new law", "o": ["PSRQ", "SRPQ", "QRPS", "SPQR"], "a": 1, "e": "SRPQ: The new law not only protects tenants but also gives house owners certain rights. 'Not only' comes before 'but also', and each is followed by a verb: protects, gives."}, {"s": "Sentence rearrangement", "d": "Sentence parts", "q": "Rearrange the four parts marked P, Q, R and S to make a correct sentence:\n(P) directed the States\n(Q) to provide clean toilets\n(R) the Supreme Court\n(S) in all government schools", "o": ["RPQS", "RQSP", "QPRS", "PSRQ"], "a": 0, "e": "RPQS: The Supreme Court directed the States to provide clean toilets in all government schools. Direct someone to do something. 'In all government schools' tells where the toilets should be."}, {"s": "Sentence rearrangement", "d": "Sentence parts", "q": "Rearrange the four parts marked P, Q, R and S to make a correct sentence:\n(P) railway networks in the world\n(Q) the Indian Railways,\n(R) which runs thousands of trains a day,\n(S) is one of the largest", "o": ["SPQR", "QSPR", "QRSP", "RQSP"], "a": 2, "e": "QRSP: The Indian Railways, which runs thousands of trains a day, is one of the largest railway networks in the world. 'Which runs …' must stand right after the Railways, and 'one of the largest' needs a plural noun: networks. This is the 2021 style."}, {"s": "Sentence rearrangement", "d": "Paragraph", "q": "Rearrange the sentences marked P, Q, R and S to make a meaningful paragraph:\n(P) As a result, children can now study after sunset.\n(Q) Many villages in the district had no regular supply of electricity.\n(R) Shopkeepers, too, keep their shops open till late in the evening.\n(S) Last year, the government set up small solar plants in these villages.", "o": ["SQPR", "RQSP", "QPSR", "QSPR"], "a": 3, "e": "QSPR: Many villages in the district had no regular supply of electricity. Last year, the government set up small solar plants in these villages. As a result, children can now study after sunset. Shopkeepers, too, keep their shops open till late in the evening. Problem, action, result, second result. 'These villages' points back to the first sentence, and 'too' adds to the children's gain."}, {"s": "Sentence rearrangement", "d": "Paragraph", "q": "Rearrange the sentences marked P, Q, R and S to make a meaningful paragraph:\n(P) To reverse this trend, the government is encouraging them to store rainwater.\n(Q) Every year, they dig deeper wells to draw more of it.\n(R) Farmers in this region depend on groundwater to irrigate their fields.\n(S) As a result, the water table has fallen sharply.", "o": ["SPRQ", "QSRP", "RSQP", "RQSP"], "a": 3, "e": "RQSP: Farmers in this region depend on groundwater to irrigate their fields. Every year, they dig deeper wells to draw more of it. As a result, the water table has fallen sharply. To reverse this trend, the government is encouraging them to store rainwater. 'They' and 'it' need the first sentence before them. The fall is the result of the digging, and 'this trend' points to the fall."}, {"s": "Sentence rearrangement", "d": "Paragraph", "q": "Rearrange the sentences marked P, Q, R and S to make a meaningful paragraph:\n(P) Buyers can compare prices and order goods from home.\n(Q) To protect such buyers, the government has made the rules stricter.\n(R) However, many of them complain of damaged or fake products.\n(S) Online shopping has become popular even in small towns.", "o": ["RSPQ", "SPRQ", "SRPQ", "PQRS"], "a": 1, "e": "SPRQ: Online shopping has become popular even in small towns. Buyers can compare prices and order goods from home. However, many of them complain of damaged or fake products. To protect such buyers, the government has made the rules stricter. 'Many of them' means the buyers, 'However' brings the problem, and 'such buyers' are those who complained."}, {"s": "Sentence rearrangement", "d": "Paragraph", "q": "Rearrange the sentences marked P, Q, R and S to make a meaningful paragraph:\n(P) Bees move from flower to flower in search of nectar.\n(Q) Without it, many of our food crops would fail.\n(R) While doing so, they carry pollen from one plant to another.\n(S) This process, called pollination, helps plants to produce fruits and seeds.", "o": ["PRSQ", "PSRQ", "SQPR", "RSPQ"], "a": 0, "e": "PRSQ: Bees move from flower to flower in search of nectar. While doing so, they carry pollen from one plant to another. This process, called pollination, helps plants to produce fruits and seeds. Without it, many of our food crops would fail. 'Doing so' = moving from flower to flower. 'This process' = carrying pollen. 'It' = pollination."}, {"s": "Comprehension", "d": "Comprehension", "q": "Which advantage of social media is mentioned in the passage?", "o": ["Readers get the opinions of every side on an issue.", "Warnings about storms and floods spread quickly.", "Newspapers can now be printed at a lower cost.", "News reports are always checked before they are shared."], "a": 1, "e": "Stated in the fourth sentence. The passage says that rumours are shared before anyone checks them and that some platforms show only one side, so two of the other options are false. It says nothing about printing costs.", "p": "Social media has changed the way people receive news. Earlier, readers waited for the morning newspaper; today, reports, pictures and videos reach their phones within minutes of an event. This speed has clear advantages. Warnings about storms and floods spread quickly, and ordinary citizens can report problems that large newspapers overlook. However, the same speed makes it easy for false stories to travel. A rumour is often shared thousands of times before anyone checks whether it is true, and a later correction rarely reaches the same audience. Some platforms also show users only the opinions they already agree with, which narrows their understanding of an issue. Overall, social media is a powerful source of information, but its users must learn to verify what they read before they pass it on."}, {"s": "Comprehension", "d": "Comprehension", "q": "Why does a correction often fail to undo the harm done by a rumour?", "o": ["It is usually false as well.", "It is published only in newspapers.", "It rarely reaches the same audience.", "It is written by ordinary citizens."], "a": 2, "e": "The passage: 'a later correction rarely reaches the same audience'.", "p": "Social media has changed the way people receive news. Earlier, readers waited for the morning newspaper; today, reports, pictures and videos reach their phones within minutes of an event. This speed has clear advantages. Warnings about storms and floods spread quickly, and ordinary citizens can report problems that large newspapers overlook. However, the same speed makes it easy for false stories to travel. A rumour is often shared thousands of times before anyone checks whether it is true, and a later correction rarely reaches the same audience. Some platforms also show users only the opinions they already agree with, which narrows their understanding of an issue. Overall, social media is a powerful source of information, but its users must learn to verify what they read before they pass it on."}, {"s": "Comprehension", "d": "Comprehension", "q": "How do some platforms limit their users' understanding of an issue?", "o": ["By charging money for news reports", "By delaying the news of an event", "By removing pictures and videos", "By showing only opinions the users already agree with"], "a": 3, "e": "The passage says such platforms show 'only the opinions they already agree with, which narrows their understanding'.", "p": "Social media has changed the way people receive news. Earlier, readers waited for the morning newspaper; today, reports, pictures and videos reach their phones within minutes of an event. This speed has clear advantages. Warnings about storms and floods spread quickly, and ordinary citizens can report problems that large newspapers overlook. However, the same speed makes it easy for false stories to travel. A rumour is often shared thousands of times before anyone checks whether it is true, and a later correction rarely reaches the same audience. Some platforms also show users only the opinions they already agree with, which narrows their understanding of an issue. Overall, social media is a powerful source of information, but its users must learn to verify what they read before they pass it on."}, {"s": "Comprehension", "d": "Comprehension", "q": "Which of the following is opposite in meaning to the word 'overlook' as used in the passage?", "o": ["Notice", "Forget", "Neglect", "Ignore"], "a": 0, "e": "Overlook = fail to notice. The opposite is notice. Ignore and neglect are near synonyms. 2021 Q94 asked an opposite from the passage in the same way.", "p": "Social media has changed the way people receive news. Earlier, readers waited for the morning newspaper; today, reports, pictures and videos reach their phones within minutes of an event. This speed has clear advantages. Warnings about storms and floods spread quickly, and ordinary citizens can report problems that large newspapers overlook. However, the same speed makes it easy for false stories to travel. A rumour is often shared thousands of times before anyone checks whether it is true, and a later correction rarely reaches the same audience. Some platforms also show users only the opinions they already agree with, which narrows their understanding of an issue. Overall, social media is a powerful source of information, but its users must learn to verify what they read before they pass it on."}, {"s": "Comprehension", "d": "Comprehension", "q": "Which of the following would be the most appropriate title for the passage?", "o": ["The Death of the Morning Newspaper", "Social Media and News: Benefits and Dangers", "Why Social Media Must Be Banned", "How to Report a Flood"], "a": 1, "e": "A title must cover the whole passage: the advantages and the dangers. The others take one small point, or say something the writer never says.", "p": "Social media has changed the way people receive news. Earlier, readers waited for the morning newspaper; today, reports, pictures and videos reach their phones within minutes of an event. This speed has clear advantages. Warnings about storms and floods spread quickly, and ordinary citizens can report problems that large newspapers overlook. However, the same speed makes it easy for false stories to travel. A rumour is often shared thousands of times before anyone checks whether it is true, and a later correction rarely reaches the same audience. Some platforms also show users only the opinions they already agree with, which narrows their understanding of an issue. Overall, social media is a powerful source of information, but its users must learn to verify what they read before they pass it on."}, {"s": "Comprehension", "d": "Comprehension", "q": "How do the mangroves protect the villages behind them during cyclones?", "o": ["They change the course of the rivers.", "They turn salt water into fresh water.", "Their leaves stop the rain.", "Their roots weaken the force of storm waves."], "a": 3, "e": "The passage: their roots 'hold the soil together and weaken the force of storm waves'.", "p": "The Bhitarkanika mangroves in Odisha's Kendrapara district show how nature and people depend on each other. These forests stand in salt water near the place where the Brahmani and Baitarani rivers meet the sea. Their thick, tangled roots hold the soil together and weaken the force of storm waves, so the villages behind them suffer less damage during cyclones. The mangroves also shelter young fish, on which local families depend for their living. In 1975, when fewer than a hundred saltwater crocodiles were left here, the State began a programme to save them; the count of 2026 was above 1,800. However, this success has created a new problem. Crocodiles now stray into village creeks and ponds and sometimes attack people and cattle. Conservationists therefore argue that the forest can be saved only if the villagers living beside it are made partners in its protection."}, {"s": "Comprehension", "d": "Comprehension", "q": "According to the passage, which of the following statements is NOT true?", "o": ["Young fish find shelter in the mangroves.", "Crocodiles sometimes enter village ponds.", "The number of crocodiles has fallen since 1975.", "The forests stand in salt water."], "a": 2, "e": "The number rose from fewer than a hundred in 1975 to above 1,800 in 2026. The other three are stated in the passage.", "p": "The Bhitarkanika mangroves in Odisha's Kendrapara district show how nature and people depend on each other. These forests stand in salt water near the place where the Brahmani and Baitarani rivers meet the sea. Their thick, tangled roots hold the soil together and weaken the force of storm waves, so the villages behind them suffer less damage during cyclones. The mangroves also shelter young fish, on which local families depend for their living. In 1975, when fewer than a hundred saltwater crocodiles were left here, the State began a programme to save them; the count of 2026 was above 1,800. However, this success has created a new problem. Crocodiles now stray into village creeks and ponds and sometimes attack people and cattle. Conservationists therefore argue that the forest can be saved only if the villagers living beside it are made partners in its protection."}, {"s": "Comprehension", "d": "Comprehension", "q": "What new problem has the success of the crocodile programme created?", "o": ["Crocodiles have eaten all the young fish.", "Crocodiles attack people and cattle in the villages.", "The mangrove roots have become weak.", "Fishing families have left the district."], "a": 1, "e": "The passage: crocodiles 'stray into village creeks and ponds and sometimes attack people and cattle'.", "p": "The Bhitarkanika mangroves in Odisha's Kendrapara district show how nature and people depend on each other. These forests stand in salt water near the place where the Brahmani and Baitarani rivers meet the sea. Their thick, tangled roots hold the soil together and weaken the force of storm waves, so the villages behind them suffer less damage during cyclones. The mangroves also shelter young fish, on which local families depend for their living. In 1975, when fewer than a hundred saltwater crocodiles were left here, the State began a programme to save them; the count of 2026 was above 1,800. However, this success has created a new problem. Crocodiles now stray into village creeks and ponds and sometimes attack people and cattle. Conservationists therefore argue that the forest can be saved only if the villagers living beside it are made partners in its protection."}, {"s": "Comprehension", "d": "Comprehension", "q": "The word 'stray', as used in the passage, means:", "o": ["gather", "wander", "hide", "breed"], "a": 1, "e": "Stray = move away from the proper place, wander. The crocodiles leave the forest and enter creeks and ponds near the villages.", "p": "The Bhitarkanika mangroves in Odisha's Kendrapara district show how nature and people depend on each other. These forests stand in salt water near the place where the Brahmani and Baitarani rivers meet the sea. Their thick, tangled roots hold the soil together and weaken the force of storm waves, so the villages behind them suffer less damage during cyclones. The mangroves also shelter young fish, on which local families depend for their living. In 1975, when fewer than a hundred saltwater crocodiles were left here, the State began a programme to save them; the count of 2026 was above 1,800. However, this success has created a new problem. Crocodiles now stray into village creeks and ponds and sometimes attack people and cattle. Conservationists therefore argue that the forest can be saved only if the villagers living beside it are made partners in its protection."}, {"s": "Comprehension", "d": "Comprehension", "q": "According to conservationists, the forest can be saved only if:", "o": ["the crocodiles are sent to other States", "the villagers are made partners in its protection", "the villagers are moved to another district", "fishing is stopped completely"], "a": 1, "e": "This is the last sentence of the passage.", "p": "The Bhitarkanika mangroves in Odisha's Kendrapara district show how nature and people depend on each other. These forests stand in salt water near the place where the Brahmani and Baitarani rivers meet the sea. Their thick, tangled roots hold the soil together and weaken the force of storm waves, so the villages behind them suffer less damage during cyclones. The mangroves also shelter young fish, on which local families depend for their living. In 1975, when fewer than a hundred saltwater crocodiles were left here, the State began a programme to save them; the count of 2026 was above 1,800. However, this success has created a new problem. Crocodiles now stray into village creeks and ponds and sometimes attack people and cattle. Conservationists therefore argue that the forest can be saved only if the villagers living beside it are made partners in its protection."}];
+(function(){
+  var SK="aso-english-mock-2027-17";
+
+  var $=function(id){return document.getElementById(id)};
+  var L="ABCD", N=Q.length, DUR=60*60;
+  var st=null, tick=null;
+  function save(){ try{localStorage.setItem(SK,JSON.stringify(st));}catch(e){} }
+  function load(){ try{var s=JSON.parse(localStorage.getItem(SK)||"null"); return s;}catch(e){return null;} }
+  function clearSave(){ try{localStorage.removeItem(SK);}catch(e){} }
+  function show(id){ ["s-start","s-test","s-result"].forEach(function(x){$(x).hidden=(x!==id);}); document.body.classList.toggle("testing",id==="s-test"); window.scrollTo(0,0); }
+  function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+
+  var saved=load();
+  if(saved && !saved.done){ $("b-resume").hidden=false; $("b-resume").textContent="Resume saved attempt ("+(saved.mode==="exam"?"exam":"practice")+")"; }
+
+  function start(mode){
+    st={mode:mode, ans:new Array(N).fill(-1), mark:new Array(N).fill(false), cur:0, left:DUR, done:false};
+    save(); openTest();
+  }
+  $("b-exam").onclick=function(){start("exam")};
+  $("b-prac").onclick=function(){start("practice")};
+  $("b-resume").onclick=function(){ st=load(); openTest(); };
+
+  function openTest(){
+    $("t-mode").textContent = st.mode==="exam" ? "Exam mode" : "Practice mode";
+    $("t-clock").hidden = st.mode!=="exam";
+    var g=$("grid"); g.innerHTML="";
+    for(var i=0;i<N;i++){ var b=document.createElement("button"); b.textContent=i+1; b.setAttribute("aria-label","Question "+(i+1)); (function(k){b.onclick=function(){go(k)}})(i); g.appendChild(b); }
+    show("s-test"); render();
+    if(tick) clearInterval(tick);
+    if(st.mode==="exam"){ tick=setInterval(function(){ st.left--; clock(); if(st.left%10===0) save(); if(st.left<=0){ finish(true); } },1000); clock(); }
+  }
+  function clock(){ var m=Math.floor(Math.max(st.left,0)/60), s=Math.max(st.left,0)%60; var c=$("t-clock"); c.textContent=(m<10?"0":"")+m+":"+(s<10?"0":"")+s; c.classList.toggle("low",st.left<300); }
+  function go(i){ st.cur=Math.max(0,Math.min(N-1,i)); save(); render(); var t=$("q-meta"); if(t.getBoundingClientRect().top<0) t.scrollIntoView({block:"start"}); }
+
+  function render(){
+    var i=st.cur, q=Q[i], a=st.ans[i], prac=st.mode==="practice"; st.rev=st.rev||{}; var rv=prac && !!st.rev[i], locked=prac && (a>=0 || rv);
+    var kind={stmt:"Statements",match:"Match the lists",order:"Arrange in order",not:"Find the odd one",fig:"Figure",one:""}[q.k];
+    $("q-meta").innerHTML='<span class="no">'+(i+1<10?"0":"")+(i+1)+'</span><span class="tag">'+esc(locked?q.s:q.d)+'</span>'+(kind?'<span class="tag">'+kind+'</span>':'')+(q.n?'<span class="tag news">News</span>':'')+(q.c?'<span class="tag chk">Check</span>':'');
+    $("q-text").textContent=q.q; var pz=$("q-pass"); pz.hidden=!q.p; pz.textContent=q.p||""; var fz=$("q-fig"); fz.hidden=!q.f; fz.innerHTML=q.f||"";
+    var ol=$("q-opts"); ol.innerHTML="";
+    q.o.forEach(function(o,j){
+      var li=document.createElement("li"), b=document.createElement("button");
+      b.className="opt"; b.innerHTML='<span class="l">('+L[j]+')</span><span>'+esc(o)+'</span>';
+      if(a===j) b.classList.add("sel");
+      if(locked){ b.disabled=true; if(j===q.a) b.classList.add("right"); else if(j===a) b.classList.add("wrong"); }
+      b.setAttribute("aria-pressed",String(a===j));
+      b.onclick=function(){ st.ans[i]=j; save(); render(); };
+      li.appendChild(b); ol.appendChild(li);
+    });
+    $("q-expl").innerHTML = locked ? '<div class="expl"><span class="v '+(a<0?'ok">Answer ('+L[q.a]+')':a===q.a?'ok">Right':'no">Wrong · answer ('+L[q.a]+')')+'</span><p>'+esc(q.e)+'</p></div>' : "";
+    $("b-clear").disabled = locked || a<0; $("b-show").hidden = !prac || locked;
+    $("b-mark").textContent = st.mark[i] ? "Unmark" : "Mark for review";
+    $("b-prev").disabled = i===0;
+    $("b-next").textContent = i===N-1 ? "Finish →" : "Next →";
+    var n=0; st.ans.forEach(function(x){ if(x>=0) n++; });
+    $("t-cnt").textContent=n+" / "+N+" answered";
+    var bs=$("grid").children;
+    for(var k=0;k<N;k++){ var c=bs[k]; c.className=""; var x=st.ans[k];
+      if(prac && x>=0) c.classList.add(x===Q[k].a?"r":"w"); else if(x>=0) c.classList.add("ans");
+      if(st.mark[k]) c.classList.add("mk"); if(k===i) c.classList.add("cur"); }
+  }
+  $("b-prev").onclick=function(){go(st.cur-1)};
+  $("b-next").onclick=function(){ if(st.cur===N-1) askSubmit(); else go(st.cur+1); };
+  $("b-clear").onclick=function(){ st.ans[st.cur]=-1; save(); render(); };
+  $("b-show").onclick=function(){ st.rev=st.rev||{}; st.rev[st.cur]=true; save(); render(); };
+  $("b-mark").onclick=function(){ st.mark[st.cur]=!st.mark[st.cur]; save(); render(); };
+  $("b-submit").onclick=askSubmit;
+  function askSubmit(){
+    var left=st.ans.filter(function(x){return x<0}).length, mk=st.mark.filter(Boolean).length;
+    $("cf-msg").textContent = (left ? left+" question"+(left>1?"s are":" is")+" not answered. " : "All 100 questions are answered. ")+(mk? mk+" marked for review. ":"")+"Submit the test now?";
+    $("cf").hidden=false; $("cf-yes").focus();
+  }
+  $("cf-yes").onclick=function(){ $("cf").hidden=true; finish(false); };
+  $("cf-no").onclick=function(){ $("cf").hidden=true; };
+  document.addEventListener("keydown",function(e){
+    if(e.key==="Escape" && !$("cf").hidden){ $("cf").hidden=true; return; }
+    if($("s-test").hidden || !$("cf").hidden || (e.target.closest && e.target.closest("input,textarea"))) return;
+    if(e.key==="ArrowRight") go(st.cur+1); else if(e.key==="ArrowLeft") go(st.cur-1);
+    else if("1234abcd".indexOf(e.key.toLowerCase())>=0 && e.key.length===1){ var j="1234".indexOf(e.key); if(j<0) j="abcd".indexOf(e.key.toLowerCase());
+      if(!(st.mode==="practice" && st.ans[st.cur]>=0)){ st.ans[st.cur]=j; save(); render(); } }
+  });
+
+  function finish(timeUp){
+    if(tick){clearInterval(tick); tick=null;}
+    st.done=true; st.timeUp=!!timeUp; st.at=Date.now(); save();
+    var r=0,w=0,s=0, by={};
+    Q.forEach(function(q,i){ var b=by[q.s]||(by[q.s]={r:0,w:0,s:0,t:0}); b.t++;
+      if(st.ans[i]<0){s++;b.s++;} else if(st.ans[i]===q.a){r++;b.r++;} else {w++;b.w++;} });
+    var net=r-0.25*w;
+    $("r-mode").textContent=(st.mode==="exam"?"Exam mode":"Practice mode")+(timeUp?" · time ran out":"");
+    $("r-big").innerHTML='<div><div class="b">'+net.toFixed(2)+'</div><p>net marks out of 100</p></div><div><div class="b">'+r+'</div><p>right (+'+r+')</p></div><div><div class="b">'+w+'</div><p>wrong (−'+(w*0.25).toFixed(2)+')</p></div><div><div class="b">'+s+'</div><p>skipped</p></div>';
+    var acc = (r+w) ? Math.round(100*r/(r+w)) : 0;
+    $("r-note").textContent = "You attempted "+(r+w)+" question"+((r+w)===1?"":"s")+" with "+acc+"% accuracy. "+(acc>=80?"High accuracy: you can afford to attempt more questions.":acc>=60?"Good. Each wrong answer costs a quarter mark, so attempt a question only when you can rule out two options.":"Too many wrong answers. Attempt only when you can rule out at least two options; at this accuracy, guessing costs marks.")+" Revise the topic with the lowest net score first.";
+    var order=["Vocabulary", "Tenses", "Subject–verb agreement", "Preposition", "Adverb", "Connectors & inversion", "Articles", "Verb", "Error spotting", "Synonyms", "Antonyms", "Comprehension", "Sentence rearrangement", "Parts of speech"];
+    var h='<div class="row h"><span>Topic</span><span>Qs</span><span>Right</span><span>Wrong</span><span class="hm">Net</span><span class="hm">Net %</span></div>';
+    order.forEach(function(k){ var b=by[k]; if(!b) return; var n=b.r-0.25*b.w, p=Math.max(0,Math.round(100*n/b.t));
+      h+='<div class="row"><span>'+k+'</span><span class="num">'+b.t+'</span><span class="num">'+b.r+'</span><span class="num">'+b.w+'</span><span class="num hm">'+n.toFixed(2)+'</span><span class="hm"><span class="bar2"><i style="width:'+p+'%"></i></span></span></div>'; });
+    $("r-sec").innerHTML=h;
+    $("r-copy").value=report(r,w,s,net,by,order); $("copy-msg").textContent="";
+    review("all"); show("s-result");
+  }
+  function one(i){ return String(Q[i].q).replace(/\s*\n\s*/g," / ").replace(/\s+/g," ").trim(); }
+  function report(r,w,s,net,by,order){
+    var d=new Date(st.at||Date.now()), out=[];
+    out.push("ASO ENGLISH MOCK 17 — MY ANSWERS");
+    out.push((st.mode==="exam"?"Exam mode":"Practice mode")+(st.timeUp?" (time ran out)":"")+" · "+d.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}));
+    out.push("Net "+net.toFixed(2)+" / "+N+" · Right "+r+" · Wrong "+w+" · Skipped "+s);
+    out.push("Please bring my wrong and skipped questions back in the next mock.");
+    out.push("");
+    out.push("BY TOPIC (right / wrong / skipped of total)");
+    order.forEach(function(k){ var b=by[k]; if(b) out.push("- "+k+": "+b.r+" / "+b.w+" / "+b.s+" of "+b.t); });
+    var W=[],S=[],M=[],RR=[];
+    Q.forEach(function(q,i){ var a=st.ans[i]; if(a<0) S.push(i); else if(a!==q.a) W.push(i); else { RR.push(i+1); if(st.mark[i]) M.push(i); } });
+    function line(i,withPick){ var q=Q[i], a=st.ans[i], h="Q"+(i+1)+" ["+q.s+"]";
+      if(withPick) h+=" — I chose ("+L[a]+") "+q.o[a]+"; answer ("+L[q.a]+") "+q.o[q.a];
+      else h+=" — answer ("+L[q.a]+") "+q.o[q.a];
+      return h+"\n   "+one(i); }
+    out.push(""); out.push("WRONG ("+W.length+")"); W.forEach(function(i){ out.push(line(i,true)); });
+    out.push(""); out.push("SKIPPED ("+S.length+")"); S.forEach(function(i){ out.push(line(i,false)); });
+    if(M.length){ out.push(""); out.push("RIGHT BUT MARKED FOR REVIEW — maybe guessed ("+M.length+")"); M.forEach(function(i){ out.push(line(i,false)); }); }
+    out.push(""); out.push("RIGHT ("+RR.length+"): "+(RR.join(", ")||"none"));
+    return out.join("\n");
+  }
+  $("b-copy").onclick=function(){
+    var t=$("r-copy"), msg=$("copy-msg"), txt=t.value;
+    function fallback(){ t.focus(); t.select(); t.setSelectionRange(0,txt.length); var ok=false; try{ ok=document.execCommand("copy"); }catch(e){}
+      msg.textContent = ok ? "Copied. Paste it into the chat." : "Your browser blocked copying. The text below is selected: copy it by hand."; }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(function(){ msg.textContent="Copied. Paste it into the chat."; }, fallback); }
+    else fallback();
+  };
+  function review(f){
+    document.querySelectorAll(".filters button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.f===f));});
+    var out="";
+    Q.forEach(function(q,i){ var a=st.ans[i], k=a<0?"s":(a===q.a?"r":"w");
+      if(f!=="all" && !(f===k || (f==="n" && q.n))) return;
+      var lis=q.o.map(function(o,j){ return '<li class="'+(j===q.a?"ok":(j===a?"bad":""))+'"><span class="l">('+L[j]+')</span>'+esc(o)+'</li>'; }).join("");
+      out+='<div class="rvq"><div class="qmeta"><span class="no" style="font-size:1.1rem">'+(i+1)+'</span><span class="st '+k+'">'+({r:"Right",w:"Wrong",s:"Skipped"})[k]+'</span><span class="tag">'+esc(q.s)+'</span>'+(q.n?'<span class="tag news">News</span>':'')+(q.c?'<span class="tag chk">Check</span>':'')+'</div>'+(q.p?'<details class="pass"><summary>Passage</summary>'+esc(q.p)+'</details>':'')+'<div class="qtext">'+esc(q.q)+'</div>'+(q.f?'<div class="qfig">'+q.f+'</div>':'')+'<ol>'+lis+'</ol><div class="expl"><p>'+esc(q.e)+'</p></div></div>';
+    });
+    $("r-list").innerHTML = out || '<p class="src" style="padding:16px 0">Nothing in this group.</p>';
+  }
+  document.querySelectorAll(".filters button").forEach(function(b){ b.onclick=function(){review(b.dataset.f)}; });
+  $("b-again").onclick=function(){ clearSave(); $("b-resume").hidden=true; show("s-start"); };
+})();
+</script>
+<script src="../../assets/pen-scroll.js?v=8" defer></script>
+</body>
