@@ -1,0 +1,552 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ASO GS Mock 12</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a reference-manual page. Masthead + drop-cap intro beside a grid-paper figure,
+   a dotted-leader table of contents, then each section as prose beside a FIG_ box of blue line art. */
+:root{
+  --bg:#fbfbfb; --paper:#ffffff; --fg:#111111; --muted:#6e6e73; --rule:#d7d7da; --grid:#eef0f6;
+  --blue:#2b4cff; --blue-soft:#e0e6ff; --on-blue:#ffffff; --warn:#b4410b;
+  --f-serif:"EB Garamond","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --f-pixel:"EB Garamond",Georgia,serif;
+}
+:root{color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{background:var(--bg);color:var(--fg);font:18px/1.8 var(--f-serif);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--fg);text-decoration:underline dotted;text-decoration-color:var(--blue);text-underline-offset:3px}
+a:hover{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-weight:400;margin:0;text-wrap:balance;line-height:1.25}
+p{margin:0}
+b,strong{font-weight:600}
+i{font-style:italic}
+
+.page{max-width:1200px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px));padding-block:40px 96px}
+.mono,.eyebrow,.chip,.yr,.chk,.seal,.fl,.fr,.fy{font-family:var(--f-mono);text-transform:uppercase;letter-spacing:.08em}
+
+/* top utility bar */
+.util{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.theme{display:flex;gap:2px}
+.theme button{border:1px solid var(--rule);background:var(--paper);padding:3px 10px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.theme button[aria-pressed="true"]{border-color:var(--blue);color:var(--blue)}
+
+/* masthead */
+.mast{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:24px 48px;align-items:end;margin-top:28px}
+.mast h1{font-family:var(--f-pixel);color:var(--blue);font-size:clamp(2.1rem,5.6vw,4.2rem);line-height:1;letter-spacing:.02em}
+.mast .tag{text-align:right;font-size:1.02rem;line-height:1.6}
+.mast .tag b{font-weight:600}
+@media (max-width:820px){.mast{grid-template-columns:1fr}.mast .tag{text-align:left}}
+.orn{margin-block:22px 8px;height:12px;color:var(--muted);overflow:hidden;white-space:nowrap;font-family:var(--f-mono);font-size:11px;letter-spacing:.3em;line-height:12px;opacity:.7}
+
+/* intro spread */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 56px;align-items:start;padding-block:32px 24px}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+.dropcap::first-letter{float:left;font-size:4.1em;line-height:.82;padding:6px 8px 0 0;font-weight:400}
+@media (min-width:900px){.hero .lead,.sh .intro p{text-align:justify;hyphens:auto}}
+.hero .lead+.lead{margin-top:16px}
+.meta{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;border:1px solid var(--rule);background:var(--paper);padding:2px 10px;font-size:11px;color:var(--fg)}
+.legend{display:grid;gap:6px;margin-top:20px;font-size:.95rem;color:var(--muted)}
+.ok{color:var(--blue);font-family:var(--f-mono)}
+.chk{display:inline-block;font-size:10px;color:var(--warn);border:1px dashed currentColor;padding:0 5px;margin-left:4px;vertical-align:2px;line-height:1.7}
+
+/* figure boxes */
+.fig{position:relative;margin:0;border:1px dashed var(--rule);background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:10px 10px;padding:30px 34px}
+.fig svg{display:block;width:100%;height:auto;max-width:100%}
+.fl,.fr,.fy{position:absolute;font-size:10px;color:var(--muted);writing-mode:vertical-rl;line-height:1}
+.fl{left:9px;top:12px;transform:rotate(180deg)}
+.fr{right:9px;top:12px}
+.fy{right:9px;bottom:12px}
+.fig svg .ln{fill:var(--paper);stroke:var(--blue);stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round}
+.fig svg .lt{fill:var(--blue-soft);stroke:var(--blue);stroke-width:1.2;stroke-linejoin:round}
+.fig svg .bl{fill:var(--blue)}
+.fig svg .nf{fill:none;stroke:var(--blue);stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.fig svg .dt{fill:none;stroke:var(--blue);stroke-width:1;stroke-dasharray:2 3}
+.fig svg .lb{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.06em;fill:var(--blue)}
+.fig svg .lbm{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.06em;fill:var(--muted)}
+.fig svg .big{font-family:var(--f-pixel);font-size:18px;fill:var(--blue)}
+
+/* contents */
+.toc{padding-block:56px 24px}
+.tochead{display:flex;align-items:center;gap:16px}
+.tochead h2{font-size:1.25rem;white-space:nowrap}
+.tochead .v{font-family:var(--f-mono);font-size:10px;color:var(--muted);align-self:flex-start}
+.tochead .line{flex:1;height:1px;background:var(--fg);min-width:20px}
+.tochead .r{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.tochead .r span{color:var(--blue)}
+.toclist{list-style:none;margin:36px 0 0;padding:0;columns:2 340px;column-gap:56px}
+.toclist li{break-inside:avoid;display:flex;align-items:baseline;gap:8px;padding:5px 0;font-size:1rem}
+.toclist .n{font-family:var(--f-mono);font-size:12px;color:var(--muted);min-width:2.4em}
+.toclist a{text-decoration:none}
+.toclist .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:16px}
+.toclist .c{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
+
+/* sections */
+section.spread{padding-block:72px 8px;scroll-margin-top:16px}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:32px 56px;align-items:start}
+@media (max-width:860px){.sh{grid-template-columns:1fr}.sh .fig{max-width:420px}}
+.sectrule{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.sectrule .line{flex:1;height:1px;background:var(--fg)}
+.eyebrow{font-size:11px;color:var(--muted)}
+.eyebrow b{color:var(--blue);font-weight:400}
+.sh h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-top:6px}
+.sh .intro{margin-top:16px;max-width:66ch}
+.sh .intro p+p{margin-top:14px}
+.sh .intro p:first-child::first-letter{float:left;font-size:3.6em;line-height:.82;padding:6px 8px 0 0}
+
+h3.sub{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:44px 0 10px;display:flex;align-items:center;gap:12px}
+h3.sub::after{content:"";flex:1;border-bottom:1px dotted var(--muted)}
+.prose{max-width:68ch}
+.prose p+p{margin-top:12px}
+
+.asked{margin-top:28px;border-top:1px solid var(--fg);border-bottom:1px solid var(--rule);padding-block:12px 14px}
+.asked h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.asked ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.asked li{font-size:1rem;padding-left:16px;position:relative}
+.asked li::before{content:"";position:absolute;left:0;top:.75em;width:5px;height:5px;background:var(--fg)}
+.yr{display:inline-block;font-size:10px;color:var(--blue);border:1px solid var(--blue);padding:0 5px;margin-right:6px;vertical-align:2px;line-height:1.7;font-variant-numeric:tabular-nums}
+
+.slips{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;margin-top:12px;border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+.slip{padding:14px 16px;min-width:0;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--paper)}
+.slip .t{font-weight:600;line-height:1.35}
+.slip .d{font-size:.95rem;margin-top:6px;line-height:1.6}
+.slip.hot .t::before{content:"";display:inline-block;width:7px;height:7px;background:var(--blue);margin-right:8px;vertical-align:2px}
+
+.rows{margin-top:10px;border-top:1px solid var(--fg)}
+.row{display:grid;grid-template-columns:minmax(150px,240px) minmax(0,1fr);gap:4px 24px;padding:10px 0;border-bottom:1px dotted var(--muted)}
+.row>div:first-child{font-weight:600}
+.row>div{min-width:0}
+@media (max-width:600px){.row{grid-template-columns:1fr}}
+.fam .row{grid-template-columns:minmax(150px,220px) minmax(0,1fr) minmax(0,1.15fr)}
+@media (max-width:760px){.fam .row{grid-template-columns:1fr}}
+.fam .head>div{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400}
+
+.trap{margin-top:24px;max-width:80ch;border:1px dashed var(--blue);background:var(--paper);padding:14px 18px;font-size:.98rem}
+.trap b:first-child{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400;margin-right:6px}
+
+.method{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;margin-top:28px;border-top:1px solid var(--fg)}
+.method .m{padding:16px 18px 16px 0;min-width:0;border-bottom:1px dotted var(--muted)}
+.method .m .big{font-family:var(--f-pixel);font-size:2rem;color:var(--blue);line-height:1}
+.method .m p{font-size:.95rem;margin-top:8px}
+
+/* flip cards */
+.likely{margin-top:40px}
+.likely h3{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.likely h3::after{content:"";flex:1;border-bottom:1px dotted var(--muted)}
+.likely .hint{font-size:.9rem;color:var(--muted);margin-top:4px}
+.deck{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:14px}
+.card{perspective:1000px;border:0;background:none;padding:0;cursor:pointer;text-align:left;min-height:210px;display:block;width:100%}
+.card .in{position:relative;display:block;width:100%;height:100%;min-height:210px;transition:transform .5s;transform-style:preserve-3d}
+.card.flip .in{transform:rotateY(180deg)}
+.card .f,.card .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:14px 16px;display:flex;flex-direction:column;gap:10px;overflow:auto}
+.card .f{background-color:var(--paper);border:1px solid var(--fg);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.card .f .n{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.card .f .q{font-size:1.02rem;line-height:1.45}
+.card .f::after{content:"TAP TO TURN \2192";position:absolute;left:16px;bottom:10px;font-family:var(--f-mono);font-size:9px;letter-spacing:.1em;color:var(--blue)}
+.card .b{background:var(--blue);color:var(--on-blue);transform:rotateY(180deg);border:1px solid var(--blue)}
+.card .b .a{font-size:1.15rem;line-height:1.35}
+.card .b .x{font-size:.92rem;line-height:1.5;opacity:.9}
+.card:hover .f{border-color:var(--blue)}
+.seal{position:absolute;right:12px;top:12px;font-size:9px;color:var(--blue);border:1px solid var(--blue);padding:1px 5px;background:var(--paper);line-height:1.5}
+.card .f .n{padding-right:96px}
+@media (prefers-reduced-motion: reduce){.card .in{transition:none}}
+
+.practice{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:32px 56px;align-items:start;margin-top:22px}
+@media (max-width:800px){.practice{grid-template-columns:1fr}}
+.practice .card{min-height:280px}.practice .card .in{min-height:280px}
+.pbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pbtns button{border:1px solid var(--fg);background:var(--paper);padding:5px 14px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border-radius:3px}
+.pbtns button.pri{border-color:var(--blue);color:var(--blue)}
+.pbtns button:hover{background:var(--blue-soft)}
+.score{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted);margin-top:10px;font-variant-numeric:tabular-nums}
+
+.check ul{columns:2 320px;column-gap:40px;padding-left:1.1em}
+.check li{break-inside:avoid;margin-bottom:6px}
+.src{font-size:.9rem;color:var(--muted)}
+.src ul{columns:3 260px;column-gap:28px;padding-left:1.1em}
+.src li{break-inside:avoid;margin-bottom:3px;overflow-wrap:anywhere}
+footer{padding-top:36px;font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+.totop{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;
+  font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--blue);background:var(--paper);border:1px solid var(--blue);padding:6px 10px;border-radius:3px}
+
+:root{--ok:#0f7a3d;--ok-soft:#e3f4ea;--warn-soft:#fbe9df;--mark:#e0a400}
+
+.wrap{max-width:980px}
+[hidden]{display:none!important}
+.intro2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;padding-block:28px 8px}
+@media (max-width:860px){.intro2{grid-template-columns:1fr}}
+.rules{margin-top:18px;border-top:1px solid var(--fg)}
+.rules div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px dotted var(--muted);font-size:.98rem}
+.rules b{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:400;color:var(--muted);padding-top:4px}
+.bp{list-style:none;margin:16px 0 0;padding:0}
+.bp li{display:flex;align-items:baseline;gap:8px;padding:4px 0;font-size:.98rem}
+.bp .n{font-family:var(--f-mono);font-size:11px;color:var(--muted);min-width:2em}
+.bp .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:12px}
+.bp .c{font-family:var(--f-mono);font-size:10px;letter-spacing:.06em;color:var(--muted);text-align:right}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{border:1px solid var(--fg);background:var(--paper);padding:8px 16px;cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border-radius:3px;color:var(--fg)}
+.btn.pri{border-color:var(--blue);background:var(--blue);color:var(--on-blue)}
+.btn:hover{border-color:var(--blue)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.sm{padding:5px 12px}
+/* test screen */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:15;background:var(--bg);border-bottom:1px solid var(--fg);padding:10px 0;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.top .mode{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.top .clock{font-family:var(--f-pixel);font-size:1.5rem;color:var(--blue);font-variant-numeric:tabular-nums;line-height:1}
+.top .clock.low{color:var(--warn)}
+.top .sp{flex:1}
+.top .cnt{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted)}
+.qwrap{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:28px 40px;padding-top:24px;align-items:start}
+@media (max-width:860px){.qwrap{grid-template-columns:1fr}}
+.qmeta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.qmeta .no{font-family:var(--f-pixel);font-size:1.6rem;color:var(--blue);line-height:1;margin-right:8px}
+.tag{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--rule);padding:0 6px;color:var(--muted);line-height:1.8;background:var(--paper)}
+.tag.news{border-color:var(--blue);color:var(--blue)}
+.tag.chk{border:1px dashed var(--warn);color:var(--warn)}
+.qtext{margin-top:14px;font-size:1.12rem;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
+.opts{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px}
+.opt{width:100%;text-align:left;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:start;border:1px solid var(--rule);background:var(--paper);padding:10px 12px;cursor:pointer;font:inherit;font-size:1.02rem;line-height:1.45;color:var(--fg);border-radius:2px}
+.opt:hover{border-color:var(--blue)}
+.opt .l{font-family:var(--f-mono);font-size:12px;color:var(--muted);padding-top:3px}
+.opt.sel{border-color:var(--blue);background:var(--blue-soft)}
+.opt.sel .l{color:var(--blue)}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--warn);background:var(--warn-soft)}
+.opt[disabled]{cursor:default}
+.expl{margin-top:16px;border-left:2px solid var(--blue);padding:6px 0 6px 14px;font-size:.98rem;line-height:1.6}
+.expl .v{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.expl .v.ok{color:var(--ok)} .expl .v.no{color:var(--warn)}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding-top:14px;border-top:1px dotted var(--muted)}
+.nav .sp{flex:1}
+.pal h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin-top:10px}
+.grid button{aspect-ratio:1;border:1px solid var(--rule);background:var(--paper);font-family:var(--f-mono);font-size:10px;cursor:pointer;padding:0;color:var(--muted);border-radius:2px;min-width:0}
+.grid button.ans{background:var(--blue);border-color:var(--blue);color:var(--on-blue)}
+.grid button.mk{box-shadow:inset 0 -3px 0 var(--mark)}
+.grid button.cur{outline:2px solid var(--fg);outline-offset:1px}
+.grid button.r{background:var(--ok);border-color:var(--ok);color:var(--on-blue)}
+.grid button.w{background:var(--warn);border-color:var(--warn);color:var(--on-blue)}
+.pal .key{font-size:.85rem;color:var(--muted);margin-top:10px;line-height:1.5}
+@media (max-width:860px){.grid{grid-template-columns:repeat(10,minmax(0,1fr))}}
+/* result */
+.big4{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));border-top:1px solid var(--fg);margin-top:22px}
+.big4 div{padding:14px 12px 14px 0;border-bottom:1px dotted var(--muted)}
+.big4 .b{font-family:var(--f-pixel);font-size:2rem;color:var(--blue);line-height:1}
+.big4 p{font-size:.9rem;color:var(--muted);margin-top:6px}
+.sec{margin-top:26px;border-top:1px solid var(--fg)}
+.sec .row{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,.6fr)) minmax(0,1.4fr);gap:6px 12px;padding:8px 0;border-bottom:1px dotted var(--muted);align-items:center;font-size:.95rem}
+.sec .row.h{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.sec .row .num{font-family:var(--f-mono);font-size:12px;font-variant-numeric:tabular-nums}
+.bar2{height:6px;background:var(--grid);position:relative}
+.bar2 i{position:absolute;left:0;top:0;bottom:0;background:var(--blue)}
+@media (max-width:640px){.sec .row{grid-template-columns:minmax(0,1fr) repeat(3,minmax(0,.5fr))}.sec .row .hm{display:none}}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-top:28px}
+.filters button[aria-pressed="true"]{border-color:var(--blue);color:var(--blue);background:var(--blue-soft)}
+.rv{margin-top:12px;border-top:1px solid var(--fg)}
+.rvq{padding:16px 0;border-bottom:1px dotted var(--muted)}
+.rvq .qtext{font-size:1.02rem;margin-top:8px}
+.rvq ol{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:3px;font-size:.97rem}
+.rvq li{padding-left:28px;position:relative;overflow-wrap:anywhere}
+.rvq li .l{position:absolute;left:0;font-family:var(--f-mono);font-size:11px;color:var(--muted);top:3px}
+.rvq li.ok{color:var(--ok);font-weight:600}
+.rvq li.bad{color:var(--warn);text-decoration:line-through}
+.st{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:0 6px;line-height:1.8;border:1px solid}
+.st.r{color:var(--ok)} .st.w{color:var(--warn)} .st.s{color:var(--muted)}
+
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:16;background:var(--bg)}
+.cf{position:fixed;inset:0;z-index:30;background:color-mix(in srgb,var(--fg) 35%,transparent);display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-left,0px))}
+.cf .box{background:var(--paper);border:1px solid var(--fg);max-width:420px;width:100%;padding:22px 22px 18px;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.cf .box h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400}
+.cf .box p{margin-top:10px;font-size:1.05rem;line-height:1.5}
+.cf .btns{margin-top:18px}
+body.testing .totop{display:none}
+@media (max-width:640px){
+  body{font-size:17px}
+  .util{gap:8px}
+  .mast h1{font-size:2.3rem}
+  .top{gap:6px 12px;padding:8px 0}
+  .top .mode{display:none}
+  .top .clock{font-size:1.25rem}
+  .qwrap{padding-top:16px;gap:24px}
+  .qtext{font-size:1.06rem}
+  .opt{padding:12px 10px;grid-template-columns:28px minmax(0,1fr);min-height:48px}
+  .nav{position:sticky;bottom:0;z-index:12;background:var(--bg);margin-top:16px;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .nav .sp{display:none}
+  .nav #b-prev{order:1}.nav #b-next{order:2}.nav #b-clear{order:3}.nav #b-mark{order:4}.nav #b-show{order:5;grid-column:1/-1}
+  .nav .btn{padding:10px 8px;text-align:center}
+  .nav #b-prev,.nav #b-next{padding:13px 8px;font-size:12px}
+  .grid{gap:4px}
+  .grid button{font-size:11px}
+  .rules div{grid-template-columns:1fr;gap:2px}
+  .btns .btn{flex:1 1 100%;padding:12px 16px}
+}
+.pass{margin-top:14px;border-left:2px solid var(--blue);padding:10px 14px;background:var(--paper);font-size:1rem;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
+details.pass summary{cursor:pointer;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.qfig{margin-top:14px;border:1px dashed var(--rule);padding:12px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.qfig svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}
+.send{margin-top:24px;border:1px dashed var(--rule);padding:16px 16px 14px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:10px 10px}
+.send h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400}
+.send p{margin-top:8px;font-size:1rem;line-height:1.55}
+.send .btns{margin-top:12px;align-items:center}
+.send .cmsg{font-family:var(--f-mono);font-size:11px;letter-spacing:.04em;color:var(--ok)}
+.send textarea{display:block;width:100%;box-sizing:border-box;margin-top:12px;font-family:var(--f-mono);font-size:12px;line-height:1.5;border:1px solid var(--rule);background:var(--paper);color:var(--fg);padding:10px;resize:vertical;white-space:pre-wrap;overflow-wrap:anywhere}
+</style>
+<body>
+<div class="page wrap">
+<div class="util"><span>OPSC ASO 2027 · General Awareness Paper I · Exam level</span></div>
+
+<!-- START -->
+<section class="screen" id="s-start">
+<header class="mast"><h1>GS Mock 12</h1>
+<p class="tag">100 questions with the <b>pattern and difficulty</b><br>of the <b>2021 and 2025</b> papers.</p></header>
+<div class="orn" aria-hidden="true">· · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · ·</div>
+<div class="intro2">
+<div>
+<p class="lead dropcap">This mock copies the level of the real papers. All 200 questions of 2021 and 2025 were first graded as easy, medium or hard. On average a real paper has about 28 easy, 50 medium and 22 hard questions, and this mock has the same split.</p>
+<p class="lead" style="margin-top:14px">A little more than half of the questions are on small topics that OPSC has asked before, such as NHRC, amendments, Congress sessions and world days, but from a new side. The rest are new. Two questions are exact past questions, because the real paper also repeats one or two.</p>
+<div class="rules">
+<div><b>Paper</b><span>100 questions · 90 minutes · 100 marks</span></div>
+<div><b>Marking</b><span>+1 for a right answer, −0.25 for a wrong one, 0 for a skipped one</span></div>
+<div><b>Exam mode</b><span>Timer on. No answers until you submit. The test submits itself when time runs out.</span></div>
+<div><b>Practice</b><span>No timer. The answer and a plain-English reason show as soon as you pick.</span></div>
+<div><b>After the test</b><span>Press “Copy answers” on the result page and paste the report into the chat. Claude will bring back what you got wrong or skipped.</span></div>
+<div><b>Tags</b><span><span class="tag news">2026</span> needs recent news · <span class="tag chk">Check</span> based on one news report, so confirm before the exam</span></div>
+</div>
+<div class="btns">
+<button class="btn pri" id="b-exam">Start exam mode · 90 min</button>
+<button class="btn" id="b-prac">Start practice mode</button>
+<button class="btn" id="b-resume" hidden>Resume saved attempt</button>
+</div>
+</div>
+<div>
+<div class="tochead"><h2>Blueprint.</h2><span class="line"></span><span class="r"><span>100</span> questions</span></div>
+<ol class="bp"><li><span class="n">09</span><span>General News</span><span class="dots"></span><span class="c"></span></li><li><span class="n">12</span><span>Modern History</span><span class="dots"></span><span class="c"></span></li><li><span class="n">16</span><span>Polity</span><span class="dots"></span><span class="c"></span></li><li><span class="n">08</span><span>World Geography</span><span class="dots"></span><span class="c"></span></li><li><span class="n">05</span><span>India Geography</span><span class="dots"></span><span class="c"></span></li><li><span class="n">04</span><span>Odisha</span><span class="dots"></span><span class="c"></span></li><li><span class="n">05</span><span>Governance</span><span class="dots"></span><span class="c"></span></li><li><span class="n">06</span><span>Economy</span><span class="dots"></span><span class="c"></span></li><li><span class="n">12</span><span>Defence</span><span class="dots"></span><span class="c"></span></li><li><span class="n">03</span><span>Science &amp; Tech</span><span class="dots"></span><span class="c"></span></li><li><span class="n">12</span><span>Environment</span><span class="dots"></span><span class="c"></span></li><li><span class="n">08</span><span>Institutions</span><span class="dots"></span><span class="c"></span></li></ol>
+<p class="src" style="margin-top:14px">Subject counts and question types are the average of the 2021 and 2025 papers: 10 statement questions, 6 match-the-lists, 2 arrange-in-order, 14 “which is not correct” and 68 plain questions.</p>
+</div>
+</div>
+</section>
+
+<!-- TEST -->
+<section class="screen" id="s-test" hidden>
+<div class="top">
+<span class="mode" id="t-mode">Exam mode</span>
+<span class="clock" id="t-clock">90:00</span>
+<span class="sp"></span>
+<span class="cnt" id="t-cnt">0 / 100 answered</span>
+<button class="btn sm pri" id="b-submit">Submit test</button>
+</div>
+<div class="qwrap">
+<div>
+<div class="qmeta" id="q-meta"></div>
+<div class="pass" id="q-pass" hidden></div>
+<div class="qtext" id="q-text"></div>
+<div class="qfig" id="q-fig" hidden></div>
+<ol class="opts" id="q-opts"></ol>
+<div id="q-expl"></div>
+<div class="nav">
+<button class="btn sm" id="b-prev">← Previous</button>
+<button class="btn sm" id="b-clear">Clear answer</button>
+<button class="btn sm" id="b-show" hidden>Show answer</button>
+<button class="btn sm" id="b-mark">Mark for review</button>
+<span class="sp"></span>
+<button class="btn sm pri" id="b-next">Next →</button>
+</div>
+</div>
+<aside class="pal">
+<h3>All questions</h3>
+<div class="grid" id="grid"></div>
+<p class="key">Blue = answered · yellow line = marked for review · outlined = current question.</p>
+</aside>
+</div>
+<div class="cf" id="cf" hidden role="dialog" aria-modal="true" aria-labelledby="cf-h"><div class="box"><h3 id="cf-h">Submit test</h3><p id="cf-msg"></p><div class="btns"><button class="btn pri" id="cf-yes">Submit now</button><button class="btn" id="cf-no">Keep going</button></div></div></div>
+</section>
+
+<!-- RESULT -->
+<section class="screen" id="s-result" hidden>
+<div class="sectrule" style="margin-top:28px"><span class="eyebrow">Result</span><span class="line"></span><span class="eyebrow" id="r-mode"></span></div>
+<h2 style="font-size:clamp(1.7rem,3vw,2.3rem)">Your score.</h2>
+<div class="big4" id="r-big"></div>
+<p class="prose" id="r-note" style="margin-top:16px"></p>
+<div class="send">
+<h3>Send your answers to Claude</h3>
+<p>Copy this report and paste it into the chat. It lists every wrong and skipped question with your choice and the right answer, so the next mock can bring those back.</p>
+<div class="btns"><button class="btn pri" id="b-copy">Copy answers</button><span class="cmsg" id="copy-msg" aria-live="polite"></span></div>
+<textarea id="r-copy" readonly rows="9" aria-label="Answer report"></textarea>
+</div>
+<div class="sec" id="r-sec"></div>
+<div class="filters" role="toolbar" aria-label="Review filter">
+<button class="btn sm" data-f="all" aria-pressed="true">All</button>
+<button class="btn sm" data-f="w" aria-pressed="false">Wrong</button>
+<button class="btn sm" data-f="s" aria-pressed="false">Skipped</button>
+<button class="btn sm" data-f="r" aria-pressed="false">Right</button>
+<button class="btn sm" data-f="n" aria-pressed="false">2026 news</button>
+</div>
+<div class="rv" id="r-list"></div>
+<div class="btns"><button class="btn" id="b-again">Start again</button></div>
+</section>
+
+<footer>OPSC ASO 2027 · ASO GS Mock 12 · built 28 Dec 2026 from the official syllabus and the 2018, 2021 and 2025 papers. Questions tagged Check rest on facts that could not be confirmed: check them before the exam.</footer>
+</div>
+<a class="totop" href="#">Top ↑</a>
+<script>
+var Q = [{"s": "Polity", "q": "The provision for a joint sitting of the two Houses of Parliament was borrowed from the Constitution of", "o": ["Ireland", "the United States of America", "Australia", "Canada"], "a": 2, "e": "Joint sitting (Article 108) and the Concurrent List both came from Australia. Canada gave the strong Centre and residuary powers, Ireland the Directive Principles and the nomination of Rajya Sabha members, and the USA the Fundamental Rights and judicial review. OPSC asked a borrowed feature in 2021 and in 2025.", "k": "one", "n": false, "c": false}, {"s": "Defence", "q": "Consider the following statements about the BrahMos missile:\n1. It was developed jointly by India and Russia.\n2. Its name comes from the rivers Brahmaputra and Moskva.\nWhich of the above statements is/are correct?", "o": ["Only 1", "Only 2", "Both 1 and 2", "Neither 1 nor 2"], "a": 2, "e": "Both are correct. BrahMos is a supersonic cruise missile that flies at almost three times the speed of sound. It can be fired from land, ships, submarines and aircraft. The Philippines was the first foreign buyer.", "k": "stmt", "n": false, "c": false}, {"s": "Polity", "q": "Which Article of the Constitution deals with disputes over the waters of inter-State rivers?", "o": ["Article 300A", "Article 280", "Article 263", "Article 262"], "a": 3, "e": "Under Article 262, Parliament passed the Inter-State River Water Disputes Act, 1956. The Mahanadi dispute between Odisha and Chhattisgarh went to a tribunal under this law. Article 263 is about the Inter-State Council, 280 the Finance Commission and 300A the right to property.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "Which one of the following pairs of book and author is NOT correct?", "o": ["India Wins Freedom - Maulana Abul Kalam Azad", "The Indian Struggle - Subhas Chandra Bose", "Gita Rahasya - Bal Gangadhar Tilak", "Anandamath - Rabindranath Tagore"], "a": 3, "e": "Anandamath (1882) was written by Bankim Chandra Chattopadhyay, and 'Vande Mataram' comes from it. Tagore wrote Gitanjali and Gora. Tilak wrote Gita Rahasya in Mandalay jail. OPSC asked about books of leaders in 2015 (Annihilation of Caste) and 2021 (Hind Swaraj).", "k": "not", "n": false, "c": false}, {"s": "Polity", "q": "Consider the following statements about the Governor of a State:\n1. The Governor is elected by the members of the State Legislature.\n2. A person must be at least 35 years old to become a Governor.\n3. The same person can be the Governor of two or more States.\nWhich of the above statements are correct?", "o": ["Only 1 and 2", "Only 2 and 3", "Only 1 and 3", "1, 2 and 3"], "a": 1, "e": "The Governor is appointed by the President (Article 155), so statement 1 is wrong. The minimum age is 35 years, the same as for the President and the Vice-President. The 7th Amendment (1956) allowed one person to be the Governor of two or more States.", "k": "stmt", "n": false, "c": false}, {"s": "Environment", "q": "Keibul Lamjao, known as the only floating national park in the world, is in which State?", "o": ["Manipur", "Assam", "Tripura", "Meghalaya"], "a": 0, "e": "The park lies on Loktak Lake in Manipur. It floats on thick mats of plants called phumdis and is the home of the sangai, or dancing deer. Parks of Assam have been asked more than once: Kaziranga, Manas and Dehing Patkai.", "k": "one", "n": false, "c": false}, {"s": "Polity", "q": "Which of the following is NOT a Fundamental Right at present?", "o": ["Right to Equality", "Right to Constitutional Remedies", "Right to Property", "Right against Exploitation"], "a": 2, "e": "The 44th Amendment (1978) removed the Right to Property from the Fundamental Rights. It is now only a legal right under Article 300A. Six Fundamental Rights remain. Dr. Ambedkar called the Right to Constitutional Remedies (Article 32) the 'heart and soul' of the Constitution.", "k": "not", "n": false, "c": false}, {"s": "Defence", "q": "Match the naval exercises with India's partner countries:\na. Varuna\nb. SIMBEX\nc. Naseem Al Bahr\nd. Konkan\n1. United Kingdom\n2. Singapore\n3. Oman\n4. France", "o": ["a-4, b-2, c-3, d-1", "a-1, b-2, c-3, d-4", "a-3, b-2, c-4, d-1", "a-4, b-3, c-2, d-1"], "a": 0, "e": "Varuna is with France, SIMBEX with Singapore, Naseem Al Bahr ('sea breeze') with Oman and Konkan with the United Kingdom. Two more to know: SLINEX with Sri Lanka and JIMEX with Japan.", "k": "match", "n": false, "c": false}, {"s": "Polity", "q": "Who summons the two Houses of Parliament to meet for a session?", "o": ["The President of India", "The Vice-President of India", "The Speaker of the Lok Sabha", "The Prime Minister of India"], "a": 0, "e": "Under Article 85, the President summons and prorogues (ends the session of) the Houses and can dissolve the Lok Sabha. The gap between two sessions cannot be more than six months. The Speaker or the Chairman can only adjourn a sitting, which means to stop it for some time.", "k": "one", "n": false, "c": false}, {"s": "Environment", "q": "The Paris Agreement on climate change was adopted in the year", "o": ["2009", "2021", "1997", "2015"], "a": 3, "e": "It was adopted in December 2015 at COP21. Countries agreed to keep the rise in temperature well below 2°C and to try for 1.5°C. The Kyoto Protocol, asked in 2018 and 2025, was adopted in 1997, and COP26 at Glasgow was in 2021.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "Match the revolutionary events with the persons linked with them:\na. Kakori train action\nb. Chittagong Armoury Raid\nc. Muzaffarpur bomb case\nd. Central Assembly bomb case\n1. Khudiram Bose\n2. Batukeshwar Dutt\n3. Surya Sen\n4. Ram Prasad Bismil", "o": ["a-2, b-3, c-1, d-4", "a-4, b-1, c-3, d-2", "a-4, b-3, c-1, d-2", "a-3, b-4, c-1, d-2"], "a": 2, "e": "Muzaffarpur was in 1908 (Khudiram Bose and Prafulla Chaki), Kakori in 1925 (Bismil, Ashfaqullah Khan), the Assembly bomb in 1929 (Bhagat Singh and Batukeshwar Dutt) and Chittagong in 1930 (Surya Sen, called 'Masterda').", "k": "match", "n": false, "c": false}, {"s": "Polity", "q": "In 2026 Parliament raised the number of judges of the Supreme Court by an ordinary law. Which Article gives it this power?", "o": ["Article 129", "Article 126", "Article 124", "Article 143"], "a": 2, "e": "Article 124(1) says that Parliament may by law fix a larger number of judges. The new strength is 38 with the Chief Justice; before that it was 34. Article 126 is about an acting Chief Justice, 129 makes the Court a 'court of record' and 143 lets the President ask for its advice.", "k": "one", "n": true, "c": false}, {"s": "Defence", "q": "'Tiger Triumph', a disaster relief exercise of all the three services, is held between India and", "o": ["Australia", "the United Kingdom", "Japan", "the United States of America"], "a": 3, "e": "Tiger Triumph is with the USA and is held on the east coast near Visakhapatnam. Other exercises with the USA are Yudh Abhyas (Army), Vajra Prahar (special forces) and Cope India (Air Force). Austrahind is with Australia and Dharma Guardian with Japan.", "k": "one", "n": false, "c": false}, {"s": "Polity", "q": "By which Constitutional Amendment did Sikkim become a full State of India?", "o": ["52nd Amendment Act", "36th Amendment Act", "35th Amendment Act", "42nd Amendment Act"], "a": 1, "e": "The 36th Amendment (1975) made Sikkim the 22nd State of India. One year before, the 35th Amendment had made it only an 'associate State', and this is the trap. The 42nd (1976) added the Fundamental Duties and the 52nd (1985) brought the anti-defection law. OPSC asked about an amendment in 2018, 2021 and 2025.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "The only session of the Indian National Congress presided over by Mahatma Gandhi was held at", "o": ["Faizpur", "Karachi", "Belgaum", "Allahabad"], "a": 2, "e": "Past question (2018 Q88), asked again. Gandhi presided over the Belgaum session in 1924. Faizpur (1936, president Nehru) was the first session held in a village. Karachi (1931, president Sardar Patel) passed the resolution on Fundamental Rights, asked in 2025.", "k": "one", "n": false, "c": false}, {"s": "Environment", "q": "In which country was Earth Day celebrated for the first time, in 1970?", "o": ["Sweden", "The United States of America", "Japan", "Brazil"], "a": 1, "e": "Earth Day began in the USA on 22 April 1970. Sweden is linked with the Stockholm Conference of 1972, which gave us World Environment Day (5 June), Brazil with the Rio Earth Summit of 1992, and Japan with the Kyoto Protocol of 1997. Earth Day came in the 2018, 2021 and 2025 papers.", "k": "one", "n": false, "c": false}, {"s": "Polity", "q": "In which case did the Supreme Court hold that the Preamble is a part of the Constitution?", "o": ["A. K. Gopalan case", "Kesavananda Bharati case", "Golaknath case", "Minerva Mills case"], "a": 1, "e": "The Kesavananda Bharati case (1973) said that the Preamble is a part of the Constitution, and it also gave the idea of the 'basic structure'. Earlier, in the Berubari case (1960), the Court had said it was not a part. The Preamble has been amended only once, by the 42nd Amendment (1976).", "k": "one", "n": false, "c": false}, {"s": "Defence", "q": "Who was the first person to be awarded the Param Vir Chakra?", "o": ["Captain Vikram Batra", "Major Shaitan Singh", "Havildar Abdul Hamid", "Major Somnath Sharma"], "a": 3, "e": "Major Somnath Sharma of the Kumaon Regiment got it after his death in the battle of Badgam, near Srinagar, in November 1947. Shaitan Singh got it for Rezang La (1962), Abdul Hamid for the 1965 war and Vikram Batra for Kargil (1999). Nirmal Jit Singh Sekhon is the only winner from the Air Force, asked in 2021.", "k": "one", "n": false, "c": false}, {"s": "General News", "q": "In July 2026, Varsha Ashok Aglawe became the first woman to head the", "o": ["Survey of India", "Botanical Survey of India", "Archaeological Survey of India", "Geological Survey of India"], "a": 3, "e": "She is the 54th Director General of the Geological Survey of India, which was founded in 1851 and has its main office at Kolkata. It works under the Ministry of Mines. The Botanical Survey is also at Kolkata, and the Survey of India is at Dehradun.", "k": "one", "n": true, "c": false}, {"s": "Environment", "q": "From which country did India receive nine cheetahs for the Kuno National Park in February 2026?", "o": ["Kenya", "South Africa", "Botswana", "Namibia"], "a": 2, "e": "Nine cheetahs came from Botswana on 28 February 2026. The first group came from Namibia in September 2022 and the second from South Africa in February 2023. Kuno is in Sheopur district of Madhya Pradesh.", "k": "one", "n": true, "c": false}, {"s": "Modern History", "q": "Which one of the following is NOT a correct pair of ruler and State?", "o": ["Saadat Khan - Awadh", "Murshid Quli Khan - Bengal", "Martanda Varma - Travancore", "Suraj Mal - Rohilkhand"], "a": 3, "e": "Suraj Mal was the great Jat ruler of Bharatpur. Rohilkhand was the land of the Rohilla Afghans. Saadat Khan started the line of the Nawabs of Awadh, and Murshid Quli Khan made Bengal almost independent of Delhi. The 2021 paper had two questions of this kind.", "k": "not", "n": false, "c": false}, {"s": "General News", "q": "Who was chosen for the 60th Jnanpith Award, announced in March 2026?", "o": ["R. Vairamuthu", "Vinod Kumar Shukla", "Damodar Mauzo", "Rambhadracharya"], "a": 0, "e": "R. Vairamuthu is a Tamil poet and film song writer. The 59th award went to the Hindi writer Vinod Kumar Shukla, and the 58th was shared by Gulzar and Rambhadracharya. From Odisha, Gopinath Mohanty, Sachidananda Routray, Sitakant Mahapatra and Pratibha Ray have won it.", "k": "one", "n": true, "c": false}, {"s": "Environment", "q": "Which one of the following is NOT a part of any biodiversity hotspot of India?", "o": ["Aravalli Range", "Eastern Himalaya", "Western Ghats", "Nicobar Islands"], "a": 0, "e": "India has parts of four hotspots: the Himalaya, Indo-Burma, the Western Ghats with Sri Lanka, and Sundaland, which includes the Nicobar Islands. Norman Myers gave the idea of hotspots in 1988 (asked in 2021).", "k": "not", "n": false, "c": false}, {"s": "World Geography", "q": "Which instrument is used to measure the pressure of the air?", "o": ["Hygrometer", "Hydrometer", "Barometer", "Anemometer"], "a": 2, "e": "A hygrometer measures the moisture in the air (asked in 2015), an anemometer the speed of wind and a hydrometer the density of liquids. A sudden fall in the barometer is a sign of a storm.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "The Supreme Court at Calcutta was set up under which Act?", "o": ["The Regulating Act, 1773", "The Charter Act, 1813", "Pitt's India Act, 1784", "The Charter Act, 1833"], "a": 0, "e": "The Regulating Act, 1773 made Warren Hastings the first Governor-General of Bengal and set up the Supreme Court at Calcutta in 1774, with Sir Elijah Impey as its first Chief Justice. Pitt's India Act created the Board of Control. The Charter Act of 1813 set aside money for education, and the Act of 1833 made the Governor-General of Bengal the Governor-General of India.", "k": "one", "n": false, "c": false}, {"s": "Defence", "q": "'Project Vartak' of the Border Roads Organisation builds and looks after roads mainly in", "o": ["Mizoram", "Arunachal Pradesh", "Ladakh", "Sikkim"], "a": 1, "e": "Vartak is one of the oldest projects of the BRO and works in western Arunachal Pradesh and nearby Assam. It built the Sela Tunnel, asked in 2021. Other projects: Himank in Ladakh, Beacon in Kashmir, Swastik in Sikkim and Pushpak in Mizoram.", "k": "one", "n": false, "c": false}, {"s": "Polity", "q": "Which one of the following is NOT a Directive Principle of State Policy?", "o": ["Free legal aid to the poor", "Workers' share in the management of industries", "Separation of the judiciary from the executive", "Safeguarding public property"], "a": 3, "e": "Safeguarding public property and giving up violence is a Fundamental Duty of citizens under Article 51A. The other three are Directive Principles, which tell the State what to do: free legal aid (Article 39A), workers in management (43A) and separation of the judiciary from the executive (50).", "k": "not", "n": false, "c": false}, {"s": "Institutions", "q": "The 'Global Gender Gap Report' is published every year by the", "o": ["World Economic Forum", "International Monetary Fund", "UN Development Programme", "World Bank"], "a": 0, "e": "The World Economic Forum has its headquarters near Geneva and holds its yearly meeting at Davos. The others also publish reports: the World Bank the World Development Report, UNDP the Human Development Report (asked in 2015) and the IMF the World Economic Outlook.", "k": "one", "n": false, "c": false}, {"s": "Defence", "q": "Consider the following statements about INS Aridhaman, commissioned in April 2026:\n1. It is a nuclear-powered ballistic missile submarine.\n2. It is the first submarine of the Arihant class.\nWhich of the above statements is/are correct?", "o": ["Only 1", "Only 2", "Both 1 and 2", "Neither 1 nor 2"], "a": 0, "e": "INS Aridhaman is the third of its class. INS Arihant was the first and INS Arighaat (2024) the second. These submarines carry nuclear missiles and stay hidden under the sea, so India can hit back even if it is attacked first.", "k": "stmt", "n": true, "c": false}, {"s": "Environment", "q": "Which one of the following is NOT an example of in-situ conservation?", "o": ["Botanical garden", "Sacred grove", "National park", "Biosphere reserve"], "a": 0, "e": "In-situ means saving a species in its own natural home, as in a national park, a biosphere reserve or a sacred grove. A botanical garden, a zoo and a seed bank keep it outside that home, which is called ex-situ conservation.", "k": "not", "n": false, "c": false}, {"s": "General News", "q": "National Handloom Day is observed in India every year on", "o": ["11 November", "7 August", "29 August", "31 October"], "a": 1, "e": "The day recalls the start of the Swadeshi Movement at Calcutta on 7 August 1905. It has been observed since 2015. The other dates: 29 August is National Sports Day, 31 October National Unity Day and 11 November National Education Day.", "k": "one", "n": false, "c": false}, {"s": "Institutions", "q": "In which city was the NATO Summit of July 2026 held?", "o": ["The Hague", "Ankara", "Brussels", "Vilnius"], "a": 1, "e": "The summit was held at Ankara, the capital of Türkiye, on 7 and 8 July 2026. The Hague was the host in 2025 and Vilnius in 2023. Brussels is the headquarters of NATO, asked in 2021. NATO was founded in 1949 and now has 32 members.", "k": "one", "n": true, "c": false}, {"s": "Modern History", "q": "Who wrote 'Eighteen Fifty-Seven', the official history of the Revolt of 1857 brought out by the Government of India?", "o": ["V. D. Savarkar", "Bipan Chandra", "S. N. Sen", "R. C. Majumdar"], "a": 2, "e": "Surendra Nath Sen wrote it for the hundred years of the Revolt, in 1957. R. C. Majumdar wrote his own book in the same year and said the Revolt was neither the first, nor national, nor a war of independence. V. D. Savarkar had called it the 'First War of Indian Independence' in 1909. The Revolt began at Meerut on 10 May 1857.", "k": "one", "n": false, "c": false}, {"s": "World Geography", "q": "Which rock changes into marble under great heat and pressure?", "o": ["Sandstone", "Limestone", "Shale", "Granite"], "a": 1, "e": "Marble is a metamorphic rock, which means a rock changed by heat and pressure. In the same way sandstone becomes quartzite, granite becomes gneiss and shale becomes slate. In 2018 OPSC asked the type of granite (igneous).", "k": "one", "n": false, "c": false}, {"s": "Polity", "q": "How many members are in Finance Commission?", "o": ["A chairman and five other members", "A chairman and three other members", "A chairman and four other members", "A chairman and two other members"], "a": 2, "e": "Past question (2021 Q43), asked again. Article 280 provides for a Finance Commission of a chairman and four other members, set up every five years by the President. It tells how taxes should be shared between the Centre and the States. The 16th Finance Commission, headed by Arvind Panagariya, covers 2026 to 2031.", "k": "one", "n": false, "c": false}, {"s": "Defence", "q": "Which one of the following is NOT a submarine of the Indian Navy?", "o": ["INS Visakhapatnam", "INS Kalvari", "INS Vagsheer", "INS Khanderi"], "a": 0, "e": "INS Visakhapatnam is a guided missile destroyer of Project 15B. Kalvari, Khanderi and Vagsheer are three of the six Scorpene submarines made at Mazagon Dock, Mumbai, with French help (Project 75). Vagsheer is the sixth and last.", "k": "not", "n": false, "c": false}, {"s": "Modern History", "q": "Arrange the following events in the correct order of time:\ni. Kheda Satyagraha\nii. Chauri Chaura incident\niii. Champaran Satyagraha\niv. Jallianwala Bagh massacre", "o": ["iii, i, iv, ii", "i, iii, ii, iv", "i, iii, iv, ii", "iii, iv, i, ii"], "a": 0, "e": "Champaran (1917) was Gandhi's first satyagraha in India, against the forced growing of indigo. Kheda followed in 1918, Jallianwala Bagh in April 1919 and Chauri Chaura in February 1922. After Chauri Chaura, Gandhi stopped the Non-Cooperation Movement.", "k": "order", "n": false, "c": false}, {"s": "Environment", "q": "Which gas makes the largest contribution to the natural greenhouse effect of the Earth?", "o": ["Carbon dioxide", "Ozone", "Water vapour", "Methane"], "a": 2, "e": "Water vapour causes about half of the natural greenhouse effect. Carbon dioxide is the most important gas among those added by people, so many students choose it. The Kyoto Protocol does not count water vapour. OPSC asked 'which is not a greenhouse gas' in 2018 and 2021.", "k": "one", "n": false, "c": false}, {"s": "Polity", "q": "Who called the Constitution of India 'a lawyer's paradise'?", "o": ["Granville Austin", "K. C. Wheare", "Sir Ernest Barker", "Sir Ivor Jennings"], "a": 3, "e": "Ivor Jennings said this because the Constitution is long and full of legal detail. The other names have their own lines: Ernest Barker called the Preamble the 'keynote' (asked in 2025), Granville Austin called the Constitution 'first and foremost a social document', and K. C. Wheare called India 'quasi-federal'.", "k": "one", "n": false, "c": false}, {"s": "Institutions", "q": "Consider the following statements about SAARC:\n1. Its Secretariat is at Dhaka.\n2. Its first summit was held at Dhaka in 1985.\n3. Afghanistan was the last country to join it.\nWhich of the above statements are correct?", "o": ["Only 1 and 2", "Only 2 and 3", "Only 1 and 3", "1, 2 and 3"], "a": 1, "e": "The SAARC Secretariat is at Kathmandu, Nepal. Only the first summit was at Dhaka, in December 1985. Afghanistan joined in 2007 as the eighth member. The BIMSTEC Secretariat is the one at Dhaka.", "k": "stmt", "n": false, "c": false}, {"s": "General News", "q": "What was the theme of the International Day of Yoga, 2026?", "o": ["Yoga for Vasudhaiva Kutumbakam", "Yoga for Healthy Ageing", "Yoga for Self and Society", "Yoga for One Earth, One Health"], "a": 1, "e": "The day is kept on 21 June, and in 2026 the main event was at Kolkata. 'One Earth, One Health' was the theme of 2025, 'Self and Society' of 2024 and 'Vasudhaiva Kutumbakam' of 2023. OPSC sometimes asks the theme of the year before, so learn the last two.", "k": "one", "n": true, "c": false}, {"s": "World Geography", "q": "Consider the following statements about the Mediterranean type of climate:\nI. It gets most of its rain in winter.\nII. It is found on the eastern sides of the continents.", "o": ["Only I", "Both I and II", "Only II", "Neither I nor II"], "a": 0, "e": "It is found on the western sides of the continents, between 30° and 45° latitude, so statement II is wrong. Summers are hot and dry, and winters are mild and wet. Grapes, olives and oranges grow well there. California and central Chile also have it.", "k": "stmt", "n": false, "c": false}, {"s": "Economy", "q": "Which one of the following pairs of committee and subject is NOT correct?", "o": ["Tendulkar Committee - Poverty estimation", "Malhotra Committee - Insurance reforms", "Narasimham Committee - Banking reforms", "Raja Chelliah Committee - Population policy"], "a": 3, "e": "The Raja Chelliah Committee (1991) was about tax reforms. The Malhotra Committee led to the insurance regulator, IRDA. The Tendulkar Committee (2009) gave a new way to measure poverty. In 2025 OPSC asked about the Pherwani Committee, which proposed the National Stock Exchange.", "k": "not", "n": false, "c": false}, {"s": "World Geography", "q": "Which cold ocean current flows along the coast of the Namib Desert in Africa?", "o": ["Benguela Current", "Agulhas Current", "Peru Current", "Canaries Current"], "a": 0, "e": "Cold currents on the western side of a continent bring little rain, so deserts are found there: Benguela and the Namib, Canaries and the Sahara, Peru (Humboldt) and the Atacama. The Agulhas is a warm current on the eastern side of southern Africa.", "k": "one", "n": false, "c": false}, {"s": "General News", "q": "Match the folk dances with their States:\na. Lavani\nb. Ghoomar\nc. Garba\nd. Bihu\n1. Assam\n2. Gujarat\n3. Maharashtra\n4. Rajasthan", "o": ["a-3, b-2, c-4, d-1", "a-3, b-4, c-2, d-1", "a-4, b-3, c-2, d-1", "a-2, b-4, c-3, d-1"], "a": 1, "e": "Lavani is from Maharashtra, Ghoomar from Rajasthan, Garba from Gujarat and Bihu from Assam. The 2021 paper matched the dances of the North-East: Wangala (Meghalaya), Cheraw or bamboo dance (Mizoram), Thang-ta (Manipur) and Hojagiri (Tripura).", "k": "match", "n": false, "c": false}, {"s": "Economy", "q": "The Kisan Credit Card scheme was introduced in the year", "o": ["2014", "2004", "1982", "1998"], "a": 3, "e": "The scheme gives farmers easy short-term loans from banks for seeds, fertiliser and other needs. It was planned by NABARD, which itself was set up in 1982. The Jan Dhan Yojana began in 2014.", "k": "one", "n": false, "c": false}, {"s": "India Geography", "q": "Which Indian State has the longest border with Bangladesh?", "o": ["Meghalaya", "Tripura", "West Bengal", "Assam"], "a": 2, "e": "West Bengal shares about 2,217 km. Five States touch Bangladesh: West Bengal, Assam, Meghalaya, Tripura and Mizoram. The border with Bangladesh is also the longest land border of India. OPSC asked a match on the border States in 2025.", "k": "one", "n": false, "c": false}, {"s": "Defence", "q": "Consider the following statements about the Central Reserve Police Force (CRPF):\n1. It was raised in 1939 as the Crown Representative's Police.\n2. It works under the Ministry of Defence.\n3. CoBRA is its special unit for jungle warfare.\nWhich of the above statements are correct?", "o": ["Only 1 and 2", "Only 2 and 3", "Only 1 and 3", "1, 2 and 3"], "a": 2, "e": "The CRPF works under the Ministry of Home Affairs, like all the Central Armed Police Forces. It is the largest of them and got its present name in 1949. The border forces are the BSF for Pakistan and Bangladesh, ITBP for China (asked in 2025), SSB for Nepal and Bhutan, and Assam Rifles for Myanmar.", "k": "stmt", "n": false, "c": false}, {"s": "Governance", "q": "The President appoints the Central Vigilance Commissioner on the advice of a committee of the Prime Minister, the Home Minister and the", "o": ["Chief Justice of India", "Speaker of the Lok Sabha", "Leader of the Opposition in the Lok Sabha", "Chairman of the UPSC"], "a": 2, "e": "This three-member committee is given in the CVC Act, 2003. The Commission was first set up in 1964 on the advice of the Santhanam Committee, asked in 2021 and 2025. For the NHRC the committee is bigger: it also has the Speaker and the Deputy Chairman of the Rajya Sabha.", "k": "one", "n": false, "c": false}, {"s": "Institutions", "q": "Which one of the following pairs of organisation and headquarters is NOT correct?", "o": ["OPEC - Vienna", "Asian Development Bank - Manila", "UNICEF - Geneva", "INTERPOL - Lyon"], "a": 2, "e": "UNICEF, the UN fund for children, has its headquarters in New York. Geneva has the WHO, ILO, WTO and WMO. OPSC has asked the headquarters of UNESCO (2015), NATO and the International Solar Alliance (2021).", "k": "not", "n": false, "c": false}, {"s": "Environment", "q": "The heavy growth of algae in a lake because too much fertiliser flows into it is known as", "o": ["Salinisation", "Biomagnification", "Eutrophication", "Bioremediation"], "a": 2, "e": "The algae use up the oxygen in the water, and fish die. Biomagnification is the rise of a poison such as DDT at each step of the food chain. Bioremediation means cleaning pollution with the help of microbes.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "Who led the Rampa Rebellion of 1922-24 in the Andhra hills?", "o": ["Komaram Bheem", "Alluri Sitarama Raju", "Birsa Munda", "Laxman Naik"], "a": 1, "e": "Alluri Sitarama Raju led the hill people against the forest laws of the British and was killed in 1924. Birsa Munda led the Ulgulan of 1899-1900 near Ranchi. Komaram Bheem fought the Nizam's officers. Laxman Naik of Koraput, Odisha, was hanged in 1943 after the Quit India Movement.", "k": "one", "n": false, "c": false}, {"s": "Polity", "q": "Which one of the following languages was added to the Eighth Schedule by the 92nd Amendment Act, 2003?", "o": ["Sindhi", "Konkani", "Santhali", "Nepali"], "a": 2, "e": "The 92nd Amendment added four languages: Bodo, Dogri, Maithili and Santhali. Sindhi was added in 1967 (21st Amendment), and Konkani, Manipuri and Nepali in 1992 (71st Amendment). The Schedule now has 22 languages. Odia has been there from the beginning.", "k": "one", "n": false, "c": false}, {"s": "Defence", "q": "'Operation Him Setu', carried out by the Indian Army in April 2026, rescued tourists stranded in", "o": ["Lahaul and Spiti", "North Sikkim", "Tawang", "Kedarnath"], "a": 1, "e": "Landslides cut the road near Lachen in North Sikkim. The Army brought out more than 1,300 tourists within about two days. In 2025 OPSC asked the same kind of question about 'Operation Zindagi' (the Silkyara tunnel in Uttarakhand).", "k": "one", "n": true, "c": false}, {"s": "Governance", "q": "'Mission Karmayogi' is a national programme to train", "o": ["health workers", "civil servants", "school teachers", "police constables"], "a": 1, "e": "Its full name is the National Programme for Civil Services Capacity Building, begun in 2020. Officers learn online on a platform called iGOT Karmayogi. The aim is to give each officer the skills needed for the job, not only the rules.", "k": "one", "n": false, "c": false}, {"s": "India Geography", "q": "Which one of the following rivers is NOT a tributary of the Godavari?", "o": ["Tungabhadra", "Indravati", "Manjira", "Pranhita"], "a": 0, "e": "The Tungabhadra joins the Krishna. The Godavari, called the Dakshin Ganga, rises near Nashik. The Indravati and the Sabari, two of its tributaries, come from Odisha.", "k": "not", "n": false, "c": false}, {"s": "Environment", "q": "Besides the Woman Farmer, to which other subject did the United Nations give the International Year 2026?", "o": ["Quantum Science and Technology", "Rangelands and Pastoralists", "Cooperatives", "Glaciers' Preservation"], "a": 1, "e": "Rangelands are open grasslands where animals graze, and pastoralists are the people who live by keeping these animals. The other three all belong to 2025, so they are strong traps. 2024 was the year of Camelids and 2023 of Millets, which India had proposed.", "k": "one", "n": true, "c": false}, {"s": "Polity", "q": "Consider the following statements about a National Emergency:\n1. It can be declared on the ground of war, external aggression or armed rebellion.\n2. Articles 20 and 21 stay in force during such an Emergency.\n3. Parliament must approve it within two months.\nWhich of the above statements are correct?", "o": ["Only 1 and 2", "Only 2 and 3", "Only 1 and 3", "1, 2 and 3"], "a": 0, "e": "Parliament must approve a National Emergency (Article 352) within one month, so statement 3 is wrong. Two months is the limit for President's Rule (356) and Financial Emergency (360). The 44th Amendment put 'armed rebellion' in place of 'internal disturbance' and protected Articles 20 and 21.", "k": "stmt", "n": false, "c": false}, {"s": "Modern History", "q": "Which body was set up in 1906, during the Swadeshi Movement, to give education on national lines and under Indian control?", "o": ["National Council of Education", "Servants of India Society", "Indian Association", "Deccan Education Society"], "a": 0, "e": "The National Council of Education opened the Bengal National College at Calcutta with Aurobindo Ghose as its Principal. The Deccan Education Society (1884) started Fergusson College at Poona. Gokhale founded the Servants of India Society in 1905, and Surendranath Banerjea and Ananda Mohan Bose the Indian Association in 1876.", "k": "one", "n": false, "c": false}, {"s": "Economy", "q": "Consider the following statements about the Goods and Services Tax (GST):\n1. The GST Council was set up under Article 279A.\n2. The Prime Minister is the Chairperson of the GST Council.\n3. Since September 2025, its two main rates are 5 and 18 per cent.\nWhich of the above statements are correct?", "o": ["Only 1 and 2", "Only 2 and 3", "Only 1 and 3", "1, 2 and 3"], "a": 2, "e": "The Union Finance Minister is the Chairperson of the GST Council. GST began on 1 July 2017 after the 101st Amendment. The simpler rates came into force on 22 September 2025, with a 40 per cent rate only for luxury and harmful goods.", "k": "stmt", "n": true, "c": false}, {"s": "Odisha", "q": "The Baitarani River rises from the Gonasika hills in which district of Odisha?", "o": ["Mayurbhanj", "Keonjhar", "Angul", "Sundargarh"], "a": 1, "e": "The river is called Guptaganga near its source, because it flows under the ground for a short way. It meets the Brahmani near the coast. It is one of the six rivers of the Hexadeltaic region, asked in 2025. The Budhabalanga rises in Mayurbhanj, and the Brahmani is formed at Vedvyas in Sundargarh.", "k": "one", "n": false, "c": false}, {"s": "Institutions", "q": "Which country ranked first in the Global Innovation Index, 2026?", "o": ["The United States of America", "Sweden", "Singapore", "Switzerland"], "a": 3, "e": "Switzerland was first for the 16th year in a row, followed by Sweden and the USA. India was 38th among 139 economies. The index is published by the World Intellectual Property Organization (WIPO), Geneva. In 2021 OPSC asked which country was on top of the World Giving Index.", "k": "one", "n": true, "c": false}, {"s": "World Geography", "q": "Match the deserts with the countries where they are found:\na. Atacama\nb. Gobi\nc. Kalahari\nd. Great Victoria\n1. Botswana\n2. Chile\n3. Australia\n4. Mongolia", "o": ["a-4, b-2, c-1, d-3", "a-2, b-4, c-3, d-1", "a-2, b-1, c-4, d-3", "a-2, b-4, c-1, d-3"], "a": 3, "e": "The Atacama, the driest desert outside the polar regions, lies along the Pacific coast of Chile. The Gobi is a cold desert shared by Mongolia and China. The Kalahari covers most of Botswana. The Great Victoria is the largest desert of Australia. A desert question came in 2015 (the Thar).", "k": "match", "n": false, "c": false}, {"s": "General News", "q": "Who became the Prime Minister of Nepal in March 2026?", "o": ["K. P. Sharma Oli", "Balendra Shah", "Sushila Karki", "Pushpa Kamal Dahal"], "a": 1, "e": "Balendra Shah, a former Mayor of Kathmandu, won with the Rastriya Swatantra Party. Before him, Sushila Karki led the interim government that was formed after the youth protests of September 2025, when K. P. Sharma Oli resigned.", "k": "one", "n": true, "c": false}, {"s": "Science & Tech", "q": "Which one of the following diseases is NOT spread by mosquitoes?", "o": ["Filariasis", "Yellow fever", "Chikungunya", "Kala-azar"], "a": 3, "e": "Kala-azar is spread by the bite of the sandfly. Filariasis is spread mostly by the Culex mosquito, and chikungunya, yellow fever and dengue by the Aedes mosquito. Malaria is spread by the female Anopheles. Mumps, asked in 2025, spreads through the air.", "k": "not", "n": false, "c": false}, {"s": "General News", "q": "Which organisation did the United States of America formally leave on 22 January 2026?", "o": ["World Trade Organization", "International Labour Organization", "World Intellectual Property Organization", "World Health Organization"], "a": 3, "e": "The USA had given one year's notice in January 2025. It said that the WHO had handled the COVID-19 pandemic badly. The WHO was founded on 7 April 1948, has its headquarters at Geneva, and 7 April is World Health Day.", "k": "one", "n": true, "c": false}, {"s": "Institutions", "q": "Khaled El-Enany, who took office in November 2025, is the Director-General of", "o": ["the Food and Agriculture Organization", "UNESCO", "the World Health Organization", "the World Trade Organization"], "a": 1, "e": "Khaled El-Enany of Egypt is the first person from the Arab world to head UNESCO. He followed Audrey Azoulay of France. UNESCO has its headquarters at Paris (asked in 2015). The WHO is led by Tedros Ghebreyesus, the WTO by Ngozi Okonjo-Iweala and the FAO by Qu Dongyu.", "k": "one", "n": true, "c": false}, {"s": "Environment", "q": "How many pollutants are covered by the National Ambient Air Quality Standards (NAAQS) of India, 2009?", "o": ["6", "12", "8", "10"], "a": 1, "e": "The Central Pollution Control Board sets limits for 12 pollutants, among them PM10, PM2.5, sulphur dioxide, nitrogen dioxide, ozone, lead and ammonia. The Air Quality Index (AQI) uses only 8 of them, which is the trap. The 2021 paper asked how often pollutants are checked under the monitoring programme.", "k": "one", "n": false, "c": false}, {"s": "Economy", "q": "Which industry was added as the ninth core industry in the new Index of Core Industries, released in July 2026?", "o": ["Automobiles", "Copper", "Aluminium", "Iron ore"], "a": 3, "e": "The old eight are coal, crude oil, natural gas, refinery products, fertilisers, steel, cement and electricity. The new index uses 2022-23 as its base year in place of 2011-12. Electricity has the largest weight. The index shows how the basic industries of the country are doing each month.", "k": "one", "n": true, "c": false}, {"s": "India Geography", "q": "The Palghat Gap lies between the", "o": ["Anaimalai Hills and Cardamom Hills", "Nilgiri Hills and Shevaroy Hills", "Nilgiri Hills and Anaimalai Hills", "Cardamom Hills and Palani Hills"], "a": 2, "e": "The Palghat (Palakkad) Gap is a low opening in the Western Ghats that joins Kerala with Tamil Nadu by road and rail. The Nilgiris are north of it and the Anaimalais south of it. Further south come the Cardamom Hills, the ones nearest to Kanyakumari (asked in 2025).", "k": "one", "n": false, "c": false}, {"s": "Governance", "q": "Who was the first Chairperson of the Lokpal of India?", "o": ["Justice N. Santosh Hegde", "Justice Ranganath Misra", "Justice A. M. Khanwilkar", "Justice Pinaki Chandra Ghose"], "a": 3, "e": "Justice P. C. Ghose took office in March 2019. Justice A. M. Khanwilkar followed in 2024. Odisha was the first State to pass a Lokayukta law after the Lokpal Act of 2013. Ranganath Misra was the first Chairperson of the NHRC (asked in 2021).", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "In the Mahalwari System of land revenue, what does the word 'mahal' mean?", "o": ["A single field of a peasant", "A village or an estate", "The palace of a zamindar", "A yearly rent in cash"], "a": 1, "e": "In this system the tax was fixed for the whole village or estate, and its people were together responsible for paying it. It was used in the North-Western Provinces, the Punjab and parts of central India. In the Ryotwari System (asked in 2025) each peasant paid directly, and in the Permanent Settlement the zamindar paid.", "k": "one", "n": false, "c": false}, {"s": "Odisha", "q": "Match the waterfalls of Odisha with their districts:\na. Barehipani\nb. Duduma\nc. Phurlijharan\nd. Sanaghagara\n1. Keonjhar\n2. Koraput\n3. Mayurbhanj\n4. Kalahandi", "o": ["a-1, b-2, c-4, d-3", "a-2, b-3, c-4, d-1", "a-3, b-4, c-2, d-1", "a-3, b-2, c-4, d-1"], "a": 3, "e": "Barehipani is inside Similipal in Mayurbhanj. Duduma is on the Machkund River in Koraput. Phurlijharan is near Bhawanipatna in Kalahandi, and Sanaghagara is close to Keonjhar town.", "k": "match", "n": false, "c": false}, {"s": "Defence", "q": "Who is the present Chief of the Naval Staff of India?", "o": ["Admiral Krishna Swaminathan", "Admiral R. Hari Kumar", "Admiral Karambir Singh", "Admiral Dinesh K. Tripathi"], "a": 0, "e": "He took over from Admiral Dinesh K. Tripathi on 31 May 2026. The same year General N. S. Raja Subramani became the Chief of Defence Staff, General Dhiraj Seth the Army Chief and Air Chief Marshal Ashutosh Dixit the Air Chief. The 2021 paper asked for the 'present Chief of Air Staff'.", "k": "one", "n": true, "c": false}, {"s": "World Geography", "q": "Lake Tanganyika in Africa is an example of", "o": ["an ox-bow lake", "a crater lake", "a glacial lake", "a rift valley lake"], "a": 3, "e": "It fills a deep crack in the land, called the Great Rift Valley, so it is long, narrow and very deep. Lake Malawi is of the same kind. Lonar in Maharashtra is a crater lake, and the Great Lakes of North America were cut by glaciers.", "k": "one", "n": false, "c": false}, {"s": "Polity", "q": "Match the committees of the Constituent Assembly with their chairmen:\na. Drafting Committee\nb. Union Constitution Committee\nc. Provincial Constitution Committee\nd. Steering Committee\n1. Sardar Vallabhbhai Patel\n2. Dr. Rajendra Prasad\n3. Dr. B. R. Ambedkar\n4. Jawaharlal Nehru", "o": ["a-3, b-4, c-1, d-2", "a-2, b-4, c-1, d-3", "a-3, b-4, c-2, d-1", "a-3, b-1, c-4, d-2"], "a": 0, "e": "Nehru headed the committees about the Union (Union Constitution, Union Powers, States). Patel headed the Provincial Constitution Committee and the Advisory Committee on Fundamental Rights and Minorities. Rajendra Prasad headed the Steering Committee and the Rules of Procedure Committee.", "k": "match", "n": false, "c": false}, {"s": "Environment", "q": "Consider the following statements about Biochemical Oxygen Demand (BOD):\n1. It shows how much oxygen microbes need to break down the organic waste in water.\n2. The higher the BOD, the cleaner the water.\nWhich of the above statements is/are correct?", "o": ["Only 1", "Only 2", "Both 1 and 2", "Neither 1 nor 2"], "a": 0, "e": "A high BOD means there is a lot of waste, so the water is dirty. Clean river water has a low BOD. When sewage enters a river, BOD goes up and dissolved oxygen goes down, and fish suffer.", "k": "stmt", "n": false, "c": false}, {"s": "Institutions", "q": "For how many years is a judge of the International Court of Justice elected?", "o": ["6 years", "5 years", "9 years", "7 years"], "a": 2, "e": "The Court has 15 judges elected for nine years by the UN General Assembly and the Security Council. It sits at The Hague in the Netherlands. Dr. Nagendra Singh was the Indian who became its President (asked in 2018).", "k": "one", "n": false, "c": false}, {"s": "Polity", "q": "Which one of the following statements about the Lok Sabha is NOT correct?", "o": ["Its normal term is five years", "The minimum age to be its member is 25 years", "Its quorum is one-tenth of its total members", "Its Speaker is appointed by the President"], "a": 3, "e": "The members of the Lok Sabha elect their own Speaker (Article 93). The President appoints only a pro tem Speaker for the first sitting. The minimum age is 25 years for the Lok Sabha and 30 years for the Rajya Sabha and a Legislative Council.", "k": "not", "n": false, "c": false}, {"s": "Defence", "q": "In which State was the 13th edition of 'Khanjar', the joint exercise of India and Kyrgyzstan, held in February 2026?", "o": ["Assam", "Himachal Pradesh", "Rajasthan", "Uttarakhand"], "a": 0, "e": "It was held at Misamari in Assam from 4 to 17 February 2026. Khanjar is an exercise of the special forces of the two countries, and the two take turns as host. Other Central Asian partners: Dustlik with Uzbekistan and Kazind with Kazakhstan.", "k": "one", "n": true, "c": false}, {"s": "Science & Tech", "q": "ISRO is building its second launch centre at Kulasekarapattinam, which is in", "o": ["Karnataka", "Tamil Nadu", "Kerala", "Andhra Pradesh"], "a": 1, "e": "Kulasekarapattinam is on the coast of Thoothukudi district in Tamil Nadu. It is meant for small rockets such as the SSLV, which can fly straight south over the sea from there. The first centre, the Satish Dhawan Space Centre, is at Sriharikota in Andhra Pradesh.", "k": "one", "n": true, "c": false}, {"s": "India Geography", "q": "Arrange the following rivers from north to south, by the place where they meet the sea:\ni. Krishna\nii. Mahanadi\niii. Kaveri\niv. Godavari", "o": ["ii, iv, iii, i", "ii, i, iv, iii", "ii, iv, i, iii", "iv, ii, i, iii"], "a": 2, "e": "The Mahanadi meets the Bay of Bengal in Odisha, the Godavari and the Krishna in Andhra Pradesh, and the Kaveri in Tamil Nadu. All four flow east and build deltas. The Narmada and the Tapi flow west and do not build deltas.", "k": "order", "n": false, "c": false}, {"s": "Modern History", "q": "Which of the following statements about Madhusudan Das are true?\ni. He was the first graduate of Odisha.\nii. He was the leading founder of the Utkal Sammilani (1903).\niii. He started the newspaper 'The Samaja'.\niv. He set up the Utkal Tannery at Cuttack.", "o": ["i, ii and iii", "i, ii and iv", "i and iii", "ii, iii and iv"], "a": 1, "e": "The Samaja was started in 1919 by Gopabandhu Das, not by Madhusudan Das. Do not mix the two: Madhusudan Das is 'Utkal Gourab' and Gopabandhu Das is 'Utkalmani'. The Utkal Sammilani asked for one province for all Odia-speaking areas, which came in 1936. In 2025 OPSC asked this kind of question on Lala Lajpat Rai.", "k": "stmt", "n": false, "c": false}, {"s": "Odisha", "q": "Who won the Sahitya Akademi Award 2025 in Odia for the poetry book 'Padapurana'?", "o": ["Girijakumar Baliyar Singh", "Haraprasad Das", "Subrat Senapati", "Pratibha Ray"], "a": 0, "e": "The award was announced in March 2026. Subrat Senapati won the Yuva Puraskar, the award for young writers, for Kadambana. Pratibha Ray, the writer of Yajnaseni, was chosen for the Sahitya Akademi Fellowship in 2026.", "k": "one", "n": true, "c": false}, {"s": "General News", "q": "'Bharat-VISTAAR', launched in February 2026, is a tool of artificial intelligence that gives advice to", "o": ["farmers", "patients in villages", "small shopkeepers", "school students"], "a": 0, "e": "It was announced in the Union Budget 2026-27 and launched at Jaipur. Farmers can ask about crops, pests, weather, mandi prices and government schemes, and even an ordinary phone call is enough. AgriStack is the store of farmers' digital records that works behind it.", "k": "one", "n": true, "c": false}, {"s": "Governance", "q": "How many reports did the Second Administrative Reforms Commission submit to the Government of India?", "o": ["20", "8", "12", "15"], "a": 3, "e": "The Second Commission (2005 to 2009), headed by Veerappa Moily and later by V. Ramachandran, gave 15 reports. The first one was 'Right to Information: Master Key to Good Governance', asked in 2021. The First Commission (1966 to 1970) gave 20 reports, which is the trap.", "k": "one", "n": false, "c": false}, {"s": "Economy", "q": "The slogan 'Garibi Hatao' is linked with which Five Year Plan of India?", "o": ["Fifth Plan", "Third Plan", "Seventh Plan", "Second Plan"], "a": 0, "e": "The Fifth Plan (1974-78) made the removal of poverty and self-reliance its main aims. The Janata government ended it a year early and brought the Rolling Plan, which was asked in 2018, 2021 and 2025. The Second Plan was based on the Mahalanobis model of heavy industry.", "k": "one", "n": false, "c": false}, {"s": "World Geography", "q": "Which one of the following is a cold local wind?", "o": ["Loo", "Sirocco", "Khamsin", "Mistral"], "a": 3, "e": "The Mistral blows down the Rhone valley of France to the Mediterranean Sea in winter. The Bora of the Adriatic coast is also cold. Sirocco and Khamsin are hot winds from the Sahara, and Loo is the hot wind of north India in May and June. Local winds were asked in 2021.", "k": "one", "n": false, "c": false}, {"s": "Institutions", "q": "Which one of the following countries is NOT a member of BIMSTEC?", "o": ["Thailand", "Bhutan", "Maldives", "Nepal"], "a": 2, "e": "BIMSTEC has seven members: Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand. Maldives and Pakistan are in SAARC but not in BIMSTEC. Its Secretariat is at Dhaka. BIMSTEC came in 2021 and 2025.", "k": "not", "n": false, "c": false}, {"s": "Environment", "q": "The species that are the first to settle on bare land, such as lichens on rock, are called", "o": ["Exotic species", "Keystone species", "Edge species", "Pioneer species"], "a": 3, "e": "Pioneer species start ecological succession, the slow change from bare land to a full forest. A keystone species has a very large effect on its ecosystem. Edge species live in the ecotone (asked in 2025). An exotic species is brought in from outside.", "k": "one", "n": false, "c": false}, {"s": "Economy", "q": "The Reserve Bank of India was nationalised in the year", "o": ["1949", "1969", "1955", "1935"], "a": 0, "e": "The RBI began in 1935 as a private bank with shareholders and became fully government-owned on 1 January 1949. The Imperial Bank became the State Bank of India in 1955, and 14 big banks were nationalised in 1969.", "k": "one", "n": false, "c": false}, {"s": "General News", "q": "Which State of India was officially given a new name in August 2026?", "o": ["Nagaland", "Kerala", "West Bengal", "Goa"], "a": 1, "e": "Kerala is now 'Keralam', the name used in Malayalam. Parliament can change the name of a State by an ordinary law under Article 3. In 2011 Orissa became Odisha in the same way, along with the 96th Amendment that changed 'Oriya' to 'Odia' in the Eighth Schedule.", "k": "one", "n": true, "c": false}, {"s": "Polity", "q": "The National Human Rights Commission cannot look into a complaint if the event took place more than", "o": ["six months ago", "five years ago", "three years ago", "one year ago"], "a": 3, "e": "The Protection of Human Rights Act, 1993 fixes a limit of one year from the date of the event. The Commission can only advise the government; it cannot punish anyone. Its Chairperson holds office for 3 years or until the age of 70. NHRC came in the 2018, 2021 and 2025 papers.", "k": "one", "n": false, "c": false}, {"s": "Defence", "q": "Nyoma, one of the highest airfields in the world and used by the Indian Air Force, is in", "o": ["Himachal Pradesh", "Sikkim", "Ladakh", "Arunachal Pradesh"], "a": 2, "e": "Nyoma is in eastern Ladakh, at a height of about 13,700 feet and close to the Line of Actual Control with China. Daulat Beg Oldie, still higher, is also in Ladakh. The Siachen Glacier, the highest battlefield, lies in the same Union Territory.", "k": "one", "n": false, "c": false}, {"s": "Odisha", "q": "Which city was the capital of Odisha before Bhubaneswar?", "o": ["Berhampur", "Cuttack", "Sambalpur", "Puri"], "a": 1, "e": "Cuttack was the capital when Odisha became a separate province on 1 April 1936. Bhubaneswar was chosen in 1948 and was planned by the German architect Otto Koenigsberger. The High Court is still at Cuttack.", "k": "one", "n": false, "c": false}, {"s": "Governance", "q": "Good Governance Day, observed on 25 December, marks the birthday of", "o": ["Lal Bahadur Shastri", "Dr. Rajendra Prasad", "Sardar Vallabhbhai Patel", "Atal Bihari Vajpayee"], "a": 3, "e": "The day has been observed since 2014. Sardar Patel's birthday, 31 October, is National Unity Day. Civil Services Day is on 21 April, and National Panchayati Raj Day is on 24 April.", "k": "one", "n": false, "c": false}, {"s": "Modern History", "q": "Who was the Viceroy of India at the time of the Jallianwala Bagh massacre?", "o": ["Lord Irwin", "Lord Chelmsford", "Lord Hardinge II", "Lord Reading"], "a": 1, "e": "The massacre took place at Amritsar on 13 April 1919, when Lord Chelmsford was Viceroy (1916 to 1921). The Rowlatt Act and the Government of India Act, 1919 also belong to his time. Hardinge II came before him. Reading came after him, and then Irwin, in whose time the Dandi March took place.", "k": "one", "n": false, "c": false}, {"s": "India Geography", "q": "The new alluvium that rivers bring to the flood plains almost every year is called", "o": ["Khadar", "Terai", "Bhangar", "Bhabar"], "a": 0, "e": "Khadar is fresh and fertile. Bhangar is the older alluvium, on higher land that floods do not reach. Bhabar is the belt of stones at the foot of the Himalaya, and the Terai is the wet belt just south of it.", "k": "one", "n": false, "c": false}, {"s": "World Geography", "q": "Which one of the following pairs of volcano and country is NOT correct?", "o": ["Mount Etna - Italy", "Mount Fuji - Japan", "Cotopaxi - Mexico", "Mount Kilimanjaro - Tanzania"], "a": 2, "e": "Cotopaxi is in Ecuador, in the Andes. Popocatépetl is the famous volcano of Mexico. Etna stands on the island of Sicily, and Kilimanjaro is the highest mountain of Africa. A volcano question came in 2021 and in 2025 (Lewotobi, Indonesia).", "k": "not", "n": false, "c": false}, {"s": "Science & Tech", "q": "Optical fibres carry signals of light by the principle of", "o": ["dispersion", "scattering", "total internal reflection", "diffraction"], "a": 2, "e": "The light keeps bouncing inside the thin glass thread and does not escape, so it can travel very far. A diamond shines for the same reason. Scattering makes the sky look blue, and dispersion makes a rainbow.", "k": "one", "n": false, "c": false}];
+(function(){
+  var SK="aso-gs-mock-2027-12";
+
+  var $=function(id){return document.getElementById(id)};
+  var L="ABCD", N=Q.length, DUR=90*60;
+  var st=null, tick=null;
+  function save(){ try{localStorage.setItem(SK,JSON.stringify(st));}catch(e){} }
+  function load(){ try{var s=JSON.parse(localStorage.getItem(SK)||"null"); return s;}catch(e){return null;} }
+  function clearSave(){ try{localStorage.removeItem(SK);}catch(e){} }
+  function show(id){ ["s-start","s-test","s-result"].forEach(function(x){$(x).hidden=(x!==id);}); document.body.classList.toggle("testing",id==="s-test"); window.scrollTo(0,0); }
+  function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+
+  var saved=load();
+  if(saved && !saved.done){ $("b-resume").hidden=false; $("b-resume").textContent="Resume saved attempt ("+(saved.mode==="exam"?"exam":"practice")+")"; }
+
+  function start(mode){
+    st={mode:mode, ans:new Array(N).fill(-1), mark:new Array(N).fill(false), cur:0, left:DUR, done:false};
+    save(); openTest();
+  }
+  $("b-exam").onclick=function(){start("exam")};
+  $("b-prac").onclick=function(){start("practice")};
+  $("b-resume").onclick=function(){ st=load(); openTest(); };
+
+  function openTest(){
+    $("t-mode").textContent = st.mode==="exam" ? "Exam mode" : "Practice mode";
+    $("t-clock").hidden = st.mode!=="exam";
+    var g=$("grid"); g.innerHTML="";
+    for(var i=0;i<N;i++){ var b=document.createElement("button"); b.textContent=i+1; b.setAttribute("aria-label","Question "+(i+1)); (function(k){b.onclick=function(){go(k)}})(i); g.appendChild(b); }
+    show("s-test"); render();
+    if(tick) clearInterval(tick);
+    if(st.mode==="exam"){ tick=setInterval(function(){ st.left--; clock(); if(st.left%10===0) save(); if(st.left<=0){ finish(true); } },1000); clock(); }
+  }
+  function clock(){ var m=Math.floor(Math.max(st.left,0)/60), s=Math.max(st.left,0)%60; var c=$("t-clock"); c.textContent=(m<10?"0":"")+m+":"+(s<10?"0":"")+s; c.classList.toggle("low",st.left<300); }
+  function go(i){ st.cur=Math.max(0,Math.min(N-1,i)); save(); render(); var t=$("q-meta"); if(t.getBoundingClientRect().top<0) t.scrollIntoView({block:"start"}); }
+
+  function render(){
+    var i=st.cur, q=Q[i], a=st.ans[i], prac=st.mode==="practice"; st.rev=st.rev||{}; var rv=prac && !!st.rev[i], locked=prac && (a>=0 || rv);
+    var kind={stmt:"Statements",match:"Match the lists",order:"Arrange in order",not:"Find the odd one",fig:"Figure",one:""}[q.k];
+    $("q-meta").innerHTML='<span class="no">'+(i+1<10?"0":"")+(i+1)+'</span><span class="tag">'+esc(q.s)+'</span>'+(kind?'<span class="tag">'+kind+'</span>':'')+(q.n?'<span class="tag news">News</span>':'')+(q.c?'<span class="tag chk">Check</span>':'');
+    $("q-text").textContent=q.q; var pz=$("q-pass"); pz.hidden=!q.p; pz.textContent=q.p||""; var fz=$("q-fig"); fz.hidden=!q.f; fz.innerHTML=q.f||"";
+    var ol=$("q-opts"); ol.innerHTML="";
+    q.o.forEach(function(o,j){
+      var li=document.createElement("li"), b=document.createElement("button");
+      b.className="opt"; b.innerHTML='<span class="l">('+L[j]+')</span><span>'+esc(o)+'</span>';
+      if(a===j) b.classList.add("sel");
+      if(locked){ b.disabled=true; if(j===q.a) b.classList.add("right"); else if(j===a) b.classList.add("wrong"); }
+      b.setAttribute("aria-pressed",String(a===j));
+      b.onclick=function(){ st.ans[i]=j; save(); render(); };
+      li.appendChild(b); ol.appendChild(li);
+    });
+    $("q-expl").innerHTML = locked ? '<div class="expl"><span class="v '+(a<0?'ok">Answer ('+L[q.a]+')':a===q.a?'ok">Right':'no">Wrong · answer ('+L[q.a]+')')+'</span><p>'+esc(q.e)+'</p></div>' : "";
+    $("b-clear").disabled = locked || a<0; $("b-show").hidden = !prac || locked;
+    $("b-mark").textContent = st.mark[i] ? "Unmark" : "Mark for review";
+    $("b-prev").disabled = i===0;
+    $("b-next").textContent = i===N-1 ? "Finish →" : "Next →";
+    var n=0; st.ans.forEach(function(x){ if(x>=0) n++; });
+    $("t-cnt").textContent=n+" / "+N+" answered";
+    var bs=$("grid").children;
+    for(var k=0;k<N;k++){ var c=bs[k]; c.className=""; var x=st.ans[k];
+      if(prac && x>=0) c.classList.add(x===Q[k].a?"r":"w"); else if(x>=0) c.classList.add("ans");
+      if(st.mark[k]) c.classList.add("mk"); if(k===i) c.classList.add("cur"); }
+  }
+  $("b-prev").onclick=function(){go(st.cur-1)};
+  $("b-next").onclick=function(){ if(st.cur===N-1) askSubmit(); else go(st.cur+1); };
+  $("b-clear").onclick=function(){ st.ans[st.cur]=-1; save(); render(); };
+  $("b-show").onclick=function(){ st.rev=st.rev||{}; st.rev[st.cur]=true; save(); render(); };
+  $("b-mark").onclick=function(){ st.mark[st.cur]=!st.mark[st.cur]; save(); render(); };
+  $("b-submit").onclick=askSubmit;
+  function askSubmit(){
+    var left=st.ans.filter(function(x){return x<0}).length, mk=st.mark.filter(Boolean).length;
+    $("cf-msg").textContent = (left ? left+" question"+(left>1?"s are":" is")+" not answered. " : "All 100 questions are answered. ")+(mk? mk+" marked for review. ":"")+"Submit the test now?";
+    $("cf").hidden=false; $("cf-yes").focus();
+  }
+  $("cf-yes").onclick=function(){ $("cf").hidden=true; finish(false); };
+  $("cf-no").onclick=function(){ $("cf").hidden=true; };
+  document.addEventListener("keydown",function(e){
+    if(e.key==="Escape" && !$("cf").hidden){ $("cf").hidden=true; return; }
+    if($("s-test").hidden || !$("cf").hidden || (e.target.closest && e.target.closest("input,textarea"))) return;
+    if(e.key==="ArrowRight") go(st.cur+1); else if(e.key==="ArrowLeft") go(st.cur-1);
+    else if("1234abcd".indexOf(e.key.toLowerCase())>=0 && e.key.length===1){ var j="1234".indexOf(e.key); if(j<0) j="abcd".indexOf(e.key.toLowerCase());
+      if(!(st.mode==="practice" && st.ans[st.cur]>=0)){ st.ans[st.cur]=j; save(); render(); } }
+  });
+
+  function finish(timeUp){
+    if(tick){clearInterval(tick); tick=null;}
+    st.done=true; st.timeUp=!!timeUp; st.at=Date.now(); save();
+    var r=0,w=0,s=0, by={};
+    Q.forEach(function(q,i){ var b=by[q.s]||(by[q.s]={r:0,w:0,s:0,t:0}); b.t++;
+      if(st.ans[i]<0){s++;b.s++;} else if(st.ans[i]===q.a){r++;b.r++;} else {w++;b.w++;} });
+    var net=r-0.25*w;
+    $("r-mode").textContent=(st.mode==="exam"?"Exam mode":"Practice mode")+(timeUp?" · time ran out":"");
+    $("r-big").innerHTML='<div><div class="b">'+net.toFixed(2)+'</div><p>net marks out of 100</p></div><div><div class="b">'+r+'</div><p>right (+'+r+')</p></div><div><div class="b">'+w+'</div><p>wrong (−'+(w*0.25).toFixed(2)+')</p></div><div><div class="b">'+s+'</div><p>skipped</p></div>';
+    var acc = (r+w) ? Math.round(100*r/(r+w)) : 0;
+    $("r-note").textContent = "You attempted "+(r+w)+" question"+((r+w)===1?"":"s")+" with "+acc+"% accuracy. "+(acc>=80?"High accuracy: you can afford to attempt more questions.":acc>=60?"Good. Each wrong answer costs a quarter mark, so attempt a question only when you can rule out two options.":"Too many wrong answers. Attempt only when you can rule out at least two options; at this accuracy, guessing costs marks.")+" Revise the topic with the lowest net score first.";
+    var order=["General News", "Modern History", "Polity", "World Geography", "India Geography", "Odisha", "Governance", "Economy", "Defence", "Science & Tech", "Environment", "Institutions"];
+    var h='<div class="row h"><span>Topic</span><span>Qs</span><span>Right</span><span>Wrong</span><span class="hm">Net</span><span class="hm">Net %</span></div>';
+    order.forEach(function(k){ var b=by[k]; if(!b) return; var n=b.r-0.25*b.w, p=Math.max(0,Math.round(100*n/b.t));
+      h+='<div class="row"><span>'+k+'</span><span class="num">'+b.t+'</span><span class="num">'+b.r+'</span><span class="num">'+b.w+'</span><span class="num hm">'+n.toFixed(2)+'</span><span class="hm"><span class="bar2"><i style="width:'+p+'%"></i></span></span></div>'; });
+    $("r-sec").innerHTML=h;
+    $("r-copy").value=report(r,w,s,net,by,order); $("copy-msg").textContent="";
+    review("all"); show("s-result");
+  }
+  function one(i){ return String(Q[i].q).replace(/\s*\n\s*/g," / ").replace(/\s+/g," ").trim(); }
+  function report(r,w,s,net,by,order){
+    var d=new Date(st.at||Date.now()), out=[];
+    out.push("ASO GS MOCK 12 — MY ANSWERS");
+    out.push((st.mode==="exam"?"Exam mode":"Practice mode")+(st.timeUp?" (time ran out)":"")+" · "+d.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}));
+    out.push("Net "+net.toFixed(2)+" / "+N+" · Right "+r+" · Wrong "+w+" · Skipped "+s);
+    out.push("Please bring my wrong and skipped questions back in the next mock.");
+    out.push("");
+    out.push("BY TOPIC (right / wrong / skipped of total)");
+    order.forEach(function(k){ var b=by[k]; if(b) out.push("- "+k+": "+b.r+" / "+b.w+" / "+b.s+" of "+b.t); });
+    var W=[],S=[],M=[],RR=[];
+    Q.forEach(function(q,i){ var a=st.ans[i]; if(a<0) S.push(i); else if(a!==q.a) W.push(i); else { RR.push(i+1); if(st.mark[i]) M.push(i); } });
+    function line(i,withPick){ var q=Q[i], a=st.ans[i], h="Q"+(i+1)+" ["+q.s+"]";
+      if(withPick) h+=" — I chose ("+L[a]+") "+q.o[a]+"; answer ("+L[q.a]+") "+q.o[q.a];
+      else h+=" — answer ("+L[q.a]+") "+q.o[q.a];
+      return h+"\n   "+one(i); }
+    out.push(""); out.push("WRONG ("+W.length+")"); W.forEach(function(i){ out.push(line(i,true)); });
+    out.push(""); out.push("SKIPPED ("+S.length+")"); S.forEach(function(i){ out.push(line(i,false)); });
+    if(M.length){ out.push(""); out.push("RIGHT BUT MARKED FOR REVIEW — maybe guessed ("+M.length+")"); M.forEach(function(i){ out.push(line(i,false)); }); }
+    out.push(""); out.push("RIGHT ("+RR.length+"): "+(RR.join(", ")||"none"));
+    return out.join("\n");
+  }
+  $("b-copy").onclick=function(){
+    var t=$("r-copy"), msg=$("copy-msg"), txt=t.value;
+    function fallback(){ t.focus(); t.select(); t.setSelectionRange(0,txt.length); var ok=false; try{ ok=document.execCommand("copy"); }catch(e){}
+      msg.textContent = ok ? "Copied. Paste it into the chat." : "Your browser blocked copying. The text below is selected: copy it by hand."; }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(function(){ msg.textContent="Copied. Paste it into the chat."; }, fallback); }
+    else fallback();
+  };
+  function review(f){
+    document.querySelectorAll(".filters button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.f===f));});
+    var out="";
+    Q.forEach(function(q,i){ var a=st.ans[i], k=a<0?"s":(a===q.a?"r":"w");
+      if(f!=="all" && !(f===k || (f==="n" && q.n))) return;
+      var lis=q.o.map(function(o,j){ return '<li class="'+(j===q.a?"ok":(j===a?"bad":""))+'"><span class="l">('+L[j]+')</span>'+esc(o)+'</li>'; }).join("");
+      out+='<div class="rvq"><div class="qmeta"><span class="no" style="font-size:1.1rem">'+(i+1)+'</span><span class="st '+k+'">'+({r:"Right",w:"Wrong",s:"Skipped"})[k]+'</span><span class="tag">'+esc(q.s)+'</span>'+(q.n?'<span class="tag news">News</span>':'')+(q.c?'<span class="tag chk">Check</span>':'')+'</div>'+(q.p?'<details class="pass"><summary>Passage</summary>'+esc(q.p)+'</details>':'')+'<div class="qtext">'+esc(q.q)+'</div>'+(q.f?'<div class="qfig">'+q.f+'</div>':'')+'<ol>'+lis+'</ol><div class="expl"><p>'+esc(q.e)+'</p></div></div>';
+    });
+    $("r-list").innerHTML = out || '<p class="src" style="padding:16px 0">Nothing in this group.</p>';
+  }
+  document.querySelectorAll(".filters button").forEach(function(b){ b.onclick=function(){review(b.dataset.f)}; });
+  $("b-again").onclick=function(){ clearSave(); $("b-resume").hidden=true; show("s-start"); };
+})();
+</script>
+<script src="../../assets/pen-scroll.js?v=8" defer></script>
+</body>
