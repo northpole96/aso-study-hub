@@ -258,6 +258,9 @@ details>summary:hover{color:var(--blue)}
 .brow .lbl{min-width:0;overflow-wrap:anywhere;line-height:1.25}
 .brow .val{text-align:right}
 .empty{color:var(--muted);padding:12px 14px}
+.att{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin-top:8px}
+.att a{display:inline-block;border:1px solid var(--rule);padding:4px 10px;font-size:.92rem;line-height:1.5;text-decoration:none;white-space:nowrap}
+.att a b{font-weight:500;color:var(--blue)}.att a:hover{border-color:var(--blue)}
 </style>
 <body>
 <div class="app">
@@ -525,12 +528,20 @@ $("#days").textContent=DAYS+" days"; $("#sideDays").textContent=DAYS;
    Tests save answers in localStorage under their key. The hub opens a finished test in a hidden
    frame (same site), reads its answer list Q, scores it, and caches the result with the date. */
 var SC={};
-function quick(r){var st=load(r.k); if(!st||!st.ans) return null;
-  return {st:st,answered:st.ans.filter(isAns).length,total:st.ans.length,done:!!st.done}}
+/* every submitted attempt is kept in "aso-log:<key>" by assets/attempts.js (oldest first), with its own score.
+   The hub shows the newest one; a half-done retake shows beside it. */
+function logOf(r){var a=load("aso-log:"+r.k); return Array.isArray(a)?a:[]}
+function quick(r){var st=load(r.k), log=logOf(r), last=log[log.length-1];
+  if(!st||!st.ans){ if(!last) return null; st=null }
+  if(st&&(st.done||!last)) return {st:st,answered:st.ans.filter(isAns).length,total:st.ans.length,done:!!st.done,log:log};
+  return {st:{ans:last.ans,done:true,at:last.at},done:true,total:last.ans.length,answered:last.ans.filter(isAns).length,log:log,
+    again:st?st.ans.filter(isAns).length+"/"+st.ans.length:""}}
+function fromLog(q){var s=JSON.stringify(q.st.ans); for(var i=q.log.length-1;i>=0;i--){var e=q.log[i]; if(JSON.stringify(e.ans)===s)
+    return {right:e.r,wrong:e.w,skip:e.s,net:e.net,total:e.n,topics:e.tp,when:e.at}} return null}
 function scoreInFrame(r,st){
   return new Promise(function(res){
     var c=load("hub-score:"+r.k), s=sig(st);
-    if(c&&c.sig===s&&c.topics) return res(c);
+    if(c&&c.sig===s&&c.topics&&logOf(r).length) return res(c);
     if(location.protocol==="file:") return res(null);
     var f=document.createElement("iframe"); f.setAttribute("aria-hidden","true"); f.tabIndex=-1;
     f.style.cssText="position:absolute;width:1px;height:1px;left:-9999px;top:0;border:0;visibility:hidden";
@@ -542,22 +553,23 @@ function scoreInFrame(r,st){
       st.ans.forEach(function(x,i){var q=Q[i]; if(!q) return; var key=(typeof q.ans==="number")?q.ans:q.a, name=q.s||"Other";
         tp[name]=tp[name]||[0,0,0];
         if(!isAns(x)){k++;tp[name][2]++} else if(x===key){a++;tp[name][0]++} else {w++;tp[name][1]++}});
-      var o={sig:s,right:a,wrong:w,skip:k,net:a-w*0.25,total:st.ans.length,topics:tp,when:(c&&c.sig===s&&c.when)||Date.now()};
+      var o={sig:s,right:a,wrong:w,skip:k,net:a-w*0.25,total:st.ans.length,topics:tp,when:st.at||(c&&c.sig===s&&c.when)||Date.now()};
       keep("hub-score:"+r.k,o); fin(o);
     }catch(e){fin(null)}};
     f.src=r.f; document.body.appendChild(f);
   });
 }
-var busy=false;
+/* a test finished before 28 Dec 2026 has no saved attempt yet: opening its page once in the hidden frame makes one */
+var busy=false, moved={};
 function refreshScores(){
   R.forEach(function(r,i){ if(!r.k) return; var q=quick(r), c=q&&q.done?load("hub-score:"+r.k):null;
-    SC[i]={q:q,sc:(c&&c.sig===sig(q.st)&&c.topics)?c:null} });
+    SC[i]={q:q,sc:q&&q.done&&fromLog(q)||((c&&c.sig===sig(q.st)&&c.topics)?c:null)} });
   render();
   if(busy) return;
-  var todo=Object.keys(SC).map(Number).filter(function(i){return SC[i].q&&SC[i].q.done&&!SC[i].sc});
+  var todo=Object.keys(SC).map(Number).filter(function(i){var q=SC[i].q; return q&&q.done&&(!SC[i].sc||(!q.log.length&&!moved[i]))});
   if(!todo.length) return; busy=true;
   (function step(){ if(!todo.length){busy=false; render(); return} var i=todo.shift();
-    scoreInFrame(R[i],SC[i].q.st).then(function(sc){SC[i].sc=sc; step()}) })();
+    moved[i]=1; scoreInFrame(R[i],SC[i].q.st).then(function(sc){var q=quick(R[i]); if(q&&q.done) SC[i].q=q; SC[i].sc=(q&&q.done&&fromLog(q))||sc; step()}) })();
 }
 function status(i){var r=R[i]; if(!r.k) return "none"; var x=SC[i]; if(!x||!x.q) return "new"; return x.q.done?"done":"prog"}
 
@@ -568,7 +580,7 @@ function subj(S){
          tests:res.filter(function(r){return r.s==="mock"}), papers:res.filter(function(r){return r.s==="pyq"}),
          cov:S.topics.filter(has).length, done:0, best:null};
   o.count=o.guides.length+o.tests.length+o.papers.length;
-  o.tests.forEach(function(r){var x=SC[R.indexOf(r)]; if(x&&x.q&&x.q.done){o.done++; if(x.sc&&x.sc.total===100) o.best=Math.max(o.best===null?-999:o.best,x.sc.net)}});
+  o.tests.forEach(function(r){var x=SC[R.indexOf(r)]; if(x&&x.q&&x.q.done){o.done++; if(x.sc&&x.sc.total===100) x.q.log.concat({net:x.sc.net}).forEach(function(e){o.best=Math.max(o.best===null?-999:o.best,e.net)})}});
   return o;
 }
 /* right / wrong / skipped per syllabus topic, across every finished test */
@@ -648,7 +660,7 @@ function trend(sid,fig){
 /* what to do next, in order */
 function nextList(){
   var L=[["ASO Drill: likely GA questions",openHref(DR,titleOf(DR)),"1,770 Q"],["Revise: endless GA questions",openHref("revise.html","Revise · endless questions"),"new every 2nd"]];
-  R.forEach(function(r,i){ if(r.k&&status(i)==="prog"&&L.length<3) L.push(["Finish "+r.t,openHref(r.f,r.t),SC[i].q.answered+"/"+SC[i].q.total]) });
+  R.forEach(function(r,i){ if(r.k&&SC[i]&&SC[i].q&&(status(i)==="prog"||SC[i].q.again)&&L.length<3) L.push(["Finish "+r.t,openHref(r.f,r.t),SC[i].q.again||SC[i].q.answered+"/"+SC[i].q.total]) });
   R.forEach(function(r,i){ if(r.s==="mock"&&r.main&&status(i)==="new") L.push(["Take "+r.t,openHref(r.f,r.t),r.n+" Q"]) });
   var en=R.filter(function(r){return r.g==="English mocks"}), last=en[en.length-1];
   if(last&&status(R.indexOf(last))==="done") L.push(["Copy your "+last.t.replace(/ ·.*/,"")+" answers and paste them to Claude",openHref(last.f,last.t),"next mock"]);
@@ -719,6 +731,9 @@ function subjectView(S){
   return h;
 }
 
+/* the saved attempts of one test, each opening its own result page */
+function attempts(r,x){var a=x&&x.q&&x.q.log||[]; if(!a.length) return "";
+  return '<span class="att"><span class="m">'+plural(a.length,"attempt")+'</span>'+a.map(function(e,i){return '<a href="'+openHref(r.f+(e.at?"#attempt-"+e.at:""),r.t)+'" title="'+e.r+' right, '+e.w+' wrong, '+e.s+' skipped"><b>'+e.net.toFixed(2)+'</b> '+(e.at?day(e.at):"no date")+'</a>'}).reverse().join("")+'</span>'}
 /* all tests, with scores */
 var sortKey="order", sortDir=1, testFilter="all";
 V.tests=function(){
@@ -728,14 +743,14 @@ V.tests=function(){
     case "skip": return sc?sc.skip:-1; case "when": return sc?sc.when:0; case "title": return R[i].t; default: return i}}
   idx.sort(function(a,b){var A=val(a),B=val(b); return (A>B?1:A<B?-1:0)*sortDir});
   function th(k,l,cls){return '<th class="'+(cls||'')+(sortKey===k?' on':'')+'"><button data-sort="'+k+'">'+l+(sortKey===k?(sortDir>0?' ↑':' ↓'):'')+'</button></th>'}
-  var h=ph("Library","Tests","Every mock and topic set. A wrong answer costs 0.25, the same as the real exam.");
+  var h=ph("Library","Tests","Every mock and topic set. A wrong answer costs 0.25, the same as the real exam. Every attempt you submit is saved on this device: tap one to open its full result again.");
   h+='<div class="filters">'+[["all","All"],["en","English"],["ga","General Awareness"]].map(function(f){return '<button data-tf="'+f[0]+'" aria-pressed="'+(testFilter===f[0])+'">'+f[1]+'</button>'}).join("")+(sortKey!=="order"?'<button data-sort="order">Group again</button>':'')+'</div>';
   h+='<div class="panel"><table class="tbl stack tests"><thead><tr>'+th("title","Test")+'<th>Status</th>'+th("net","Net","num")+th("right","✓","num")+th("wrong","✗","num")+th("skip","Skip","num")+th("when","Date","num")+'</tr></thead><tbody>';
   var g=null;
   idx.forEach(function(i){var r=R[i],x=SC[i],sc=x&&x.sc,st=status(i);
     if(sortKey==="order"&&r.g!==g){g=r.g; h+='<tr class="grp"><td colspan="7">'+esc(g)+'</td></tr>'}
-    var s=st==="done"?'<span class="chip">Done</span>':st==="prog"?'<span class="st-prog">'+x.q.answered+'/'+x.q.total+'</span>':'<span class="m">'+(st==="new"?'Not started':'No score saved')+'</span>';
-    h+='<tr class="rowlink" data-href="'+openHref(r.f,r.t)+'"><td><span class="t">'+esc(r.t)+'</span>'+(r.main&&st!=="done"?' <span class="chip fill">Next</span>':'')+'<br><span class="m">'+subById(subOf(r)).name+' · '+r.n+' Q</span></td><td>'+s+'</td>'+
+    var s=st==="done"?'<span class="chip">Done</span>'+(x.q.again?' <span class="st-prog">'+x.q.again+'</span>':''):st==="prog"?'<span class="st-prog">'+x.q.answered+'/'+x.q.total+'</span>':'<span class="m">'+(st==="new"?'Not started':'No score saved')+'</span>';
+    h+='<tr class="rowlink" data-href="'+openHref(r.f,r.t)+'"><td><span class="t">'+esc(r.t)+'</span>'+(r.main&&st!=="done"?' <span class="chip fill">Next</span>':'')+'<br><span class="m">'+subById(subOf(r)).name+' · '+r.n+' Q</span>'+attempts(r,x)+'</td><td>'+s+'</td>'+
       '<td class="num">'+(sc?'<span class="net">'+fmt(sc.net)+'</span>':'')+'</td><td class="num hide-m">'+(sc?sc.right:'')+'</td><td class="num hide-m">'+(sc?sc.wrong:'')+'</td><td class="num hide-m">'+(sc?sc.skip:'')+'</td><td class="num hide-m">'+(sc&&sc.when?day(sc.when):'')+'</td></tr>'});
   return h+'</tbody></table></div>';
 };
@@ -889,7 +904,7 @@ route(); refreshScores();
 if("serviceWorker" in navigator&&location.protocol.indexOf("http")===0){
   navigator.serviceWorker.register("sw.js").then(function(){$("#saveall").hidden=false}).catch(function(){});
   $("#saveall").addEventListener("click",function(){
-    var list=R.map(function(r){return r.f}),ok=0,b=this,n=list.length; b.disabled=true;
+    var list=R.map(function(r){return r.f}).concat("assets/pen-scroll.js","assets/attempts.js"),ok=0,b=this,n=list.length; b.disabled=true;
     (function step(){ if(!list.length){$("#savemsg").textContent="Saved "+ok+" pages"; b.disabled=false; return}
       fetch(list.shift(),{cache:"reload"}).then(function(r){if(r.ok) ok++}).catch(function(){}).then(function(){$("#savemsg").textContent="Saving "+ok+"/"+n; step()}) })();
   });

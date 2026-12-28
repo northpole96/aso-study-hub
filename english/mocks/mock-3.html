@@ -549,7 +549,9 @@ var PASS = {"1": "In October 1999, a super cyclone struck the coast of Odisha an
   }
   document.querySelectorAll(".filters button").forEach(function(b){ b.onclick=function(){review(b.dataset.f)}; });
   $("b-again").onclick=function(){ clearSave(); $("b-resume").hidden=true; show("s-start"); };
+  /* attempts */ window.ASO_T={key:SK,dur:DUR,st:function(v){if(v!==undefined)st=v;return st},f:{save:save,render:render,finish:finish,review:review,report:typeof report==="function"?report:null},hook:function(h){save=h.save;render=h.render;finish=h.finish;review=h.review;clearSave=h.clearSave;if(h.report)report=h.report}};
 })();
 </script>
+<script src="../../assets/attempts.js?v=1" defer></script>
 <script src="../../assets/pen-scroll.js?v=8" defer></script>
 </body>
