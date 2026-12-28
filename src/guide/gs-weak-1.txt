@@ -1,0 +1,649 @@
+#CH start | Start here | MOCK 12 · 38.00
+GS Mock 12 gave you **38.00** (45 right, 28 wrong, 27 skipped). This guide brings back all **55** questions you lost. They are sorted into thirteen small families, because these facts are easier to keep when neighbours are learnt side by side.
+
+|Ch|Family|Your questions|
+|---|---|---|
+|1|Articles, amendments, emergencies|Q3, Q12, Q14, Q53, Q58|
+|2|Making of the Constitution|Q1, Q39, Q76|
+|3|Committees and commissions|Q43, Q49, Q86|
+|4|Acts, land tax and revolts|Q25, Q33, Q52, Q72|
+|5|Swadeshi to Chauri Chaura|Q4, Q37, Q59, Q97|
+|6|Banks, Plans and GST|Q46, Q60, Q69, Q87, Q91|
+|7|Environment and disease|Q20, Q30, Q38, Q65, Q68, Q77|
+|8|Currents, winds and lakes|Q44, Q75, Q88|
+|9|Rivers, hills and waterfalls|Q56, Q70, Q73, Q82|
+|10|Defence and space|Q26, Q36, Q54, Q80, Q81, Q94|
+|11|World bodies and reports|Q28, Q62, Q78, Q89|
+|12|Days, years and themes|Q31, Q41, Q57, Q96|
+|13|People and awards|Q19, Q22, Q67, Q84|
+
+>KEY:What your answers show
+- **You often know the family but pick the neighbour.** You chose Canada for Australia, Namibia for Botswana, Sindhi for Santhali, 1955 for 1949 and Lord Reading for Lord Chelmsford. So every chapter puts the neighbours next to each other.
+- **"NOT correct" questions cost you half.** There were 14 and you lost 7. In these, mark each option true or false before you choose.
+- **"1, 2 and 3" caught you twice** (Q58 and Q60). In both, one small detail was changed: a time limit and a post. Check every number and every person.
+- **34 of the 55 were not hard:** 5 easy and 29 medium. Learn those first. The level is written on every question.
+
+>TIP:How to use this guide
+Read one chapter. Then press **Hide answers** and do its questions again; tap a question to see its answer. Finish with *Check yourself*. Come back after three days, and again after a week, using only the last page.
+
+#CH articles | 1. Articles, amendments, emergencies | POLITY · Q3, Q12, Q14, Q53, Q58
+**Rivers.** Two Articles about States stand side by side. **Article 262** is for *fights over river water*: Parliament can make a law to settle them. The Inter-State River Water Disputes Act, 1956 came from it, and the Mahanadi dispute between Odisha and Chhattisgarh went to a tribunal under that law. **Article 263** is for *talking together*: the Inter-State Council.
+
+**The Supreme Court block.** The Court runs from Article 124 onwards. The first Article sets it up, so the number of judges is also there.
+
+|Article|What it says|
+|---|---|
+|**124**|Sets up the Supreme Court. Parliament fixes the number of judges by an ordinary law (38 with the Chief Justice since 2026; it was 34)|
+|126|Acting Chief Justice|
+|129|The Court is a court of record|
+|131|Cases between the Centre and States come straight here|
+|143|The President can ask for the Court's advice|
+
+**Sikkim took two steps.** The **35th** Amendment (1974) made it only an *associate State*. The **36th** (1975) made it a *full State*, the 22nd.
+
+**The Eighth Schedule** began with 14 languages and now has 22. They came in three groups:
+
+|Year|Amendment|Languages added|
+|---|---|---|
+|1967|21st|Sindhi (alone)|
+|1992|71st|Konkani, Manipuri, Nepali|
+|2003|**92nd**|**Bodo, Dogri, Maithili, Santhali** (B-D-M-S)|
+
+Odia was there from the start. The 96th Amendment (2011) only changed its spelling from Oriya to Odia.
+
+**Three kinds of emergency.** Learn them as one table, because the examiner swaps one box with another.
+
+|Point|National (352)|President's Rule (356)|Financial (360)|
+|---|---|---|---|
+|Ground|War, external aggression, armed rebellion|The State cannot be run by the Constitution|Danger to financial stability|
+|Parliament approves in|**One month**|Two months|Two months|
+|Used|1962, 1971, 1975|Many times|Never|
+
+After the 1975 Emergency the **44th Amendment (1978)** made misuse harder. It put *armed rebellion* in place of *internal disturbance*, cut two months to one month, and protected Articles 20 and 21. The same Amendment took property out of the Fundamental Rights ⟦2021 Q39⟧.
+
+@@q 3 || 262 is for water fights. 263, next to it, is the Inter-State Council. || Disputes over inter-State river water: which Article? || Article 262
+@@q 12 || The Article that sets up the Court also lets Parliament fix its size. 126, 129 and 143 are other rooms in the same house. || Parliament raises the number of Supreme Court judges: which Article? || Article 124
+@@q 14 || 35th = associate State (1974). 36th = full State (1975). || Sikkim became a full State by || 36th Amendment, 1975
+@@q 53 || Sindhi came alone in 1967. Konkani and Nepali came in 1992. Santhali is in the 2003 group. || Languages added by the 92nd Amendment, 2003 || Bodo, Dogri, Maithili, Santhali
+@@q 58 || Statement 3 is false: the limit is one month. Two months is for Articles 356 and 360. || Parliament must approve a National Emergency within || One month (356 and 360: two months)
+
+>NEXT:Check yourself · likely next
+?? The Inter-State Council is set up under which Article?||**Article 263.**
+?? Under which Article can the President ask the Supreme Court for advice?||**Article 143.**
+?? Which Amendment added Konkani, Manipuri and Nepali?||**The 71st, in 1992.**
+?? Which Amendment put "armed rebellion" in place of "internal disturbance"?||**The 44th, 1978.**
+?? Which emergency has never been declared in India?||**Financial Emergency, Article 360.**
+
+#CH making | 2. Making of the Constitution | POLITY · Q1, Q39, Q76
+**Borrowed parts.** OPSC asked one in 2021 and one in 2025. Do not learn a long list. Learn what each country is *known for*:
+
+|Country|What we took|
+|---|---|
+|Britain|Cabinet government, rule of law, single citizenship ⟦2021 Q31⟧|
+|USA|Fundamental Rights, judicial review, the post of Vice-President|
+|Ireland|Directive Principles, nominated members of the Rajya Sabha ⟦2025 Q17⟧|
+|**Canada**|Strong Centre, residuary (left-over) powers with the Centre|
+|**Australia**|**Concurrent List, joint sitting of the two Houses**|
+|Soviet Union|Fundamental Duties|
+|South Africa|How to amend the Constitution|
+|Germany|Fundamental Rights suspended in an Emergency|
+
+Canada and Australia are both federations, so they are easy to mix up. Remember it like this: in **Canada power goes up** to the Centre; in **Australia the two sides share**, with a *shared* list and a *shared* sitting.
+
+A **joint sitting** (Article 108) is called by the President and led by the Speaker of the Lok Sabha. It has been used for three laws: dowry (1961), the banking service commission (1978) and POTA (2002). It cannot be used for a Money Bill or for a Constitution amendment.
+
+**Famous lines.** Each writer has one line. Ivor Jennings was a lawyer himself, so the *lawyer's* line is his.
+
+|Who|Line|
+|---|---|
+|**Ivor Jennings**|"A lawyer's paradise"|
+|Ernest Barker|The Preamble is the "keynote" ⟦2025 Q35⟧|
+|K. C. Wheare|"Quasi-federal" (half federal)|
+|Granville Austin|"First and foremost a social document"|
+|B. R. Ambedkar|Article 32 is the "heart and soul" of the Constitution|
+
+**Committees of the Constituent Assembly.** Three men led most of them. **Nehru had the Union**: Union Constitution, Union Powers and States committees. **Patel had provinces and people**: Provincial Constitution, and the Advisory Committee on Fundamental Rights and Minorities. **Prasad ran the House**: Steering, and Rules of Procedure. Ambedkar led the Drafting Committee of seven members.
+
+@@q 1 || Canada gave the strong Centre. Australia gave the shared things: Concurrent List and joint sitting. || Joint sitting was borrowed from || Australia
+@@q 39 || Long, full of legal detail, good for lawyers. The other three names have their own lines. || Who said "a lawyer's paradise"? || Ivor Jennings
+@@q 76 || Union = Nehru, Provinces = Patel, Steering = Prasad, Drafting = Ambedkar. || Drafting, Union Constitution, Provincial Constitution, Steering: chairmen || Ambedkar, Nehru, Patel, Prasad
+
+>NEXT:Check yourself · likely next
+?? Who presides over a joint sitting of Parliament?||**The Speaker of the Lok Sabha.** The President only calls it.
+?? The Concurrent List was borrowed from||**Australia.**
+?? Who called the Indian Constitution "quasi-federal"?||**K. C. Wheare.**
+?? Who led the Advisory Committee on Fundamental Rights and Minorities?||**Sardar Patel.**
+?? The Fundamental Duties were borrowed from||**The Soviet Union (USSR).**
+
+#CH committees | 3. Committees and commissions | POLITY · Q43, Q49, Q86
+**Who chooses the watchdogs?** Look at the table. The **Prime Minister** and the **Leader of the Opposition in the Lok Sabha** are in every row. So learn only the *extra* people.
+
+|Post|PM and Leader of the Opposition, plus|
+|---|---|
+|**Central Vigilance Commissioner**|**Home Minister**|
+|Chief Information Commissioner|One Union Minister|
+|Election Commissioners (2023 law)|One Union Minister|
+|CBI Director|Chief Justice of India|
+|NHRC ⟦2025 Q87⟧|Home Minister, Speaker, Deputy Chairman and Leader of the Opposition of the Rajya Sabha|
+
+The Central Vigilance Commission watches corruption. It began in 1964 on the advice of the **Santhanam Committee**, which was set up in 1962 ⟦2025 Q47⟧. The CVC Act of 2003 gave it legal status.
+
+**Two Administrative Reforms Commissions.** Both told the government how to run its offices better. The *first* gave *more* reports.
+
+|Commission|Years|Heads|Reports|
+|---|---|---|---|
+|First|1966–70|Morarji Desai, then K. Hanumanthaiya|20|
+|**Second**|2005–09|Veerappa Moily, then V. Ramachandran|**15**|
+
+The Second Commission's first report was *Right to Information: Master Key to Good Governance* ⟦2021 Q41⟧.
+
+**Committees by subject.** This is a favourite "NOT correct" question. One name, one subject:
+
+|Committee|Subject|
+|---|---|
+|**Raja Chelliah**|**Taxes** (1991)|
+|Narasimham|Banks (1991 and 1998)|
+|Malhotra|Insurance; it led to IRDA ⟦2018 Q69⟧|
+|Tendulkar, then Rangarajan|Measuring poverty|
+|Pherwani|National Stock Exchange ⟦2025 Q61⟧|
+|Sarkaria|Centre and States, Governors ⟦2025 Q89⟧|
+|Balwant Rai Mehta|Panchayati Raj ⟦2025 Q41⟧|
+
+@@q 43 || Raja Chelliah worked on taxes, not on population. The other three pairs are right. || Raja Chelliah Committee: subject? || Tax reforms
+@@q 49 || Three members only: Prime Minister, Home Minister, Leader of the Opposition in the Lok Sabha. || CVC committee: PM, Home Minister and || Leader of the Opposition, Lok Sabha
+@@q 86 || First Commission 20, Second Commission 15. || Reports of the Second Administrative Reforms Commission || 15 (the First gave 20)
+
+>NEXT:Check yourself · likely next
+?? Who was the first head of the First Administrative Reforms Commission?||**Morarji Desai.** K. Hanumanthaiya came after him.
+?? The Malhotra Committee was about||**Insurance reforms.**
+?? Who sits with the Prime Minister and the Leader of the Opposition to choose the CBI Director?||**The Chief Justice of India.**
+?? The Central Vigilance Commission was set up on the advice of the||**Santhanam Committee.**
+
+#CH acts | 4. Acts, land tax and revolts | HISTORY · Q25, Q33, Q52, Q72
+**The Acts are one story.** The British Parliament slowly took control from the East India Company. Each Act has one or two *firsts*:
+
+|Act|What was new|
+|---|---|
+|**Regulating Act, 1773**|First Governor-General of Bengal (Warren Hastings) and the **Supreme Court at Calcutta** (1774; first Chief Justice Elijah Impey)|
+|Pitt's India Act, 1784|Board of Control in London|
+|Charter Act, 1813|Company loses its trade monopoly, except tea and China; money for education ⟦2021 Q23⟧|
+|Charter Act, 1833|Governor-General *of India* (William Bentinck); no more trade by the Company|
+|Charter Act, 1853|Open competition for the civil services|
+
+**Three ways to collect land tax.** The question is always: *who pays the government?*
+
+|System|Who pays|Where|
+|---|---|---|
+|Permanent Settlement (1793, Cornwallis)|The zamindar|Bengal, Bihar|
+|Ryotwari (Munro and Read)|Each peasant (*ryot*)|Madras and Bombay ⟦2025 Q88⟧|
+|**Mahalwari** (Holt Mackenzie, 1822)|The **whole village or estate** (*mahal*) together|North-Western Provinces, Punjab|
+
+In everyday Hindi *mahal* is a palace, and that was the trap. In land records it meant a village or an estate.
+
+**Books on 1857.** The Revolt began at Meerut ⟦2018 Q29⟧. The government asked **S. N. Sen** to write the official history, *Eighteen Fifty-Seven*, for the hundred years in 1957. **R. C. Majumdar** wrote his own book in the same year and said it was not a national war. **V. D. Savarkar** had called it the *First War of Indian Independence* in 1909.
+
+**Tribal revolts.** Tie the leader to the place:
+
+|Leader|Revolt|Place|
+|---|---|---|
+|Sidhu and Kanhu|Santhal, 1855–56|Rajmahal hills|
+|Birsa Munda|Ulgulan, 1899–1900|Near Ranchi|
+|**Alluri Sitarama Raju**|**Rampa, 1922–24**|**Andhra hills**|
+|Komaram Bheem|Gonds against the Nizam|Hyderabad State|
+|Laxman Naik|Quit India, 1942; hanged in 1943|Koraput, Odisha|
+
+@@q 25 || The first Act made the first big posts: Governor-General of Bengal and the Supreme Court at Calcutta. || Supreme Court at Calcutta: which Act? || Regulating Act, 1773
+@@q 33 || Sen wrote for the government. Majumdar and Savarkar wrote their own books. || "Eighteen Fifty-Seven", the official history: author || S. N. Sen (1957)
+@@q 52 || Rampa is in the Andhra hills, and Raju is the Andhra name. Bheem fought the Nizam. || Leader of the Rampa Rebellion, 1922–24 || Alluri Sitarama Raju
+@@q 72 || The tax was fixed for the whole village or estate. "Palace" is only the everyday meaning. || "Mahal" in the Mahalwari System means || A village or an estate
+
+>NEXT:Check yourself · likely next
+?? The Board of Control was created by||**Pitt's India Act, 1784.**
+?? Who became the first Governor-General of India under the Charter Act of 1833?||**Lord William Bentinck.**
+?? In which land system did each peasant pay the government directly?||**Ryotwari.**
+?? Who led the Santhal rebellion of 1855?||**Sidhu and Kanhu.**
+?? Laxman Naik, hanged in 1943, belonged to which district of Odisha?||**Koraput.**
+
+#CH swadeshi | 5. Swadeshi to Chauri Chaura | HISTORY · Q4, Q37, Q59, Q97
+**1905: Swadeshi.** Lord Curzon divided Bengal. On **7 August 1905** a big meeting in Calcutta answered with a boycott of British goods; that is why 7 August is now National Handloom Day (your Q31). Students also left government colleges, so Indians opened their own. The **National Council of Education (1906)** started the Bengal National College with **Aurobindo Ghose** as Principal. The division of Bengal was cancelled in 1911.
+
+The other bodies in Q59 have different founders:
+
+|Body|Year|Founder|
+|---|---|---|
+|Indian Association|1876|Surendranath Banerjea, Ananda Mohan Bose|
+|Deccan Education Society|1884|Tilak, Agarkar and friends; Fergusson College, Poona|
+|Servants of India Society|1905|G. K. Gokhale|
+|**National Council of Education**|**1906**|Leaders of the Swadeshi Movement|
+|Servants of the *People* Society|1921|Lala Lajpat Rai ⟦2025 Q58⟧|
+
+**1917 to 1922: five steps.** Gandhi begins small (one crop, one district) and grows to the whole country:
+
+|When|Event|Viceroy|
+|---|---|---|
+|1917|**Champaran**: indigo farmers, Bihar|Chelmsford|
+|1918|**Kheda**: failed crops, Gujarat|Chelmsford|
+|April 1919|**Jallianwala Bagh**, Amritsar, after the Rowlatt Act|**Chelmsford**|
+|1920|Non-Cooperation begins|Chelmsford|
+|February 1922|**Chauri Chaura**; Gandhi stops the movement|Reading|
+
+**Viceroys in a row.** Curzon (1899–1905), Minto II (1905–10), Hardinge II (1910–16), **Chelmsford (1916–21)**, Reading (1921–26), Irwin (1926–31). One event each: Curzon divided Bengal, Minto had the 1909 reforms, Hardinge moved the capital to Delhi, Chelmsford had Jallianwala Bagh, Reading had Chauri Chaura and Irwin had the Dandi March. OPSC has asked the same Viceroy twice: Lord Ripon, for the Ilbert Bill ⟦2018 Q86⟧ ⟦2025 Q10⟧.
+
+**Books and writers.** OPSC asked about *Annihilation of Caste* ⟦2015 Q18⟧ and *Hind Swaraj* ⟦2021 Q28⟧.
+
+|Book|Writer|
+|---|---|
+|**Anandamath** (has "Vande Mataram")|**Bankim Chandra Chattopadhyay**|
+|Gitanjali, Gora|Rabindranath Tagore|
+|Gita Rahasya (written in Mandalay jail)|Bal Gangadhar Tilak|
+|Hind Swaraj|M. K. Gandhi|
+|The Indian Struggle|Subhas Chandra Bose|
+|India Wins Freedom|Maulana Azad|
+|Poverty and Un-British Rule in India|Dadabhai Naoroji|
+|Nil Darpan (on indigo farmers)|Dinabandhu Mitra|
+
+@@q 4 || Anandamath is by Bankim Chandra. Tilak really wrote Gita Rahasya, so that pair is right. || Author of Anandamath || Bankim Chandra Chattopadhyay
+@@q 37 || Champaran 1917, Kheda 1918, Jallianwala Bagh 1919, Chauri Chaura 1922. You put Kheda after Jallianwala Bagh. || Order: Champaran, Chauri Chaura, Jallianwala Bagh, Kheda || Champaran, Kheda, Jallianwala Bagh, Chauri Chaura
+@@q 59 || National education = National Council. The others are older or had another aim. || Swadeshi body of 1906 for national education || National Council of Education
+@@q 97 || 1919 is inside 1916–21. Reading came only in 1921. || Viceroy at the time of Jallianwala Bagh || Lord Chelmsford
+
+>NEXT:Check yourself · likely next
+?? Who was the first Principal of the Bengal National College?||**Aurobindo Ghose.**
+?? Who was the Viceroy when Gandhi stopped the Non-Cooperation Movement?||**Lord Reading**, in 1922.
+?? Gandhi's first satyagraha in India was at||**Champaran, 1917.**
+?? "Vande Mataram" is taken from which novel?||**Anandamath.**
+?? Under which Viceroy did the capital move from Calcutta to Delhi?||**Lord Hardinge II.**
+
+#CH banks | 6. Banks, Plans and GST | ECONOMY · Q46, Q60, Q69, Q87, Q91
+You lost all six Economy questions, so this chapter is the best place to gain marks. Five are here; the sixth is Q43 in Chapter 3.
+
+**Bank years are a ladder.** Each year belongs to only one step:
+
+|Year|Step|
+|---|---|
+|1935|RBI opens, owned by private shareholders|
+|**1949**|**RBI is nationalised** (1 January)|
+|1955|Imperial Bank becomes the State Bank of India|
+|1969|14 big banks are nationalised|
+|1980|6 more banks|
+|1982|NABARD, the bank for farms and villages|
+|**1998**|**Kisan Credit Card**|
+|2014|Jan Dhan Yojana|
+
+You chose 1955 for the RBI (that is the State Bank) and 2014 for the Kisan Credit Card (that is Jan Dhan). The RBI does not control the stock market; SEBI does ⟦2025 Q68⟧.
+
+**Five Year Plans.** One idea for each Plan:
+
+|Plan|Years|Idea|
+|---|---|---|
+|First|1951–56|Farming|
+|Second|1956–61|Heavy industry (Mahalanobis model)|
+|Third|1961–66|Self-reliance; hurt by the wars of 1962 and 1965|
+|Fourth|1969–74|Growth with stability|
+|**Fifth**|**1974–78**|***Garibi Hatao* (remove poverty)** and self-reliance|
+|Rolling Plan|1978–80|Targets changed every year; Janata government|
+|Eleventh|2007–12|Inclusive growth, banking for all ⟦2021 Q47⟧|
+
+The Rolling Plan came in 2018, 2021 and 2025 ⟦2018 Q51⟧ ⟦2021 Q49⟧ ⟦2025 Q40⟧. It came just after the Fifth Plan, so learn the two together. Indira Gandhi first used the words *Garibi Hatao* in the 1971 election, and the Fifth Plan took up the aim.
+
+**GST in five facts.** It began on **1 July 2017**. The 101st Amendment made it possible. **Article 279A** gives the GST Council. The **Union Finance Minister** is its Chairperson, not the Prime Minister. Since 22 September 2025 the two main rates are **5 and 18 per cent**, with 40 per cent for luxury and harmful goods.
+
+**Core industries: now nine.** The old eight are coal, crude oil, natural gas, refinery products, fertilisers, steel, cement and electricity. In July 2026 **iron ore** became the ninth, and the base year moved from 2011-12 to 2022-23. To remember it: steel was already there, and steel is made from iron ore.
+
+@@q 46 || 2014 is Jan Dhan and 1982 is NABARD. The card came in 1998. || Kisan Credit Card began in || 1998
+@@q 60 || Statement 2 is false: the Finance Minister leads the GST Council. || Chairperson of the GST Council || Union Finance Minister
+@@q 69 || Steel was already in the list; its raw material, iron ore, was added. || Ninth core industry (July 2026) || Iron ore
+@@q 87 || Fifth Plan = remove poverty. Second Plan = heavy industry. || Garibi Hatao: which Plan? || Fifth Plan (1974–78)
+@@q 91 || 1935 opened, 1949 nationalised. 1955 is the State Bank and 1969 the 14 banks. || RBI nationalised in || 1949
+
+>NEXT:Check yourself · likely next
+?? In which year did the Imperial Bank become the State Bank of India?||**1955.**
+?? The Second Five Year Plan was based on which model?||**The Mahalanobis model**, for heavy industry.
+?? Which Constitution Amendment brought GST?||**The 101st.**
+?? What is the base year of the new Index of Core Industries?||**2022-23.**
+?? How many banks were nationalised in 1969?||**14.** Six more followed in 1980.
+
+#CH environment | 7. Environment and disease | ENVIRONMENT · Q20, Q30, Q38, Q65, Q68, Q77
+**Greenhouse gases.** Two different questions sound the same. *Which gas gives the largest natural greenhouse effect?* **Water vapour**, about half of it. *Which gas added by people matters most?* **Carbon dioxide**. The Kyoto Protocol counts gases added by people, so water vapour is not in its list. OPSC has asked which gas is *not* a greenhouse gas or not in the Kyoto list ⟦2018 Q63⟧ ⟦2021 Q93⟧.
+
+**In-situ and ex-situ.** *Situ* means place. **In-situ** is saving a species in its own place: national park, wildlife sanctuary, biosphere reserve, sacred grove. **Ex-situ** is saving it away from home: zoo, **botanical garden**, seed bank, gene bank. Nandankanan Zoo is ex-situ; Similipal is in-situ.
+
+**Dirty water: BOD.** Biochemical Oxygen Demand is the oxygen microbes need to eat the waste in water. More waste needs more oxygen. So **high BOD = dirty water**, and low BOD = clean water. Dissolved oxygen is the opposite: high is good.
+
+**Dirty air: 12 and 8.** The air *standards* (NAAQS, 2009) cover **12** pollutants. The Air Quality *Index* (AQI) uses only **8** of them: PM10, PM2.5, sulphur dioxide, nitrogen dioxide, carbon monoxide, ozone, ammonia and lead. The other four are benzene, benzo(a)pyrene, arsenic and nickel. The paper of 2021 asked how often the air is checked: twice a week ⟦2021 Q96⟧.
+
+**Cheetahs came in three groups:**
+
+|When|From|How many|
+|---|---|---|
+|September 2022|Namibia|8|
+|February 2023|South Africa|12|
+|**February 2026**|**Botswana**|**9**|
+
+All went to **Kuno National Park**, Sheopur district, Madhya Pradesh. The cheetah was declared extinct in India in 1952.
+
+**Who carries the disease?**
+
+|Carrier|Disease|
+|---|---|
+|**Sandfly**|**Kala-azar** (black fever)|
+|*Anopheles* mosquito (female)|Malaria|
+|*Aedes* mosquito|Dengue, chikungunya, yellow fever, Zika|
+|*Culex* mosquito|Filariasis, Japanese encephalitis|
+|Rat flea|Plague|
+|Tsetse fly|Sleeping sickness|
+
+Mumps needs no carrier; it spreads through the air ⟦2025 Q24⟧.
+
+@@q 20 || Namibia was first (2022), South Africa second (2023), Botswana third (2026). || Nine cheetahs of February 2026 came from || Botswana
+@@q 30 || A botanical garden keeps plants away from their natural home, so it is ex-situ. || Botanical garden: in-situ or ex-situ? || Ex-situ
+@@q 38 || "Natural" is the key word. Methane is strong, but there is very little of it. || Largest natural greenhouse effect || Water vapour
+@@q 65 || Kala-azar comes from the sandfly. Yellow fever is spread by the Aedes mosquito. || Kala-azar is spread by || The sandfly
+@@q 68 || 12 in the standards, 8 in the index. You gave the number of the index. || Pollutants in NAAQS, 2009 || 12 (AQI: 8)
+@@q 77 || Statement 2 is the wrong way round: high BOD means dirty water. || High BOD means || Dirty water
+
+>NEXT:Check yourself · likely next
+?? How many pollutants are used in the Air Quality Index?||**8.**
+?? A seed bank is an example of which kind of conservation?||**Ex-situ.**
+?? Japanese encephalitis is spread by which mosquito?||**Culex.**
+?? Kuno National Park is in which district?||**Sheopur, Madhya Pradesh.**
+?? When sewage enters a river, what happens to dissolved oxygen?||**It falls**, and BOD rises.
+
+#CH world | 8. Currents, winds and lakes | GEOGRAPHY · Q44, Q75, Q88
+**Cold current, dry coast.** Near the tropics, cold currents run along the *west* side of a continent. Cold water gives little rain, so a desert forms beside it. Learn them as pairs:
+
+|Cold current|Desert|
+|---|---|
+|**Benguela**|**Namib** (south-west Africa)|
+|Canaries|Sahara (north-west Africa)|
+|Peru or Humboldt|Atacama (South America)|
+|California|Sonoran (North America)|
+
+The *east* side has warm currents: **Agulhas** (south-east Africa), Brazil, Gulf Stream and Kuroshio. So for Africa: **Benguela is west and cold; Agulhas is east and warm.** The 2021 paper asked a current of the southern hemisphere ⟦2021 Q62⟧.
+
+**Local winds.** Sort them by cold and hot first, then by place ⟦2021 Q67⟧:
+
+|Wind|Cold or hot|Where|
+|---|---|---|
+|**Mistral**|**Cold**|Rhone valley, France|
+|Bora|Cold|Adriatic coast|
+|Pampero|Cold|Argentina|
+|Buran|Cold|Russia and Central Asia|
+|Loo|Hot|North India, May and June|
+|Sirocco|Hot|Sahara to Italy|
+|Khamsin|Hot|Egypt|
+|Harmattan|Hot|West Africa|
+|Chinook, Foehn|Warm|Rocky Mountains; Alps|
+
+**Lakes by how they were made:**
+
+|Kind|How it forms|Example|
+|---|---|---|
+|**Rift valley**|Land sinks between two cracks; long, narrow, deep|**Tanganyika**, Malawi|
+|Ox-bow|A river leaves an old bend behind|Small curved lakes beside the Ganga|
+|Crater|In a pit made by a volcano or a falling rock from space|Lonar, Maharashtra|
+|Glacial|Ice digs the hole|Great Lakes, North America|
+|Lagoon|Sand closes off a piece of sea|Chilika|
+
+Lake Victoria is the largest tropical lake ⟦2018 Q84⟧. It lies *between* two arms of the rift, so it is wide and shallow, not long and deep.
+
+@@q 44 || Namib is on the west coast, so the current is cold: Benguela. Agulhas is warm and on the east. || Cold current beside the Namib Desert || Benguela
+@@q 75 || Long, narrow, very deep: that is a rift lake. An ox-bow lake is small and shallow. || Lake Tanganyika is a || Rift valley lake
+@@q 88 || Loo, Sirocco and Khamsin are all hot winds. The Mistral comes down from the cold north. || Cold local wind among Loo, Sirocco, Khamsin, Mistral || Mistral
+
+>NEXT:Check yourself · likely next
+?? Which cold current flows beside the Atacama Desert?||**Peru (Humboldt) Current.**
+?? The Agulhas Current is warm or cold?||**Warm**, on the south-east coast of Africa.
+?? Bora is a cold wind of which coast?||**The Adriatic coast.**
+?? Lonar Lake in Maharashtra is what kind of lake?||**A crater lake**, made by a meteorite.
+
+#CH india | 9. Rivers, hills and waterfalls | GEOGRAPHY · Q56, Q70, Q73, Q82
+**Rivers of the east coast, north to south.** Say this line until it comes by itself: **Subarnarekha, Baitarani, Brahmani, Mahanadi, Rushikulya, Godavari, Krishna, Penna, Kaveri.** The four big ones are in the order **M-G-K-K**: Mahanadi, Godavari, Krishna, Kaveri. The Narmada and the Tapi flow *west* and make no delta.
+
+**Whose tributary?** A tributary is a river that joins a bigger one.
+
+|Main river|Tributaries|
+|---|---|
+|**Godavari**|Pranhita, **Indravati**, Sabari, Manjira, Pravara|
+|**Krishna**|**Tungabhadra**, Bhima, Koyna, Musi|
+|Mahanadi|Seonath, Ib, Ong, Tel|
+|Kaveri|Kabini, Bhavani, Hemavati|
+
+The Indravati and the Sabari begin in Odisha and end in the Godavari. Tungabhadra belongs to Krishna.
+
+**Hills of the south, north to south: Nilgiri, Palghat Gap, Anaimalai, Cardamom.** The **Palghat (Palakkad) Gap** is the low door between the Nilgiris and the Anaimalais. Road and rail from Tamil Nadu to Kerala go through it. The Cardamom Hills come last, nearest to Kanyakumari ⟦2025 Q12⟧. The highest peak of south India, Anamudi, is in the Anaimalais.
+
+**Waterfalls of Odisha:**
+
+|District|Waterfall|
+|---|---|
+|Mayurbhanj|**Barehipani**, Joranda (both in Similipal)|
+|Koraput|**Duduma** (Machkund River)|
+|Kalahandi|**Phurlijharan** (near Bhawanipatna)|
+|Keonjhar|**Sanaghagara**, Badaghagara|
+|Sundargarh|Khandadhar|
+|Deogarh|Pradhanpat|
+
+In Q73 you knew Barehipani and Sanaghagara but changed over the other two. Fix just this: **Duduma is Koraput; Phurlijharan is Kalahandi.**
+
+@@q 56 || Tungabhadra joins the Krishna. Indravati, your pick, is a real Godavari tributary from Odisha. || NOT a Godavari tributary: Tungabhadra, Indravati, Manjira, Pranhita || Tungabhadra (Krishna)
+@@q 70 || North of the gap: Nilgiris. South of it: Anaimalais. || Palghat Gap lies between || Nilgiris and Anaimalais
+@@q 73 || Your code changed over Duduma (Koraput) and Phurlijharan (Kalahandi). || Barehipani, Duduma, Phurlijharan, Sanaghagara: districts || Mayurbhanj, Koraput, Kalahandi, Keonjhar
+@@q 82 || M-G-K-K: Mahanadi (Odisha), Godavari and Krishna (Andhra Pradesh), Kaveri (Tamil Nadu). || North to south: Krishna, Mahanadi, Kaveri, Godavari || Mahanadi, Godavari, Krishna, Kaveri
+
+>NEXT:Check yourself · likely next
+?? The Bhima is a tributary of which river?||**Krishna.**
+?? Khandadhar waterfall is in which district?||**Sundargarh.** There is another Khandadhar in Keonjhar.
+?? Which hills lie just north of the Palghat Gap?||**The Nilgiri Hills.**
+?? The Tel and the Ib join which river?||**Mahanadi.**
+?? Duduma waterfall is on which river?||**Machkund.**
+
+#CH defence | 10. Defence and space | DEFENCE · Q26, Q36, Q54, Q80, Q81, Q94
+**Border roads.** The Border Roads Organisation gives each area a project name:
+
+|Project|Area|
+|---|---|
+|**Vartak**, Arunank|**Arunachal Pradesh**|
+|Himank|Ladakh|
+|Beacon|Kashmir|
+|Swastik|Sikkim|
+|Pushpak|Mizoram|
+|Sewak|Nagaland|
+|Dantak|Bhutan|
+
+Vartak also built the Sela Tunnel in Arunachal Pradesh ⟦2021 Q89⟧.
+
+**High airfields.** **Nyoma** (about 13,700 feet) and **Daulat Beg Oldie** (higher still) are both in **Ladakh**, near the Line of Actual Control with China.
+
+**Names of ships tell their kind.** *City* names are destroyers: Visakhapatnam, Mormugao, Imphal, Surat. *Hill* names are frigates: Nilgiri, Udaygiri, Himgiri, Taragiri. The six Scorpene submarines are three K and three V: **Kalvari, Khanderi, Karanj, Vela, Vagir, Vagsheer**. The trap in Q36 is that Visakhapatnam also begins with V. The nuclear missile submarines are Arihant, Arighaat and Aridhaman (April 2026).
+
+**Exercises with Central Asia.** Three countries, three names:
+
+|Exercise|Partner|
+|---|---|
+|**Khanjar** (special forces)|**Kyrgyzstan**|
+|Kazind|Kazakhstan|
+|Dustlik|Uzbekistan|
+
+The 12th Khanjar was in Kyrgyzstan in 2025. The two countries take turns, so the **13th (February 2026)** was in India, at Misamari in **Assam**. OPSC likes to ask the partner: Dharma Guardian is with Japan ⟦2021 Q20⟧ ⟦2025 Q90⟧ and Nomadic Elephant with Mongolia ⟦2025 Q55⟧.
+
+**Operations.** Four came in the 2025 paper, so learn name and place:
+
+|Operation|What and where|
+|---|---|
+|**Him Setu** (April 2026)|**Army rescue of tourists, North Sikkim**|
+|Zindagi (or Jindagi)|Silkyara tunnel rescue, Uttarakhand ⟦2025 Q11⟧|
+|Olivia|Coast Guard guards Olive Ridley turtles, Odisha ⟦2025 Q27⟧|
+|Zero Line|Border between India and Bangladesh ⟦2025 Q20⟧|
+|Keller|Army against terrorists, Jammu and Kashmir ⟦2025 Q50⟧|
+|Brahma|Help to Myanmar after the 2025 earthquake|
+|Sagar Bandhu|Help to Sri Lanka after Cyclone Ditwah, 2025|
+
+**Two launch centres.** The old one is Sriharikota in Andhra Pradesh. The new one, **Kulasekarapattinam**, is in Thoothukudi district, **Tamil Nadu**. It is for small rockets (SSLV), which can fly straight south over the open sea from there.
+
+@@q 26 || Vartak is in the far east of the Himalaya. Himank is the Ladakh one. || Project Vartak works mainly in || Arunachal Pradesh
+@@q 36 || A city name, so a destroyer. Vagsheer, your pick, is the sixth Scorpene submarine. || NOT a submarine: Visakhapatnam, Kalvari, Vagsheer, Khanderi || INS Visakhapatnam (destroyer)
+@@q 54 || The road near Lachen in North Sikkim was cut by landslides. || Operation Him Setu, April 2026: where? || North Sikkim
+@@q 80 || India's turn to host: Misamari, Assam. || 13th Khanjar, February 2026: State || Assam
+@@q 81 || Sriharikota is Andhra Pradesh; Kulasekarapattinam is Tamil Nadu. || Kulasekarapattinam is in || Tamil Nadu
+@@q 94 || Nyoma, Daulat Beg Oldie and Siachen are all in Ladakh. || Nyoma airfield is in || Ladakh
+
+>NEXT:Check yourself · likely next
+?? Project Himank of the BRO works in||**Ladakh.**
+?? INS Surat and INS Imphal are what kind of ship?||**Guided missile destroyers** (Project 15B).
+?? Exercise Kazind is held with||**Kazakhstan.**
+?? Which rocket will mainly fly from Kulasekarapattinam?||**SSLV**, the Small Satellite Launch Vehicle.
+?? INS Aridhaman, commissioned in April 2026, is||**India's third nuclear missile submarine.**
+
+#CH bodies | 11. World bodies and reports | WORLD · Q28, Q62, Q78, Q89
+**Who publishes which report?** The body's work gives a hint: *innovation* goes with patents, so WIPO; *human development* goes with development, so UNDP.
+
+|Report|Published by|2026 result|
+|---|---|---|
+|**Global Gender Gap Report**|**World Economic Forum**|Iceland first; India 131st|
+|**Global Innovation Index**|WIPO, Geneva|**Switzerland first** (16th year in a row), Sweden second; India 38th|
+|Human Development Report ⟦2015 Q78⟧|UNDP|India 127th|
+|World Economic Outlook|IMF| |
+|World Development Report|World Bank| |
+|World Giving Index ⟦2021 Q18⟧|Charities Aid Foundation| |
+
+You chose Sweden for Q62. Sweden is the runner-up, so it is the best trap.
+
+**International Court of Justice.** It sits at The Hague and has **15 judges, elected for 9 years**. Think 15 and 9. Dr. Nagendra Singh was its Indian President ⟦2018 Q98⟧. Do not mix the terms: Rajya Sabha member 6 years, UN Secretary-General 5 years, non-permanent member of the Security Council 2 years.
+
+**BIMSTEC and SAARC.** Five countries are in both. Learn only the ones that differ:
+
+|In both|Only BIMSTEC (7 members)|Only SAARC (8 members)|
+|---|---|---|
+|India, Nepal, Bhutan, Bangladesh, Sri Lanka|Myanmar, Thailand|**Maldives**, Pakistan, Afghanistan|
+
+BIMSTEC is about the Bay of Bengal. Nepal and Bhutan have no sea coast, but they *are* members. Its Secretariat is at Dhaka; SAARC's is at Kathmandu. OPSC has asked SAARC members ⟦2021 Q13⟧, the BIMSTEC summit ⟦2021 Q56⟧ and the youth summit ⟦2025 Q44⟧.
+
+@@q 28 || Gender Gap = World Economic Forum. UNDP publishes the Human Development Report. || Global Gender Gap Report is published by || World Economic Forum
+@@q 62 || Switzerland has been first for 16 years in a row. Sweden is second. || First in the Global Innovation Index, 2026 || Switzerland
+@@q 78 || 15 judges, 9 years. Six years is for the Rajya Sabha. || Term of an ICJ judge || 9 years
+@@q 89 || Maldives is in SAARC only. Nepal has no coast but is a member of both. || NOT in BIMSTEC: Thailand, Bhutan, Maldives, Nepal || Maldives
+
+>NEXT:Check yourself · likely next
+?? The Secretariat of BIMSTEC is at||**Dhaka.**
+?? How many judges does the International Court of Justice have?||**15.**
+?? The Global Innovation Index is published by||**WIPO**, the World Intellectual Property Organization.
+?? Which two members of BIMSTEC are not in SAARC?||**Myanmar and Thailand.**
+?? India's rank in the Global Innovation Index, 2026?||**38th.**
+
+#CH days | 12. Days, years and themes | GENERAL NEWS · Q31, Q41, Q57, Q96
+**A date is easier with its reason.** Most Indian days are a birthday or the start of something:
+
+|Day|Date|Why that date|
+|---|---|---|
+|Parakram Diwas|23 January|Birthday of Subhas Chandra Bose|
+|Civil Services Day|21 April|Patel spoke to the first officers, 1947|
+|National Panchayati Raj Day|24 April|73rd Amendment came into force, 1993|
+|**National Handloom Day**|**7 August**|**Swadeshi Movement began, 1905**|
+|National Sports Day|29 August|Birthday of Dhyan Chand|
+|National Unity Day|31 October|Birthday of Sardar Patel|
+|National Education Day|11 November|Birthday of Maulana Azad|
+|Constitution Day|26 November|Constitution adopted, 1949|
+|**Good Governance Day**|**25 December**|**Birthday of Atal Bihari Vajpayee**|
+
+World days asked in 2025: water on 22 March ⟦2025 Q22⟧, consumer rights on 15 March ⟦2025 Q28⟧ and tuberculosis on 24 March ⟦2025 Q72⟧.
+
+**Themes: learn this year's and last year's.** In 2025 OPSC asked the Earth Day theme of 2024, the year before ⟦2025 Q2⟧. The same can happen with Yoga Day (21 June):
+
+|Year|Yoga Day theme|
+|---|---|
+|**2026**|**Yoga for Healthy Ageing** (main event at Kolkata)|
+|2025|Yoga for One Earth, One Health|
+|2024|Yoga for Self and Society|
+|2023|Yoga for Vasudhaiva Kutumbakam|
+
+Earth Day (22 April) had the same theme in 2025 and 2026: *Our Power, Our Planet*.
+
+**UN International Years.** Every wrong option in Q57 was a 2025 subject:
+
+|Year|Subjects|
+|---|---|
+|2023|Millets (India's idea)|
+|2024|Camelids (camels, llamas)|
+|2025|Cooperatives; Quantum Science and Technology; Glaciers' Preservation|
+|**2026**|**Woman Farmer; Rangelands and Pastoralists;** Volunteers for Sustainable Development|
+|2027|Sustainable and Resilient Tourism|
+
+@@q 31 || 7 August 1905 is the start of Swadeshi. The other dates are sports, unity and education. || National Handloom Day || 7 August
+@@q 41 || 2025 was One Earth, One Health. 2026 is Healthy Ageing. || Yoga Day theme, 2026 || Yoga for Healthy Ageing
+@@q 57 || Cooperatives, Quantum and Glaciers all belong to 2025. || International Year 2026, besides the Woman Farmer || Rangelands and Pastoralists
+@@q 96 || 25 December is Vajpayee's birthday. Shastri was born on 2 October, the same day as Gandhi. || Good Governance Day marks the birthday of || Atal Bihari Vajpayee
+
+>NEXT:Check yourself · likely next
+?? National Education Day, 11 November, marks the birthday of||**Maulana Abul Kalam Azad.**
+?? What was the theme of Yoga Day in 2025?||**Yoga for One Earth, One Health.**
+?? Which year was the International Year of Millets?||**2023.**
+?? National Panchayati Raj Day is on||**24 April.**
+?? The theme of Earth Day, 2026?||**Our Power, Our Planet** (the same as 2025).
+
+#CH people | 13. People and awards | GENERAL NEWS · Q19, Q22, Q67, Q84
+These four are hard news questions, so give this chapter less time than the others.
+
+**The surveys of India.** One became news in 2026: **Varsha Ashok Aglawe** became the first woman to head the **Geological Survey of India**.
+
+|Survey|Started|Main office|Ministry|
+|---|---|---|---|
+|**Geological** ⟦2021 Q5⟧|1851|Kolkata|Mines|
+|Archaeological|1861|New Delhi|Culture|
+|Botanical|1890|Kolkata|Environment|
+|Zoological|1916|Kolkata|Environment|
+|Survey of India (maps)|1767|Dehradun|Science and Technology|
+
+**Jnanpith Award.** India's best-known award for literature. Learn the last three:
+
+|Award|Winner|Language|
+|---|---|---|
+|**60th**|**R. Vairamuthu**|**Tamil**|
+|59th|Vinod Kumar Shukla|Hindi|
+|58th|Gulzar and Rambhadracharya|Urdu and Sanskrit|
+
+Four Odia writers have won it: Gopinath Mohanty (1973), Sachidananda Routray (1986), Sitakant Mahapatra (1993) and Pratibha Ray (2011).
+
+**Sahitya Akademi Award, Odia:**
+
+|Year|Writer|Book|
+|---|---|---|
+|**2025**|**Girijakumar Baliyar Singh**|**Padapurana** (poems)|
+|2024|Baishnab Charan Samal|Bhuti Bhakti Bibhuti (essays)|
+|2023|Ashutosh Parida|Aprastuta Mrutyu (poems)|
+
+Pratibha Ray was in the news too, but for another honour: the Sahitya Akademi *Fellowship* in 2026.
+
+**Heads of world bodies:**
+
+|Body|Head|Country|
+|---|---|---|
+|**UNESCO, Paris** ⟦2015 Q72⟧|**Khaled El-Enany**|**Egypt**|
+|WHO, Geneva|Tedros Ghebreyesus|Ethiopia|
+|WTO, Geneva|Ngozi Okonjo-Iweala|Nigeria|
+|FAO, Rome|Qu Dongyu|China|
+|UN refugee agency, Geneva|Barham Salih|Iraq|
+
+António Guterres leaves the post of UN Secretary-General on 31 December 2026. No one has been chosen to follow him yet; Catherine Pollard is the caretaker from 1 January to 28 February 2027.
+
+@@q 19 || Geology is about rocks and minerals, so the ministry is Mines. || Varsha Ashok Aglawe, July 2026: first woman to head the || Geological Survey of India
+@@q 22 || Tamil poet and film song writer. Vinod Kumar Shukla had the 59th. || 60th Jnanpith Award || R. Vairamuthu (Tamil)
+@@q 67 || An Egyptian, the first from the Arab world to lead UNESCO, after Audrey Azoulay. || Khaled El-Enany heads || UNESCO
+@@q 84 || Pratibha Ray got the Fellowship. The 2025 award went to Baliyar Singh. || Sahitya Akademi Award 2025, Odia || Girijakumar Baliyar Singh, Padapurana
+
+>NEXT:Check yourself · likely next
+?? The Geological Survey of India works under which ministry?||**Ministry of Mines.**
+?? R. Vairamuthu writes in which language?||**Tamil.**
+?? Who was the first Odia writer to win the Jnanpith Award?||**Gopinath Mohanty, 1973.**
+?? Khaled El-Enany comes from which country?||**Egypt.**
+
+#CH last | All 55 in one page | LAST PAGE
+Press **Hide answers**, read the left side, say the answer aloud, then tap the row to check. Do it after three days, after a week and in the last week before the exam.
+
+@@sheet
+
+>KEY:Four habits for the exam hall
+- **Neighbours:** when two options feel right, ask which fact belongs to the *other* one.
+- **Statements:** check the number, the person and the time limit before you say "1, 2 and 3".
+- **NOT questions:** write T or F beside each option.
+- **Order questions:** put a year beside each event, then sort the years.
