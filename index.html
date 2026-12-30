@@ -433,6 +433,8 @@ var R = [
  {t:"Maths Paper II · 2025", f:"pyq/OPSC-ASO-2025-Maths-Paper-II.html", s:"pyq", p:"MA", y:"2025", x:"50 Q · answers"},
  {t:"English 3-year trend", f:"pyq/English-PYQ-Breakdown-2018-2021-2025.html", s:"pyq", p:"EN", y:"18–25", x:"What each year asked"},
  {t:"Reasoning Paper II · 2021", f:"pyq/OPSC-ASO-2021-Reasoning-Maths-Paper-II.html#reasoning-and-mental-ability-q1-50", s:"pyq", p:"RE", y:"2021", main:1, x:"50 Q · answers"},
+ /* other exams: kind "si" keeps them out of the ASO tests, scores and counts. The sidebar and Past papers show them. */
+ {t:"SI 2026 · Paper I · English + Odia", f:"pyq/si-2026-paper-1.html", s:"si", p:"SI", y:"2026", k:"si-2026-paper1", n:100, x:"Odisha Police SI · 26 Dec 2026 · 90 min"},
  {t:"Maths Paper II · 2021", f:"pyq/OPSC-ASO-2021-Reasoning-Maths-Paper-II.html#mathematics-q51-100", s:"pyq", p:"MA", y:"2021", main:1, x:"50 Q · answers"},
 
  {t:"GA Easy Guide", f:"ga/guides/easy-guide.html", s:"archive", p:"GA", y:"Old", x:"Older look of the Manual"},
@@ -609,7 +611,7 @@ function strip(cells){return '<div class="strip">'+cells.map(function(c){return 
 /* one page = one row. Tests show a status dot and score, papers a year, guides a note. */
 function row(r,tagSub){
   var i=R.indexOf(r), st=status(i), x=SC[i], sc=x&&x.sc, left="", right;
-  if(r.s==="mock"){
+  if(r.s==="mock"||r.s==="si"){
     left='<span class="dot '+st+'"></span>';
     right=st==="done"?(sc?'<span class="net">'+fmt(sc.net)+'</span><span class="m">/'+sc.total+'</span>':'<span class="m">Done</span>')
          :st==="prog"?'<span class="st-prog">'+x.q.answered+'/'+x.q.total+'</span>':'<span class="m">'+r.n+' Q</span>';
@@ -676,7 +678,7 @@ function nextList(){
 var V={};
 V.home=function(){
   var scored=0, fin=0, be=subj(subById("en")).best, bg=subj(subById("ga")).best;
-  R.forEach(function(r,i){ if(!r.k) return; scored++; if(status(i)==="done") fin++ });
+  R.forEach(function(r,i){ if(!r.k||r.s==="si") return; scored++; if(status(i)==="done") fin++ });
   var h=ph("OPSC ASO · Advt 15 of 2026-27","Dashboard");
   h+=strip([["Days left",DAYS,"to 17 Jan 2027 · tentative"],["Tests done",fin+'<small>/'+scored+'</small>',"on this device"],
             ["Best English",be===null?"—":fmt(be),"net out of 100"],["Best GA",bg===null?"—":fmt(bg),"net out of 100"]]);
@@ -768,6 +770,8 @@ V.papers=function(){
       return '<td data-l="'+S.short+'">'+(r?'<span><a class="cl" href="'+openHref(r.f,r.t)+'">'+esc(r.x)+'</a>'+(r.main?' <span class="chip fill">Start here</span>':'')+'</span>':'<span class="none">—</span>')+'</td>'}).join("")+'</tr>'}).join("")+'</tbody></table></div>';
   var extra=all.filter(function(r){return !/^\d{4}$/.test(r.y)});
   h+=sec("Across the years",extra.length)+'<div class="panel rows">'+rows(extra,true)+'</div>';
+  var si=R.filter(function(r){return r.s==="si"});
+  h+=sec("SI PYQ · Odisha Police Sub-Inspector",si.length)+'<div class="panel rows">'+rows(si,true)+'</div>';
   var gaps=SYL.filter(function(S){return subs.indexOf(S)<0}).map(function(S){return S.name});
   h+='<p class="note">No past papers in the hub for '+gaps.join(", ")+'.</p>';
   return h;
@@ -798,7 +802,7 @@ V.syllabus=function(){
 V.search=function(q){
   var w=q.toLowerCase().split(/\s+/).filter(Boolean);
   function hit(s){s=s.toLowerCase(); return w.every(function(x){return s.indexOf(x)>-1})}
-  var pages=R.filter(function(r){var S=subById(subOf(r)); return hit(r.t+" "+r.y+" "+r.s+" "+(r.x||"")+" "+(r.g||"")+" "+(S?S.name+" "+S.short:"")+(r.s==="mock"?" test mock":r.s==="pyq"?" past paper pyq":""))});
+  var pages=R.filter(function(r){var S=subById(subOf(r)); return hit(r.t+" "+r.y+" "+r.s+" "+(r.x||"")+" "+(r.g||"")+" "+(S?S.name+" "+S.short:"")+(r.s==="mock"?" test mock":r.s==="pyq"?" past paper pyq":r.s==="si"?" past paper pyq test police sub-inspector":""))});
   var topics=[]; SYL.forEach(function(S){S.topics.forEach(function(t){ if(hit(t.n+" "+S.name+" "+(t.tags||[]).join(" "))) topics.push([S,t]) })});
   var h=ph("Search",'“'+esc(q)+'”');
   if(!pages.length&&!topics.length) return h+'<p class="note">Nothing matches.</p>';
@@ -826,6 +830,7 @@ $("#sidenav").innerHTML='<a class="ni" href="#/home" data-v="home">'+svg("home")
   '<div class="ng m">Practice</div><a class="ni" href="'+openHref(DR,titleOf(DR))+'" data-v="drill">'+svg("subjects")+'ASO Drill<span class="c">1,770</span></a>'+
   '<div class="ng m">PYQ</div><a class="ni" href="'+openHref("pyq/bank.html","PYQ Bank")+'" data-v="bank">'+svg("pyq")+'PYQ Bank<span class="c">1,500</span></a>'+
   '<a class="ni" href="'+openHref("pyq/analysis.html","Analysis · what was asked, by topic and year")+'" data-v="analysis">'+svg("analysis")+'Analysis<span class="c">5 papers</span></a>'+
+  '<a class="ni" href="'+openHref("pyq/si-2026-paper-1.html",titleOf("pyq/si-2026-paper-1.html"))+'" data-v="si">'+svg("papers")+'SI PYQ<span class="c">100</span></a>'+
   '<div class="ng m">Library</div>'+[["tests","Tests",count("mock")],["papers","Past papers",count("pyq")],["guides","Guides",count("guide")],["syllabus","Syllabus",""]].map(function(n){return '<a class="ni" href="#/'+n[0]+'" data-v="'+n[0]+'">'+svg(n[0])+n[1]+'<span class="c">'+n[2]+'</span></a>'}).join("");
 $("#tabs").innerHTML=[["home","Home"],["subjects","Subjects"],["tests","Tests"],["papers","Papers"],["guides","Guides"]].map(function(n){return '<a href="#/'+n[0]+'" data-v="'+n[0]+'">'+svg(n[0])+n[1]+'</a>'}).join("");
 
