@@ -258,7 +258,8 @@ META = dict(paper="english", title="SI 2026 · Paper I", masthead="SI 2026 Paper
     weights_note="Counts are of the real paper. The wording is the printed one; only spacing and two clear misprints (Q15 and Q96) were put right.",
     footer="SI PYQ · Odisha Police Sub-Inspector exam, Paper I, 26 December 2026 · page made on 30 December 2026. No official key was out on that day.")
 
-def build():
+def build(META=META, Q=Q):
+    """Build an SI PYQ page (Paper II's file uses this too)."""
     root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     sys.path.insert(0, os.path.join(root, ".claude/skills/aso-mock/scripts"))
     import build as B, json
@@ -274,13 +275,15 @@ def build():
     qs = json.loads(t[i + 8:j + 1])
     for a, b in zip(qs, Q):
         assert a["q"] == b["q"] and a["o"] == b["o"]
-        a["d"] = a["s"].split(" · ")[0]
+        a["d"] = b.get("d") or a["s"].split(" · ")[0]
         if "u" in b: a["u"] = b["u"]
     t = t[:i] + "var Q = " + json.dumps(qs, ensure_ascii=False).replace("</", "<\\/") + t[j + 1:]
     rep("<span>OPSC ASO 2027 · SI PYQ", "<span>SI PYQ")
     rep("../../assets/", "../assets/", t.count("../../assets/"))
-    rep("family=EB+Garamond:", "family=Noto+Sans+Oriya:wght@400;600&family=EB+Garamond:")
-    rep('--f-serif:"EB Garamond",', '--f-serif:"EB Garamond","Noto Sans Oriya","Kohinoor Odia","Odia Sangam MN",')
+    odia = any(re.search("[\u0b00-\u0b7f]", q["q"]) for q in Q)
+    if odia:
+        rep("family=EB+Garamond:", "family=Noto+Sans+Oriya:wght@400;600&family=EB+Garamond:")
+        rep('--f-serif:"EB Garamond",', '--f-serif:"EB Garamond","Noto Sans Oriya","Kohinoor Odia","Odia Sangam MN",')
     rep("</style>", ".qtext u,.rvq .qtext u{text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1.5px;text-decoration-color:var(--blue)}\n</style>")
     rep('  function esc(s){', '  /* question text with the words the paper underlines */\n'
         '  function ut(q){ var h="",p=0; (q.u||[]).forEach(function(r){ h+=esc(q.q.slice(p,r[0]))+"<u>"+esc(q.q.slice(r[0],r[1]))+"</u>"; p=r[1]; }); return h+esc(q.q.slice(p)); }\n  function esc(s){')
@@ -290,7 +293,7 @@ def build():
     rep("""'</span><span class="tag">'+esc(q.s)+'</span>'+(kind?""", """'</span><span class="tag">'+esc(locked?q.s:q.d)+'</span>'+(kind?""")
     rep("""(q.c?'<span class="tag chk">Check</span>':'');\n    $("q-text")""", """(q.c&&locked?'<span class="tag chk">Check</span>':'');\n    $("q-text")""")
     rep('<button class="btn sm" data-f="n" aria-pressed="false">2026 news</button>\n', "")
-    rep("a plain-English reason show as soon", "a short reason (Odia questions in Odia) show as soon")
+    if odia: rep("a plain-English reason show as soon", "a short reason (Odia questions in Odia) show as soon")
     k = t.index("<div><b>Tags</b>"); m = t.index("</div>", k) + 6
     t = t[:k] + '<div><b>Tag</b><span><span class="tag chk">Check</span> the answer is in doubt; it shows after you answer</span></div>' + t[m:]
     left = re.findall(r"2026 news|GS Mock|ASO GS|OPSC ASO", t)

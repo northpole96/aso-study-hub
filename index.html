@@ -171,6 +171,7 @@ details>summary:hover{color:var(--blue)}
 .tbl .rn{font:400 .95rem/1 var(--f-pixel);color:var(--blue)}
 .tbl tr.off .t,.tbl tr.off .rn{color:var(--muted)}
 .tbl .sm{display:none}
+.tbl.yr th{white-space:normal}
 .tbl a.cl{color:var(--blue)}
 .tbl a.cl:hover{text-decoration:underline}
 .cov{display:flex;align-items:center;gap:10px}
@@ -227,6 +228,7 @@ details>summary:hover{color:var(--blue)}
   .mx .ask{display:flex;gap:14px}
   .mx .ask i{display:inline;margin-right:4px;font-size:10px}
   .mx .lk a{white-space:normal}
+  .mx .tr>.lk{flex-wrap:wrap}
 }
 .tlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;padding:6px 14px 10px}
 .tlist>span{display:flex;gap:9px;align-items:baseline;padding:6px 0;border-bottom:1px dotted var(--rule);min-width:0}
@@ -435,6 +437,7 @@ var R = [
  {t:"Reasoning Paper II · 2021", f:"pyq/OPSC-ASO-2021-Reasoning-Maths-Paper-II.html#reasoning-and-mental-ability-q1-50", s:"pyq", p:"RE", y:"2021", main:1, x:"50 Q · answers"},
  /* other exams: kind "si" keeps them out of the ASO tests, scores and counts. The sidebar and Past papers show them. */
  {t:"SI 2026 · Paper I · English + Odia", f:"pyq/si-2026-paper-1.html", s:"si", p:"SI", y:"2026", k:"si-2026-paper1", n:100, x:"Odisha Police SI · 26 Dec 2026 · 90 min"},
+ {t:"SI 2026 · Paper II · General Studies", f:"pyq/si-2026-paper-2.html", s:"si", p:"SI", y:"2026", k:"si-2026-paper2", n:157, x:"Odisha Police SI · 26 Dec 2026 · ASO syllabus questions only · 140 min"},
  {t:"Maths Paper II · 2021", f:"pyq/OPSC-ASO-2021-Reasoning-Maths-Paper-II.html#mathematics-q51-100", s:"pyq", p:"MA", y:"2021", main:1, x:"50 Q · answers"},
 
  {t:"GA Easy Guide", f:"ga/guides/easy-guide.html", s:"archive", p:"GA", y:"Old", x:"Older look of the Manual"},
@@ -802,7 +805,7 @@ V.syllabus=function(){
 V.search=function(q){
   var w=q.toLowerCase().split(/\s+/).filter(Boolean);
   function hit(s){s=s.toLowerCase(); return w.every(function(x){return s.indexOf(x)>-1})}
-  var pages=R.filter(function(r){var S=subById(subOf(r)); return hit(r.t+" "+r.y+" "+r.s+" "+(r.x||"")+" "+(r.g||"")+" "+(S?S.name+" "+S.short:"")+(r.s==="mock"?" test mock":r.s==="pyq"?" past paper pyq":r.s==="si"?" past paper pyq test police sub-inspector":""))});
+  var pages=R.filter(function(r){var S=subById(subOf(r)); return hit(r.t+" "+r.y+" "+r.s+" "+(r.x||"")+" "+(r.g||"")+" "+(S?S.name+" "+S.short:"")+(r.s==="mock"?" test mock":r.s==="pyq"?" past paper pyq":r.s==="si"?" past paper pyq test police sub-inspector english odia gs general studies":""))});
   var topics=[]; SYL.forEach(function(S){S.topics.forEach(function(t){ if(hit(t.n+" "+S.name+" "+(t.tags||[]).join(" "))) topics.push([S,t]) })});
   var h=ph("Search",'“'+esc(q)+'”');
   if(!pages.length&&!topics.length) return h+'<p class="note">Nothing matches.</p>';
@@ -830,7 +833,7 @@ $("#sidenav").innerHTML='<a class="ni" href="#/home" data-v="home">'+svg("home")
   '<div class="ng m">Practice</div><a class="ni" href="'+openHref(DR,titleOf(DR))+'" data-v="drill">'+svg("subjects")+'ASO Drill<span class="c">1,770</span></a>'+
   '<div class="ng m">PYQ</div><a class="ni" href="'+openHref("pyq/bank.html","PYQ Bank")+'" data-v="bank">'+svg("pyq")+'PYQ Bank<span class="c">1,500</span></a>'+
   '<a class="ni" href="'+openHref("pyq/analysis.html","Analysis · what was asked, by topic and year")+'" data-v="analysis">'+svg("analysis")+'Analysis<span class="c">5 papers</span></a>'+
-  '<a class="ni" href="'+openHref("pyq/si-2026-paper-1.html",titleOf("pyq/si-2026-paper-1.html"))+'" data-v="si">'+svg("papers")+'SI PYQ<span class="c">100</span></a>'+
+  R.filter(function(r){return r.s==="si"}).map(function(r,i){return '<a class="ni" href="'+openHref(r.f,r.t)+'" data-v="si'+(i+1)+'">'+svg("papers")+'SI PYQ '+["I","II"][i]+'<span class="c">'+r.n+'</span></a>'}).join("")+
   '<div class="ng m">Library</div>'+[["tests","Tests",count("mock")],["papers","Past papers",count("pyq")],["guides","Guides",count("guide")],["syllabus","Syllabus",""]].map(function(n){return '<a class="ni" href="#/'+n[0]+'" data-v="'+n[0]+'">'+svg(n[0])+n[1]+'<span class="c">'+n[2]+'</span></a>'}).join("");
 $("#tabs").innerHTML=[["home","Home"],["subjects","Subjects"],["tests","Tests"],["papers","Papers"],["guides","Guides"]].map(function(n){return '<a href="#/'+n[0]+'" data-v="'+n[0]+'">'+svg(n[0])+n[1]+'</a>'}).join("");
 
