@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quadratic Equations Practice 20</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#fbfbfb; --paper:#ffffff; --fg:#111111; --muted:#6e6e73; --rule:#d7d7da; --grid:#eef0f6;
+  --blue:#2b4cff; --blue-soft:#e0e6ff; --warn:#b4410b;
+  --f-serif:"EB Garamond","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --f-pixel:"EB Garamond",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;background:var(--bg);color:var(--fg);font:15.5px/1.62 var(--f-serif);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-weight:400;margin:0;line-height:1.2}
+p{margin:0}
+b,strong{font-weight:600}
+.page{max-width:820px;margin:0 auto;padding:28px 16px 40px}
+.mono,.eyebrow,.yr,.chk{font-family:var(--f-mono);text-transform:uppercase;letter-spacing:.08em}
+
+.util{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--f-mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.mast{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,250px);gap:16px 32px;align-items:end;margin-top:18px}
+.mast h1{font-family:var(--f-pixel);color:var(--blue);font-size:2.55rem;line-height:1;letter-spacing:.02em}
+.mast .tag{text-align:right;font-size:.98rem;line-height:1.5}
+@media (max-width:640px){.mast{grid-template-columns:1fr}.mast .tag{text-align:left}.mast h1{font-size:2rem}}
+.orn{margin:14px 0 4px;height:10px;color:var(--muted);overflow:hidden;white-space:nowrap;font-family:var(--f-mono);font-size:10px;letter-spacing:.3em;line-height:10px;opacity:.7}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px 30px;align-items:start;padding-top:18px}
+@media (max-width:640px){.hero{grid-template-columns:1fr}}
+.lead{text-align:justify;hyphens:auto}
+.lead+.lead{margin-top:10px}
+.dropcap::first-letter{float:left;font-size:3.9em;line-height:.82;padding:5px 7px 0 0}
+.chk{display:inline-block;font-size:8.5px;color:var(--warn);border:1px dashed currentColor;padding:0 4px;margin-left:3px;vertical-align:1px;line-height:1.6}
+.yr{display:inline-block;font-size:8.5px;color:var(--blue);border:1px solid var(--blue);padding:0 4px;margin-right:4px;vertical-align:1px;line-height:1.6;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+.fig{position:relative;margin:0;border:1px dashed var(--rule);background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:10px 10px;padding:18px 30px 18px 30px;break-inside:avoid}
+.fl,.fr{position:absolute;font-family:var(--f-mono);text-transform:uppercase;letter-spacing:.08em;font-size:8.5px;color:var(--muted);writing-mode:vertical-rl;line-height:1}
+.fl{left:8px;top:10px;transform:rotate(180deg)}
+.fr{right:8px;top:10px}
+.fig .k{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.ladder{list-style:none;margin:8px 0 0;padding:0}
+.ladder li{display:flex;align-items:baseline;gap:8px;padding:4px 0;border-bottom:1px dotted var(--rule);font-size:.95rem;line-height:1.35}
+.ladder li:last-child{border-bottom:0}
+.ladder .n{font-family:var(--f-pixel);color:var(--blue);font-size:.95rem;min-width:1.6em}
+.ladder .v{margin-left:auto;font-family:var(--f-mono);font-size:10px;color:var(--muted);white-space:nowrap}
+
+.toc{padding-top:26px}
+.tochead{display:flex;align-items:center;gap:12px}
+.tochead h2{font-size:1.15rem;white-space:nowrap}
+.tochead .line{flex:1;height:1px;background:var(--fg)}
+.tochead .r{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase}
+.tochead .r span{color:var(--blue)}
+.toclist{list-style:none;margin:14px 0 0;padding:0;columns:2 300px;column-gap:36px}
+.toclist li{break-inside:avoid;display:flex;align-items:baseline;gap:7px;padding:3px 0;font-size:.95rem}
+.toclist .n{font-family:var(--f-mono);font-size:10.5px;color:var(--muted);min-width:2em}
+.toclist .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:12px}
+.toclist .c{font-family:var(--f-mono);font-size:9px;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
+
+section.sec{padding-top:30px}
+.sectrule{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.sectrule .line{flex:1;height:1px;background:var(--fg)}
+.eyebrow{font-size:9.5px;color:var(--muted)}
+.eyebrow b{color:var(--blue);font-weight:400}
+.sec h2{font-size:1.75rem}
+.intro{margin-top:8px;text-align:justify;hyphens:auto}
+.intro::first-letter{float:left;font-size:3.3em;line-height:.82;padding:5px 7px 0 0}
+p.more{margin-top:8px;text-align:justify;hyphens:auto}
+h3.sub{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;margin:18px 0 4px;display:flex;align-items:center;gap:10px;break-after:avoid}
+h3.sub::after{content:"";flex:1;border-bottom:1px dotted var(--muted)}
+
+.rows{margin-top:6px;border-top:1px solid var(--fg)}
+.row{display:grid;grid-template-columns:minmax(120px,170px) minmax(0,1fr);gap:2px 18px;padding:6px 0;border-bottom:1px dotted var(--muted);break-inside:avoid;font-size:.96rem;line-height:1.48}
+.row>div:first-child{font-weight:600}
+.row>div{min-width:0}
+.r3 .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr)}
+.r3 .row>div:first-child{font-weight:400}
+.head>div{font-family:var(--f-mono);font-size:9.5px!important;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400!important}
+.x{color:var(--warn);text-decoration:line-through;text-decoration-thickness:1px}
+.ok{color:var(--blue)}
+@media (max-width:600px){.row,.r3 .row{grid-template-columns:1fr}.head{display:none}}
+
+.trap{margin-top:12px;border:1px dashed var(--blue);background:var(--paper);padding:9px 14px;font-size:.95rem;break-inside:avoid}
+.trap b:first-child{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400;margin-right:5px}
+
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media (max-width:640px){.two{grid-template-columns:1fr}}
+
+.asked{margin-top:12px;border-top:1px solid var(--fg);border-bottom:1px solid var(--rule);padding:8px 0 9px;break-inside:avoid}
+.asked h3{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.asked ul{margin:5px 0 0;padding:0;list-style:none;display:grid;gap:4px}
+.asked li{font-size:.94rem;padding-left:14px;position:relative;line-height:1.45}
+.asked li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;background:var(--fg)}
+.qa{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--fg);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media (max-width:640px){.qa{grid-template-columns:1fr}}
+.qa li{padding:8px 12px 8px 0;border-bottom:1px dotted var(--muted);break-inside:avoid;min-width:0}
+.qa li:nth-child(odd){border-right:1px dotted var(--rule)}
+.qa li:nth-child(even){padding-left:12px;padding-right:0}
+.qa .q{font-size:.95rem;line-height:1.4}
+.qa .q .n{font-family:var(--f-mono);font-size:9.5px;color:var(--muted);margin-right:5px}
+.qa .o{font-size:.9rem;color:#333;margin-top:2px}
+
+.hooks{counter-reset:h;list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--fg)}
+.hooks li{counter-increment:h;display:grid;grid-template-columns:2.2em minmax(0,1fr);padding:6px 0;border-bottom:1px dotted var(--muted);font-size:.96rem;line-height:1.45;break-inside:avoid}
+.hooks li::before{content:counter(h,decimal-leading-zero);font-family:var(--f-pixel);color:var(--blue);font-size:.9rem}
+
+/* summary table */
+table.sum{width:100%;border-collapse:collapse;margin-top:8px;font-size:.86rem;line-height:1.35;table-layout:fixed}
+table.sum th{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400;text-align:left;padding:5px 6px 5px 0;border-bottom:1px solid var(--fg);border-top:1px solid var(--fg)}
+table.sum td{vertical-align:top;padding:5px 8px 5px 0;border-bottom:1px dotted var(--muted);word-wrap:break-word}
+table.sum td:first-child{font-family:var(--f-pixel);color:var(--blue);font-size:.62rem;letter-spacing:0;word-break:keep-all;hyphens:none}
+table.sum tr{break-inside:avoid}
+.key{margin-top:10px;columns:2 280px;column-gap:30px;font-size:.92rem;line-height:1.45}
+.key p{break-inside:avoid;padding:3px 0;border-bottom:1px dotted var(--rule)}
+.key b{font-family:var(--f-mono);font-size:10px;color:var(--blue);font-weight:500;margin-right:4px}
+footer{padding-top:22px;font-family:var(--f-mono);font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+@page{size:A4;margin:13mm 12mm 14mm}
+@media print{
+  body{background:#fff;font-size:11.4pt}
+  .page{max-width:none;padding:0}
+  .pb{break-before:page}
+  h2,.sectrule,h3.sub{break-after:avoid}
+}
+
+.eq{margin:10px 0;border:1px dashed var(--blue);background:var(--paper);padding:10px 14px;font-family:var(--f-mono);font-size:13px;line-height:1.7;overflow-wrap:anywhere}
+.eq .l{display:block;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:2px}
+.step{margin:6px 0 0;padding:0;list-style:none;counter-reset:s}
+.step li{counter-increment:s;display:grid;grid-template-columns:2.6em minmax(0,1fr);gap:4px;padding:4px 0;border-bottom:1px dotted var(--rule);font-size:.97rem;line-height:1.5}
+.step li::before{content:"S" counter(s);font-family:var(--f-pixel);color:var(--blue);font-size:.8rem;padding-top:2px}
+.m{font-family:var(--f-mono);font-size:.88em;white-space:nowrap}
+.ans{margin-top:8px;border-top:1px solid var(--fg);border-bottom:1px solid var(--rule);padding:7px 0}
+details{border-bottom:1px dotted var(--muted);padding:6px 0}
+summary{cursor:pointer;font-size:.97rem;line-height:1.45}
+summary::marker{color:var(--blue)}
+details .a{margin-top:5px;font-size:.94rem;color:#222;line-height:1.5}
+.pq{margin-top:22px;border:1px solid var(--fg);background:var(--paper);padding:12px 16px}
+.pq h3{font-size:1.25rem;margin:4px 0 6px}
+</style>
+</head><body><div class="page">
+<div class="util"><span>OPSC ASO · Paper II Maths · Algebra</span><span>Practice · 24 Nov 2026</span></div>
+<header class="mast"><h1>QUADRATICS: 20.</h1><p class="tag">Twenty practice questions with <b>full solutions</b>. Try each one on paper first, then tap to open.</p></header>
+<div class="orn">· · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · ·</div>
+<section class="sec">
+<div class="sectrule"><span class="eyebrow"><b>20</b> · Questions</span><span class="line"></span><span class="eyebrow">tap to open</span></div>
+<p class="intro">The questions run in groups: solving (1–4), forming the equation from roots (5–9), discriminant (10–13), nature of roots and finding k (14–16), sum, product and identities (17–19), and one word problem (20). The forming questions match 2018 Q64 and 2021 Q64. The discriminant questions match 2018 Q72 and 2021 Q72. Every answer was checked by substituting back into the equation. Read the guide first if a method feels new.</p>
+<details><summary><span class="yr">Solve</span><b>1.</b> Solve x² − 7x + 12 = 0.</summary><div class="a"><ol class="step"><li><div>Need two numbers with product 12 and sum −7: that is −3 and −4.</div></li><li><div>(x − 3)(x − 4) = 0.</div></li></ol><div class="ans"><b class="ok">Answer:</b> x = 3 or 4</div></div></details>
+<details><summary><span class="yr">Solve</span><b>2.</b> Solve 2x² − 5x − 3 = 0.</summary><div class="a"><ol class="step"><li><div>a × c = −6. Pair with sum −5: −6 and +1.</div></li><li><div>Split: 2x² − 6x + x − 3 = 0.</div></li><li><div>2x(x − 3) + 1(x − 3) = 0, so (2x + 1)(x − 3) = 0.</div></li></ol><div class="ans"><b class="ok">Answer:</b> x = 3 or −1/2</div></div></details>
+<details><summary><span class="yr">Solve</span><b>3.</b> Solve x² + 6x + 5 = 0.</summary><div class="a"><ol class="step"><li><div>Product 5, sum 6: the numbers are 1 and 5.</div></li><li><div>(x + 1)(x + 5) = 0.</div></li></ol><div class="ans"><b class="ok">Answer:</b> x = −1 or −5</div></div></details>
+<details><summary><span class="yr">Solve</span><b>4.</b> Solve 3x² − x − 2 = 0.</summary><div class="a"><ol class="step"><li><div>a × c = −6. Pair with sum −1: −3 and +2.</div></li><li><div>3x² − 3x + 2x − 2 = 0, so 3x(x − 1) + 2(x − 1) = 0.</div></li><li><div>(3x + 2)(x − 1) = 0.</div></li></ol><div class="ans"><b class="ok">Answer:</b> x = 1 or −2/3</div></div></details>
+<details><summary><span class="yr">Form</span><b>5.</b> If α + β = 10 and α − β = 4, find the equation.</summary><div class="a"><ol class="step"><li><div>Add: 2α = 14, so α = 7. Then β = 3.</div></li><li><div>S = 10, P = 21.</div></li></ol><div class="ans"><b class="ok">Answer:</b> x² − 10x + 21 = 0</div></div></details>
+<details><summary><span class="yr">Form</span><b>6.</b> If α + β = 18 and α − β = 6, find the equation.</summary><div class="a"><ol class="step"><li><div>2α = 24, so α = 12, β = 6.</div></li><li><div>S = 18, P = 72.</div></li></ol><div class="ans"><b class="ok">Answer:</b> x² − 18x + 72 = 0</div></div></details>
+<details><summary><span class="yr">Form</span><b>7.</b> If α + β = −4 and α − β = 2, find the equation.</summary><div class="a"><ol class="step"><li><div>2α = −2, so α = −1. Then β = −4 − (−1) = −3.</div></li><li><div>S = −4, P = (−1)(−3) = 3.</div></li><li><div>x² − Sx + P = x² + 4x + 3. The minus of −S turns into a plus.</div></li></ol><div class="ans"><b class="ok">Answer:</b> x² + 4x + 3 = 0</div></div></details>
+<details><summary><span class="yr">Form</span><b>8.</b> Form the equation whose roots are 5 and −2.</summary><div class="a"><ol class="step"><li><div>S = 5 + (−2) = 3. P = 5 × (−2) = −10.</div></li><li><div>x² − 3x + (−10).</div></li></ol><div class="ans"><b class="ok">Answer:</b> x² − 3x − 10 = 0</div></div></details>
+<details><summary><span class="yr">Form</span><b>9.</b> Form the equation (with whole-number coefficients) whose roots are 1/2 and 1/3.</summary><div class="a"><ol class="step"><li><div>S = 1/2 + 1/3 = 5/6. P = 1/6.</div></li><li><div>x² − (5/6)x + 1/6 = 0. Multiply by 6 to clear the fractions.</div></li></ol><div class="ans"><b class="ok">Answer:</b> 6x² − 5x + 1 = 0</div></div></details>
+<details><summary><span class="yr">Discriminant</span><b>10.</b> Find the discriminant of x² − 6x + 5 = 0.</summary><div class="a"><ol class="step"><li><div>a = 1, b = −6, c = 5.</div></li><li><div>D = 36 − 20.</div></li></ol><div class="ans"><b class="ok">Answer:</b> D = 16</div></div></details>
+<details><summary><span class="yr">Discriminant</span><b>11.</b> Find the discriminant of 2x² + 3x + 5 = 0.</summary><div class="a"><ol class="step"><li><div>a = 2, b = 3, c = 5.</div></li><li><div>D = 9 − 4 × 2 × 5 = 9 − 40.</div></li></ol><div class="ans"><b class="ok">Answer:</b> D = −31</div></div></details>
+<details><summary><span class="yr">Discriminant</span><b>12.</b> Find the discriminant of 4x² − 4x + 1 = 0.</summary><div class="a"><ol class="step"><li><div>a = 4, b = −4, c = 1.</div></li><li><div>D = 16 − 16.</div></li></ol><div class="ans"><b class="ok">Answer:</b> D = 0 (equal roots)</div></div></details>
+<details><summary><span class="yr">Discriminant</span><b>13.</b> Find the discriminant of 3x² + 7x − 2 = 0.</summary><div class="a"><ol class="step"><li><div>a = 3, b = 7, c = −2.</div></li><li><div>4ac = 4 × 3 × (−2) = −24, and minus that is +24.</div></li><li><div>D = 49 + 24.</div></li></ol><div class="ans"><b class="ok">Answer:</b> D = 73</div></div></details>
+<details><summary><span class="yr">Nature</span><b>14.</b> What is the nature of the roots of 2x² − 3x + 4 = 0?</summary><div class="a"><ol class="step"><li><div>D = 9 − 4 × 2 × 4 = 9 − 32 = −23.</div></li><li><div>D is negative.</div></li></ol><div class="ans"><b class="ok">Answer:</b> No real roots</div></div></details>
+<details><summary><span class="yr">Find k</span><b>15.</b> For what k does x² − kx + 16 = 0 have equal roots?</summary><div class="a"><ol class="step"><li><div>Equal roots means D = 0.</div></li><li><div>k² − 4 × 1 × 16 = 0, so k² = 64.</div></li></ol><div class="ans"><b class="ok">Answer:</b> k = ±8</div></div></details>
+<details><summary><span class="yr">Find k</span><b>16.</b> For what k does kx² + 4x + 1 = 0 have equal roots?</summary><div class="a"><ol class="step"><li><div>D = 16 − 4k × 1 = 0.</div></li><li><div>16 = 4k.</div></li></ol><div class="ans"><b class="ok">Answer:</b> k = 4</div></div></details>
+<details><summary><span class="yr">Sum, product</span><b>17.</b> Find the sum and the product of the roots of 2x² − 7x + 3 = 0.</summary><div class="a"><ol class="step"><li><div>Sum = −b/a = 7/2.</div></li><li><div>Product = c/a = 3/2.</div></li></ol><div class="ans"><b class="ok">Answer:</b> Sum 7/2, product 3/2</div></div></details>
+<details><summary><span class="yr">Identity</span><b>18.</b> If α and β are the roots of x² − 7x + 10 = 0, find α² + β².</summary><div class="a"><ol class="step"><li><div>S = 7, P = 10.</div></li><li><div>α² + β² = S² − 2P = 49 − 20.</div></li><li><div>Check: the roots are 2 and 5, and 4 + 25 = 29.</div></li></ol><div class="ans"><b class="ok">Answer:</b> 29</div></div></details>
+<details><summary><span class="yr">Identity</span><b>19.</b> If α and β are the roots of 2x² − 9x + 4 = 0, find 1/α + 1/β.</summary><div class="a"><ol class="step"><li><div>S = 9/2, P = 4/2 = 2.</div></li><li><div>1/α + 1/β = S/P = (9/2) ÷ 2.</div></li><li><div>Check: roots are 4 and 1/2, and 1/4 + 2 = 9/4.</div></li></ol><div class="ans"><b class="ok">Answer:</b> 9/4</div></div></details>
+<details><summary><span class="yr">Word problem</span><b>20.</b> The product of two consecutive positive integers is 56. Find them.</summary><div class="a"><ol class="step"><li><div>Let the numbers be x and x + 1. Then x(x + 1) = 56.</div></li><li><div>x² + x − 56 = 0. Product −56, sum +1: the numbers are +8 and −7.</div></li><li><div>(x + 8)(x − 7) = 0. x must be positive, so x = 7.</div></li></ol><div class="ans"><b class="ok">Answer:</b> 7 and 8</div></div></details>
+</section>
+<footer>OPSC ASO · Quadratic equations practice · answers worked out by hand, no official key</footer>
+</div><script src="../../assets/pen-scroll.js?v=8" defer></script>
+</body></html>

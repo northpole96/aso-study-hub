@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Straits and Asian Games</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#fbfbfb; --paper:#ffffff; --fg:#111111; --muted:#6e6e73; --rule:#d7d7da; --grid:#eef0f6;
+  --blue:#2b4cff; --blue-soft:#e0e6ff; --warn:#b4410b;
+  --f-serif:"EB Garamond","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --f-pixel:"EB Garamond",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;background:var(--bg);color:var(--fg);font:15.5px/1.62 var(--f-serif);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-weight:400;margin:0;line-height:1.2}
+p{margin:0}
+b,strong{font-weight:600}
+.page{max-width:820px;margin:0 auto;padding:28px 16px 40px}
+.mono,.eyebrow,.yr,.chk{font-family:var(--f-mono);text-transform:uppercase;letter-spacing:.08em}
+
+.util{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--f-mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.mast{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,250px);gap:16px 32px;align-items:end;margin-top:18px}
+.mast h1{font-family:var(--f-pixel);color:var(--blue);font-size:2.55rem;line-height:1;letter-spacing:.02em}
+.mast .tag{text-align:right;font-size:.98rem;line-height:1.5}
+@media (max-width:640px){.mast{grid-template-columns:1fr}.mast .tag{text-align:left}.mast h1{font-size:2rem}}
+.orn{margin:14px 0 4px;height:10px;color:var(--muted);overflow:hidden;white-space:nowrap;font-family:var(--f-mono);font-size:10px;letter-spacing:.3em;line-height:10px;opacity:.7}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px 30px;align-items:start;padding-top:18px}
+@media (max-width:640px){.hero{grid-template-columns:1fr}}
+.lead{text-align:justify;hyphens:auto}
+.lead+.lead{margin-top:10px}
+.dropcap::first-letter{float:left;font-size:3.9em;line-height:.82;padding:5px 7px 0 0}
+.chk{display:inline-block;font-size:8.5px;color:var(--warn);border:1px dashed currentColor;padding:0 4px;margin-left:3px;vertical-align:1px;line-height:1.6}
+.yr{display:inline-block;font-size:8.5px;color:var(--blue);border:1px solid var(--blue);padding:0 4px;margin-right:4px;vertical-align:1px;line-height:1.6;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+.fig{position:relative;margin:0;border:1px dashed var(--rule);background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:10px 10px;padding:18px 30px 18px 30px;break-inside:avoid}
+.fl,.fr{position:absolute;font-family:var(--f-mono);text-transform:uppercase;letter-spacing:.08em;font-size:8.5px;color:var(--muted);writing-mode:vertical-rl;line-height:1}
+.fl{left:8px;top:10px;transform:rotate(180deg)}
+.fr{right:8px;top:10px}
+.fig .k{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.ladder{list-style:none;margin:8px 0 0;padding:0}
+.ladder li{display:flex;align-items:baseline;gap:8px;padding:4px 0;border-bottom:1px dotted var(--rule);font-size:.95rem;line-height:1.35}
+.ladder li:last-child{border-bottom:0}
+.ladder .n{font-family:var(--f-pixel);color:var(--blue);font-size:.95rem;min-width:1.6em}
+.ladder .v{margin-left:auto;font-family:var(--f-mono);font-size:10px;color:var(--muted);white-space:nowrap}
+
+.toc{padding-top:26px}
+.tochead{display:flex;align-items:center;gap:12px}
+.tochead h2{font-size:1.15rem;white-space:nowrap}
+.tochead .line{flex:1;height:1px;background:var(--fg)}
+.tochead .r{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase}
+.tochead .r span{color:var(--blue)}
+.toclist{list-style:none;margin:14px 0 0;padding:0;columns:2 300px;column-gap:36px}
+.toclist li{break-inside:avoid;display:flex;align-items:baseline;gap:7px;padding:3px 0;font-size:.95rem}
+.toclist .n{font-family:var(--f-mono);font-size:10.5px;color:var(--muted);min-width:2em}
+.toclist .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-4px);min-width:12px}
+.toclist .c{font-family:var(--f-mono);font-size:9px;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
+
+section.sec{padding-top:30px}
+.sectrule{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.sectrule .line{flex:1;height:1px;background:var(--fg)}
+.eyebrow{font-size:9.5px;color:var(--muted)}
+.eyebrow b{color:var(--blue);font-weight:400}
+.sec h2{font-size:1.75rem}
+.intro{margin-top:8px;text-align:justify;hyphens:auto}
+.intro::first-letter{float:left;font-size:3.3em;line-height:.82;padding:5px 7px 0 0}
+p.more{margin-top:8px;text-align:justify;hyphens:auto}
+h3.sub{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;margin:18px 0 4px;display:flex;align-items:center;gap:10px;break-after:avoid}
+h3.sub::after{content:"";flex:1;border-bottom:1px dotted var(--muted)}
+
+.rows{margin-top:6px;border-top:1px solid var(--fg)}
+.row{display:grid;grid-template-columns:minmax(120px,170px) minmax(0,1fr);gap:2px 18px;padding:6px 0;border-bottom:1px dotted var(--muted);break-inside:avoid;font-size:.96rem;line-height:1.48}
+.row>div:first-child{font-weight:600}
+.row>div{min-width:0}
+.r3 .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr)}
+.r3 .row>div:first-child{font-weight:400}
+.head>div{font-family:var(--f-mono);font-size:9.5px!important;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400!important}
+.x{color:var(--warn);text-decoration:line-through;text-decoration-thickness:1px}
+.ok{color:var(--blue)}
+@media (max-width:600px){.row,.r3 .row{grid-template-columns:1fr}.head{display:none}}
+
+.trap{margin-top:12px;border:1px dashed var(--blue);background:var(--paper);padding:9px 14px;font-size:.95rem;break-inside:avoid}
+.trap b:first-child{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:400;margin-right:5px}
+
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media (max-width:640px){.two{grid-template-columns:1fr}}
+
+.asked{margin-top:12px;border-top:1px solid var(--fg);border-bottom:1px solid var(--rule);padding:8px 0 9px;break-inside:avoid}
+.asked h3{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.asked ul{margin:5px 0 0;padding:0;list-style:none;display:grid;gap:4px}
+.asked li{font-size:.94rem;padding-left:14px;position:relative;line-height:1.45}
+.asked li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;background:var(--fg)}
+.qa{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--fg);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media (max-width:640px){.qa{grid-template-columns:1fr}}
+.qa li{padding:8px 12px 8px 0;border-bottom:1px dotted var(--muted);break-inside:avoid;min-width:0}
+.qa li:nth-child(odd){border-right:1px dotted var(--rule)}
+.qa li:nth-child(even){padding-left:12px;padding-right:0}
+.qa .q{font-size:.95rem;line-height:1.4}
+.qa .q .n{font-family:var(--f-mono);font-size:9.5px;color:var(--muted);margin-right:5px}
+.qa .o{font-size:.9rem;color:#333;margin-top:2px}
+
+.hooks{counter-reset:h;list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--fg)}
+.hooks li{counter-increment:h;display:grid;grid-template-columns:2.2em minmax(0,1fr);padding:6px 0;border-bottom:1px dotted var(--muted);font-size:.96rem;line-height:1.45;break-inside:avoid}
+.hooks li::before{content:counter(h,decimal-leading-zero);font-family:var(--f-pixel);color:var(--blue);font-size:.9rem}
+
+/* summary table */
+table.sum{width:100%;border-collapse:collapse;margin-top:8px;font-size:.86rem;line-height:1.35;table-layout:fixed}
+table.sum th{font-family:var(--f-mono);font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400;text-align:left;padding:5px 6px 5px 0;border-bottom:1px solid var(--fg);border-top:1px solid var(--fg)}
+table.sum td{vertical-align:top;padding:5px 8px 5px 0;border-bottom:1px dotted var(--muted);word-wrap:break-word}
+table.sum td:first-child{font-family:var(--f-pixel);color:var(--blue);font-size:.62rem;letter-spacing:0;word-break:keep-all;hyphens:none}
+table.sum tr{break-inside:avoid}
+.key{margin-top:10px;columns:2 280px;column-gap:30px;font-size:.92rem;line-height:1.45}
+.key p{break-inside:avoid;padding:3px 0;border-bottom:1px dotted var(--rule)}
+.key b{font-family:var(--f-mono);font-size:10px;color:var(--blue);font-weight:500;margin-right:4px}
+footer{padding-top:22px;font-family:var(--f-mono);font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+@page{size:A4;margin:13mm 12mm 14mm}
+@media print{
+  body{background:#fff;font-size:11.4pt}
+  .page{max-width:none;padding:0}
+  .pb{break-before:page}
+  h2,.sectrule,h3.sub{break-after:avoid}
+}
+</style>
+<style>
+.chk{text-transform:uppercase}
+table.sum td:first-child{font-size:.66rem}
+@media print{.qa li{padding-top:6px;padding-bottom:6px}}
+</style>
+</head>
+<body>
+<div class="page">
+<style>
+@media print{body{font-size:10.1pt}}
+@page{margin:11mm 12mm 11mm}
+.mast{margin-top:10px}.mast h1{font-size:2.1rem}
+.row{grid-template-columns:minmax(110px,150px) minmax(0,1fr);padding:4px 0;line-height:1.4}
+section.sec{padding-top:16px}
+.sec h2{font-size:1.4rem}
+h3.sub{margin:12px 0 2px}
+.trap{margin-top:8px;padding:6px 12px}
+</style>
+<div class="util"><span>OPSC ASO · Paper I · Last-day sheet</span><span>23 Nov 2026 · news up to 22 Nov 2026</span></div>
+<header class="mast">
+  <h1>STRAITS &amp; ASIAN GAMES.</h1>
+  <p class="tag">Everything worth a mark, on two pages. Read it the night before.</p>
+</header>
+<div class="orn">· · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · ·</div>
+
+<section class="sec">
+  <div class="sectrule"><span class="eyebrow"><b>A</b> · Straits</span><span class="line"></span><span class="eyebrow">Hormuz first</span></div>
+  <h2>Strait of Hormuz.</h2>
+  <div class="rows">
+    <div class="row"><div>Where</div><div>Between <b>Iran</b> (north) and <b>Oman's Musandam peninsula</b> (south). Joins the <b>Persian Gulf</b> with the <b>Gulf of Oman</b>. About <b>33 km</b> wide at the narrowest.</div></div>
+    <div class="row"><div>Why it matters</div><div>About <b>one-fifth of the world's oil</b> and of its LNG (mostly from Qatar) passes through it. Before 2026, roughly 45% of India's crude came this way.</div></div>
+    <div class="row"><div>Places</div><div><b>Bandar Abbas</b> (Iran's main port), <b>Qeshm</b> (largest island in the Gulf), <b>Khasab</b> (Oman). <b>Abu Musa and the two Tunbs</b>: held by Iran since 1971, claimed by the UAE.</div></div>
+    <div class="row"><div>2026 crisis</div><div><b>28 Feb</b>: US–Israel strikes on Iran; Supreme Leader <b>Ali Khamenei</b> killed; Iran shuts the strait. <b>8 Apr</b>: ceasefire, <b>Pakistan</b> the main mediator. <b>13 Apr</b>: US naval blockade of Iran's ports. <b>30 Apr</b>: Brent touches about <b>$126</b>. <b>June</b>: <b>Islamabad Memorandum</b> reopens the strait for a few weeks. <b>8 Jul</b>: ceasefire collapses. Still restricted in November; ships with Indian crews hit near Khasab.</div></div>
+    <div class="row"><div>India's answer</div><div>Indian Navy's <b>Operation Urja Suraksha</b> (March 2026; "energy security") guided India-bound tankers through. Its forerunner: <b>Operation Sankalp</b> (2019). India now brings about 70% of its crude by routes that avoid Hormuz; <b>Russia</b> is the top supplier.</div></div>
+    <div class="row"><div>Ways around</div><div>Saudi <b>East–West pipeline</b> to <b>Yanbu</b> (Red Sea). UAE pipeline from Habshan to <b>Fujairah</b>. India-run <b>Chabahar</b> port (Iran, outside the strait; Pakistan's Gwadar is close by). <b>INSTC</b>: India–Iran–Russia corridor. <b>IMEC</b>: announced at the G20, New Delhi, 2023.</div></div>
+    <div class="row"><div>Oil reserves</div><div>Strategic reserves at <b>Visakhapatnam, Mangaluru, Padur</b>; Phase II at <b>Chandikhol (Jajpur, Odisha)</b>.</div></div>
+  </div>
+  <div class="trap"><b>Trap</b> Hormuz is Iran and <b>Oman</b>, not the UAE. It opens into the <b>Gulf of Oman</b>, not straight into the Arabian Sea. Sankalp = 2019, Urja Suraksha = 2026, Sindoor = 2025 (Pakistan).</div>
+
+  <h3 class="sub">Other gates India depends on</h3>
+  <div class="rows">
+    <div class="row"><div>Bab-el-Mandeb</div><div>"Gate of Tears". <b>Yemen</b> and <b>Djibouti</b>/Eritrea; joins the <b>Red Sea</b> and the <b>Gulf of Aden</b>. Houthi attacks since 2023. China's first overseas base is in Djibouti (2017).</div></div>
+    <div class="row"><div>Suez Canal</div><div>A canal, not a strait. In Egypt; joins the <b>Mediterranean</b> and the <b>Red Sea</b>. Opened 1869, nationalised 1956.</div></div>
+    <div class="row"><div>Malacca</div><div><b>Malaysia</b> and <b>Sumatra</b> (Indonesia); joins the <b>Andaman Sea</b> and the <b>South China Sea</b>. The busiest strait; China's "Malacca dilemma". Back doors: <b>Sunda</b> (Java–Sumatra) and <b>Lombok</b> (Bali–Lombok).</div></div>
+    <div class="row"><div>Palk Strait</div><div><b>Tamil Nadu</b> and <b>Sri Lanka</b>; Ram Setu lies south of it. Named after Robert Palk. Katchatheevu given to Sri Lanka in 1974. New <b>Pamban Bridge</b> (India's first vertical-lift sea bridge) opened 6 April 2025.</div></div>
+  </div>
+
+  <h3 class="sub">Channels around India's islands</h3>
+  <div class="rows">
+    <div class="row"><div>Ten Degree</div><div><b>Little Andaman ↔ Car Nicobar</b> (separates the Andaman and Nicobar groups).</div></div>
+    <div class="row"><div>Six Degree</div><div><b>Great Nicobar ↔ Sumatra</b> (Indonesia). Also called the Great Channel.</div></div>
+    <div class="row"><div>Coco · Duncan</div><div>Coco: Coco Islands (Myanmar) ↔ North Andaman. Duncan Passage: South Andaman ↔ Little Andaman.</div></div>
+    <div class="row"><div>Nine · Eight Degree</div><div>Nine: <b>Minicoy ↔ rest of Lakshadweep</b>. Eight: <b>Minicoy ↔ Maldives</b>.</div></div>
+  </div>
+
+  <h3 class="sub">World straits in one line each</h3>
+  <div class="rows">
+    <div class="row"><div>Europe</div><div><b>Gibraltar</b>: Spain–Morocco (Atlantic–Mediterranean). <b>Bosporus</b>: Black Sea–Sea of Marmara (Istanbul). <b>Dardanelles</b>: Marmara–Aegean. <b>Kerch</b>: Black Sea–Sea of Azov. <b>Dover</b>: England–France.</div></div>
+    <div class="row"><div>Asia · Pacific</div><div><b>Taiwan</b>: Taiwan–China. <b>Korea/Tsushima</b>: Korea–Japan. <b>Bering</b>: Russia–Alaska (Date Line). <b>Torres</b>: Australia–New Guinea. <b>Bass</b>: Australia–Tasmania. <b>Cook</b>: New Zealand's two islands.</div></div>
+    <div class="row"><div>Americas · Africa</div><div><b>Magellan</b> and <b>Drake Passage</b>: tip of South America. <b>Florida</b>: Florida–Cuba. <b>Mozambique Channel</b>: Mozambique–Madagascar.</div></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="sectrule"><span class="eyebrow"><b>B</b> · Asian Games</span><span class="line"></span><span class="eyebrow">Aichi–Nagoya 2026</span></div>
+  <h2>Asian Games 2026.</h2>
+  <div class="rows">
+    <div class="row"><div>The Games</div><div><b>20th</b> Asian Games, <b>Aichi–Nagoya, Japan</b>, <b>19 Sep – 4 Oct 2026</b>. Japan's third (Tokyo 1958, Hiroshima 1994). Motto <b>"Imagine One Asia"</b>. Opened by <b>Emperor Naruhito</b>. An <b>Asian Refugee Team</b> took part for the first time.</div></div>
+    <div class="row"><div>New sports</div><div><b>MMA, padel, teqball, surfing, freestyle BMX, virtual taekwondo</b>. Cricket returned; esports had 11 events.</div></div>
+    <div class="row"><div>Table</div><div>1 <b>China</b> (169 gold, top for the 12th time in a row), 2 Japan, 3 South Korea, <b>4 India</b>, 5 Uzbekistan.</div></div>
+    <div class="row"><div>India</div><div><b>85 medals: 21 gold, 27 silver, 37 bronze; 4th</b>. Second best ever, after Hangzhou 2022 (107 medals, 28 gold). India ranked above Uzbekistan (also 21 gold) on more silvers.</div></div>
+    <div class="row"><div>Flag bearers</div><div>Opening: <b>Manu Bhaker</b> and <b>Pawan Sehrawat</b>. Closing: <b>Neeru Dhanda</b>.</div></div>
+    <div class="row"><div>Big wins</div><div>Men's <b>and</b> women's gold in <b>cricket, kabaddi and hockey</b>. Most golds: <b>archery (5)</b>. Most medals: <b>athletics (24, only 1 gold)</b>.</div></div>
+    <div class="row"><div>Names</div><div>Double gold: <b>Neeru Dhanda</b> (trap), <b>Kumkum Mohod</b> (recurve archery), <b>Chikitha Taniparthi</b> and <b>Sahil Jadhav</b> (compound archery). Also gold: <b>Pranavi Urs</b> (golf), <b>Lovlina Borgohain</b> (boxing, 75 kg), <b>Aman Sehrawat</b> (wrestling, 57 kg). <b>Suchika Tariyal</b>: India's first MMA medal (bronze).</div></div>
+    <div class="row"><div>Next hosts</div><div><b>Doha 2030</b>, then <b>Riyadh 2034</b>.</div></div>
+    <div class="row"><div>History</div><div>First Games: <b>New Delhi, 1951</b>; idea of <b>Guru Dutt Sondhi</b>. India hosted again in 1982 (mascot <b>Appu</b>). Motto of all Games: <b>"Ever Onward"</b>. Run by the Olympic Council of Asia, based in <b>Kuwait City</b>.</div></div>
+  </div>
+  <div class="trap"><b>Trap</b> "Hangzhou 2022" was held in <b>2023</b> (19th Games). 2026 is the <b>20th</b>. Odisha sponsors India's hockey teams.</div>
+
+</section>
+</div>
+<script src="../../assets/pen-scroll.js?v=8" defer></script>
+</body>
+</html>

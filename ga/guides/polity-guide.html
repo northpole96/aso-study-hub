@@ -1,0 +1,2954 @@
+<title>Polity Guide 2027</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap">
+<style>
+/* Layout: sticky contents rail on desktop, collapsible contents on phones; one reading column. */
+:root {
+  --bg:#f6f7f5; --panel:#ffffff; --fg:#1d2420; --muted:#5d6862; --line:#d9ded9;
+  --accent:#1f6f5c; --accent-soft:#e1f0ea; --warn:#9a5b00; --warn-soft:#fdf0d5;
+  --code:#eef1ee;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --head:"Space Grotesk","Inter",system-ui,sans-serif;
+}
+:root[data-theme="dark"] {
+  --bg:#121614; --panel:#1a201d; --fg:#e6ebe7; --muted:#9aa59e; --line:#2e3833;
+  --accent:#58c4a5; --accent-soft:#16332b; --warn:#f0b955; --warn-soft:#3a2d12; --code:#222a26; color-scheme:dark; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { background:var(--bg); color:var(--fg); font:16px/1.65 var(--body); padding-block:0;
+  padding-left:max(16px, env(safe-area-inset-left,0px)); padding-right:max(16px, env(safe-area-inset-right,0px)); }
+.wrap { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:230px minmax(0,1fr); gap:40px; padding-block:24px 64px; }
+nav.rail { position:sticky; top:16px; align-self:start; max-height:calc(100vh - 32px); overflow:auto; font-size:14px; }
+nav.rail b { display:block; font:600 12px var(--body); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:8px; }
+nav.rail a { display:block; padding:6px 10px; border-radius:6px; color:var(--fg); text-decoration:none; line-height:1.35; }
+nav.rail a:hover, nav.rail a.on { background:var(--accent-soft); color:var(--accent); }
+nav.rail summary { display:none; }
+.tt { position:fixed; z-index:20; top:calc(12px + env(safe-area-inset-top,0px)); right:max(12px, env(safe-area-inset-right,0px)); font:600 13px var(--body); padding:8px 12px; border-radius:999px; border:1px solid var(--line); background:var(--panel); color:var(--fg); cursor:pointer; }
+.tt:hover { border-color:var(--accent); color:var(--accent); }
+.tt:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+main { min-width:0; }
+main h1 { font:700 32px/1.15 var(--head); margin:56px 0 16px; padding-top:20px; border-top:3px solid var(--accent); text-wrap:balance; scroll-margin-top:12px; }
+main h1:first-child, main > h1:first-of-type { border-top:0; margin-top:0; padding-top:0; font-size:38px; }
+main h2 { font:700 22px/1.25 var(--head); margin:36px 0 10px; text-wrap:balance; }
+main h3 { font:600 17px/1.3 var(--head); margin:26px 0 6px; color:var(--accent); }
+main p, main li { max-width:70ch; }
+main p { margin:0 0 14px; }
+main ul, main ol { padding-left:22px; margin:0 0 16px; }
+main li { margin:4px 0; }
+main strong { font-weight:600; }
+blockquote { margin:16px 0; padding:12px 18px; background:var(--accent-soft); border-left:4px solid var(--accent); border-radius:0 8px 8px 0; }
+blockquote p { margin:0; max-width:none; }
+.tw { overflow-x:auto; margin:16px 0 22px; border:1px solid var(--line); border-radius:8px; background:var(--panel); }
+table { border-collapse:collapse; width:100%; font-size:14.5px; }
+th, td { text-align:left; vertical-align:top; padding:9px 12px; border-bottom:1px solid var(--line); }
+th { background:var(--code); font-weight:600; white-space:nowrap; }
+tr:last-child td { border-bottom:0; }
+td:first-child { min-width:96px; }
+.chip { display:inline-block; font:600 12px/1 var(--body); padding:3px 7px; border-radius:5px; background:var(--accent-soft); color:var(--accent); white-space:nowrap; vertical-align:1px; }
+.check { display:inline-block; font:700 11px/1 var(--body); letter-spacing:.06em; padding:3px 6px; border-radius:4px; background:var(--warn-soft); color:var(--warn); border:1px solid var(--warn); vertical-align:1px; }
+em { color:var(--muted); }
+a { color:var(--accent); }
+@media (max-width: 860px) {
+  .wrap { display:block; padding-block:12px 48px; }
+  nav.rail { position:static; max-height:none; margin-bottom:20px; border:1px solid var(--line); border-radius:8px; background:var(--panel); }
+  nav.rail details > summary { display:block; cursor:pointer; font-weight:600; padding:12px 14px; }
+  nav.rail b { display:none; }
+  nav.rail details a { padding:10px 14px; border-top:1px solid var(--line); border-radius:0; }
+  main h1 { font-size:26px; margin-top:44px; }
+  main > h1:first-of-type { font-size:30px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+</style>
+<button class="tt" id="tt" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<div class="wrap">
+<nav class="rail"><b>Contents</b><details open><summary>Contents</summary><a href="#part-0">How the exam asks polity, and the plan</a><a href="#part-1">Part 1: The Constitution and how it was made</a><a href="#part-2">Part 2: The Preamble, citizenship and the Schedules</a><a href="#part-3">Part 3: Fundamental Rights and the writs</a><a href="#part-4">Part 4: Directive Principles and Fundamental Duties</a><a href="#part-5">Part 5: The Union Executive</a><a href="#part-6">Part 6: Parliament</a><a href="#part-7">Part 7: The Judiciary</a><a href="#part-8">Part 8: States, Governor and Centre–State relations</a><a href="#part-9">Part 9: Emergency, amendments and special provisions</a><a href="#part-10">Part 10: Local government</a><a href="#part-11">Part 11: Constitutional and statutory bodies, governance</a><a href="#part-12">Part 12: Last-week revision, trap list and CHECK list</a></details></nav>
+<main>
+<h1>OPSC ASO 2027: Complete Polity Guide</h1>
+<p><strong>Syllabus topic (d): Indian Constitution</strong> (Paper I, General Awareness), plus the polity parts of topic (g) Governance.
+Exam: 17 January 2027 (tentative). Advt. No. 15 of 2026-27.</p>
+<p>This guide is written in plain English. Every term is explained when it first comes up. Each part ends with <strong>Likely next questions</strong> (what the examiner may ask next) and a <strong>Check yourself</strong> line.</p>
+<p><strong>Tags used in this guide</strong></p>
+<ul>
+<li><span class="chip">2025 Q98</span> means "asked in that year's paper". The year and question number are the real ones.</li>
+<li><strong>CHECK</strong> means the answer is unverified or disputed. Never treat a CHECK item as settled.</li>
+<li>There is <strong>no official answer key</strong> for any past paper. Past-question answers here come from standard textbooks (Laxmikanth, NCERT) and my own checking.</li>
+<li>Facts about <strong>people in office</strong> (President, CJI, CEC and so on) change. They are collected in one table in Part 12 (section 12.4). Check that table again a week before the exam.</li>
+</ul>
+
+
+
+<p><a id="part-0"></a></p>
+<h2>How the exam asks polity, and the plan</h2>
+<p>Across the three papers, polity gave about <strong>13 questions in 2018, 14 in 2021 and 18 in 2025</strong>. That is 13 to 18 marks out of 100. This is a topic where you can score almost fully, because the questions come from a small set of <strong>families</strong>. A family is a group of questions on the same idea. The examiner picks a new angle on the family every year.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Family</th>
+<th>What was asked</th>
+<th>Years</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Preamble</td>
+<td>Which words the 42nd Amendment added; "keynote of the Constitution" (Barker); what is not true of the Preamble</td>
+<td>2018, 2025 ×2</td>
+</tr>
+<tr>
+<td>President and Vice-President</td>
+<td>Who elects the VP; the President's address to Parliament; Article for STV in the President's election</td>
+<td>2018 ×2, 2021</td>
+</tr>
+<tr>
+<td>Fundamental Rights</td>
+<td>Articles for the Right to Religion; Article 21A; who can restrict rights; the writs</td>
+<td>2018, 2021 ×3, 2025</td>
+</tr>
+<tr>
+<td>Directive Principles</td>
+<td>Which principle was added in 1976; Article for foreign policy</td>
+<td>2025 ×2</td>
+</tr>
+<tr>
+<td>Amendments</td>
+<td>91st (size of ministry), 99th, 44th (property), 69th (Delhi)</td>
+<td>2018, 2021 ×2, 2025</td>
+</tr>
+<tr>
+<td>Commissions and bodies</td>
+<td>NHRC (3 times), Election Commission, Finance Commission, UPSC, CAG, All-India Services</td>
+<td>all three years</td>
+</tr>
+<tr>
+<td>Parliament and bills</td>
+<td>Money Bill, Vote on Account, first Speaker, Rajya Sabha's special powers</td>
+<td>all three years</td>
+</tr>
+<tr>
+<td>Federal system</td>
+<td>Concurrent List, Legislative Council, Governor's appointment</td>
+<td>all three years</td>
+</tr>
+<tr>
+<td>Local government</td>
+<td>The 74th Amendment's year</td>
+<td>2018</td>
+</tr>
+<tr>
+<td>Borrowed features</td>
+<td>Single citizenship (UK); nomination to Rajya Sabha (Ireland)</td>
+<td>2021, 2025</td>
+</tr>
+</tbody>
+</table></div>
+<h3>PYQ analysis: how many questions came from each part of this guide</h3>
+<p>I tagged every polity question of the three papers and filed it under the part of this guide that teaches it. Each question is counted <strong>once</strong>. Polity gave <strong>13 + 14 + 18 = 45 questions out of 300</strong>, which is <strong>15%</strong> of the paper.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Part of this guide</th>
+<th>2018</th>
+<th>2021</th>
+<th>2025</th>
+<th>Total</th>
+<th>Share</th>
+<th>Which questions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Constitution, sources, amendments</strong></td>
+<td>1</td>
+<td>3</td>
+<td>1</td>
+<td><strong>5</strong></td>
+<td>11%</td>
+<td>2018 Q75 (69th Amendment); 2021 Q31 (single citizenship), Q37 (99th), Q39 (44th); 2025 Q17 (RS nomination)</td>
+</tr>
+<tr>
+<td><strong>2. Preamble, citizenship, Schedules</strong></td>
+<td>1</td>
+<td>0</td>
+<td>3</td>
+<td><strong>4</strong></td>
+<td>9%</td>
+<td>2018 Q34; 2025 Q32 (Secular), Q35 (keynote), Q77 (Schedules)</td>
+</tr>
+<tr>
+<td><strong>3. Fundamental Rights and writs</strong></td>
+<td>2</td>
+<td>3</td>
+<td>2</td>
+<td><strong>7</strong></td>
+<td>16%</td>
+<td>2018 Q16 (privacy), Q38 (Mandamus); 2021 Q32 (restrictions), Q33 (21A), Q34 (vote is not a FR); 2025 Q6 (maternity leave), Q82 (Right to Religion)</td>
+</tr>
+<tr>
+<td><strong>4. Directive Principles and Duties</strong></td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td><strong>2</strong></td>
+<td>4%</td>
+<td>2025 Q78 (Article 51), Q98 (1976 principle)</td>
+</tr>
+<tr>
+<td><strong>5. Union Executive</strong></td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td><strong>5</strong></td>
+<td>11%</td>
+<td>2018 Q36 (VP electors), Q66 (President's address); 2021 Q36 (STV Article); 2025 Q18 (PM and Council), Q91 (91st Amendment)</td>
+</tr>
+<tr>
+<td><strong>6. Parliament</strong></td>
+<td>3</td>
+<td>0</td>
+<td>3</td>
+<td><strong>6</strong></td>
+<td>13%</td>
+<td>2018 Q37 (Vote on Account), Q77 (MCOCA, laws), Q79 (first Speaker); 2025 Q19 (Money Bill), Q59 (RS exclusive power), Q83 (FPTP)</td>
+</tr>
+<tr>
+<td><strong>7. Judiciary</strong></td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td><strong>0</strong></td>
+<td>0%</td>
+<td>No direct question yet (the 99th Amendment on NJAC counts under Part 1)</td>
+</tr>
+<tr>
+<td><strong>8. States and federal system</strong></td>
+<td>1</td>
+<td>3</td>
+<td>2</td>
+<td><strong>6</strong></td>
+<td>13%</td>
+<td>2018 Q39 (Concurrent List); 2021 Q35 (abolish a Council), Q45 (All-India Service), Q50 (planning list); 2025 Q33 (Council age), Q89 (Governor)</td>
+</tr>
+<tr>
+<td><strong>9. Emergency and special provisions</strong></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td><strong>1</strong></td>
+<td>2%</td>
+<td>2018 Q35 (Article 35A)</td>
+</tr>
+<tr>
+<td><strong>10. Local government</strong></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td><strong>1</strong></td>
+<td>2%</td>
+<td>2018 Q40 (74th Amendment year)</td>
+</tr>
+<tr>
+<td><strong>11. Constitutional and statutory bodies</strong></td>
+<td>1</td>
+<td>4</td>
+<td>3</td>
+<td><strong>8</strong></td>
+<td>18%</td>
+<td>2018 Q65 (NHRC chair); 2021 Q38 (UPSC), Q40 (CAG), Q43 (Finance Commission), Q51 (first NHRC chair); 2025 Q34 (Election Commission), Q56 (Joint PSC), Q87 (NHRC committee)</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>13</strong></td>
+<td><strong>14</strong></td>
+<td><strong>18</strong></td>
+<td><strong>45</strong></td>
+<td>100%</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Governance overlap (syllabus topic g, taught in section 11.6 and 11.7).</strong> These are filed under Governance, not Polity, but the same notes cover them: <strong>2 questions in 2018</strong> (accountability, e-governance conference), <strong>4 in 2021</strong> (RTI ARC report Q41, Santhanam Q42, accountability Q44, civil service committees Q46) and <strong>7 in 2025</strong> (SEVOTTAM Q1, NIRDPR Q15, Patel Academy Q37, civil service committees Q41, Santhanam Q47, IIPA Q71, Royal Commission on civil service Q95).
+<strong>Polity and governance together:</strong> 2018 = 13 + 2 = <strong>15</strong>, 2021 = 14 + 4 = <strong>18</strong>, 2025 = 18 + 7 = <strong>25</strong>. The trend is rising: the 2025 paper gave <strong>one question in four</strong> to these two topics.</p>
+<p><strong>What the numbers say</strong></p>
+<ol>
+<li><strong>Constitutional bodies (Part 11) are the single biggest source, 8 of 45.</strong> Every year has at least one. The NHRC alone came <strong>three times</strong> (2018, 2021, 2025), each time with a different angle: who can be chairman, who was the first chairman, who is on the selection committee.</li>
+<li><strong>Fundamental Rights (Part 3) come next with 7</strong>, and the writs, Article 21 and Article 21A repeat.</li>
+<li><strong>Parliament (6) and the federal system (6)</strong> are steady. Parliament had <strong>3 in both 2018 and 2025</strong> but none in 2021.</li>
+<li><strong>Union Executive, Constitution and amendments (5 each)</strong> are mid-sized. The President and VP appeared in <strong>2018 and 2021 but the VP not in 2025</strong>, so it may be due.</li>
+<li><strong>Directive Principles gave nothing before 2025 and then 2 in one paper.</strong> Expect a repeat in 2027.</li>
+<li><strong>Judiciary, emergency and local government gave 0, 1 and 1 in three papers.</strong> They are low-yield: learn the key facts and do not spend long on them.</li>
+<li><strong>Preamble (4 of 45)</strong> came in 2018 and 2025, twice in 2025. Learn the exact words and the quotes.</li>
+</ol>
+<p><strong>Where to spend your time (my reading):</strong> <em>First</em> Parts 11, 3, 5 and 6. <em>Second</em> Parts 8, 1, 2 and 4. <em>Last</em> Parts 7, 9 and 10. The ranking comes from the count above and from how easy each part is to learn.</p>
+<p><strong>What the examiner likes.</strong> He asks small, checkable facts: an Article number, an amendment number, a year, "who appoints", "which House". He also loves <strong>one-word traps</strong>, such as "elected" vs "elected and nominated", or "Lok Sabha" vs "Rajya Sabha". Learn the <strong>exact word</strong> in each rule.</p>
+<p><strong>How to use this guide.</strong> Read one part a day. After each part, close the guide and answer the "Likely next questions" from memory. Revisit the tables in Part 12 in the last week.</p>
+
+<p><a id="part-1"></a></p>
+<h1>Part 1: The Constitution and how it was made</h1>
+<h2>1.1 The big picture</h2>
+<p>A <strong>constitution</strong> is the highest law of a country. It says how the government is built, what it can do, and what rights people have. Every other law must obey it. If an ordinary law breaks the Constitution, the courts can cancel it.</p>
+<p>India's Constitution is the <strong>longest written constitution</strong> in the world. It started with <strong>395 Articles in 22 Parts and 8 Schedules</strong>. Today it has about <strong>448 Articles, 25 Parts and 12 Schedules</strong>. <span class="check">CHECK</span> The exact count of Articles changes with how books count the lettered ones (21A, 51A and so on). Use "about 450".</p>
+<h2>1.2 How it was made</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Event</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cabinet Mission Plan, 1946</strong></td>
+<td>The British plan that set up the <strong>Constituent Assembly</strong> (the body that writes the Constitution). Members were chosen by the provincial assemblies, not by direct vote.</td>
+</tr>
+<tr>
+<td><strong>First meeting</strong></td>
+<td><strong>9 December 1946</strong>. Sachchidananda Sinha was the <strong>temporary (interim) president</strong>.</td>
+</tr>
+<tr>
+<td><strong>Permanent President</strong></td>
+<td><strong>Dr Rajendra Prasad</strong>, elected 11 December 1946.</td>
+</tr>
+<tr>
+<td><strong>Objectives Resolution</strong></td>
+<td>Moved by <strong>Jawaharlal Nehru</strong> on <strong>13 December 1946</strong>, adopted 22 January 1947. It became the base of the Preamble.</td>
+</tr>
+<tr>
+<td><strong>Constitutional Adviser</strong></td>
+<td><strong>B. N. Rau</strong> prepared the first draft.</td>
+</tr>
+<tr>
+<td><strong>Drafting Committee</strong></td>
+<td>Set up on <strong>29 August 1947</strong>, with <strong>Dr B. R. Ambedkar</strong> as chairman. He is called the <strong>Father of the Indian Constitution</strong>.</td>
+</tr>
+<tr>
+<td><strong>Adopted</strong></td>
+<td><strong>26 November 1949</strong>. Now celebrated as <strong>Constitution Day (Samvidhan Divas)</strong>.</td>
+</tr>
+<tr>
+<td><strong>In force</strong></td>
+<td><strong>26 January 1950</strong>, now <strong>Republic Day</strong>. Part of it (citizenship, elections) started on 26 Nov 1949.</td>
+</tr>
+<tr>
+<td><strong>Time taken</strong></td>
+<td><strong>2 years, 11 months, 18 days</strong>.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why 26 January?</strong> On 26 January 1930 the Congress had observed "Purna Swaraj Day". The date was chosen to honour that.</p>
+<p><strong>Constitution Day, 26 November 2026,</strong> is three days after this guide was written. It will be the <strong>77th</strong> anniversary of adoption. Expect it in news and "days" questions.</p>
+<h2>1.3 Where the features were borrowed from</h2>
+<p>This is a very frequent question. Learn it as a table. Each country gave India one or two things.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Country</th>
+<th>What India borrowed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>UK (Britain)</strong></td>
+<td>Parliamentary system, <strong>single citizenship</strong>, rule of law, Speaker, cabinet system, writs, law-making procedure <span class="chip">2021 Q31</span></td>
+</tr>
+<tr>
+<td><strong>USA</strong></td>
+<td><strong>Fundamental Rights</strong>, independent judiciary, judicial review, impeachment of the President, removal of judges, the VP as chairman of the upper House, the Preamble ("We, the people")</td>
+</tr>
+<tr>
+<td><strong>Ireland</strong></td>
+<td><strong>Directive Principles</strong>, <strong>nomination of members to the Rajya Sabha</strong>, the method of electing the President <span class="chip">2025 Q17</span></td>
+</tr>
+<tr>
+<td><strong>Canada</strong></td>
+<td>A <strong>federation with a strong centre</strong>, residuary powers with the centre, appointment of state Governors by the centre, advisory jurisdiction of the Supreme Court</td>
+</tr>
+<tr>
+<td><strong>Australia</strong></td>
+<td><strong>Concurrent List</strong>, freedom of trade and commerce, <strong>joint sitting</strong> of both Houses, the language of the Preamble</td>
+</tr>
+<tr>
+<td><strong>Germany (Weimar)</strong></td>
+<td><strong>Emergency provisions</strong>, suspension of Fundamental Rights in an emergency</td>
+</tr>
+<tr>
+<td><strong>USSR (Soviet Union)</strong></td>
+<td><strong>Fundamental Duties</strong>, ideals of social justice</td>
+</tr>
+<tr>
+<td><strong>France</strong></td>
+<td>The ideals <strong>liberty, equality and fraternity</strong>, the idea of a <strong>republic</strong></td>
+</tr>
+<tr>
+<td><strong>South Africa</strong></td>
+<td>The <strong>amendment procedure</strong>, election of Rajya Sabha members</td>
+</tr>
+<tr>
+<td><strong>Japan</strong></td>
+<td>"Procedure established by law"</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Memory line:</strong> <em>Ireland gave guidance (DPSP). The USA gave rights. The UK gave the way of ruling. The USSR gave duties.</em></p>
+<p><strong>The Government of India Act, 1935</strong> was the biggest single source. About <strong>half</strong> of the Constitution's text (federal scheme, Governors, Public Service Commissions, emergency powers) came from it.</p>
+<h2>1.4 Main features in plain words</h2>
+<ul>
+<li><strong>Sovereign, Socialist, Secular, Democratic Republic</strong> (the words of the Preamble, explained in Part 2).</li>
+<li><strong>Parliamentary government</strong> at the Centre and in states: the real power sits with ministers, who must keep the support of the elected House.</li>
+<li><strong>Federal with a unitary bias</strong> (the Centre is stronger). The Constitution never uses the word "federal". It says India is a <strong>"Union of States"</strong> (Article 1).</li>
+<li><strong>Single citizenship</strong>, <strong>independent judiciary</strong>, <strong>adult suffrage</strong> (every adult can vote).</li>
+<li><strong>Rigid and flexible together</strong>: some parts are easy to amend (a simple law), some very hard (needs half the states).</li>
+<li><strong>Fundamental Rights</strong> (enforceable) and <strong>Directive Principles</strong> (guides, not enforceable).</li>
+</ul>
+<h2>1.5 Amending the Constitution (Article 368)</h2>
+<p>Amending means changing the text. There are <strong>three ways</strong>:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Needed</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Simple majority</strong> (like an ordinary law)</td>
+<td>Majority of members present and voting</td>
+<td>Creating a new state, changing names or borders (Articles 2, 3), citizenship, Legislative Councils, Fifth and Sixth Schedules, quorum. <strong>These are not counted as amendments under Article 368.</strong></td>
+</tr>
+<tr>
+<td><strong>Special majority</strong></td>
+<td><strong>Two-thirds of members present and voting</strong>, and also a <strong>majority of the total membership</strong> of each House</td>
+<td>Fundamental Rights, Directive Principles, most of the Constitution</td>
+</tr>
+<tr>
+<td><strong>Special majority plus half the states</strong></td>
+<td>The above <strong>and</strong> approval by the legislatures of <strong>at least half the states</strong></td>
+<td>Election of the President, powers of the Supreme Court and High Courts, representation of states in Parliament, the Seventh Schedule, Article 368 itself</td>
+</tr>
+</tbody>
+</table></div>
+<p>Only <strong>Parliament</strong> can start an amendment (a bill in either House). A <strong>state cannot</strong> start one, except by asking Parliament (for example, to create a Legislative Council). The President <strong>must give assent</strong>: he cannot send the bill back (24th Amendment, 1971). There is <strong>no joint sitting</strong> for an amendment bill.</p>
+<h2>1.6 The Basic Structure doctrine</h2>
+<p>This is the most important idea in constitutional law. Can Parliament change <em>anything</em> using Article 368? In <strong>Kesavananda Bharati v. State of Kerala (1973)</strong> a 13-judge Supreme Court bench said: <strong>No.</strong> Parliament can amend any part, but it cannot destroy the "basic structure". The basic structure includes federalism, the rule of law, judicial review, secularism, free and fair elections, the supremacy of the Constitution, and more. The judgement was 7:6.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Year</th>
+<th>What it held</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Shankari Prasad</strong></td>
+<td>1951</td>
+<td>Parliament can amend even Fundamental Rights</td>
+</tr>
+<tr>
+<td><strong>Golaknath</strong></td>
+<td>1967</td>
+<td>Parliament <strong>cannot</strong> amend Fundamental Rights</td>
+</tr>
+<tr>
+<td><strong>Kesavananda Bharati</strong></td>
+<td>1973</td>
+<td>Parliament can amend, but <strong>not the basic structure</strong></td>
+</tr>
+<tr>
+<td><strong>Minerva Mills</strong></td>
+<td>1980</td>
+<td>Struck down parts of the 42nd Amendment. Balance between Fundamental Rights and Directive Principles is part of the basic structure</td>
+</tr>
+<tr>
+<td><strong>S. R. Bommai</strong></td>
+<td>1994</td>
+<td>President's Rule can be reviewed by courts. Secularism is basic structure</td>
+</tr>
+<tr>
+<td><strong>I. R. Coelho</strong></td>
+<td>2007</td>
+<td>Laws in the Ninth Schedule can be reviewed if they hurt the basic structure</td>
+</tr>
+</tbody>
+</table></div>
+<h2>1.7 Important amendments (learn the number with the idea)</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Year</th>
+<th>What it did</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1st</strong></td>
+<td>1951</td>
+<td>Added the <strong>Ninth Schedule</strong>; limits on free speech; land reform</td>
+</tr>
+<tr>
+<td><strong>7th</strong></td>
+<td>1956</td>
+<td>Reorganised states on the language basis; <strong>one Governor can serve two states</strong></td>
+</tr>
+<tr>
+<td><strong>24th</strong></td>
+<td>1971</td>
+<td>Parliament can amend Fundamental Rights; President must sign amendment bills</td>
+</tr>
+<tr>
+<td><strong>25th</strong></td>
+<td>1971</td>
+<td>Article 31C (Directive Principles beat some rights)</td>
+</tr>
+<tr>
+<td><strong>26th</strong></td>
+<td>1971</td>
+<td>Abolished the <strong>privy purses</strong> of former rulers</td>
+</tr>
+<tr>
+<td><strong>42nd</strong></td>
+<td>1976</td>
+<td>"<strong>Mini-Constitution</strong>": added <strong>Socialist, Secular, Integrity</strong> to the Preamble; <strong>Fundamental Duties</strong>; 4 new Directive Principles; moved 5 subjects to the <strong>Concurrent List</strong>; Lok Sabha term to 6 years (reversed later)</td>
+</tr>
+<tr>
+<td><strong>44th</strong></td>
+<td>1978</td>
+<td><strong>Removed the Right to Property</strong> from Part III (now Article 300A); Emergency grounds changed; restored the 5-year term <span class="chip">2021 Q39</span></td>
+</tr>
+<tr>
+<td><strong>52nd</strong></td>
+<td>1985</td>
+<td><strong>Anti-defection law</strong> (Tenth Schedule)</td>
+</tr>
+<tr>
+<td><strong>61st</strong></td>
+<td>1988</td>
+<td>Voting age <strong>21 to 18</strong></td>
+</tr>
+<tr>
+<td><strong>69th</strong></td>
+<td>1991</td>
+<td><strong>Delhi made the National Capital Territory</strong> (Article 239AA) <span class="chip">2018 Q75</span></td>
+</tr>
+<tr>
+<td><strong>73rd</strong></td>
+<td>1992</td>
+<td><strong>Panchayati Raj</strong> (in force 1993)</td>
+</tr>
+<tr>
+<td><strong>74th</strong></td>
+<td>1992</td>
+<td><strong>Municipalities</strong> (in force <strong>1 June 1993</strong>) <span class="chip">2018 Q40</span></td>
+</tr>
+<tr>
+<td><strong>86th</strong></td>
+<td>2002</td>
+<td><strong>Article 21A</strong> (education 6–14); 11th Fundamental Duty; changed Article 45</td>
+</tr>
+<tr>
+<td><strong>91st</strong></td>
+<td>2003</td>
+<td>Council of Ministers <strong>not more than 15%</strong> of Lok Sabha; tighter anti-defection <span class="chip">2025 Q91</span></td>
+</tr>
+<tr>
+<td><strong>97th</strong></td>
+<td>2011</td>
+<td>Cooperative societies (Article 19, 43B, Part IX-B)</td>
+</tr>
+<tr>
+<td><strong>99th</strong></td>
+<td>2014 (in force 2015)</td>
+<td><strong>NJAC</strong> (judges' appointment commission). <strong>Struck down in 2015</strong> <span class="chip">2021 Q37</span> <span class="check">CHECK</span></td>
+</tr>
+<tr>
+<td><strong>100th</strong></td>
+<td>2015</td>
+<td>India–Bangladesh land boundary exchange</td>
+</tr>
+<tr>
+<td><strong>101st</strong></td>
+<td>2016</td>
+<td><strong>GST</strong> (Article 279A, GST Council); effect 1 July 2017</td>
+</tr>
+<tr>
+<td><strong>102nd</strong></td>
+<td>2018</td>
+<td>Constitutional status to the National Commission for Backward Classes</td>
+</tr>
+<tr>
+<td><strong>103rd</strong></td>
+<td>2019</td>
+<td><strong>10% reservation for the Economically Weaker Sections (EWS)</strong></td>
+</tr>
+<tr>
+<td><strong>104th</strong></td>
+<td>2019</td>
+<td><strong>Ended the two nominated Anglo-Indian seats</strong>; extended SC/ST seat reservation to 2030</td>
+</tr>
+<tr>
+<td><strong>105th</strong></td>
+<td>2021</td>
+<td>States' power to list backward classes (SEBC) restored</td>
+</tr>
+<tr>
+<td><strong>106th</strong></td>
+<td>2023</td>
+<td><strong>Nari Shakti Vandan Adhiniyam</strong>: 33% seats for women in the Lok Sabha and Assemblies, to come after delimitation</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Trap on the 99th Amendment</strong> <span class="chip">2021 Q37</span>: Parliament passed the Act in <strong>2014</strong> and it <strong>came into force on 13 April 2015</strong>. The question asked the year it "came into force", so the key is <strong>2015</strong> <span class="check">CHECK</span>. The Supreme Court struck it down in October 2015.</p>
+<h2>1.8 Likely next questions</h2>
+<ol>
+<li>Who was the permanent President of the Constituent Assembly? → <strong>Rajendra Prasad</strong></li>
+<li>Who moved the Objectives Resolution? → <strong>Nehru</strong> (13 Dec 1946)</li>
+<li>Who chaired the Drafting Committee? → <strong>Ambedkar</strong></li>
+<li>Which country gave the Directive Principles? → <strong>Ireland</strong></li>
+<li>Emergency provisions came from? → <strong>Germany</strong></li>
+<li>The "mini-Constitution" is? → <strong>42nd Amendment</strong></li>
+<li>Which amendment gave the anti-defection law? → <strong>52nd</strong></li>
+<li>10% EWS quota? → <strong>103rd</strong></li>
+<li>In which case was the basic structure doctrine made? → <strong>Kesavananda Bharati (1973)</strong></li>
+<li>Women's reservation amendment? → <strong>106th</strong></li>
+</ol>
+<p><strong>Check yourself:</strong> "The USA gave India the Directive Principles." True or false? (False. They came from <strong>Ireland</strong>; the USA gave the Fundamental Rights.)</p>
+
+<p><a id="part-2"></a></p>
+<h1>Part 2: The Preamble, citizenship and the Schedules</h1>
+<h2>2.1 The Preamble</h2>
+<p>The <strong>Preamble</strong> is the short introduction at the top of the Constitution. It tells you what the Constitution is for and where its power comes from.</p>
+<blockquote>
+<p>"<strong>We, the people of India</strong>, having solemnly resolved to constitute India into a <strong>Sovereign, Socialist, Secular, Democratic, Republic</strong> and to secure to all its citizens: <strong>Justice</strong>, social, economic and political; <strong>Liberty</strong> of thought, expression, belief, faith and worship; <strong>Equality</strong> of status and of opportunity; and to promote among them all <strong>Fraternity</strong> assuring the dignity of the individual and the <strong>unity and integrity of the Nation</strong>..."</p>
+</blockquote>
+<p><strong>What each word means</strong></p>
+<ul>
+<li><strong>Sovereign:</strong> India is free from outside control and makes its own decisions.</li>
+<li><strong>Socialist:</strong> the state aims to reduce unequal wealth and give everyone a fair chance. (India follows a <em>democratic socialism</em>, not state control of everything.)</li>
+<li><strong>Secular:</strong> the state has no religion of its own and treats all religions equally.</li>
+<li><strong>Democratic:</strong> the government is chosen by the people.</li>
+<li><strong>Republic:</strong> the head of state (the President) is elected, not born into the job.</li>
+<li><strong>Justice, Liberty, Equality, Fraternity:</strong> the four goals. The order is fixed: <strong>Justice → Liberty → Equality → Fraternity.</strong></li>
+</ul>
+<p><strong>The big facts</strong></p>
+<ul>
+<li>The Preamble was <strong>amended only once</strong>, by the <strong>42nd Amendment (1976)</strong>. It added <strong>Socialist, Secular and Integrity</strong>. <span class="chip">2025 Q32</span></li>
+<li>It is <strong>part of the Constitution</strong>. In <strong>Berubari Union (1960)</strong> the Supreme Court said it was not; in <strong>Kesavananda Bharati (1973)</strong> it said it <strong>is</strong>; <strong>LIC of India (1995)</strong> repeated this.</li>
+<li>It is <strong>not enforceable</strong> in court. It is neither the source of power nor a limit on power.</li>
+<li>It can be amended, but <strong>not the basic structure</strong>.</li>
+<li>It is based on the <strong>Objectives Resolution</strong> of Nehru.</li>
+<li>The date it states for adoption is <strong>26 November 1949</strong>.</li>
+</ul>
+<p><strong>Famous quotes</strong> (examiners love these)</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Said by</th>
+<th>About the Preamble</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sir Ernest Barker</strong></td>
+<td>"<strong>The keynote of the Constitution</strong>" <span class="chip">2025 Q35</span></td>
+</tr>
+<tr>
+<td><strong>N. A. Palkhivala</strong></td>
+<td>"The <strong>identity card</strong> of the Constitution"</td>
+</tr>
+<tr>
+<td><strong>K. M. Munshi</strong></td>
+<td>"The <strong>political horoscope</strong> of the Constitution"</td>
+</tr>
+<tr>
+<td><strong>Thakur Das Bhargava</strong></td>
+<td>"The <strong>soul</strong> of the Constitution"</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>2018 Q34, a CHECK item.</strong> The question asked "What is <em>not correct</em> regarding the Preamble?". Two options look wrong: "It cannot be amended" (it <strong>can</strong>) and "It is enforceable in a court of law" (it is <strong>not</strong>). My key is the second one (enforceable), but the first is also false. <span class="check">CHECK</span> If the same style appears, read all four options.</p>
+<h2>2.2 Citizenship (Part II, Articles 5–11)</h2>
+<p><strong>Citizenship</strong> means being a full member of the country, with all rights and duties. Foreigners, called <strong>aliens</strong>, do not have it.</p>
+<p>India gives <strong>single citizenship</strong> (borrowed from the UK <span class="chip">2021 Q31</span>). In the USA you are a citizen of both the nation and your state. In India you are a citizen of India only.</p>
+<p>The <strong>Citizenship Act, 1955</strong> gives five ways to become a citizen:</p>
+<ol>
+<li><strong>Birth</strong></li>
+<li><strong>Descent</strong> (born abroad to Indian parents)</li>
+<li><strong>Registration</strong></li>
+<li><strong>Naturalisation</strong> (living in India for a long time and applying)</li>
+<li><strong>Incorporation of territory</strong> (when a new area joins India, such as Goa or Sikkim)</li>
+</ol>
+<p><strong>Citizenship (Amendment) Act, 2019 (CAA)</strong> made it easier for Hindu, Sikh, Buddhist, Jain, Parsi and Christian migrants from <strong>Afghanistan, Bangladesh and Pakistan</strong> who came before <strong>31 December 2014</strong>.</p>
+<p><strong>OCI (Overseas Citizen of India)</strong> is a lifelong visa-like status for people of Indian origin abroad. It is <strong>not</strong> dual citizenship (India does not allow dual citizenship). OCI holders cannot vote or hold constitutional posts.</p>
+<p><strong>Rights for citizens only:</strong> Articles <strong>15, 16, 19, 29, 30</strong>, plus voting, contesting elections, and holding posts like President, VP, Governor, judges and Attorney General. <strong>Rights for everyone, including foreigners:</strong> Articles <strong>14, 20, 21, 21A, 22, 23, 24, 25–28</strong>.</p>
+<h2>2.3 The twelve Schedules</h2>
+<p>A <strong>Schedule</strong> is a list at the end of the Constitution that holds details. The exam asked this in 2025 <span class="chip">2025 Q77</span>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Schedule</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1st</strong></td>
+<td>Names of the <strong>States and Union Territories</strong> (28 + 8)</td>
+</tr>
+<tr>
+<td><strong>2nd</strong></td>
+<td><strong>Salaries</strong> (emoluments) of President, Governors, Speakers, judges, CAG</td>
+</tr>
+<tr>
+<td><strong>3rd</strong></td>
+<td><strong>Forms of oath</strong> and affirmation</td>
+</tr>
+<tr>
+<td><strong>4th</strong></td>
+<td><strong>Seats of each state in the Rajya Sabha</strong></td>
+</tr>
+<tr>
+<td><strong>5th</strong></td>
+<td>Administration of <strong>Scheduled Areas and Scheduled Tribes</strong> (all states except the four north-eastern states). <strong>Odisha is covered by the Fifth.</strong></td>
+</tr>
+<tr>
+<td><strong>6th</strong></td>
+<td>Administration of <strong>tribal areas in Assam, Meghalaya, Tripura and Mizoram</strong></td>
+</tr>
+<tr>
+<td><strong>7th</strong></td>
+<td>The three lists: <strong>Union, State, Concurrent</strong></td>
+</tr>
+<tr>
+<td><strong>8th</strong></td>
+<td><strong>Official languages</strong> (22)</td>
+</tr>
+<tr>
+<td><strong>9th</strong></td>
+<td>Laws protected from challenge (land reform laws), added by the <strong>1st Amendment</strong></td>
+</tr>
+<tr>
+<td><strong>10th</strong></td>
+<td><strong>Anti-defection</strong> (52nd Amendment)</td>
+</tr>
+<tr>
+<td><strong>11th</strong></td>
+<td><strong>Panchayats</strong>: 29 subjects (73rd Amendment)</td>
+</tr>
+<tr>
+<td><strong>12th</strong></td>
+<td><strong>Municipalities</strong>: 18 subjects (74th Amendment)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Memory trick (1 to 12):</strong> <em>States, Salaries, Swear, Seats, Scheduled areas, Six north-east tribal areas, Seventh lists, Eighth languages, Ninth land laws, Tenth defection, Eleventh panchayats, Twelfth municipalities.</em></p>
+<p><strong>The 22 languages</strong> of the Eighth Schedule include <strong>Odia</strong>. Odia got <strong>classical language status in 2014</strong>. Added later: Sindhi (21st, 1967); Konkani, Manipuri, Nepali (71st, 1992); Bodo, Dogri, Maithili, Santhali (92nd, 2003).</p>
+<h2>2.4 Parts of the Constitution (quick map)</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Subject</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I</td>
+<td>The Union and its territory (Articles 1–4)</td>
+</tr>
+<tr>
+<td>II</td>
+<td>Citizenship (5–11)</td>
+</tr>
+<tr>
+<td><strong>III</strong></td>
+<td><strong>Fundamental Rights (12–35)</strong></td>
+</tr>
+<tr>
+<td><strong>IV</strong></td>
+<td><strong>Directive Principles (36–51)</strong></td>
+</tr>
+<tr>
+<td><strong>IV-A</strong></td>
+<td><strong>Fundamental Duties (51A)</strong></td>
+</tr>
+<tr>
+<td>V</td>
+<td>The Union: President, Parliament, Supreme Court, CAG (52–151)</td>
+</tr>
+<tr>
+<td>VI</td>
+<td>The States (152–237)</td>
+</tr>
+<tr>
+<td>IX</td>
+<td>Panchayats (243–243O)</td>
+</tr>
+<tr>
+<td>IX-A</td>
+<td>Municipalities (243P–243ZG)</td>
+</tr>
+<tr>
+<td>XI</td>
+<td>Centre–State legislative and administrative relations</td>
+</tr>
+<tr>
+<td>XII</td>
+<td>Finance, property (Article 300A)</td>
+</tr>
+<tr>
+<td>XIV</td>
+<td>Services and Public Service Commissions</td>
+</tr>
+<tr>
+<td>XV</td>
+<td>Elections (Article 324)</td>
+</tr>
+<tr>
+<td>XVIII</td>
+<td>Emergency provisions (352–360)</td>
+</tr>
+<tr>
+<td>XX</td>
+<td>Amendment (Article 368)</td>
+</tr>
+</tbody>
+</table></div>
+<h2>2.5 Likely next questions</h2>
+<ol>
+<li>Which amendment added "Secular"? → <strong>42nd</strong></li>
+<li>Who called the Preamble "the identity card"? → <strong>Palkhivala</strong></li>
+<li>Which Schedule deals with anti-defection? → <strong>10th</strong></li>
+<li>Which Schedule covers Odisha's tribal areas? → <strong>5th</strong></li>
+<li>How many languages in the Eighth Schedule? → <strong>22</strong></li>
+<li>Which Schedule lists the Panchayat subjects? → <strong>11th (29)</strong></li>
+<li>India has single or dual citizenship? → <strong>Single</strong></li>
+<li>Part of the Constitution for Fundamental Rights? → <strong>Part III</strong></li>
+</ol>
+<p><strong>Check yourself:</strong> "The Preamble is enforceable in a court of law." (False.)</p>
+
+<p><a id="part-3"></a></p>
+<h1>Part 3: Fundamental Rights and the writs</h1>
+<h2>3.1 What are Fundamental Rights?</h2>
+<p><strong>Fundamental Rights</strong> are basic rights guaranteed by the Constitution, in <strong>Part III, Articles 12 to 35</strong>. They are called "fundamental" because they are the most basic and because you can go <strong>straight to the Supreme Court</strong> if one is violated. They were borrowed from the <strong>USA</strong> (Bill of Rights).</p>
+<p><strong>Dr Ambedkar</strong> called <strong>Article 32</strong> "the <strong>heart and soul</strong>" of the Constitution.</p>
+<p>Before we list them, two articles set the rules:</p>
+<ul>
+<li><strong>Article 12:</strong> defines "the State". It includes Parliament, Government, state governments and local bodies. Rights can be claimed <strong>against the State</strong>, not against private people (with exceptions like Articles 15(2), 17, 23 and 24).</li>
+<li><strong>Article 13:</strong> any law that <strong>takes away or reduces</strong> a Fundamental Right is <strong>void</strong> (cancelled). This gives courts the power of <strong>judicial review</strong>.</li>
+</ul>
+<h2>3.2 The six groups of rights</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Right</th>
+<th>Articles</th>
+<th>In one line</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Equality</strong></td>
+<td><strong>14–18</strong></td>
+<td>Equal before law; no discrimination; equal chance in jobs; no untouchability; no titles</td>
+</tr>
+<tr>
+<td><strong>2. Freedom</strong></td>
+<td><strong>19–22</strong></td>
+<td>Speech, assembly, union, movement, residence, profession; life and liberty; arrest protection</td>
+</tr>
+<tr>
+<td><strong>3. Against Exploitation</strong></td>
+<td><strong>23–24</strong></td>
+<td>No forced labour; no child labour under 14 in dangerous work</td>
+</tr>
+<tr>
+<td><strong>4. Freedom of Religion</strong></td>
+<td><strong>25–28</strong></td>
+<td>Practise and spread religion; run religious institutions</td>
+</tr>
+<tr>
+<td><strong>5. Cultural and Educational</strong></td>
+<td><strong>29–30</strong></td>
+<td>Minorities can protect their language and run their schools</td>
+</tr>
+<tr>
+<td><strong>6. Constitutional Remedies</strong></td>
+<td><strong>32</strong></td>
+<td>Go to court if a right is hurt</td>
+</tr>
+</tbody>
+</table></div>
+<p>Trap in <span class="chip">2025 Q82</span>: the Right to Religion is <strong>Articles 25 to 28</strong>.</p>
+<h2>3.3 Each right explained</h2>
+<h3>Right to Equality (14–18)</h3>
+<ul>
+<li><strong>Article 14:</strong> everyone is <strong>equal before the law</strong> (a British idea) and has <strong>equal protection of the laws</strong> (an American idea). Does not mean everyone is treated the same. Reasonable classification is allowed.</li>
+<li><strong>Article 15:</strong> no discrimination on grounds of religion, race, caste, sex or place of birth. The state may make special provisions for women, children, SC/ST and backward classes.</li>
+<li><strong>Article 16:</strong> <strong>equal opportunity in public jobs.</strong> Reservation in jobs is allowed for backward classes.</li>
+<li><strong>Article 17:</strong> <strong>untouchability is abolished.</strong> Practising it is a crime (Protection of Civil Rights Act, 1955).</li>
+<li><strong>Article 18:</strong> <strong>titles are abolished</strong> (no Sir, Raja). But <strong>Bharat Ratna and Padma awards</strong> are allowed. Citizens cannot take foreign titles.</li>
+</ul>
+<h3>Right to Freedom (19–22)</h3>
+<p><strong>Article 19</strong> gives <strong>six freedoms</strong> to <strong>citizens</strong>:</p>
+<p>(a) speech and expression, (b) assemble peacefully without arms, (c) form associations or unions, (d) move freely in India, (e) live in any part of India, (g) practise any profession or trade.</p>
+<p>There used to be a seventh, (f) to hold property. The <strong>44th Amendment (1978)</strong> removed it. So today there are six.</p>
+<p>These freedoms can have <strong>reasonable restrictions</strong>. <strong>Who can impose restrictions? Parliament</strong> (by law). <span class="chip">2021 Q32</span> Grounds include security of the State, public order, decency and contempt of court.</p>
+<ul>
+<li><strong>Article 20:</strong> protection in criminal cases. (1) No punishment under a law made later (<strong>no ex-post-facto law</strong>). (2) <strong>No double jeopardy</strong> (no second trial for the same crime). (3) <strong>No self-incrimination</strong> (nobody is forced to testify against himself).</li>
+<li><strong>Article 21:</strong> "No person shall be deprived of his <strong>life or personal liberty</strong> except according to procedure established by law." The Supreme Court has made this the widest right (see 3.5).</li>
+<li><strong>Article 21A:</strong> <strong>free and compulsory education for ages 6 to 14</strong>, added by the <strong>86th Amendment, 2002</strong>. <span class="chip">2021 Q33</span>. The law that carries it out is the <strong>Right to Education Act, 2009</strong>.</li>
+<li><strong>Article 22:</strong> protection against arrest and detention. The arrested person must be told the reason, can see a lawyer, and must be produced before a <strong>magistrate within 24 hours</strong>. These do not apply to <strong>preventive detention</strong> (holding a person to stop a crime, for up to 3 months without an advisory board).</li>
+</ul>
+<p><strong>Articles 20 and 21 can never be suspended</strong>, not even in a National Emergency (44th Amendment). Article 19 can be suspended only when the emergency is declared on the ground of <strong>war or external aggression</strong>.</p>
+<h3>Right against Exploitation (23–24)</h3>
+<ul>
+<li><strong>Article 23:</strong> bans <strong>trafficking in human beings and forced labour</strong> (begar). Anyone can be punished, not only the State.</li>
+<li><strong>Article 24:</strong> no child under <strong>14</strong> can be employed in a <strong>factory, mine or any dangerous job</strong>.</li>
+</ul>
+<h3>Right to Freedom of Religion (25–28)</h3>
+<ul>
+<li><strong>Article 25:</strong> freedom of conscience; practise and <strong>propagate</strong> religion (subject to public order, health, morality). Wearing a kirpan is part of this right for Sikhs.</li>
+<li><strong>Article 26:</strong> religious groups can <strong>manage their own affairs</strong>.</li>
+<li><strong>Article 27:</strong> nobody can be <strong>forced to pay tax</strong> to promote a particular religion.</li>
+<li><strong>Article 28:</strong> <strong>no religious teaching</strong> in schools wholly run by the State.</li>
+</ul>
+<h3>Cultural and Educational Rights (29–30)</h3>
+<ul>
+<li><strong>Article 29:</strong> any section of citizens with a distinct language, script or culture can <strong>protect it</strong>. No citizen is refused admission to a state school only on grounds of religion, race, caste or language.</li>
+<li><strong>Article 30:</strong> <strong>minorities</strong> (religious or linguistic) can <strong>set up and run educational institutions</strong> of their choice.</li>
+</ul>
+<h3>Right to Constitutional Remedies (32)</h3>
+<p>If your right is violated you can go to the <strong>Supreme Court directly</strong> (Article 32) or to a <strong>High Court</strong> (Article 226). The courts can issue <strong>writs</strong>. The right itself is a Fundamental Right: the State cannot suspend it, except in an emergency.</p>
+<h2>3.4 The five writs</h2>
+<p>A <strong>writ</strong> is a written order from a court to protect a right. <strong>Supreme Court (Article 32)</strong> can issue writs only for Fundamental Rights; <strong>High Courts (Article 226)</strong> can issue them for Fundamental Rights <strong>and for any other legal right</strong>, so High Court power is wider.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Writ</th>
+<th>Latin meaning</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Habeas Corpus</strong></td>
+<td>"You may have the body"</td>
+<td>Orders the person who holds someone in custody to produce him in court. Frees people who are held illegally.</td>
+</tr>
+<tr>
+<td><strong>Mandamus</strong></td>
+<td>"We command"</td>
+<td>Orders a public official or body to <strong>do a public duty</strong> it has failed to do. <span class="chip">2018 Q38</span>. Not against the President, a Governor, or a private person.</td>
+</tr>
+<tr>
+<td><strong>Prohibition</strong></td>
+<td>"To forbid"</td>
+<td>A higher court orders a <strong>lower court</strong> to <strong>stop</strong> a case which is outside its power. Issued <strong>while the case is on</strong>.</td>
+</tr>
+<tr>
+<td><strong>Certiorari</strong></td>
+<td>"To be certified"</td>
+<td>A higher court <strong>cancels</strong> an order a lower court already made. Issued <strong>after</strong> the order.</td>
+</tr>
+<tr>
+<td><strong>Quo Warranto</strong></td>
+<td>"By what authority"</td>
+<td>Asks a person <strong>holding a public office</strong> by what right he holds it. Removes people who hold a post illegally.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Easy memory:</strong> <em>Mandamus = do. Prohibition = stop. Certiorari = cancel. Quo warranto = by what right. Habeas corpus = produce the person.</em></p>
+<h2>3.5 Article 21: what the Supreme Court has read into it</h2>
+<p><span class="chip">2018 Q16, 2025 Q6</span>. Here the Court has said that "life" means a <strong>life with dignity</strong>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Right read into Article 21</th>
+<th>Case or year</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Fair procedure</strong> (not just any law)</td>
+<td><strong>Maneka Gandhi, 1978</strong></td>
+</tr>
+<tr>
+<td><strong>Right to privacy</strong></td>
+<td><strong>K. S. Puttaswamy, 2017</strong> (nine-judge bench). It is a Fundamental Right but <strong>not absolute</strong> <span class="chip">2018 Q16</span></td>
+</tr>
+<tr>
+<td><strong>Speedy trial</strong></td>
+<td>Hussainara Khatoon, 1979</td>
+</tr>
+<tr>
+<td><strong>Livelihood</strong></td>
+<td>Olga Tellis, 1985</td>
+</tr>
+<tr>
+<td><strong>Clean environment</strong></td>
+<td>M. C. Mehta cases</td>
+</tr>
+<tr>
+<td><strong>Education</strong></td>
+<td>Unnikrishnan, 1993 (later Article 21A)</td>
+</tr>
+<tr>
+<td><strong>Dignified death (passive euthanasia, living will)</strong></td>
+<td>Common Cause, 2018</td>
+</tr>
+<tr>
+<td><strong>Protection at the workplace for women</strong></td>
+<td>Vishaka, 1997</td>
+</tr>
+<tr>
+<td><strong>Maternity benefits</strong></td>
+<td>Supreme Court, 2025 <span class="chip">2025 Q6</span> <span class="check">CHECK</span></td>
+</tr>
+<tr>
+<td><strong>Menstrual health</strong></td>
+<td>Reported 2026 <span class="check">CHECK</span></td>
+</tr>
+</tbody>
+</table></div>
+<h2>3.6 Rights that are not "Fundamental"</h2>
+<ul>
+<li><strong>Right to vote</strong> (Article 326) is a <strong>constitutional right</strong>, not a Fundamental Right. <span class="chip">2021 Q34</span> Adult suffrage means everyone <strong>aged 18 and above</strong> can vote.</li>
+<li><strong>Right to property</strong> is a <strong>legal right</strong> under <strong>Article 300A</strong> (Part XII), since the 44th Amendment.</li>
+</ul>
+<h2>3.7 Fundamental Rights vs Directive Principles</h2>
+<p>In the early years the Court said the rights win. After <strong>Kesavananda</strong> and <strong>Minerva Mills (1980)</strong> the Court said they must be balanced: both are part of the basic structure.</p>
+<h2>3.8 Likely next questions</h2>
+<ol>
+<li>Which Article is the "heart and soul"? → <strong>32</strong></li>
+<li>The writ that frees a wrongly held person? → <strong>Habeas corpus</strong></li>
+<li>Right to Education (6–14) is which Article? → <strong>21A</strong> (86th Amendment)</li>
+<li>Rights that cannot be suspended in an Emergency? → <strong>20 and 21</strong></li>
+<li>Article for abolition of untouchability? → <strong>17</strong></li>
+<li>Which writ asks "by what authority"? → <strong>Quo warranto</strong></li>
+<li>Who can restrict Fundamental Rights? → <strong>Parliament</strong></li>
+<li>Right to property now is? → <strong>Article 300A</strong>, a legal right</li>
+<li>Child labour ban applies below which age? → <strong>14</strong></li>
+<li>Rights available to <strong>citizens only</strong>? → <strong>15, 16, 19, 29, 30</strong></li>
+</ol>
+<p><strong>Check yourself:</strong> A tribunal passes an order beyond its power. You want it cancelled. Which writ? (<strong>Certiorari</strong>.) If the case is still running and you want it stopped? (<strong>Prohibition</strong>.)</p>
+
+<p><a id="part-4"></a></p>
+<h1>Part 4: Directive Principles and Fundamental Duties</h1>
+<h2>4.1 Directive Principles of State Policy (DPSP)</h2>
+<p>The <strong>Directive Principles</strong> are in <strong>Part IV, Articles 36 to 51</strong>. They are <strong>guidelines to the government</strong> on how to build a fair society. They were borrowed from <strong>Ireland</strong>. Unlike Fundamental Rights, <strong>they cannot be enforced in court</strong> (<strong>Article 37</strong>). But the Constitution calls them "fundamental in the governance of the country".</p>
+<p><strong>Why have them?</strong> The rights protect the citizen from the State. The principles tell the State what to do <strong>for</strong> the citizen: give food, jobs, education, justice. Ambedkar called them "novel features" and "instruments of instruction" for governments.</p>
+<h3>The three groups</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>The idea</th>
+<th>Main Articles</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Socialist</strong></td>
+<td>Fair share of wealth, no big gaps</td>
+<td>38 (welfare state; the 44th Amendment added 38(2) on <strong>minimising inequalities</strong>), 39 (resources, equal pay), <strong>39A (free legal aid)</strong>, 41 (work, education, help in need), 42 (just working conditions, maternity relief), 43 (living wage), <strong>43A (workers in management)</strong>, 47 (nutrition, health, <strong>ban on harmful intoxicants</strong>)</td>
+</tr>
+<tr>
+<td><strong>Gandhian</strong></td>
+<td>Village India and the weaker sections</td>
+<td><strong>40 (village panchayats)</strong>, 43 (cottage industries), <strong>43B (cooperatives, 97th Amendment)</strong>, 46 (SC/ST welfare), 47 (liquor ban), 48 (cow protection)</td>
+</tr>
+<tr>
+<td><strong>Liberal-intellectual</strong></td>
+<td>Modern, rule-based state</td>
+<td><strong>44 (Uniform Civil Code)</strong>, <strong>45 (early childhood care and education)</strong>, 48 (modern farming, animal husbandry), <strong>48A (environment, forests, wildlife)</strong>, 49 (monuments), <strong>50 (separate judiciary from executive)</strong>, <strong>51 (international peace)</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h3>Articles you must know by number <span class="chip">2025 Q78, 2025 Q98</span></h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Article</th>
+<th>Subject</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>36</td>
+<td>Defines "State"</td>
+</tr>
+<tr>
+<td>37</td>
+<td><strong>DPSPs are not enforceable</strong></td>
+</tr>
+<tr>
+<td>38</td>
+<td>Welfare state</td>
+</tr>
+<tr>
+<td>39A</td>
+<td><strong>Free legal aid</strong> (42nd Amendment, <strong>1976</strong>)</td>
+</tr>
+<tr>
+<td>40</td>
+<td><strong>Village panchayats</strong> (original, 1950)</td>
+</tr>
+<tr>
+<td>44</td>
+<td><strong>Uniform Civil Code</strong></td>
+</tr>
+<tr>
+<td>45</td>
+<td><strong>Early childhood care and education up to age 6</strong> (changed by the 86th Amendment)</td>
+</tr>
+<tr>
+<td>47</td>
+<td>Nutrition, public health, <strong>prohibition of intoxicating drinks</strong></td>
+</tr>
+<tr>
+<td>48</td>
+<td>Agriculture and animal husbandry, <strong>cow slaughter</strong></td>
+</tr>
+<tr>
+<td>48A</td>
+<td><strong>Environment</strong> (42nd Amendment, 1976)</td>
+</tr>
+<tr>
+<td>49</td>
+<td>Protection of monuments</td>
+</tr>
+<tr>
+<td>50</td>
+<td><strong>Separation of judiciary from executive</strong></td>
+</tr>
+<tr>
+<td><strong>51</strong></td>
+<td><strong>Promotion of international peace and security</strong> (this is "India's foreign policy" <span class="chip">2025 Q78</span>)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>2025 Q98 explained.</strong> Four principles were offered, and the one <strong>added in 1976</strong> was <strong>free legal aid to the poor (Article 39A)</strong>. "Village panchayats" (Article 40) and "cow protection" (Article 48) were in the <strong>original</strong> 1950 text. The UCC (Article 44) is also original.</p>
+<h3>New principles added later</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Amendment</th>
+<th>Year</th>
+<th>What it added</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>42nd</strong></td>
+<td>1976</td>
+<td><strong>39(f)</strong> (healthy childhood), <strong>39A</strong> (legal aid), <strong>43A</strong> (workers in management), <strong>48A</strong> (environment)</td>
+</tr>
+<tr>
+<td><strong>44th</strong></td>
+<td>1978</td>
+<td><strong>38(2)</strong> (reduce inequalities)</td>
+</tr>
+<tr>
+<td><strong>86th</strong></td>
+<td>2002</td>
+<td>Changed <strong>Article 45</strong> (care up to 6 years)</td>
+</tr>
+<tr>
+<td><strong>97th</strong></td>
+<td>2011</td>
+<td><strong>43B</strong> (cooperatives)</td>
+</tr>
+</tbody>
+</table></div>
+<h3>How the DPSPs are carried out</h3>
+<p>The State makes laws and schemes for them: <strong>MGNREGA</strong> (right to work, Article 41), <strong>National Food Security Act</strong> (47), <strong>Legal Services Authorities Act 1987</strong> (39A), <strong>Panchayati Raj</strong> (40), <strong>Environment (Protection) Act</strong> (48A). The Supreme Court has also read them into Article 21.</p>
+<p><strong>Conflict with Fundamental Rights.</strong> <em>Champakam Dorairajan (1951):</em> rights win. <em>Kesavananda (1973) and Minerva Mills (1980):</em> both are balanced.</p>
+<h2>4.2 Fundamental Duties (Part IV-A, Article 51A)</h2>
+<p>The Constitution of 1950 had no duties. They were added by the <strong>42nd Amendment (1976)</strong> on the advice of the <strong>Swaran Singh Committee</strong>. Idea from the <strong>USSR</strong>. The committee suggested <strong>8</strong> duties but Parliament added <strong>10</strong>. The <strong>86th Amendment (2002)</strong> added an <strong>11th</strong>. So <strong>11 duties today</strong>.</p>
+<p>Every <strong>citizen</strong> should:</p>
+<ul>
+<li>(a) Obey the Constitution and respect its ideals, institutions, the <strong>National Flag</strong> and <strong>National Anthem</strong>.</li>
+<li>(b) Cherish the noble ideals of the <strong>freedom struggle</strong>.</li>
+<li>(c) Protect the <strong>sovereignty, unity and integrity</strong> of India.</li>
+<li>(d) <strong>Defend the country</strong> and give national service when called.</li>
+<li>(e) Promote <strong>brotherhood</strong>; give up practices that insult the <strong>dignity of women</strong>.</li>
+<li>(f) Value and preserve our <strong>composite culture</strong>.</li>
+<li>(g) Protect the <strong>natural environment</strong>, and have <strong>compassion for living creatures</strong>.</li>
+<li>(h) Develop <strong>scientific temper</strong>, humanism and a spirit of inquiry.</li>
+<li>(i) Safeguard <strong>public property</strong> and give up violence.</li>
+<li>(j) Strive for <strong>excellence</strong> in individual and collective activity.</li>
+<li>(k) Parents or guardians give their child (6–14) <strong>a chance for education</strong> (added in 2002).</li>
+</ul>
+<p><strong>Traps</strong></p>
+<ul>
+<li>The <strong>National Song (Vande Mataram) is not listed.</strong> Only the Flag and the Anthem. Voting and paying taxes are also <strong>not</strong> listed.</li>
+<li>Duties are <strong>not enforceable</strong> in court. Parliament can make laws, such as the <strong>Prevention of Insults to National Honour Act, 1971</strong>.</li>
+<li>The <strong>Justice Verma Committee (1999)</strong> looked at how the duties could be carried out.</li>
+<li>Duty (g) links with <strong>Article 48A</strong> of the DPSP.</li>
+</ul>
+<h2>4.3 Rights, principles and duties side by side</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Fundamental Rights</th>
+<th>Directive Principles</th>
+<th>Fundamental Duties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Part</td>
+<td>III</td>
+<td>IV</td>
+<td>IV-A</td>
+</tr>
+<tr>
+<td>Source</td>
+<td>USA</td>
+<td>Ireland</td>
+<td>USSR</td>
+</tr>
+<tr>
+<td>Enforceable in court</td>
+<td><strong>Yes</strong></td>
+<td><strong>No</strong></td>
+<td><strong>No</strong></td>
+</tr>
+<tr>
+<td>For whom</td>
+<td>Citizens and (some) all persons</td>
+<td>The State</td>
+<td>Citizens</td>
+</tr>
+<tr>
+<td>Aim</td>
+<td>Political freedom</td>
+<td>Social and economic justice</td>
+<td>Citizen's obligation</td>
+</tr>
+</tbody>
+</table></div>
+<h2>4.4 Likely next questions</h2>
+<ol>
+<li>Article that is the "directive for foreign policy"? → <strong>51</strong></li>
+<li>DPSP added in 1976? → <strong>39A free legal aid</strong> (also 39(f), 43A, 48A)</li>
+<li>Article for the <strong>Uniform Civil Code</strong>? → <strong>44</strong></li>
+<li>Article for the <strong>environment</strong>? → <strong>48A</strong></li>
+<li>Article for <strong>village panchayats</strong>? → <strong>40</strong></li>
+<li>Who recommended Fundamental Duties? → <strong>Swaran Singh Committee</strong></li>
+<li>How many Fundamental Duties? → <strong>11</strong></li>
+<li>Which is <strong>not</strong> a duty: Flag, Anthem, <strong>National Song</strong>, public property? → <strong>National Song</strong></li>
+<li>The 86th Amendment changed which DPSP Article? → <strong>45</strong></li>
+<li>Are Directive Principles enforceable? → <strong>No (Article 37)</strong></li>
+</ol>
+<p><strong>Check yourself:</strong> "Article 40 asks the State to organise village panchayats. It was added in 1976." (False. It was in the original text.)</p>
+
+<p><a id="part-5"></a></p>
+<h1>Part 5: The Union Executive</h1>
+<p>The <strong>executive</strong> is the branch that runs the government and carries out the laws. At the Centre it has the <strong>President</strong> (head of state), the <strong>Vice-President</strong>, the <strong>Prime Minister and Council of Ministers</strong> (who really rule) and the <strong>Attorney General</strong> (the government's lawyer). These are in <strong>Part V, Articles 52 to 78</strong>.</p>
+<p><strong>The big idea.</strong> India copied the <strong>British parliamentary system</strong>. The President is a <strong>nominal head</strong>, like the British king. Every government order goes out in the President's name, but the <strong>Prime Minister and the Council of Ministers</strong> take the decisions. Two amendments made this clear in law:</p>
+<ul>
+<li><strong>42nd Amendment (1976):</strong> the President <strong>must</strong> act on the advice of the ministers (Article 74).</li>
+<li><strong>44th Amendment (1978):</strong> the President may send the advice back <strong>once</strong> for a second look. If it comes again, the President must accept it.</li>
+</ul>
+<h2>5.1 The President</h2>
+<h3>Key articles</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Article</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>52</strong></td>
+<td>There shall be a President</td>
+</tr>
+<tr>
+<td><strong>53</strong></td>
+<td>Executive power of the Union is held by the President</td>
+</tr>
+<tr>
+<td><strong>54</strong></td>
+<td>The <strong>electoral college</strong> (who elects)</td>
+</tr>
+<tr>
+<td><strong>55</strong></td>
+<td>How the election is done: <strong>55(3)</strong> = proportional representation by <strong>single transferable vote</strong>, secret ballot <span class="chip">2021 Q36</span></td>
+</tr>
+<tr>
+<td><strong>56</strong></td>
+<td>Term: <strong>5 years</strong></td>
+</tr>
+<tr>
+<td><strong>58</strong></td>
+<td>Qualifications</td>
+</tr>
+<tr>
+<td><strong>60</strong></td>
+<td>Oath</td>
+</tr>
+<tr>
+<td><strong>61</strong></td>
+<td><strong>Impeachment</strong></td>
+</tr>
+<tr>
+<td><strong>72</strong></td>
+<td>Power to <strong>pardon</strong></td>
+</tr>
+<tr>
+<td><strong>74</strong></td>
+<td>Council of Ministers aids and advises the President</td>
+</tr>
+<tr>
+<td><strong>87</strong></td>
+<td>Special address to Parliament</td>
+</tr>
+<tr>
+<td><strong>123</strong></td>
+<td>Power to make <strong>ordinances</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h3>Who elects the President (Article 54)</h3>
+<p>The people do not elect the President directly. A group called the <strong>electoral college</strong> does. It has:</p>
+<ol>
+<li>The <strong>elected</strong> members of <strong>both Houses of Parliament</strong>.</li>
+<li>The <strong>elected</strong> members of the <strong>Legislative Assemblies</strong> of the states.</li>
+<li>The elected members of the Assemblies of <strong>Delhi and Puducherry</strong> (added by the <strong>70th Amendment, 1992</strong>).</li>
+</ol>
+<p>Two groups are <strong>left out</strong>: <strong>nominated members</strong> of any House, and members of <strong>Legislative Councils</strong>.</p>
+<p><strong>Weight of votes (Article 55).</strong> An MLA's vote is worth more where the state has more people per MLA:</p>
+<blockquote>
+<p>Value of one MLA's vote = state population (1971 Census) ÷ (number of elected MLAs × 1000)</p>
+</blockquote>
+<p>The total value of all MLAs' votes is then shared equally among all elected MPs. So <strong>the states and Parliament carry equal weight</strong>.</p>
+<p>Each voter gives <strong>ranked preferences</strong> (1, 2, 3...). If no candidate has more than half, the weakest one drops out and his votes pass to the next preferences. <strong>V. V. Giri (1969)</strong> is the only President who won on second-preference votes. A dispute about the election goes only to the <strong>Supreme Court</strong> (Article 71). The <strong>Election Commission</strong> conducts the election.</p>
+<h3>Qualifications, term and oath</h3>
+<ul>
+<li>A <strong>citizen</strong> of India, <strong>35 years or older</strong>, qualified to be a <strong>Lok Sabha</strong> member, with <strong>no office of profit</strong> (a paid government job).</li>
+<li><strong>Term: 5 years.</strong> Can be re-elected any number of times (Article 57). Only <strong>Rajendra Prasad</strong> served two terms.</li>
+<li><strong>Resigns</strong> in writing to the <strong>Vice-President</strong>.</li>
+<li><strong>Oath:</strong> by the <strong>Chief Justice of India</strong> (Article 60). The President swears to "<strong>preserve, protect and defend</strong> the Constitution".</li>
+<li>If the seat falls vacant, the <strong>Vice-President acts</strong>, and a new election must be held <strong>within 6 months</strong>. If there is no VP, the <strong>CJI</strong> acts (as Hidayatullah did in 1969).</li>
+</ul>
+<h3>Impeachment (Article 61)</h3>
+<p>Impeachment is the process of removing a President. The <strong>only ground</strong> is <strong>violation of the Constitution</strong>.</p>
+<ol>
+<li>A charge can start in <strong>either House</strong>.</li>
+<li>It needs <strong>14 days' notice</strong>, signed by <strong>one-fourth</strong> of that House.</li>
+<li>The House passes it by <strong>two-thirds of its total membership</strong>.</li>
+<li>The other House investigates, and the President can defend himself.</li>
+<li>If the second House also passes it by two-thirds of its total membership, the President is removed.</li>
+</ol>
+<p>Nominated MPs <strong>can vote</strong> in impeachment. State MLAs play <strong>no part</strong>. No President has ever been impeached.</p>
+<h3>Powers of the President</h3>
+<p><strong>Executive:</strong> appoints the <strong>Prime Minister</strong> and other ministers, <strong>Governors</strong>, the <strong>CJI and judges</strong>, the <strong>CAG</strong>, the <strong>Attorney General</strong>, the <strong>Chief Election Commissioner</strong>, the <strong>UPSC chairman</strong>, the Finance Commission. Is <strong>Supreme Commander</strong> of the armed forces. Sends and receives ambassadors.</p>
+<p><strong>Legislative:</strong></p>
+<ul>
+<li><strong>Summons and prorogues</strong> (ends) a session of Parliament and <strong>dissolves</strong> the Lok Sabha.</li>
+<li>Calls a <strong>joint sitting</strong> (Article 108) when the two Houses disagree on a bill.</li>
+<li><strong>Special address (Article 87)</strong> <span class="chip">2018 Q66</span>: addresses both Houses together at the start of the <strong>first session after each general election</strong> and at the start of the <strong>first session of each year</strong>. <span class="check">CHECK</span> Options (A) and (B) in the 2018 paper were both partly true. The scan seems to mark (A).</li>
+<li><strong>Nominates 12 members to the Rajya Sabha</strong> (Article 80) from art, literature, science and social service. (The two Anglo-Indian seats of the Lok Sabha ended with the <strong>104th Amendment</strong>.)</li>
+<li><strong>Bills:</strong> gives assent, withholds it, or <strong>returns</strong> an ordinary bill once (not a Money Bill). If he takes no decision at all it is a <strong>pocket veto</strong>: there is no time limit.</li>
+<li><strong>Ordinances (Article 123):</strong> a <strong>temporary law</strong> made when Parliament is not in session. It must be passed within <strong>6 weeks of Parliament meeting</strong>, or it lapses.</li>
+</ul>
+<p><strong>Financial:</strong> A Money Bill needs his <strong>prior recommendation</strong>. Controls the <strong>Contingency Fund of India</strong> (an emergency purse). Appoints the Finance Commission every 5 years.</p>
+<p><strong>Pardon (Article 72):</strong> The President can</p>
+<ul>
+<li><strong>Pardon</strong> (wipe out the sentence and the guilt),</li>
+<li><strong>Commute</strong> (change to a lighter kind),</li>
+<li><strong>Remit</strong> (cut the length),</li>
+<li><strong>Respite</strong> (lighten for a special reason such as pregnancy),</li>
+<li><strong>Reprieve</strong> (pause for a time).</li>
+</ul>
+<p>Only the President can pardon a <strong>death sentence</strong> and a <strong>court-martial</strong> sentence. The <strong>Governor (Article 161)</strong> has similar powers but <strong>cannot pardon a death sentence</strong> and has no power over court-martial.</p>
+<p><strong>Emergency powers:</strong> National Emergency (<strong>352</strong>), President's Rule in a state (<strong>356</strong>), Financial Emergency (<strong>360</strong>).</p>
+<h3>Presidents to remember</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>President</th>
+<th>Why remembered</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Dr Rajendra Prasad</strong></td>
+<td>First; only two-term President</td>
+</tr>
+<tr>
+<td><strong>Dr S. Radhakrishnan</strong></td>
+<td>Second; his birthday (5 Sept) is <strong>Teachers' Day</strong></td>
+</tr>
+<tr>
+<td><strong>Dr Zakir Husain</strong></td>
+<td>First to <strong>die in office</strong> (1969)</td>
+</tr>
+<tr>
+<td><strong>V. V. Giri</strong></td>
+<td>First <strong>acting</strong> President; won on second preferences</td>
+</tr>
+<tr>
+<td><strong>Fakhruddin Ali Ahmed</strong></td>
+<td>Signed the <strong>1975 Emergency</strong></td>
+</tr>
+<tr>
+<td><strong>N. Sanjiva Reddy</strong></td>
+<td>Elected <strong>unopposed</strong></td>
+</tr>
+<tr>
+<td><strong>Pratibha Patil</strong></td>
+<td>First <strong>woman</strong> President</td>
+</tr>
+<tr>
+<td><strong>Droupadi Murmu</strong></td>
+<td><strong>15th</strong> President (from 25 July 2022); first <strong>tribal</strong> President; from <strong>Odisha</strong> (Mayurbhanj); earlier Governor of Jharkhand. Her term ends <strong>July 2027</strong>.</td>
+</tr>
+</tbody>
+</table></div>
+<h2>5.2 The Vice-President</h2>
+<p>The VP is the <strong>chairman of the Rajya Sabha</strong> and the <strong>spare President</strong>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Article</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>63</strong></td>
+<td>There shall be a VP</td>
+</tr>
+<tr>
+<td><strong>64</strong></td>
+<td>VP is <strong>ex-officio Chairman of the Rajya Sabha</strong></td>
+</tr>
+<tr>
+<td><strong>65</strong></td>
+<td>VP <strong>acts as President</strong> when the seat is empty</td>
+</tr>
+<tr>
+<td><strong>66</strong></td>
+<td>Election and qualifications</td>
+</tr>
+<tr>
+<td><strong>67</strong></td>
+<td>Term and removal</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Who elects the VP?</strong> <strong>All members of both Houses of Parliament, elected and nominated.</strong> <strong>State MLAs do not vote.</strong> Voting is by STV and secret ballot. <span class="chip">2018 Q36</span> The right answer is "elected <strong>and nominated</strong> members of the Lok Sabha and the Rajya Sabha". Wrong options use only elected members or add state MLAs.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>President</th>
+<th>Vice-President</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Voters</td>
+<td>Elected MPs + elected MLAs</td>
+<td><strong>All MPs</strong> (elected + nominated)</td>
+</tr>
+<tr>
+<td>MLAs vote?</td>
+<td>Yes</td>
+<td><strong>No</strong></td>
+</tr>
+<tr>
+<td>Nominated MPs vote?</td>
+<td><strong>No</strong></td>
+<td><strong>Yes</strong></td>
+</tr>
+<tr>
+<td>Qualified to be member of</td>
+<td><strong>Lok Sabha</strong></td>
+<td><strong>Rajya Sabha</strong></td>
+</tr>
+<tr>
+<td>Dispute goes to</td>
+<td>Supreme Court</td>
+<td>Supreme Court</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Qualifications:</strong> citizen, <strong>35 years</strong>, qualified to be a Rajya Sabha member, no office of profit.</li>
+<li><strong>Term: 5 years</strong>, no limit on re-election.</li>
+<li><strong>Oath:</strong> administered by the <strong>President</strong>. <strong>Resigns</strong> to the President.</li>
+<li><strong>Removal:</strong> a resolution first moved in the <strong>Rajya Sabha</strong> after <strong>14 days' notice</strong>, passed by a <strong>majority of all then members</strong>, and <strong>agreed by the Lok Sabha by simple majority</strong>. This is <strong>not called impeachment</strong>.</li>
+<li><strong>Role as Chairman:</strong> keeps order in the Rajya Sabha. <strong>No vote</strong>, except a <strong>casting vote</strong> to break a tie.</li>
+<li><strong>Acts as President</strong> for up to <strong>6 months</strong> (until a new election). While acting he does not do the Chairman's job.</li>
+<li><strong>Pay:</strong> no salary as VP; he gets a salary as <strong>Chairman of the Rajya Sabha</strong>.</li>
+</ul>
+<p>Six Vice-Presidents became President: <strong>Radhakrishnan, Zakir Husain, V. V. Giri, R. Venkataraman, Shankar Dayal Sharma, K. R. Narayanan.</strong> The first VP was <strong>Dr Radhakrishnan</strong> (1952).</p>
+<h2>5.3 The Prime Minister and the Council of Ministers</h2>
+<h3>Key articles</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Article</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>74</strong></td>
+<td><strong>Council of Ministers with the PM at the head</strong> to aid and advise the President</td>
+</tr>
+<tr>
+<td><strong>75</strong></td>
+<td>Appointment, term, responsibility, oath, pay</td>
+</tr>
+<tr>
+<td><strong>75(3)</strong></td>
+<td>The Council is <strong>collectively responsible to the Lok Sabha</strong></td>
+</tr>
+<tr>
+<td><strong>75(1A)</strong></td>
+<td>Council limited to <strong>15% of Lok Sabha</strong> (<strong>91st Amendment, 2003</strong>) <span class="chip">2025 Q91</span></td>
+</tr>
+<tr>
+<td><strong>78</strong></td>
+<td>PM's duties towards the President</td>
+</tr>
+</tbody>
+</table></div>
+<h3>How they are appointed</h3>
+<ul>
+<li>The <strong>President appoints the PM</strong>. In practice he calls the leader of the <strong>majority</strong> in the Lok Sabha. If no party has a majority, he uses his judgement (the leader who can prove support).</li>
+<li>Other ministers are appointed by the President <strong>on the PM's advice</strong>.</li>
+<li>Ministers hold office <strong>during the President's pleasure</strong>, but in practice as long as they keep the support of the Lok Sabha.</li>
+<li>The <strong>PM can be a member of either House</strong>, so <strong>the PM need not always be in the Lok Sabha</strong> <span class="chip">2025 Q18</span>. (Indira Gandhi, Deve Gowda, I. K. Gujral and Manmohan Singh were Rajya Sabha members.)</li>
+<li>A non-member can be a minister for up to <strong>6 months</strong>. He must then win a seat in Parliament or resign.</li>
+<li>The <strong>oath</strong> is given by the President.</li>
+</ul>
+<h3>Collective and individual responsibility</h3>
+<ul>
+<li><strong>Collective responsibility:</strong> the whole Council <strong>sinks or swims together</strong>. If the Lok Sabha passes a <strong>no-confidence motion</strong> against the government, the whole ministry must resign. Ministers must speak with one voice in public.</li>
+<li><strong>Individual responsibility:</strong> a minister can be dropped by the President at the PM's wish.</li>
+<li>A no-confidence motion can be moved <strong>only in the Lok Sabha</strong>.</li>
+</ul>
+<h3>Three ranks of ministers</h3>
+<ol>
+<li><strong>Cabinet Ministers</strong>: the top ministers, who head major ministries and meet as the <strong>Cabinet</strong>.</li>
+<li><strong>Ministers of State</strong> (independent charge or not).</li>
+<li><strong>Deputy Ministers</strong> (rarely used now).</li>
+</ol>
+<p>The word "Cabinet" appears in the Constitution only through the <strong>44th Amendment</strong>, in Article 352. The Cabinet is the <strong>inner group</strong>; the Council is the <strong>wider body</strong>.</p>
+<h3>The Prime Minister</h3>
+<ul>
+<li>Called "<strong>keystone of the cabinet arch</strong>" (Lord Morley) and "<strong>first among equals</strong>" (primus inter pares).</li>
+<li>Heads the Cabinet, is the link between the President and ministers, chairs the <strong>NITI Aayog</strong>, heads the Cabinet Secretariat and the Atomic Energy and Space departments.</li>
+<li>First PM: <strong>Jawaharlal Nehru</strong>. Longest-serving after him: <strong>Indira Gandhi</strong>. <strong>Narendra Modi</strong> is serving a <strong>third consecutive term</strong> (from June 2024). <span class="check">CHECK</span></li>
+</ul>
+<h3>Size</h3>
+<p>The <strong>91st Amendment</strong> fixed the Council at <strong>not more than 15% of the Lok Sabha's members</strong>, which is <strong>81 ministers</strong> for 543 members. The same cap applies to state Councils (15% of the Assembly, with a floor of <strong>12</strong> ministers).</p>
+<h2>5.4 The Attorney General and the Advocate General</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Attorney General (Union)</th>
+<th>Advocate General (State)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Article</td>
+<td><strong>76</strong></td>
+<td><strong>165</strong></td>
+</tr>
+<tr>
+<td>Appointed by</td>
+<td><strong>President</strong></td>
+<td><strong>Governor</strong></td>
+</tr>
+<tr>
+<td>Qualification</td>
+<td>Qualified to be a <strong>Supreme Court judge</strong></td>
+<td>Qualified to be a <strong>High Court judge</strong></td>
+</tr>
+<tr>
+<td>Holds office</td>
+<td>During the pleasure of the President</td>
+<td>During the pleasure of the Governor</td>
+</tr>
+<tr>
+<td>In the House</td>
+<td>Can <strong>speak and take part</strong> in Parliament but <strong>cannot vote</strong></td>
+<td>Same in the state legislature</td>
+</tr>
+<tr>
+<td>Role</td>
+<td>Chief legal adviser and lawyer of the Union</td>
+<td>Same for the State</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first Attorney General was <strong>M. C. Setalvad</strong>. The <strong>Solicitor General</strong> is not in the Constitution.</p>
+<h2>5.5 Likely next questions</h2>
+<ol>
+<li>Minimum age for the President / VP? → <strong>35</strong></li>
+<li>Who administers the President's oath? → <strong>CJI</strong></li>
+<li>Who elects the VP? → <strong>All MPs (elected + nominated)</strong></li>
+<li>Do nominated MPs vote for the President? → <strong>No</strong></li>
+<li>Article for the pardoning power? → <strong>72</strong>. Ordinances → <strong>123</strong></li>
+<li>Maximum size of the Council of Ministers? → <strong>15% of the Lok Sabha</strong></li>
+<li>Who is collectively responsible, and to whom? → <strong>Council of Ministers → Lok Sabha</strong></li>
+<li>Who appoints the Attorney General? → <strong>President</strong></li>
+<li>A minister who is not an MP can serve for? → <strong>6 months</strong></li>
+<li>Which President came from Odisha? → <strong>Droupadi Murmu</strong></li>
+</ol>
+<p><strong>Check yourself:</strong> "The Vice-President is removed by impeachment needing two-thirds in both Houses." (False. A <strong>majority in the Rajya Sabha</strong> and a <strong>simple majority in the Lok Sabha</strong>.)</p>
+
+<p><a id="part-6"></a></p>
+<h1>Part 6: Parliament</h1>
+<p><strong>Parliament</strong> is the law-making body of the Union. It has three parts: the <strong>President</strong>, the <strong>Lok Sabha</strong> (House of the People, the lower House) and the <strong>Rajya Sabha</strong> (Council of States, the upper House). Articles <strong>79 to 122</strong>.</p>
+<h2>6.1 The two Houses</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Lok Sabha</strong></th>
+<th><strong>Rajya Sabha</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Max strength</td>
+<td><strong>550</strong> (530 states + 20 UTs)</td>
+<td><strong>250</strong> (238 elected + <strong>12 nominated</strong>)</td>
+</tr>
+<tr>
+<td>Now</td>
+<td><strong>543</strong> elected</td>
+<td><strong>245</strong> (233 + 12)</td>
+</tr>
+<tr>
+<td>Elected by</td>
+<td>Directly, by the people (<strong>FPTP</strong>) <span class="chip">2025 Q83</span></td>
+<td>The <strong>MLAs</strong> of each state, by <strong>STV</strong></td>
+</tr>
+<tr>
+<td>Term</td>
+<td><strong>5 years</strong> (can be dissolved earlier)</td>
+<td><strong>Permanent</strong>. <strong>One-third retire every 2 years</strong>; each member serves <strong>6 years</strong></td>
+</tr>
+<tr>
+<td>Minimum age</td>
+<td><strong>25</strong></td>
+<td><strong>30</strong></td>
+</tr>
+<tr>
+<td>Head</td>
+<td><strong>Speaker</strong></td>
+<td><strong>Vice-President</strong> (Chairman)</td>
+</tr>
+<tr>
+<td>Money Bill</td>
+<td><strong>Starts here</strong></td>
+<td>Can only suggest changes</td>
+</tr>
+<tr>
+<td>No-confidence</td>
+<td><strong>Yes</strong></td>
+<td>No</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>FPTP</strong> (first past the post): the candidate with the <strong>most</strong> votes wins, even if less than half. Used for Lok Sabha and Assembly elections. <strong>STV</strong> is used for the President, VP, Rajya Sabha and Legislative Councils.</p>
+<p><strong>The nominated 12</strong> (Article 80): people with special knowledge of <strong>literature, science, art and social service</strong>. This comes from <strong>Ireland</strong> <span class="chip">2025 Q17</span>. They <strong>can vote</strong> in the VP election but <strong>not</strong> in the President's.</p>
+<p><strong>Odisha:</strong> <strong>21</strong> Lok Sabha seats and <strong>10</strong> Rajya Sabha seats; <strong>147</strong> MLAs.</p>
+<h3>Exclusive powers</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Of the Rajya Sabha</th>
+<th>Of the Lok Sabha</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Article 249</strong>: lets Parliament make laws on a <strong>State List</strong> subject in the <strong>national interest</strong> (two-thirds of members present and voting)</td>
+<td><strong>Money Bills</strong> start here</td>
+</tr>
+<tr>
+<td><strong>Article 312</strong>: create a <strong>new All-India Service</strong> (two-thirds resolution) <span class="chip">2025 Q59</span></td>
+<td><strong>No-confidence motion</strong> against the government</td>
+</tr>
+<tr>
+<td>Starts the <strong>removal of the VP</strong></td>
+<td>Controls the Council of Ministers</td>
+</tr>
+<tr>
+<td></td>
+<td>Has the <strong>final say</strong> in a Money Bill</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="chip">2025 Q59</span> asked which one is an <strong>exclusive Rajya Sabha function</strong>. The key is <strong>Creation of All-India Services</strong>. Creating a Legislative Council (also an option) is done by <strong>Parliament</strong> by simple law after the Assembly's resolution, not by the RS alone. Altering state boundaries is also done by Parliament as a whole.</p>
+<h2>6.2 The Speaker</h2>
+<ul>
+<li><strong>Elected by the Lok Sabha</strong> from among its members.</li>
+<li>Presides, keeps order, decides on <strong>Money Bills</strong> (his decision is final), certifies them, and decides <strong>disqualification under the anti-defection law</strong>.</li>
+<li>Votes only to <strong>break a tie</strong>.</li>
+<li>The <strong>pro-tem Speaker</strong> (temporary) is appointed after a general election to swear in the members and hold the Speaker election.</li>
+<li><strong>First Speaker:</strong> <strong>G. V. Mavalankar</strong> <span class="chip">2018 Q79</span>. <strong>First Deputy Speaker:</strong> M. Ananthasayanam Ayyangar. <strong>Om Birla</strong> is the Speaker of the 18th Lok Sabha. <span class="check">CHECK</span></li>
+</ul>
+<h2>6.3 Types of bills</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Bill</th>
+<th>Starts in</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ordinary Bill</strong></td>
+<td>Either House</td>
+<td>The Rajya Sabha can hold it for up to <strong>6 months</strong>. Deadlock → <strong>joint sitting</strong></td>
+</tr>
+<tr>
+<td><strong>Money Bill (Article 110)</strong></td>
+<td><strong>Only Lok Sabha</strong>, with the President's recommendation</td>
+<td>The Speaker decides if it is a Money Bill. Rajya Sabha has <strong>14 days</strong> to return it. It may suggest changes, and <strong>the Lok Sabha may accept or reject them</strong> <span class="chip">2025 Q19</span>. <strong>No joint sitting</strong> is needed.</td>
+</tr>
+<tr>
+<td><strong>Financial Bill</strong></td>
+<td>Lok Sabha</td>
+<td>Touches money but is not a Money Bill. More like an ordinary bill.</td>
+</tr>
+<tr>
+<td><strong>Constitution Amendment Bill</strong></td>
+<td>Either House</td>
+<td>Special majority. <strong>No joint sitting</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Joint sitting (Article 108)</strong> is presided by the <strong>Speaker</strong>. It is for <strong>ordinary</strong> and <strong>financial</strong> bills only. The majority of members present and voting decides. It has happened <strong>three times</strong>: the <strong>Dowry Prohibition Bill (1961)</strong>, the <strong>Banking Service Commission Bill (1978)</strong> and the <strong>POTA Bill (2002)</strong>.</p>
+<p><strong>Three readings:</strong> introduction (first), detailed discussion and amendments (second), final vote (third). After both Houses pass it, the <strong>President's assent</strong> makes it law.</p>
+<h2>6.4 The Budget</h2>
+<p>The <strong>Budget</strong> is the <strong>Annual Financial Statement</strong> (<strong>Article 112</strong>), presented in the Lok Sabha. <strong>Key funds:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Fund</th>
+<th>Article</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Consolidated Fund of India</strong></td>
+<td><strong>266(1)</strong></td>
+<td>All government revenue and loans. Money can be taken out only by an <strong>Appropriation Act</strong> passed by Parliament.</td>
+</tr>
+<tr>
+<td><strong>Public Account</strong></td>
+<td>266(2)</td>
+<td>Provident funds, small savings and so on (government as a banker).</td>
+</tr>
+<tr>
+<td><strong>Contingency Fund</strong></td>
+<td><strong>267</strong></td>
+<td>An emergency purse, controlled by the <strong>President</strong>.</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Appropriation Bill (Article 114):</strong> lets the government spend from the Consolidated Fund.</li>
+<li><strong>Vote on Account (Article 116)</strong> <span class="chip">2018 Q37</span>: an <strong>advance grant</strong> to meet expenses for part of the year <strong>until the Budget passes</strong> (usually 2 to 4 months). <span class="chip">2018 Q37</span>. Other options in 2018: Appropriation Bill, Vote on Credit (for an unexpected demand), Supplementary Grant.</li>
+<li><strong>Cut motions</strong>: members move to reduce a demand: <strong>policy cut</strong>, <strong>economy cut</strong>, <strong>token cut</strong>.</li>
+<li><strong>Finance Bill:</strong> taxes for the coming year.</li>
+</ul>
+<h2>6.5 How Parliament works</h2>
+<ul>
+<li><strong>Three sessions a year:</strong> <strong>Budget</strong> (Feb–Mar), <strong>Monsoon</strong> (July–Aug), <strong>Winter</strong> (Nov–Dec). The gap between two sittings cannot be more than <strong>six months</strong>.</li>
+<li><strong>Quorum</strong> (minimum members present): <strong>one-tenth</strong> of the House.</li>
+<li><strong>Question Hour:</strong> the first hour, for questions to ministers. <strong>Zero Hour:</strong> an Indian invention (from 1962), after Question Hour; members raise urgent matters without notice.</li>
+<li><strong>Motions:</strong> <strong>adjournment</strong> (urgent matter), <strong>calling attention</strong>, <strong>no-confidence</strong>, <strong>censure</strong>, <strong>privilege</strong>.</li>
+<li><strong>Parliamentary privileges:</strong> members cannot be sued for what they say in the House.</li>
+<li><strong>Committees:</strong> <strong>Public Accounts Committee (PAC)</strong> checks the <strong>CAG's</strong> reports; the <strong>chairman is from the opposition</strong>; <strong>22 members</strong> (15 LS + 7 RS). <strong>Estimates Committee</strong>: Lok Sabha only, 30 members. <strong>Committee on Public Undertakings.</strong></li>
+</ul>
+<h2>6.6 Anti-defection (Tenth Schedule)</h2>
+<p><strong>Defection</strong> means leaving the party that got you elected. The <strong>52nd Amendment (1985)</strong> added the <strong>Tenth Schedule</strong> to stop it. A member is <strong>disqualified</strong> if he voluntarily gives up his party membership, or votes against the party whip. The <strong>91st Amendment (2003)</strong> removed the one-third "split" exception, so only a <strong>merger of two-thirds</strong> is allowed. The <strong>Speaker</strong> decides; the Supreme Court said in <strong>Kihoto Hollohan (1992)</strong> that this can be <strong>reviewed by courts</strong>.</p>
+<h2>6.7 Delimitation and seats</h2>
+<p><strong>Delimitation</strong> means redrawing constituency boundaries after a Census. The number of seats was <strong>frozen</strong> (42nd Amendment 1976, then 84th in 2001) till the first Census after 2026. The next Census is <strong>2027</strong>, so the delimitation question will arise after it. <span class="check">CHECK</span> The <strong>Women's Reservation</strong> (106th Amendment) takes effect only after delimitation.</p>
+<p><strong>One Nation One Election:</strong> the Constitution (129th Amendment) Bill, 2024 was introduced in December 2024 and sent to a Joint Parliamentary Committee. <span class="check">CHECK</span> for the latest status.</p>
+<h2>6.8 Likely next questions</h2>
+<ol>
+<li>Who is the first Speaker of the Lok Sabha? → <strong>Mavalankar</strong></li>
+<li>Who presides over the joint sitting? → <strong>Speaker</strong></li>
+<li>Can a joint sitting pass a Money Bill? → <strong>No joint sitting is needed</strong></li>
+<li>Who certifies a Money Bill? → <strong>Speaker</strong></li>
+<li>If the Rajya Sabha amends a Money Bill? → <strong>Lok Sabha may or may not accept</strong></li>
+<li>Lok Sabha minimum age? Rajya Sabha? → <strong>25; 30</strong></li>
+<li>Which Schedule is anti-defection? → <strong>10th</strong></li>
+<li>Which advance grant is made before the Budget passes? → <strong>Vote on Account</strong></li>
+<li>Which committee examines the CAG's reports? → <strong>PAC</strong></li>
+<li>How many nominated members in the Rajya Sabha? → <strong>12</strong></li>
+</ol>
+<p><strong>Check yourself:</strong> "A Money Bill can start in the Rajya Sabha." (False. Only the Lok Sabha.)</p>
+
+<p><a id="part-7"></a></p>
+<h1>Part 7: The Judiciary</h1>
+<p>The <strong>judiciary</strong> is the branch of courts. It settles disputes, protects rights and checks that laws obey the Constitution. India has a <strong>single, integrated</strong> system: the <strong>Supreme Court</strong> at the top, <strong>High Courts</strong> below it, and <strong>subordinate courts</strong> (district and lower) under them.</p>
+<p>The idea of an <strong>independent judiciary</strong> and <strong>judicial review</strong> came from the <strong>USA</strong>. <strong>Article 50</strong> (DPSP) asks the State to separate the judiciary from the executive.</p>
+<h2>7.1 The Supreme Court (Articles 124–147)</h2>
+<ul>
+<li><strong>Seat:</strong> New Delhi. Started <strong>28 January 1950</strong>.</li>
+<li><strong>Strength:</strong> the CJI + <strong>33</strong> other judges = <strong>34</strong> (under the 2019 Act). <span class="check">CHECK</span> A further increase to <strong>38</strong> was reported later. Check the current figure.</li>
+<li><strong>Appointment:</strong> by the <strong>President</strong>, after consulting the judges. In practice, by the <strong>Collegium</strong> (see below).</li>
+<li><strong>Qualifications:</strong> a citizen who has been a <strong>High Court judge for 5 years</strong>, or a <strong>High Court advocate for 10 years</strong>, or in the President's view a <strong>distinguished jurist</strong>.</li>
+<li><strong>Retirement:</strong> age <strong>65</strong>. A High Court judge retires at <strong>62</strong>.</li>
+<li><strong>Removal:</strong> by the President, after both Houses pass an address by a <strong>majority of the total membership and two-thirds of those present and voting</strong>, on grounds of <strong>proved misbehaviour or incapacity</strong> (Judges Inquiry Act 1968). <strong>No judge has been removed yet.</strong> (V. Ramaswami, 1993, survived.)</li>
+<li><strong>Oath of a judge:</strong> taken before the President or his nominee.</li>
+<li><strong>Salary:</strong> charged on the Consolidated Fund. Cannot be cut (except in a Financial Emergency).</li>
+</ul>
+<h3>The Collegium</h3>
+<p>The Constitution says judges are appointed "after consultation" with the CJI. Through <strong>three Judges Cases</strong> (1982, 1993, 1998) the Court said the CJI's view is binding and the CJI works with a group of senior judges. This is the <strong>Collegium</strong> system: the <strong>CJI and four senior-most judges</strong> for the Supreme Court. In 2014 Parliament passed the <strong>99th Amendment</strong> to set up the <strong>National Judicial Appointments Commission (NJAC)</strong>. The Supreme Court <strong>struck it down in 2015</strong> (the <strong>Fourth Judges Case</strong>) as against the independence of the judiciary. So the <strong>Collegium</strong> continues.</p>
+<h3>Jurisdiction (what the Court can hear)</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Jurisdiction</th>
+<th>Article</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Original</strong></td>
+<td><strong>131</strong></td>
+<td>Disputes between the <strong>Centre and states</strong>, or between states</td>
+</tr>
+<tr>
+<td><strong>Writ</strong></td>
+<td><strong>32</strong></td>
+<td>Fundamental Rights</td>
+</tr>
+<tr>
+<td><strong>Appellate</strong></td>
+<td>132–136</td>
+<td>Appeals from High Courts. <strong>Article 136</strong>: <strong>Special Leave Petition (SLP)</strong></td>
+</tr>
+<tr>
+<td><strong>Advisory</strong></td>
+<td><strong>143</strong></td>
+<td>The President can ask the Court for its <strong>opinion</strong>. It is not binding.</td>
+</tr>
+<tr>
+<td><strong>Review</strong></td>
+<td>137</td>
+<td>The Court can review its own judgement</td>
+</tr>
+<tr>
+<td><strong>Court of record</strong></td>
+<td>129</td>
+<td>Its decisions are kept as records, and it can punish <strong>contempt</strong></td>
+</tr>
+<tr>
+<td><strong>Curative petition</strong></td>
+<td></td>
+<td>Last chance after a review is rejected (<em>Rupa Ashok Hurra</em>, 2002)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The <strong>Chief Justice of India</strong> is the head. <strong>Justice Surya Kant</strong> became the 53rd CJI on 24 November 2025 <span class="check">CHECK</span>. Four <strong>CJIs</strong> had links with <strong>Odisha</strong>: <strong>A. N. Ray, Ranganath Misra, G. B. Pattanaik and Dipak Misra</strong> <span class="check">CHECK</span>.</p>
+<h2>7.2 High Courts (Articles 214–231)</h2>
+<ul>
+<li><strong>25 High Courts</strong> today. Each state has one (some serve two or more states). <strong>Calcutta</strong> (1862) was the first.</li>
+<li>The <strong>Orissa High Court</strong> is at <strong>Cuttack</strong> and started in <strong>1948</strong>. <span class="check">CHECK</span></li>
+<li><strong>Appointment:</strong> by the <strong>President</strong>, after consulting the <strong>CJI, the Governor</strong> and the Chief Justice of the High Court.</li>
+<li><strong>Qualification:</strong> a citizen, <strong>10 years a judicial officer</strong> or <strong>10 years an advocate</strong> of a High Court.</li>
+<li><strong>Retirement:</strong> age <strong>62</strong>.</li>
+<li><strong>Powers:</strong> <strong>Article 226</strong> gives it power to issue writs for Fundamental Rights <strong>and for any other legal right</strong>. So the High Court's writ power is <strong>wider</strong> than the Supreme Court's under Article 32.</li>
+<li>Supervises all <strong>subordinate courts</strong> (Article 227).</li>
+</ul>
+<h2>7.3 Subordinate courts and special systems</h2>
+<ul>
+<li><strong>District courts</strong> under a District Judge; lower courts under magistrates (Articles 233–237).</li>
+<li><strong>Lok Adalats</strong> ("people's courts") settle cases by agreement. <strong>Legal Services Authorities Act, 1987</strong> set them up and also gave <strong>free legal aid (Article 39A)</strong>. The body is <strong>NALSA</strong>.</li>
+<li><strong>Gram Nyayalayas</strong> (village courts) under the Act of 2008.</li>
+<li><strong>Family Courts, Tribunals</strong> (Article 323A, B).</li>
+</ul>
+<h2>7.4 Public Interest Litigation (PIL)</h2>
+<p>A <strong>PIL</strong> allows <strong>any person</strong> to approach the court for the sake of the public, even if he himself has not been harmed. It began in the late 1970s with <strong>Hussainara Khatoon (1979)</strong> under Justices <strong>P. N. Bhagwati</strong> and <strong>V. R. Krishna Iyer</strong>. It changed the idea of "locus standi" (right to sue). PIL has been used on prison conditions, bonded labour, environment, women's safety (<strong>Vishaka</strong>, 1997).</p>
+<h2>7.5 Judicial review and judicial activism</h2>
+<p><strong>Judicial review</strong> is the power of courts to <strong>declare a law void</strong> if it breaks the Constitution (Article 13). <strong>Judicial activism</strong> is when courts take a strong, active role in policy. <strong>Judicial overreach</strong> is when they cross into the work of the other branches. This is the "separation of powers".</p>
+<h2>7.6 Likely next questions</h2>
+<ol>
+<li>Retirement age: Supreme Court judge? High Court judge? → <strong>65; 62</strong></li>
+<li>Who appoints Supreme Court judges? → <strong>President</strong>, in practice through the <strong>Collegium</strong></li>
+<li>Article for the Supreme Court's <strong>advisory</strong> role? → <strong>143</strong></li>
+<li>Article for <strong>original</strong> jurisdiction? → <strong>131</strong></li>
+<li>Which Article gives High Courts writ power? → <strong>226</strong></li>
+<li>What did the 99th Amendment create? → <strong>NJAC</strong> (struck down in 2015)</li>
+<li>What is a PIL? → A case any member of the public can bring for public good</li>
+<li>Which Act set up Lok Adalats and NALSA? → <strong>Legal Services Authorities Act, 1987</strong></li>
+<li>Who was removed by impeachment? → <strong>No Indian judge</strong> has been removed</li>
+</ol>
+<p><strong>Check yourself:</strong> "A Supreme Court judge retires at 62." (False. <strong>65</strong>; High Court judges retire at <strong>62</strong>.)</p>
+
+<p><a id="part-8"></a></p>
+<h1>Part 8: States, Governor and Centre–State relations</h1>
+<h2>8.1 India as a Union of States</h2>
+<p>Article 1 says "India, that is Bharat, shall be a <strong>Union of States</strong>." <strong>Ambedkar</strong> said it is a "Union" because the states cannot leave it. India has <strong>28 states</strong> and <strong>8 Union Territories</strong>: Delhi (NCT), Puducherry, Andaman and Nicobar, Chandigarh, Lakshadweep, <strong>Dadra and Nagar Haveli and Daman and Diu</strong> (merged 2020), <strong>Jammu and Kashmir</strong> and <strong>Ladakh</strong> (made UTs in 2019).</p>
+<p><strong>Creating states (Articles 2, 3):</strong> <strong>Parliament</strong> can create new states, change borders and names by a <strong>simple majority</strong>. The views of the state legislature are asked but are <strong>not binding</strong>.</p>
+<p><strong>Odisha</strong> became a separate province on <strong>1 April 1936</strong>, the first state formed on a language basis. This day is celebrated as <strong>Utkal Divas (Odisha Day)</strong>. 2026 is its <strong>90th year</strong>. It is called the first state formed on a language basis. The <strong>Odisha (Alteration of Name) Act, 2011</strong> (with the 113th Amendment) changed "Orissa" to <strong>Odisha</strong> and "Oriya" to <strong>Odia</strong>.</p>
+<h2>8.2 The Governor (Articles 153–167)</h2>
+<p>The <strong>Governor</strong> is the <strong>head of the state</strong>, as the President is of the Union.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Article 153</strong></td>
+<td>There shall be a Governor for each state. The <strong>7th Amendment (1956)</strong> allows one person to be Governor of two or more states.</td>
+</tr>
+<tr>
+<td><strong>Appointed by</strong></td>
+<td>The <strong>President</strong> (an idea from <strong>Canada</strong>). Not elected.</td>
+</tr>
+<tr>
+<td><strong>Term</strong></td>
+<td><strong>5 years</strong>, but holds office during the <strong>pleasure of the President</strong></td>
+</tr>
+<tr>
+<td><strong>Qualifications</strong></td>
+<td>Citizen, <strong>35 years</strong>, not an MP/MLA</td>
+</tr>
+<tr>
+<td><strong>Oath</strong></td>
+<td>By the <strong>Chief Justice of the High Court</strong></td>
+</tr>
+<tr>
+<td><strong>Article 163</strong></td>
+<td>Council of Ministers aids and advises the Governor, but he has some <strong>discretion</strong></td>
+</tr>
+<tr>
+<td><strong>Article 164</strong></td>
+<td>Appoints the <strong>Chief Minister</strong> (leader of the majority) and other ministers on the CM's advice</td>
+</tr>
+<tr>
+<td><strong>Article 200</strong></td>
+<td>Gives assent to a bill, withholds it, returns it, or <strong>reserves it for the President</strong></td>
+</tr>
+<tr>
+<td><strong>Article 213</strong></td>
+<td>Can make <strong>ordinances</strong></td>
+</tr>
+<tr>
+<td><strong>Article 161</strong></td>
+<td><strong>Pardon</strong> power (but not for death sentences or court martial)</td>
+</tr>
+<tr>
+<td><strong>Article 356</strong></td>
+<td>Reports that the state government cannot run per the Constitution</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Commissions on the Governor.</strong> The <strong>Sarkaria Commission</strong> (1983–88) said the Governor should be an eminent person from outside the state and <strong>non-partisan</strong> <span class="chip">2025 Q89</span>. The <strong>Punchhi Commission</strong> (2010) recommended the same and no removal without cause.</p>
+<p><strong>Courts and the Governor (news).</strong> In 2025 the Supreme Court dealt with how long a Governor can hold a bill. The Court later said it could not fix a time limit in a presidential reference. <span class="check">CHECK</span> Read the latest.</p>
+<p><strong>Odisha:</strong> Governor <strong>Dr Hari Babu Kambhampati</strong> (since January 2025). Chief Minister <strong>Mohan Charan Majhi</strong> (since 12 June 2024). <span class="check">CHECK</span></p>
+<h2>8.3 The State Legislature</h2>
+<ul>
+<li><strong>Legislative Assembly (Vidhan Sabha):</strong> members (<strong>MLAs</strong>) elected by the people. Strength <strong>60 to 500</strong> (Odisha: <strong>147</strong>). Term <strong>5 years</strong>. Minimum age <strong>25</strong>.</li>
+<li><strong>Legislative Council (Vidhan Parishad):</strong> the upper House. It exists in only <strong>six states</strong>: <strong>Andhra Pradesh, Telangana, Uttar Pradesh, Bihar, Maharashtra, Karnataka.</strong> <strong>Odisha has no Council</strong>.</li>
+<li><strong>Minimum age: 30 years</strong> <span class="chip">2025 Q33</span>.</li>
+<li><strong>One-third</strong> retire every 2 years; term <strong>6 years</strong>.</li>
+<li>Size: <strong>not more than one-third of the Assembly</strong>, and at least <strong>40</strong>.</li>
+<li><strong>Composition:</strong> one-third elected by <strong>MLAs</strong>, one-third by <strong>local bodies</strong>, one-twelfth by <strong>graduates</strong>, one-twelfth by <strong>teachers</strong>, one-sixth <strong>nominated by the Governor</strong>.</li>
+<li><strong>Created or abolished (Article 169):</strong> by <strong>Parliament</strong>, by law, after the <strong>Assembly passes a resolution by special majority</strong> <span class="chip">2021 Q35</span>. This is not an amendment under Article 368.</li>
+<li><strong>Chief Minister (CM):</strong> head of the government, appointed by the Governor. <strong>Collective responsibility to the Assembly.</strong></li>
+</ul>
+<h2>8.4 Distribution of powers: the Seventh Schedule</h2>
+<p>The Seventh Schedule has <strong>three lists</strong>:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>List</th>
+<th>Who makes laws</th>
+<th>Examples</th>
+<th>Number of subjects <span class="check">CHECK</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Union List</strong></td>
+<td><strong>Parliament</strong> only</td>
+<td>Defence, foreign affairs, railways, banking, atomic energy, currency, income tax</td>
+<td>about <strong>100</strong> (originally 97)</td>
+</tr>
+<tr>
+<td><strong>State List</strong></td>
+<td><strong>State legislature</strong> (normally)</td>
+<td>Police, public order, land, public health, agriculture, local government, fisheries</td>
+<td>about <strong>61</strong> (originally 66)</td>
+</tr>
+<tr>
+<td><strong>Concurrent List</strong></td>
+<td><strong>Both</strong>; if they clash, the <strong>Union law wins</strong></td>
+<td>Education, forests, criminal law, marriage, <strong>economic and social planning</strong>, trade unions, wild animals</td>
+<td>about <strong>52</strong> (originally 47)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The counts differ by book (the GST amendment changed some). Learn the <strong>Concurrent List idea</strong> more than the numbers.</p>
+<ul>
+<li><strong>Idea from:</strong> the <strong>Concurrent List</strong> came from <strong>Australia</strong>; the idea of the strong Centre from <strong>Canada</strong>.</li>
+<li><strong>Residuary powers</strong> (subjects in no list) belong to the <strong>Union</strong> (<strong>Article 248</strong>).</li>
+<li><strong>42nd Amendment (1976)</strong> moved <strong>five subjects from the State to the Concurrent List</strong>: <strong>education, forests, protection of wild animals and birds, weights and measures, administration of justice</strong> <span class="chip">2018 Q39</span>.</li>
+<li><strong>Economic and social planning</strong> is in the <strong>Concurrent List</strong> <span class="chip">2021 Q50</span>.</li>
+<li><strong>Parliament can make laws on a State subject</strong> in <strong>five</strong> cases: Rajya Sabha resolution (<strong>Art 249</strong>), National Emergency (250), request of states (252), treaties (253), President's Rule (356).</li>
+<li><strong>Article 254:</strong> if state and central laws on a Concurrent subject clash, the <strong>central law prevails</strong>.</li>
+</ul>
+<h2>8.5 Centre–State relations and bodies</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Body / idea</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sarkaria Commission (1983)</strong></td>
+<td>Studied Centre–State relations; report 1988</td>
+</tr>
+<tr>
+<td><strong>Punchhi Commission (2007)</strong></td>
+<td>Reviewed it again; report 2010</td>
+</tr>
+<tr>
+<td><strong>Rajamannar Committee (1969)</strong></td>
+<td>Set up by Tamil Nadu; asked for more state power</td>
+</tr>
+<tr>
+<td><strong>Inter-State Council (Article 263)</strong></td>
+<td>To discuss common issues (set up 1990)</td>
+</tr>
+<tr>
+<td><strong>Zonal Councils</strong></td>
+<td>Set up by the <strong>States Reorganisation Act 1956</strong>. Odisha is in the <strong>Eastern Zonal Council</strong> (Bihar, Jharkhand, West Bengal, Odisha)</td>
+</tr>
+<tr>
+<td><strong>Finance Commission (Article 280)</strong></td>
+<td>Shares taxes between Centre and states (see Part 11)</td>
+</tr>
+<tr>
+<td><strong>GST Council (Article 279A)</strong></td>
+<td>The Union Finance Minister is chair. 101st Amendment</td>
+</tr>
+<tr>
+<td><strong>NITI Aayog</strong></td>
+<td>Replaced the <strong>Planning Commission</strong> on <strong>1 January 2015</strong>. Chair: PM. <strong>Not a constitutional body.</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>All-India Services (Article 312):</strong> the <strong>IAS, IPS and Indian Forest Service (1966)</strong> serve both Centre and states. A <strong>new All-India Service</strong> needs a <strong>Rajya Sabha resolution passed by two-thirds</strong> and then an <strong>Act of Parliament</strong> <span class="chip">2021 Q45</span> <span class="check">CHECK</span>: the question's keyed option is "an Act of Parliament", but the Rajya Sabha resolution is the first step, so both A and D are partly true. <strong>Sardar Patel</strong> is the "father of the All-India Services". <strong>Article 311</strong> protects civil servants from being dismissed without a proper inquiry.</p>
+<h2>8.6 Union Territories</h2>
+<ul>
+<li><strong>Article 239:</strong> UTs are run by the <strong>President</strong>, through an <strong>Administrator</strong> or <strong>Lieutenant Governor</strong>.</li>
+<li><strong>Delhi</strong> became the <strong>National Capital Territory</strong> by the <strong>69th Amendment (1991)</strong> (Article 239AA) <span class="chip">2018 Q75</span>, with its own Assembly and Chief Minister.</li>
+<li><strong>Puducherry</strong> also has an Assembly (and J&amp;K).</li>
+<li><strong>Ladakh</strong> is a UT <strong>without</strong> a legislature.</li>
+</ul>
+<h2>8.7 Likely next questions</h2>
+<ol>
+<li>Who appoints the Governor? → <strong>President</strong></li>
+<li>Minimum age for the Governor? → <strong>35</strong>. For the Legislative Council? → <strong>30</strong></li>
+<li>Who administers the Governor's oath? → <strong>Chief Justice of the High Court</strong></li>
+<li>How many states have a Legislative Council? → <strong>6</strong>. Does Odisha? → <strong>No</strong></li>
+<li>Who can abolish a Council? → <strong>Parliament</strong> (after the Assembly's resolution)</li>
+<li>Which subjects moved to the Concurrent List in 1976? → <strong>education, forests, wild animals, weights and measures, administration of justice</strong></li>
+<li>Who has residuary powers? → <strong>Union (Article 248)</strong></li>
+<li>Which commission recommended a non-partisan Governor? → <strong>Sarkaria</strong></li>
+<li>The NCT of Delhi was created by which amendment? → <strong>69th</strong></li>
+<li>How many UTs? → <strong>8</strong></li>
+</ol>
+<p><strong>Check yourself:</strong> "The Governor of Odisha can pardon a death sentence passed by a court." (False. Only the <strong>President</strong> can.)</p>
+
+<p><a id="part-9"></a></p>
+<h1>Part 9: Emergency, amendments and special provisions</h1>
+<h2>9.1 Emergency provisions (Part XVIII, Articles 352–360)</h2>
+<p>An <strong>emergency</strong> lets the Centre take extra power in a crisis. The idea came from the <strong>Weimar Constitution of Germany</strong>. There are <strong>three kinds</strong>:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Kind</th>
+<th>Article</th>
+<th>Ground</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>National Emergency</strong></td>
+<td><strong>352</strong></td>
+<td><strong>War, external aggression or armed rebellion</strong></td>
+</tr>
+<tr>
+<td><strong>President's Rule (State Emergency)</strong></td>
+<td><strong>356</strong></td>
+<td>Failure of <strong>constitutional machinery</strong> in a state</td>
+</tr>
+<tr>
+<td><strong>Financial Emergency</strong></td>
+<td><strong>360</strong></td>
+<td>Threat to the financial stability of India. <strong>Never declared yet</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h3>National Emergency (352)</h3>
+<ul>
+<li>Declared by the <strong>President</strong>, only on the <strong>written advice of the Cabinet</strong> (44th Amendment).</li>
+<li>Replaced "internal disturbance" with <strong>"armed rebellion"</strong> (44th Amendment).</li>
+<li>Must be approved by <strong>both Houses within one month</strong> (was 2 months), by a <strong>special majority</strong>. Lasts <strong>6 months</strong> and can be renewed again and again with approval.</li>
+<li>Can be ended by the President, or by a <strong>simple majority</strong> of the Lok Sabha. One-tenth of members can call a Lok Sabha meeting for this.</li>
+<li><strong>Effects:</strong> the Centre controls the states; Parliament can make laws on State List subjects; the Lok Sabha's life can be extended by 1 year at a time; <strong>Article 19 is suspended</strong> (only in war/external aggression); <strong>Articles 20 and 21 cannot be suspended</strong>.</li>
+<li><strong>Declared three times:</strong> <strong>1962</strong> (China war), <strong>1971</strong> (Pakistan war), <strong>1975</strong> (internal, by <strong>Fakhruddin Ali Ahmed</strong>; <strong>21 months</strong>; the controversial one).</li>
+</ul>
+<h3>President's Rule (356)</h3>
+<ul>
+<li>Proclaimed by the President if a state's government cannot be run as per the Constitution.</li>
+<li>Must be approved by <strong>both Houses within 2 months</strong>. Lasts <strong>6 months</strong>, renewable. Maximum <strong>3 years</strong>.</li>
+<li><strong>S. R. Bommai v. Union of India (1994):</strong> the Supreme Court said the proclamation can be <strong>reviewed by courts</strong>, and that a government must <strong>prove its majority on the floor of the House</strong>.</li>
+</ul>
+<h3>Financial Emergency (360)</h3>
+<p>Never used. Salaries of all government employees and judges can be cut.</p>
+<h2>9.2 Jammu and Kashmir</h2>
+<ul>
+<li><strong>Article 370</strong> gave J&amp;K special status. It was <strong>abrogated on 5 August 2019</strong>, and J&amp;K was divided into <strong>two UTs</strong> (J&amp;K with a legislature, <strong>Ladakh</strong> without). <strong>Article 35A</strong>, which let J&amp;K define its "permanent residents", ended with it <span class="chip">2018 Q35</span>.</li>
+<li>The Supreme Court in <strong>December 2023</strong> upheld the abrogation. <span class="check">CHECK</span></li>
+</ul>
+<h2>9.3 Special provisions for tribal areas and states</h2>
+<ul>
+<li><strong>Fifth Schedule:</strong> tribal areas in <strong>all states except the four north-eastern states</strong>. Includes parts of <strong>Odisha</strong> (such as Mayurbhanj, Sundargarh, Koraput). The Governor has special powers; a <strong>Tribes Advisory Council</strong> advises.</li>
+<li><strong>Sixth Schedule:</strong> tribal areas of <strong>Assam, Meghalaya, Tripura, Mizoram</strong>, run by <strong>autonomous district councils</strong>.</li>
+<li><strong>PESA, 1996</strong> (Panchayats Extension to Scheduled Areas Act) gives the <strong>Gram Sabha</strong> more power in Fifth-Schedule areas.</li>
+<li><strong>Article 371</strong> gives special provisions to some states (Maharashtra, Gujarat, Nagaland and others).</li>
+</ul>
+<h2>9.4 Reservation (quick facts)</h2>
+<ul>
+<li><strong>Article 15(4), 16(4):</strong> for SC/ST and backward classes. <strong>Indra Sawhney (1992)</strong> upheld 27% OBC reservation and a <strong>50% ceiling</strong>.</li>
+<li><strong>103rd Amendment (2019):</strong> <strong>10% for EWS</strong>.</li>
+<li><strong>104th Amendment (2019):</strong> SC/ST seats in legislatures extended to <strong>2030</strong>.</li>
+<li><strong>Scheduled Castes</strong> (Article 341) and <strong>Scheduled Tribes</strong> (Article 342) are listed by the <strong>President</strong>.</li>
+</ul>
+<h2>9.5 Likely next questions</h2>
+<ol>
+<li>Which Article is the <strong>National Emergency</strong>? → <strong>352</strong>. <strong>President's Rule?</strong> → <strong>356</strong>. <strong>Financial?</strong> → <strong>360</strong></li>
+<li>Who advises the President to declare an emergency? → <strong>The Cabinet, in writing</strong></li>
+<li>Which rights cannot be suspended in an emergency? → <strong>20 and 21</strong></li>
+<li>The emergency idea came from? → <strong>Germany</strong></li>
+<li>Which case reviewed Article 356? → <strong>Bommai (1994)</strong></li>
+<li>Maximum length of President's Rule? → <strong>3 years</strong></li>
+<li>Article 370 was ended in? → <strong>2019</strong></li>
+<li>Which Schedule covers tribal areas of Odisha? → <strong>Fifth</strong></li>
+<li>How many times has a national emergency been declared? → <strong>3</strong></li>
+</ol>
+<p><strong>Check yourself:</strong> "The Financial Emergency has been declared twice." (False. <strong>Never.</strong>)</p>
+
+<p><a id="part-10"></a></p>
+<h1>Part 10: Local government</h1>
+<p><strong>Local government</strong> is the third tier, below the Centre and the states. The aim is to give power to the village and town, a dream of <strong>Mahatma Gandhi</strong>.</p>
+<h2>10.1 Panchayati Raj (the village government)</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Constitutional status</strong></td>
+<td><strong>73rd Amendment</strong>, passed in <strong>1992</strong>, in force from <strong>24 April 1993</strong> (Panchayati Raj Day)</td>
+</tr>
+<tr>
+<td><strong>Part and Schedule</strong></td>
+<td><strong>Part IX</strong> (Articles <strong>243 to 243O</strong>) and the <strong>11th Schedule</strong> with <strong>29 subjects</strong></td>
+</tr>
+<tr>
+<td><strong>Three tiers</strong></td>
+<td><strong>Gram Panchayat</strong> (village), <strong>Panchayat Samiti</strong> (block), <strong>Zila Parishad</strong> (district). States with population below <strong>20 lakh</strong> can skip the middle tier.</td>
+</tr>
+<tr>
+<td><strong>Gram Sabha</strong></td>
+<td>All the voters of a village. The base of the system.</td>
+</tr>
+<tr>
+<td><strong>Elections</strong></td>
+<td>Direct elections for all members. Term <strong>5 years</strong>. If dissolved, new election within <strong>6 months</strong>.</td>
+</tr>
+<tr>
+<td><strong>Reservation</strong></td>
+<td><strong>One-third of seats for women</strong> (many states now give 50%, including <strong>Odisha</strong>), and seats for <strong>SC/ST</strong> in proportion to their population</td>
+</tr>
+<tr>
+<td><strong>State Election Commission</strong></td>
+<td><strong>Article 243K</strong>: runs the local elections</td>
+</tr>
+<tr>
+<td><strong>State Finance Commission</strong></td>
+<td><strong>Article 243I</strong>: formed every <strong>5 years</strong>; shares money between the state and the panchayats</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Committees that shaped it</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Committee</th>
+<th>Year</th>
+<th>Idea</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Balwant Rai Mehta</strong></td>
+<td><strong>1957</strong></td>
+<td><strong>Three-tier</strong> system. First started in <strong>Nagaur, Rajasthan, on 2 October 1959</strong></td>
+</tr>
+<tr>
+<td><strong>Ashok Mehta</strong></td>
+<td>1977</td>
+<td><strong>Two-tier</strong> (district and block)</td>
+</tr>
+<tr>
+<td><strong>L. M. Singhvi</strong></td>
+<td>1986</td>
+<td>Constitutional status for local bodies</td>
+</tr>
+<tr>
+<td><strong>G. V. K. Rao</strong></td>
+<td>1985</td>
+<td>Recommended district as the unit</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Odisha:</strong> <strong>30 districts</strong>, <strong>314 blocks</strong>. The law is the <strong>Odisha Grama Panchayat Act, 1964</strong>. <span class="check">CHECK</span> for numbers.</p>
+<h2>10.2 Urban local government (Municipalities)</h2>
+<ul>
+<li><strong>74th Amendment, 1992</strong>, in force <strong>1 June 1993</strong> <span class="chip">2018 Q40</span>. <strong>Part IX-A</strong>, Articles <strong>243P to 243ZG</strong>, <strong>12th Schedule</strong> with <strong>18 subjects</strong>.</li>
+<li><strong>Types:</strong> <strong>Nagar Panchayat</strong> (area changing from rural to urban), <strong>Municipal Council</strong> (small town), <strong>Municipal Corporation</strong> (big city).</li>
+<li>Same rules for term, reservation and State Election and Finance Commissions.</li>
+<li><strong>Metropolitan Planning Committee</strong> and <strong>District Planning Committee</strong> plan development.</li>
+</ul>
+<h2>10.3 Likely next questions</h2>
+<ol>
+<li>73rd Amendment deals with? → <strong>Panchayati Raj</strong>. 74th? → <strong>Municipalities</strong></li>
+<li>In which year did the 74th take effect? → <strong>1993</strong></li>
+<li>Number of subjects in the 11th Schedule? → <strong>29</strong>. 12th? → <strong>18</strong></li>
+<li>First state to start Panchayati Raj? → <strong>Rajasthan</strong> (Nagaur, 1959)</li>
+<li>Who recommended three tiers? → <strong>Balwant Rai Mehta</strong></li>
+<li>Article for the State Election Commission? → <strong>243K</strong></li>
+<li>Seats reserved for women (Constitution)? → <strong>One-third</strong></li>
+<li>Panchayati Raj Day? → <strong>24 April</strong></li>
+</ol>
+<p><strong>Check yourself:</strong> "The Ashok Mehta Committee recommended a three-tier system." (False. That was <strong>Balwant Rai Mehta</strong>; Ashok Mehta recommended <strong>two tiers</strong>.)</p>
+
+<p><a id="part-11"></a></p>
+<h1>Part 11: Constitutional and statutory bodies, governance</h1>
+<p>A <strong>constitutional body</strong> is created by the Constitution itself. A <strong>statutory body</strong> is created by an <strong>Act of Parliament</strong>. The difference is a common question. A <strong>non-statutory body</strong> is created by a government order (for example NITI Aayog).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Body</th>
+<th>Type</th>
+<th>Article or law</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Election Commission</td>
+<td>Constitutional</td>
+<td><strong>324</strong></td>
+</tr>
+<tr>
+<td>UPSC and State PSCs</td>
+<td>Constitutional</td>
+<td><strong>315</strong></td>
+</tr>
+<tr>
+<td>Finance Commission</td>
+<td>Constitutional</td>
+<td><strong>280</strong></td>
+</tr>
+<tr>
+<td>CAG</td>
+<td>Constitutional</td>
+<td><strong>148</strong></td>
+</tr>
+<tr>
+<td>Attorney General</td>
+<td>Constitutional</td>
+<td><strong>76</strong></td>
+</tr>
+<tr>
+<td>National Commission for SCs, STs</td>
+<td>Constitutional</td>
+<td><strong>338, 338A</strong></td>
+</tr>
+<tr>
+<td>National Commission for Backward Classes</td>
+<td>Constitutional (102nd Amendment)</td>
+<td><strong>338B</strong></td>
+</tr>
+<tr>
+<td>GST Council</td>
+<td>Constitutional</td>
+<td><strong>279A</strong></td>
+</tr>
+<tr>
+<td>State Election Commission, State Finance Commission</td>
+<td>Constitutional</td>
+<td><strong>243K, 243I</strong></td>
+</tr>
+<tr>
+<td>NHRC</td>
+<td><strong>Statutory</strong></td>
+<td>Protection of Human Rights Act, <strong>1993</strong></td>
+</tr>
+<tr>
+<td>Lokpal and Lokayukta</td>
+<td><strong>Statutory</strong></td>
+<td>Lokpal and Lokayuktas Act, <strong>2013</strong></td>
+</tr>
+<tr>
+<td>CVC</td>
+<td>Statutory (since 2003)</td>
+<td>CVC Act, 2003</td>
+</tr>
+<tr>
+<td>Central Information Commission</td>
+<td><strong>Statutory</strong></td>
+<td>RTI Act, <strong>2005</strong></td>
+</tr>
+<tr>
+<td>NITI Aayog, Planning Commission</td>
+<td><strong>Non-statutory</strong></td>
+<td>Cabinet resolution</td>
+</tr>
+</tbody>
+</table></div>
+<h2>11.1 Election Commission of India (Article 324)</h2>
+<ul>
+<li><strong>Superintends, directs and controls elections</strong> to Parliament, state legislatures, the <strong>President and Vice-President</strong>. It does <strong>not</strong> run local-body elections (the <strong>State Election Commissions</strong> do, under Article 243K).</li>
+<li><strong>Set up:</strong> <strong>25 January 1950</strong> (celebrated as <strong>National Voters' Day</strong>). <strong>First CEC: Sukumar Sen.</strong></li>
+<li><strong>Members:</strong> Chief Election Commissioner (CEC) + other Election Commissioners. <strong>Multi-member</strong> permanently since <strong>1993</strong>.</li>
+<li><strong>Appointment:</strong> by the President. Under the <strong>2023 Act</strong>, a <strong>selection committee of the Prime Minister, a Union Cabinet minister and the Leader of the Opposition</strong> recommends. <span class="check">CHECK</span> (The Supreme Court in the <strong>Anoop Baranwal</strong> case, 2023, had asked for a committee including the CJI. The 2023 Act dropped the CJI.)</li>
+<li><strong>Term:</strong> <strong>6 years or age 65</strong>, whichever is earlier.</li>
+<li><strong>Removal of the CEC:</strong> like a <strong>Supreme Court judge</strong>. Other Commissioners can be removed only on the CEC's recommendation.</li>
+<li><strong>Powers:</strong> model code of conduct, recognition of parties, allotting symbols, delimitation (with the Delimitation Commission), <strong>NOTA</strong> (introduced 2013).</li>
+<li><strong>Laws:</strong> the <strong>Representation of the People Acts, 1950 and 1951</strong>.</li>
+<li><strong>Voting age 18</strong> (61st Amendment, 1988).</li>
+</ul>
+<h2>11.2 Union Public Service Commission and State Commissions (Articles 315–323)</h2>
+<ul>
+<li><strong>UPSC:</strong> a chairman and members, appointed by the <strong>President</strong>. Term <strong>6 years or age 65</strong>.</li>
+<li><strong>State PSC:</strong> members appointed by the <strong>Governor</strong>. Term <strong>6 years or age 62</strong>.</li>
+<li><strong>Removal</strong> of members of both is by the <strong>President</strong>, and for misbehaviour only <strong>after the Supreme Court has held an inquiry and advised removal</strong>.</li>
+<li><strong>Joint State Public Service Commission:</strong> created by an <strong>Act of Parliament</strong> at the request of two or more states <span class="chip">2025 Q56</span>.</li>
+<li><strong>Bar on later jobs</strong> <span class="chip">2021 Q38</span>: the <strong>UPSC chairman</strong> cannot take any further government job. A <strong>member</strong> can be chairman of the UPSC or of a State PSC but nothing else.</li>
+<li><strong>Odisha Public Service Commission</strong> is at <strong>Bhubaneswar</strong>. <span class="check">CHECK</span> (OPSC's office city; confirm before use).</li>
+</ul>
+<h2>11.3 Finance Commission (Article 280)</h2>
+<ul>
+<li><strong>Set up by the President every 5 years</strong>, with a <strong>chairman and four other members</strong> <span class="chip">2021 Q43</span>.</li>
+<li>Advises on how <strong>central taxes are shared</strong> between the Centre and the states, and between states, and on grants-in-aid. Its advice is <strong>not binding</strong>.</li>
+<li><strong>15th FC:</strong> chair <strong>N. K. Singh</strong> (2021–26); gave states <strong>41%</strong> of central taxes.</li>
+<li><strong>16th FC:</strong> chair <strong>Arvind Panagariya</strong> (set up 2023, for 2026–31). <span class="check">CHECK</span> for its report.</li>
+<li>First FC: <strong>K. C. Neogy</strong> (1951).</li>
+</ul>
+<h2>11.4 Comptroller and Auditor General (Article 148)</h2>
+<ul>
+<li>Appointed by the <strong>President</strong> <span class="chip">2021 Q40</span>. Term <strong>6 years or age 65</strong>, whichever is earlier.</li>
+<li><strong>Removed like a Supreme Court judge.</strong> Salary the same as a Supreme Court judge.</li>
+<li>Audits the accounts of the <strong>Union and the states</strong>. The reports go to the <strong>President</strong> (or the Governor) and are laid before Parliament. The <strong>PAC</strong> studies them.</li>
+<li>Called the "<strong>guardian of the public purse</strong>". Ambedkar said this was perhaps the most important officer under the Constitution.</li>
+<li>After retirement, cannot hold any other government job.</li>
+</ul>
+<h2>11.5 The National Human Rights Commission (NHRC)</h2>
+<ul>
+<li><strong>Statutory.</strong> Set up in <strong>1993</strong> by the <strong>Protection of Human Rights Act, 1993</strong>, amended in <strong>2019</strong>.</li>
+<li><strong>Chairperson:</strong> a former <strong>Chief Justice of India</strong> (the rule in 2018 <span class="chip">2018 Q65</span>) or, after the <strong>2019 amendment</strong>, <strong>any former Supreme Court judge</strong>.</li>
+<li><strong>Selection committee</strong> (recommends to the President) <span class="chip">2025 Q87</span>: <strong>Prime Minister</strong> (chair), <strong>Speaker of the Lok Sabha</strong>, <strong>Home Minister</strong>, <strong>Leader of the Opposition in the Lok Sabha</strong>, <strong>Leader of the Opposition in the Rajya Sabha</strong>, <strong>Deputy Chairman of the Rajya Sabha</strong>. The <strong>Deputy Speaker of the Lok Sabha is not</strong> a member.</li>
+<li><strong>Term:</strong> <strong>3 years</strong> or age <strong>70</strong> (after 2019).</li>
+<li><strong>First chairperson:</strong> <strong>Justice Ranganath Misra</strong> <span class="chip">2021 Q51</span>, a former CJI from <strong>Odisha</strong>. <span class="check">CHECK</span></li>
+<li><strong>State Human Rights Commissions</strong> are headed by a former <strong>High Court Chief Justice</strong> and members are appointed by the <strong>Governor</strong>.</li>
+<li>NHRC only <strong>recommends</strong>; it cannot punish. <strong>10 December</strong> is Human Rights Day. NHRC is based in New Delhi.</li>
+</ul>
+<h2>11.6 Lokpal, Lokayukta and the fight against corruption</h2>
+<ul>
+<li><strong>Lokpal</strong> is the <strong>ombudsman</strong> (a body to hear complaints against public officials). The idea was first from <strong>Sweden</strong>. The <strong>Administrative Reforms Commission (ARC, 1966)</strong> recommended it.</li>
+<li><strong>Lokpal and Lokayuktas Act, 2013</strong> (in force <strong>January 2014</strong>). The Lokpal has a chairperson and up to <strong>8 members</strong>. The first Lokpal chairperson was <strong>Justice Pinaki Chandra Ghose</strong> (March 2019).</li>
+<li><strong>Lokayuktas</strong> are the state version. <strong>Odisha</strong> was the first state to pass a Lokayukta law (in <strong>1970</strong>), but <strong>Maharashtra</strong> set up the first working body (1971). <span class="check">CHECK</span></li>
+<li><strong>Central Vigilance Commission (CVC):</strong> set up in <strong>1964</strong> on the <strong>Santhanam Committee's</strong> advice; statutory since <strong>2003</strong>. Watches corruption in government offices. The <strong>CBI</strong> is under the Delhi Special Police Establishment Act, 1946, and the <strong>Lokpal</strong> can direct it.</li>
+<li><strong>27 modes of corruption</strong> <span class="chip">2021 Q42</span>: usually linked to the <strong>Santhanam Committee</strong>. <span class="check">CHECK</span></li>
+<li><strong>Whistle Blowers Protection Act, 2014.</strong></li>
+</ul>
+<h2>11.7 Transparency, e-governance and civil services (syllabus topic g)</h2>
+<ul>
+<li><strong>Right to Information Act, 2005:</strong> came in on <strong>12 October 2005</strong>. Anyone can ask for information from a public body. Reply within <strong>30 days</strong> (48 hours for life and liberty). The appeal body is the <strong>Information Commission</strong>. The 2nd ARC's report is called "<strong>Right to Information: Master Key to Good Governance</strong>" <span class="chip">2021 Q41</span>.</li>
+<li><strong>Administrative Reforms Commissions:</strong> <strong>1st ARC (1966)</strong>, chair <strong>Morarji Desai, then K. Hanumanthaiah</strong>; <strong>2nd ARC (2005)</strong>, chair <strong>Veerappa Moily</strong>.</li>
+<li><strong>Civil service neutrality:</strong> the <strong>Northcote–Trevelyan Report (1854)</strong> set the British idea of a neutral, merit-based civil service <span class="chip">2021 Q46</span>. The <strong>Fulton Committee (1968)</strong> reformed it later.</li>
+<li><strong>Civil Services Day:</strong> <strong>21 April</strong> (Patel spoke to the first IAS batch in 1947).</li>
+<li><strong>e-governance:</strong> <strong>National e-Governance Plan (2006)</strong>, <strong>Digital India (2015)</strong>, <strong>Aadhaar</strong>, <strong>UPI</strong>, <strong>Mission Karmayogi (2020)</strong>, for training civil servants.</li>
+<li><strong>Citizen's Charter</strong> and <strong>Right to Services Acts</strong> promise time-bound service.</li>
+<li><strong>NITI Aayog</strong> (1 January 2015) replaced the <strong>Planning Commission</strong> (1950, abolished 2014).</li>
+</ul>
+<h2>11.8 Likely next questions</h2>
+<ol>
+<li>Article for the Election Commission? → <strong>324</strong></li>
+<li>Who conducts panchayat elections? → <strong>State Election Commission (243K)</strong></li>
+<li>How many members in the Finance Commission? → <strong>Chair + 4</strong></li>
+<li>Who appoints the CAG? → <strong>President</strong></li>
+<li>Which is not a constitutional body: UPSC, CAG, <strong>NHRC</strong>, Election Commission? → <strong>NHRC</strong></li>
+<li>First NHRC chairperson? → <strong>Ranganath Misra</strong></li>
+<li>Who is <strong>not</strong> on the NHRC selection committee? → <strong>Deputy Speaker, Lok Sabha</strong></li>
+<li>Who can create a Joint PSC? → <strong>Parliament</strong></li>
+<li>Year of the RTI Act? → <strong>2005</strong></li>
+<li>Lokpal Act year? → <strong>2013</strong></li>
+</ol>
+<p><strong>Check yourself:</strong> "The NITI Aayog is a constitutional body." (False. Non-statutory.)</p>
+
+<p><a id="part-12"></a></p>
+<h1>Part 12: Last-week revision, trap list and CHECK list</h1>
+<h2>12.1 One-page "who and how" table</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Who</th>
+<th>Appointed or elected by</th>
+<th>Term / age</th>
+<th>Removed by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>President</strong></td>
+<td>Electoral college (elected MPs + MLAs)</td>
+<td>5 years, min age <strong>35</strong></td>
+<td><strong>Impeachment</strong> (violation of Constitution; 2/3 of total membership of each House)</td>
+</tr>
+<tr>
+<td><strong>Vice-President</strong></td>
+<td>All MPs (elected + nominated)</td>
+<td>5 years, min age <strong>35</strong></td>
+<td>Rajya Sabha majority + Lok Sabha simple majority</td>
+</tr>
+<tr>
+<td><strong>Prime Minister</strong></td>
+<td>President (leader of majority)</td>
+<td>At pleasure; needs Lok Sabha support</td>
+<td>No-confidence in the Lok Sabha</td>
+</tr>
+<tr>
+<td><strong>Speaker</strong></td>
+<td>Lok Sabha members</td>
+<td>Life of the House</td>
+<td>Resolution of Lok Sabha (14 days' notice)</td>
+</tr>
+<tr>
+<td><strong>Governor</strong></td>
+<td>President</td>
+<td>5 years, min age <strong>35</strong></td>
+<td>President (pleasure)</td>
+</tr>
+<tr>
+<td><strong>CM</strong></td>
+<td>Governor</td>
+<td>Needs Assembly support</td>
+<td>No-confidence in the Assembly</td>
+</tr>
+<tr>
+<td><strong>SC judge</strong></td>
+<td>President (Collegium)</td>
+<td>Age <strong>65</strong></td>
+<td>Both Houses, special majority</td>
+</tr>
+<tr>
+<td><strong>HC judge</strong></td>
+<td>President</td>
+<td>Age <strong>62</strong></td>
+<td>Same as SC judge</td>
+</tr>
+<tr>
+<td><strong>CAG</strong></td>
+<td>President</td>
+<td>6 yrs / age <strong>65</strong></td>
+<td>Like SC judge</td>
+</tr>
+<tr>
+<td><strong>CEC</strong></td>
+<td>President</td>
+<td>6 yrs / age <strong>65</strong></td>
+<td>Like SC judge</td>
+</tr>
+<tr>
+<td><strong>UPSC member</strong></td>
+<td>President</td>
+<td>6 yrs / age <strong>65</strong></td>
+<td>President, after SC inquiry</td>
+</tr>
+<tr>
+<td><strong>SPSC member</strong></td>
+<td>Governor</td>
+<td>6 yrs / age <strong>62</strong></td>
+<td>President, after SC inquiry</td>
+</tr>
+<tr>
+<td><strong>Attorney General</strong></td>
+<td>President</td>
+<td>At pleasure</td>
+<td>At pleasure</td>
+</tr>
+<tr>
+<td><strong>NHRC chair</strong></td>
+<td>President (committee)</td>
+<td>3 years / age <strong>70</strong></td>
+<td>President, after SC inquiry</td>
+</tr>
+</tbody>
+</table></div>
+<h2>12.2 Article cheat sheet</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Article</th>
+<th>Subject</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>India, a Union of States</td>
+</tr>
+<tr>
+<td>3</td>
+<td>New states</td>
+</tr>
+<tr>
+<td>12–13</td>
+<td>State; laws void if they break rights</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Equality before law</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Untouchability abolished</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Six freedoms</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Life and liberty</td>
+</tr>
+<tr>
+<td>21A</td>
+<td>Right to Education (6–14)</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Arrest protection</td>
+</tr>
+<tr>
+<td>25–28</td>
+<td>Religion</td>
+</tr>
+<tr>
+<td>29–30</td>
+<td>Minorities' culture and schools</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Constitutional remedies (heart and soul)</td>
+</tr>
+<tr>
+<td>37</td>
+<td>DPSP not enforceable</td>
+</tr>
+<tr>
+<td>39A</td>
+<td>Free legal aid</td>
+</tr>
+<tr>
+<td>40</td>
+<td>Village panchayats</td>
+</tr>
+<tr>
+<td>44</td>
+<td>UCC</td>
+</tr>
+<tr>
+<td>48A</td>
+<td>Environment</td>
+</tr>
+<tr>
+<td>51</td>
+<td>International peace</td>
+</tr>
+<tr>
+<td>51A</td>
+<td>Fundamental Duties</td>
+</tr>
+<tr>
+<td>52, 53, 54, 55</td>
+<td>President, powers, election</td>
+</tr>
+<tr>
+<td>61</td>
+<td>Impeachment of President</td>
+</tr>
+<tr>
+<td>63–67</td>
+<td>Vice-President</td>
+</tr>
+<tr>
+<td>72</td>
+<td>President's pardon</td>
+</tr>
+<tr>
+<td>74–75</td>
+<td>Council of Ministers</td>
+</tr>
+<tr>
+<td>76</td>
+<td>Attorney General</td>
+</tr>
+<tr>
+<td>79</td>
+<td>Parliament</td>
+</tr>
+<tr>
+<td>80</td>
+<td>Rajya Sabha (12 nominated)</td>
+</tr>
+<tr>
+<td>87</td>
+<td>President's address</td>
+</tr>
+<tr>
+<td>108</td>
+<td>Joint sitting</td>
+</tr>
+<tr>
+<td>110</td>
+<td>Money Bill</td>
+</tr>
+<tr>
+<td>112</td>
+<td>Budget</td>
+</tr>
+<tr>
+<td>116</td>
+<td>Vote on Account</td>
+</tr>
+<tr>
+<td>123</td>
+<td>Ordinance</td>
+</tr>
+<tr>
+<td>124</td>
+<td>Supreme Court</td>
+</tr>
+<tr>
+<td>131</td>
+<td>Original jurisdiction</td>
+</tr>
+<tr>
+<td>143</td>
+<td>Advisory jurisdiction</td>
+</tr>
+<tr>
+<td>148</td>
+<td>CAG</td>
+</tr>
+<tr>
+<td>153</td>
+<td>Governor</td>
+</tr>
+<tr>
+<td>161</td>
+<td>Governor's pardon</td>
+</tr>
+<tr>
+<td>165</td>
+<td>Advocate General</td>
+</tr>
+<tr>
+<td>169</td>
+<td>Legislative Council</td>
+</tr>
+<tr>
+<td>213</td>
+<td>Governor's ordinance</td>
+</tr>
+<tr>
+<td>226</td>
+<td>High Court writs</td>
+</tr>
+<tr>
+<td>243</td>
+<td>Panchayats (Part IX)</td>
+</tr>
+<tr>
+<td>248</td>
+<td>Residuary powers</td>
+</tr>
+<tr>
+<td>249</td>
+<td>RS resolution for State List law</td>
+</tr>
+<tr>
+<td>262</td>
+<td>Water disputes</td>
+</tr>
+<tr>
+<td>263</td>
+<td>Inter-State Council</td>
+</tr>
+<tr>
+<td>279A</td>
+<td>GST Council</td>
+</tr>
+<tr>
+<td>280</td>
+<td>Finance Commission</td>
+</tr>
+<tr>
+<td>300A</td>
+<td>Property</td>
+</tr>
+<tr>
+<td>312</td>
+<td>All-India Services</td>
+</tr>
+<tr>
+<td>315</td>
+<td>PSCs</td>
+</tr>
+<tr>
+<td>324</td>
+<td>Election Commission</td>
+</tr>
+<tr>
+<td>326</td>
+<td>Adult suffrage</td>
+</tr>
+<tr>
+<td>352</td>
+<td>National Emergency</td>
+</tr>
+<tr>
+<td>356</td>
+<td>President's Rule</td>
+</tr>
+<tr>
+<td>360</td>
+<td>Financial Emergency</td>
+</tr>
+<tr>
+<td>368</td>
+<td>Amendment</td>
+</tr>
+</tbody>
+</table></div>
+<h2>12.3 The trap list (read the exact word)</h2>
+<ol>
+<li><strong>Elected</strong> vs <strong>elected and nominated</strong> (President vs VP).</li>
+<li><strong>Lok Sabha</strong> vs <strong>Rajya Sabha</strong> (who starts a Money Bill; who can pass a no-confidence).</li>
+<li><strong>Pardon:</strong> President (death sentence too) vs Governor (not death sentence).</li>
+<li><strong>Mandamus</strong> (do) vs <strong>Prohibition</strong> (stop) vs <strong>Certiorari</strong> (cancel).</li>
+<li><strong>Article 32</strong> (SC; only Fundamental Rights) vs <strong>Article 226</strong> (HC; wider).</li>
+<li><strong>National Song</strong> is <strong>not</strong> a Fundamental Duty. Voting is <strong>not</strong> a Fundamental Right or a Duty.</li>
+<li><strong>Property:</strong> Article <strong>31</strong> was removed. Today <strong>300A</strong> (a legal right).</li>
+<li><strong>Impeachment</strong> (President) vs <strong>removal</strong> (VP, judges): different majorities.</li>
+<li><strong>Ireland</strong> (DPSP, RS nomination) vs <strong>USA</strong> (FR, judicial review) vs <strong>USSR</strong> (duties).</li>
+<li><strong>42nd Amendment</strong>: Preamble words, duties, 4 DPSPs, 5 subjects to the Concurrent List. <strong>44th</strong>: property out, emergency changes.</li>
+<li><strong>73rd = panchayats; 74th = municipalities.</strong> Years: <strong>1992 passed; 1993 in force.</strong></li>
+<li><strong>Balwant Rai Mehta</strong> = three-tier; <strong>Ashok Mehta</strong> = two-tier.</li>
+<li><strong>Constitutional</strong> (Election Commission, UPSC, FC, CAG) vs <strong>statutory</strong> (NHRC, Lokpal, CVC, CIC) vs <strong>non-statutory</strong> (NITI Aayog).</li>
+<li><strong>Retirement age:</strong> SC 65, HC 62, CAG 65, UPSC 65, SPSC 62.</li>
+<li><strong>Minimum age:</strong> LS 25, RS 30, Council 30, Assembly 25, President/VP/Governor 35.</li>
+</ol>
+<h2>12.4 News table (check a week before the exam) <span class="check">CHECK</span></h2>
+<p>These people and facts can change, so confirm each one before 17 January 2027.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Office</th>
+<th>Holder (as of November 2026)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>President</td>
+<td><strong>Droupadi Murmu</strong> (15th, from 25 July 2022)</td>
+</tr>
+<tr>
+<td>Vice-President</td>
+<td><strong>C. P. Radhakrishnan</strong> (15th; from September 2025)</td>
+</tr>
+<tr>
+<td>Prime Minister</td>
+<td><strong>Narendra Modi</strong> (third term, June 2024)</td>
+</tr>
+<tr>
+<td>Lok Sabha Speaker</td>
+<td><strong>Om Birla</strong></td>
+</tr>
+<tr>
+<td>Chief Justice of India</td>
+<td><strong>Surya Kant</strong> (from 24 November 2025; retires February 2027)</td>
+</tr>
+<tr>
+<td>Attorney General</td>
+<td><strong>R. Venkataramani</strong></td>
+</tr>
+<tr>
+<td>Chief Election Commissioner</td>
+<td><strong>Gyanesh Kumar</strong> (from February 2025)</td>
+</tr>
+<tr>
+<td>CAG</td>
+<td><strong>K. Sanjay Murthy</strong></td>
+</tr>
+<tr>
+<td>UPSC Chairman</td>
+<td><strong>Ajay Kumar</strong></td>
+</tr>
+<tr>
+<td>NHRC Chairperson</td>
+<td><strong>Justice V. Ramasubramanian</strong></td>
+</tr>
+<tr>
+<td>Lokpal Chairperson</td>
+<td><strong>Justice A. M. Khanwilkar</strong></td>
+</tr>
+<tr>
+<td>16th Finance Commission</td>
+<td><strong>Arvind Panagariya</strong></td>
+</tr>
+<tr>
+<td>Governor of Odisha</td>
+<td><strong>Dr Hari Babu Kambhampati</strong></td>
+</tr>
+<tr>
+<td>Chief Minister of Odisha</td>
+<td><strong>Mohan Charan Majhi</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Dates in the news:</strong> <strong>Constitution Day 26 November</strong> (77th in 2026); <strong>Republic Day 26 January</strong>; <strong>Vande Mataram 150 years</strong> (2025–26); <strong>National Voters' Day 25 January</strong>; <strong>Panchayati Raj Day 24 April</strong>; <strong>Utkal Divas 1 April</strong> (90 years in 2026).</p>
+<h2>12.5 CHECK list (unverified or disputed items)</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Why it is marked</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2018 Q34 (not correct about the Preamble)</td>
+<td>Two options look false: "cannot be amended" and "enforceable". My key is "enforceable".</td>
+</tr>
+<tr>
+<td>2018 Q66 (President's address)</td>
+<td>The paper shows two options that are true under Article 87. The scan seems to mark (A).</td>
+</tr>
+<tr>
+<td>2021 Q37 (99th Amendment year)</td>
+<td>Act passed in 2014; in force 13 April 2015. My key: 2015.</td>
+</tr>
+<tr>
+<td>2021 Q45 (new All-India Service)</td>
+<td>Rajya Sabha resolution comes first; then Parliament's Act. My key: Act of Parliament.</td>
+</tr>
+<tr>
+<td>2021 Q42 (27 modes of corruption)</td>
+<td>Santhanam Committee is the usual answer, not confirmed.</td>
+</tr>
+<tr>
+<td>2025 Q6 (maternity leave) and Article 21 rulings of 2026</td>
+<td>Details of the 2025 and 2026 judgements are unverified.</td>
+</tr>
+<tr>
+<td>Supreme Court strength (34 or 38)</td>
+<td>The 2019 Act says 34; a later rise is reported.</td>
+</tr>
+<tr>
+<td>Number of subjects in the three lists</td>
+<td>Books differ (97/66/47 originally; about 100/61/52 later).</td>
+</tr>
+<tr>
+<td>Delimitation, 129th Amendment (One Nation One Election)</td>
+<td>Status changes; check news.</td>
+</tr>
+<tr>
+<td>Governor's bill timeline (2025 Supreme Court)</td>
+<td>Check the final position.</td>
+</tr>
+<tr>
+<td>Names in the news table above</td>
+<td>Offices change.</td>
+</tr>
+<tr>
+<td>Orissa High Court's start (1948), Odisha PSC's city, 314 blocks, Odisha Lokayukta Act 1970</td>
+<td>Odisha details from memory, not re-checked.</td>
+</tr>
+</tbody>
+</table></div>
+<h2>12.6 The last-week plan</h2>
+<ul>
+<li><strong>Day 1:</strong> Parts 1 and 2 (Constitution, Preamble, Schedules, amendments).</li>
+<li><strong>Day 2:</strong> Part 3 (rights and writs) and Part 4 (DPSP and duties).</li>
+<li><strong>Day 3:</strong> Part 5 (President, VP, PM). Say the "who elects" table aloud.</li>
+<li><strong>Day 4:</strong> Part 6 (Parliament, Money Bill, budget).</li>
+<li><strong>Day 5:</strong> Parts 7 and 8 (courts, Governor, lists).</li>
+<li><strong>Day 6:</strong> Parts 9, 10, 11 (emergency, local government, bodies).</li>
+<li><strong>Day 7:</strong> Part 12 tables, the trap list and the news table, then one timed polity set.</li>
+</ul>
+<p><strong>Rule for every question:</strong> read the <strong>exact word</strong> (elected or nominated, Lok Sabha or Rajya Sabha, Article or Amendment). If two options look right, look for the one that fits the <strong>exact</strong> word.</p>
+
+<p><em>Written for the OPSC ASO exam (Advt. No. 15 of 2026-27). Facts come from standard textbooks and the 2018, 2021 and 2025 papers. There is no official answer key. Items marked CHECK are unverified; do not treat them as settled.</em></p>
+</main>
+</div>
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById("tt");
+  function apply(t){ root.setAttribute("data-theme",t); btn.textContent=t==="dark"?"Light mode":"Dark mode"; }
+  var saved="light"; try{ saved=localStorage.getItem("aso-polity-theme")==="dark"?"dark":"light"; }catch(e){}
+  apply(saved);
+  btn.addEventListener("click",function(){ var t=root.getAttribute("data-theme")==="dark"?"light":"dark"; apply(t); try{localStorage.setItem("aso-polity-theme",t);}catch(e){} });
+  var d=document.querySelector("nav.rail details");
+  if(d&&window.matchMedia("(max-width:860px)").matches) d.removeAttribute("open");
+  var links=[].slice.call(document.querySelectorAll("nav.rail a"));
+  var map={}; links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});
+  if(!("IntersectionObserver" in window)) return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){links.forEach(function(a){a.classList.remove("on");});var a=map[e.target.id]; if(a)a.classList.add("on");}
+  });},{rootMargin:"0px 0px -70% 0px"});
+  Object.keys(map).forEach(function(id){var el=document.getElementById(id); if(el) io.observe(el);});
+})();
+</script>
+<script src="../../assets/pen-scroll.js?v=8" defer></script>

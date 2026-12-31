@@ -1,0 +1,268 @@
+# 200 high-probability words for the ASO English paper (31 Dec 2026). Built by src/tools/build_vocab200.py
+# #CH id | title
+# plain line = paragraph   ! line = "Easy to mix up" note
+# word | part of speech | meaning | same | opposite | sentence with *word* | tags (25Q47 = 2025 Q47, 18P = 2018 passage, SI20 = Odisha SI 2026 Paper I Q20, miss = the user got it wrong or skipped it in a mock)
+
+#CH mood | Hope, joy and gloom
+The 2025 paper loved words for mood, and one clue in the sentence always showed the side. In one blank only *positive* was a bright word; *dark*, *negative* and *grim* were all on the other side ⟦2025 Q5⟧. So first decide: is the blank happy or sad? That alone can remove two or three options.
+optimistic | adj | hopeful; expecting good things to happen | hopeful, positive | pessimistic | Despite the heavy rain, the farmers were *optimistic* about a good crop. | 25Q47 15Q86
+pessimistic | adj | always expecting bad things to happen | hopeless, negative | optimistic | He was so *pessimistic* that he did not even apply for the post. | 25Q47
+gloomy | adj | sad and without hope; dark (a room, the weather) | sad, dismal | cheerful | Her *gloomy* face told us that the result was bad. | 25Q3
+grim | adj | very serious and worrying | harsh, severe | cheerful, pleasant | The report painted a *grim* picture of the flooded villages. | 25Q5
+bleak | adj | cold, empty and without hope | dreary, cheerless | bright, promising | With no rain in July, the farmers faced a *bleak* year. | 25Q17
+jovial | adj | cheerful and friendly | merry, jolly | gloomy, dolorous | Our *jovial* uncle kept all the guests laughing. | 15Q80
+dolorous | adj | full of sorrow | sorrowful, mournful | jovial | The flute played a slow and *dolorous* tune. | 15Q80
+ecstatic | adj | extremely happy | overjoyed, thrilled | miserable | She was *ecstatic* when she saw her name at the top of the list. | 25Q74
+melancholy | noun, adj | deep sadness that lasts long; sad | sadness, gloom | joy, cheerfulness | The old song filled him with *melancholy*. |
+despondent | adj | very sad because hope is lost | dejected, disheartened | hopeful | He grew *despondent* after failing the interview three times. |
+serene | adj | calm and peaceful | tranquil, peaceful | agitated, turbulent | The lake looked *serene* in the early morning. |
+apprehensive | adj | worried about what may happen | anxious, uneasy | confident, calm | Parents were *apprehensive* about sending children to school in the storm. |
+! **Gloomy, grim, bleak.** All three are dark words. *Gloomy* is for a mood or a room, *grim* is for news and faces, and *bleak* is for a place or the future.
+
+#CH energy | Interest and energy
+Here the question is: does the person care, or not? In 2025 one blank offered *lethargy*, *ennui* and *apathy* together ⟦2025 Q45⟧. All three were wrong there, but you had to know them to cross them out. *Zeal* is the opposite of *apathy*.
+indifferent | adj | not interested and not caring | unconcerned, apathetic | keen, concerned | He was *indifferent* to praise; it made no difference to him. | 25Q3 25Q26 25Q47
+apathy | noun | lack of interest or feeling | indifference, unconcern | enthusiasm, zeal | Because of public *apathy*, very few people came to vote. | 25Q45 18Q67
+ennui | noun | boredom because there is nothing interesting to do | boredom, weariness | excitement | A month at home with nothing to do filled her with *ennui*. | 25Q45
+lethargy | noun | lack of energy | sluggishness, tiredness | energy, vigour | After the heavy lunch, *lethargy* came over the whole office. | 25Q45
+lackadaisical | adj | not showing enough care or energy | careless, half-hearted | enthusiastic, keen | His *lackadaisical* work annoyed the section officer. | 15Q70
+indolent | adj | lazy; avoiding work | lazy, idle | industrious, diligent | The *indolent* clerk left every file for the next day. | 15Q70
+reluctant | adj | not willing | unwilling, hesitant | eager, willing | He was *reluctant* to lend money to a man who never paid it back. | 21Q48
+engaging | adj | so interesting that it holds your attention | absorbing, charming | dull, boring | The book was so *engaging* that I finished it in one night. | 25Q30 25Q17
+enthralled | adj | so interested that you forget everything else | captivated, fascinated | bored | The children sat *enthralled* by the magician. | 25Q30
+intrigue | verb | to make someone curious | fascinate, interest | bore | The strange letter *intrigued* the detective. | 21Q41
+zeal | noun | great energy and eagerness for something | ardour, enthusiasm | apathy | The volunteers cleaned the beach with great *zeal*. | miss
+ardent | adj | feeling something very strongly | passionate, keen | indifferent, half-hearted | She is an *ardent* supporter of Odisha's hockey team. |
+diligent | adj | working hard and with care | industrious, hard-working | lazy, idle | The *diligent* student revised every chapter twice. | miss
+tedious | adj | long, slow and boring | tiresome, dull | interesting, exciting | Copying two hundred names by hand is *tedious* work. |
+! **Lethargy, ennui, apathy.** *Lethargy* = no energy. *Ennui* = nothing to do, so bored. *Apathy* = does not care. A tired man has lethargy, a bored man has ennui, and a man who will not vote has apathy.
+
+#CH good | Good people
+These words praise a person. Learn each one with its opposite in family 4: *humble* and *arrogant*, *prudent* and *reckless*, *benevolent* and *malicious*.
+considerate | adj | careful not to hurt or trouble others | thoughtful, kind | selfish, thoughtless | It was *considerate* of him to turn down the radio while she slept. | 25Q16
+compassionate | adj | feeling pity and wanting to help | kind, merciful | cruel, heartless | The *compassionate* nurse sat beside the old man all night. | 25Q16
+generous | adj | giving freely | liberal, open-handed | mean, stingy | A *generous* donor paid for the new school building. | 25Q16 SI19
+amiable | adj | friendly and pleasant | friendly, good-natured | hostile, unfriendly | The *amiable* officer put every visitor at ease. | 15Q79
+gregarious | adj | liking the company of others | sociable, outgoing | unsociable, solitary | *Gregarious* by nature, he made ten friends on the first day. | 21Q51 miss
+benevolent | adj | kind and wanting to do good | kind, charitable | malevolent, cruel | The *benevolent* king opened rest houses for travellers. |
+courteous | adj | polite and respectful | polite, well-mannered | rude, impolite | The staff were *courteous* even to angry customers. |
+humble | adj | not proud; not thinking you are better than others | modest, unassuming | arrogant, proud | Even after topping the exam, he stayed *humble*. |
+impartial | adj | treating all sides equally | fair, unbiased | biased, partial | A judge must be *impartial* and hear both sides. |
+integrity | noun | honesty and strong moral principles | honesty, uprightness | dishonesty, corruption | An officer of *integrity* never takes a bribe. |
+tenacious | adj | holding on firmly; not giving up | persistent, determined | irresolute, yielding | The *tenacious* reporter kept asking until she got an answer. |
+resilient | adj | able to recover quickly from trouble | tough, hardy | fragile, weak | The *resilient* villagers rebuilt their homes within a month of the cyclone. |
+prudent | adj | wise and careful about the future | wise, sensible | rash, imprudent | It is *prudent* to save some money for bad days. |
+! **Considerate and considerable.** *Considerate* = kind and thoughtful. *Considerable* = large in amount: "a considerable sum of money".
+
+#CH bad | Proud, cruel and stubborn people
+In a sentence, look for what the person did. The action tells you the word: he laughed at his teacher (*impudent*), he did not look before crossing (*reckless*), he would not change his mind (*obstinate*).
+arrogant | adj | too proud; thinking others are below you | haughty, conceited | humble, modest | The *arrogant* manager never listened to his staff. |
+impudent | adj | rude and showing no respect | insolent, cheeky | respectful, polite | The *impudent* boy laughed at his teacher. | 15Q70
+hypocrite | noun | a person who says one thing and does another | pretender, fraud | sincere person | He preaches honesty but takes bribes; he is a *hypocrite*. | 15Q66
+sinister | adj | seeming evil or dangerous | evil, threatening | good, harmless | The empty house had a *sinister* look at night. | 21Q47
+notorious | adj | famous for something bad | infamous, disreputable | reputed, respected | That turn on the highway is *notorious* for accidents. | 21Q18
+recalcitrant | adj | refusing to obey | disobedient, defiant | obedient, compliant | The *recalcitrant* student broke the same rule again. | 15Q100
+obstinate | adj | refusing to change your mind | stubborn, headstrong | flexible, yielding | He was too *obstinate* to admit his mistake. |
+callous | adj | not caring about other people's pain | heartless, unfeeling | kind, sympathetic | The *callous* driver left the injured man on the road. |
+malicious | adj | wanting to harm others | spiteful, hateful | kind, well-meaning | Someone spread a *malicious* rumour to damage her name. |
+impetuous | adj | acting quickly without thinking | hasty, rash | cautious, circumspect | His *impetuous* decision to resign hurt his family. | SI18
+belligerent | adj | ready to fight or argue | aggressive, warlike | peaceful, friendly | The *belligerent* passenger shouted at the conductor. | SI18
+reckless | adj | not caring about danger | rash, careless | careful, cautious | His *reckless* driving put everyone on the road in danger. | SI19
+! **Impudent and imprudent.** One letter changes the meaning. *Impudent* = rude. *Imprudent* = not wise, the opposite of *prudent*.
+
+#CH feel | Feelings towards others
+These are mostly nouns. Look at the small word after the blank: *remorse for*, *contempt for*, *aversion to*, *envious of*. The preposition often gives the answer away.
+remorse | noun | deep regret for a wrong you did | regret, guilt | shamelessness | The thief showed *remorse* and returned the old woman's money. | 25Q45
+contempt | noun | the feeling that someone deserves no respect | scorn, disdain | respect, admiration | She has nothing but *contempt* for people who cheat the poor. | 21Q49 15Q69
+disdain | noun | the feeling that someone or something is below you | scorn, contempt | respect, admiration | The rich man looked at the small house with *disdain*. | 15Q69
+aversion | noun | a strong dislike | dislike, distaste | liking, fondness | He has an *aversion* to loud music, so he left the party. | 15Q69
+detest | verb | to hate very much | hate, loathe | love, adore | I *detest* people who are cruel to animals. | 18Q31
+envious | adj | wanting what another person has | jealous, covetous | content | He was *envious* of his friend's new job. | 21Q56
+console | verb | to comfort a sad person | comfort, soothe | distress, upset | Neighbours came to *console* the family after the accident. | 21P
+gratitude | noun | the feeling of being thankful | thankfulness, appreciation | ingratitude | He touched his teacher's feet in *gratitude*. |
+resentment | noun | anger about something you feel is unfair | bitterness, ill will | goodwill | The unfair transfer filled him with *resentment*. |
+! **Contempt, disdain, aversion.** All three were options in one question ⟦2015 Q69⟧. *Contempt* and *disdain* both mean looking down on someone, so neither could be the one right answer. *Aversion* is only a strong dislike, and you can have it for food, water or noise.
+
+#CH work | Good work and poor work
+Is the work deep or only on the surface? Careful or careless? Three blanks in 2025 were on this line: *insightful* ⟦2025 Q15⟧, *profound* ⟦2025 Q29⟧ and *mediocre* ⟦2025 Q46⟧.
+meticulous | adj | very careful about every small detail | careful, precise | careless | The *meticulous* accountant checked each bill twice. | 25Q54 25Q19
+fastidious | adj | hard to please; wanting everything just right | fussy, particular | easy-going | He is so *fastidious* that he washes a clean glass again. | 18Q82
+thorough | adj | complete; leaving nothing out | complete, detailed | superficial, careless | The police made a *thorough* search of the house. | 25Q19
+exhaustive | adj | covering everything | complete, comprehensive | incomplete, partial | The list is *exhaustive*: not one village is missing. | 25Q41
+insightful | adj | showing deep understanding | perceptive, wise | superficial, shallow | Her *insightful* report showed why the scheme had failed. | 25Q15
+profound | adj | very deep | deep, intense | shallow, superficial | His teacher had a *profound* effect on his life. | 25Q29
+superficial | adj | only on the surface; not deep | shallow, surface | deep, thorough | His *superficial* reading missed the main point. | 25Q15
+mundane | adj | ordinary and dull | everyday, routine | extraordinary, exciting | She left her *mundane* desk job to climb mountains. | 25Q15
+mediocre | adj | only average; not very good | average, ordinary | outstanding, excellent | The film was *mediocre*, so nobody watched it twice. | 25Q46
+exceptional | adj | unusually good | outstanding, extraordinary | ordinary, average | Only students of *exceptional* talent get this award. | 25Q46
+adroit | adj | clever and skilful | skilful, deft | clumsy, awkward | The *adroit* potter shaped ten lamps in five minutes. | 15Q75
+eminent | adj | famous and respected in a field | distinguished, renowned | unknown, obscure | An *eminent* scientist opened the exhibition. |
+negligent | adj | not giving proper care | careless, remiss | careful, attentive | The *negligent* guard forgot to lock the gate. |
+! **Exhaustive, exhausted.** *Exhaustive* = complete (an exhaustive study). *Exhausted* = very tired ⟦2025 Q43⟧. **Eminent, imminent.** *Eminent* = famous. *Imminent* = about to happen (family 13).
+
+#CH clear | Clear or unclear
+Can you understand it or not? This is an old favourite: *implies* and *irrefutable* in 2018, *moot* in both 2018 and 2021, *clear* and *vague* in 2025.
+vague | adj | not clear or exact | unclear, hazy | clear, precise | His *vague* answer told us nothing. | 25Q2
+ambiguous | adj | having two or more possible meanings | unclear, doubtful | clear, definite | The order was *ambiguous*, so each office read it in its own way. | SI21
+obscure | adj | hard to understand; not well known | unclear, unknown | clear, famous | The poem is full of *obscure* words that few people know. | 21Q45
+intricate | adj | having many small, detailed parts | complex, elaborate | simple, plain | The silver box had an *intricate* pattern of flowers. | 25Q59 25Q54
+abstract | adj | about ideas, not things you can touch | theoretical, conceptual | concrete | Freedom is an *abstract* idea; a chair is a real thing. | 25Q15
+explicit | adj | said clearly and directly | clear, definite | implicit, vague | The doctor gave *explicit* orders: no salt at all. | 18Q33
+imply | verb | to suggest something without saying it directly | suggest, hint | state openly | His silence *implied* that he did not agree. | 18Q33
+moot | adj | open to argument; not settled | debatable, doubtful | settled, certain | Whether the plan will work is still a *moot* point. | 21Q8 18Q85
+irrefutable | adj | impossible to prove wrong | undeniable, indisputable | doubtful, debatable | The video was *irrefutable* proof of the theft. | 18Q65
+untenable | adj | impossible to defend or keep up | indefensible, unsound | sound, defensible | After the new evidence, his claim became *untenable*. | 25Q32
+opaque | adj | not letting light through; hard to understand | cloudy, unclear | transparent | The bathroom window has *opaque* glass. | 15Q78
+transparent | adj | easy to see through; open and honest | clear, open | opaque | The selection was *transparent*: every mark was put on the website. | 15Q78
+discernible | adj | able to be seen or noticed | visible, noticeable | invisible, hidden | There was no *discernible* change in the patient. | 21Q51
+vivid | adj | so clear that you can picture it | bright, graphic | dull, vague | She gave such a *vivid* account of the storm that we could almost see it. | 25Q81
+lucid | adj | clear and easy to understand | clear, plain | confusing, obscure | His *lucid* notes helped even the weak students. |
+! **Imply and infer.** The speaker *implies* (hints). The listener *infers* (works it out). **Explicit and implicit.** *Explicit* = said openly. *Implicit* = hinted.
+
+#CH speech | How people speak
+Ask two things: how much does the person say, and how well? *Garrulous* and *verbose* are too much, *reticent* and *reserved* are too little, *concise* and *succinct* are just right.
+candid | adj | honest and direct in speech | frank, open | evasive, guarded | To be *candid*, your plan will not work. | SI21 15Q80
+articulate | verb, adj | to express ideas clearly in words; able to do so | express, put into words | mumble; inarticulate | She *articulated* her demands so well that the board agreed. | 25Q21
+garrulous | adj | talking too much | talkative, loquacious | silent, reserved | The *garrulous* barber talked through the whole haircut. | 21Q98
+flippant | adj | not serious when you should be | frivolous, disrespectful | serious | His *flippant* joke at the funeral hurt everyone. | SI18
+reserved | adj | not showing feelings or talking much | quiet, reticent | outgoing, open | He is *reserved* with strangers but talks freely at home. | SI21
+eloquent | adj | able to speak well and move people | fluent, persuasive | inarticulate | Her *eloquent* speech brought tears to many eyes. |
+reticent | adj | not willing to speak or tell | reserved, silent | talkative, communicative | The minister was *reticent* about the talks and took no questions. |
+concise | adj | short and clear | brief, succinct | wordy, lengthy | Write a *concise* answer of about fifty words. |
+succinct | adj | said clearly in very few words | concise, brief | verbose, wordy | His speech was *succinct* and ended in five minutes. | miss
+verbose | adj | using too many words | wordy, long-winded | concise, succinct | The *verbose* letter could have been cut to three lines. |
+curt | adj | short in a rude way | abrupt, brusque | polite, cordial | He gave a *curt* "No" and walked away. |
+frivolous | adj | silly; not serious | trivial, silly | serious, important | The court fined him for filing a *frivolous* case. | miss
+! **Reticent and reluctant.** *Reticent* = not willing to *speak*. *Reluctant* = not willing to *do* something. **Concise and curt.** Both are short, but *curt* is rude.
+
+#CH truth | True, false and hidden
+News of a crime or an enquiry needs these words. One paragraph question in 2025 used *allegations* and *corroborate* together ⟦2025 Q89⟧.
+veracity | noun | truthfulness | truth, accuracy | falsehood | The police doubted the *veracity* of his story. | 21Q43
+deceptive | adj | giving a false idea | misleading, false | honest, genuine | Looks can be *deceptive*: the calm river is very deep. | SI21
+corroborate | verb | to support a statement with proof | confirm, verify | contradict, disprove | Two witnesses *corroborated* her statement. | 25Q89
+allegation | noun | a charge that is not yet proved | accusation, claim | denial | He denied the *allegation* that he had taken a bribe. | 25Q89
+contradict | verb | to say or show the opposite | deny, oppose | agree, confirm | The two reports *contradict* each other, so one must be wrong. | 21Q45 25Q52
+conceal | verb | to hide | hide, cover | reveal, disclose | He tried to *conceal* the letter under a book. | SI16
+disclose | verb | to make something known | reveal, divulge | conceal, hide | The bank must not *disclose* your password to anyone. |
+authentic | adj | real; not a copy | genuine, real | fake, counterfeit | Experts said that the old coin was *authentic*. |
+spurious | adj | false, though it looks real | fake, bogus | genuine, authentic | The shop was selling *spurious* medicines. |
+plausible | adj | seeming likely to be true | believable, credible | unlikely, implausible | He gave a *plausible* reason for being late, and we believed him. |
+gullible | adj | easily fooled | credulous, trusting | sceptical | *Gullible* people lose money to fake phone calls. |
+! **Credible and credulous.** *Credible* = can be believed (a credible story). *Credulous* = believes too easily (a credulous man), the same as *gullible*.
+
+#CH agree | Agree, allow and refuse
+In 2021, four look-alike words stood in one question: *consensus*, *contempt*, *consent* and *concede* ⟦2021 Q49⟧. The same paper asked the opposites of *embrace* and *subversion*, and the partner of *repudiate*. Sort each word first: does it say yes, or no?
+consent | noun, verb | permission; to give permission | permission, approval | refusal | No one may use your photograph without your *consent*. | 21Q49
+consensus | noun | agreement among all or most people | general agreement, accord | disagreement | After a long debate, the members reached a *consensus*. | 21Q49
+concede | verb | to admit something, or give in, unwillingly | admit, yield | deny, refuse | At last he *conceded* that he had made a mistake. | 21Q49 15Q18
+concur | verb | to agree | agree, assent | differ, disagree | All five judges *concurred*, so there was no second opinion. | miss
+embrace | verb | to accept gladly; to hug | accept, welcome | reject | The village *embraced* the new way of farming. | 21Q45
+repudiate | verb | to refuse to accept something as yours or as true | disown, reject | accept, acknowledge | The party *repudiated* the violent act of its member. | 21Q52
+relinquish | verb | to give up something you hold | give up, surrender | keep, retain | He *relinquished* his post to look after his mother. | 21Q48
+withstand | verb | to stay strong against something | resist, endure | surrender, yield | The bridge was built to *withstand* strong floods. | 21Q50
+compliance | noun | obeying a rule or an order | obedience, conformity | defiance, disobedience | The inspector checked the building's *compliance* with the fire rules. | 21Q46
+subversion | noun | trying to destroy a system or a government from inside | undermining, sabotage | compliance | The group was charged with *subversion* of the State. | 21Q46 miss
+denounce | verb | to say publicly that something is wrong | condemn, criticise | praise, support | All the parties *denounced* the attack. | 18Q30
+defy | verb | to openly refuse to obey | disobey, resist | obey | Shopkeepers who *defy* the order will be fined. |
+endorse | verb | to support openly | approve, support | oppose, reject | The whole committee *endorsed* the plan. |
+prohibit | verb | to forbid by a rule or law | forbid, ban | allow, permit | The rules *prohibit* the use of phones in the exam hall. |
+abstain | verb | to choose not to do something | refrain, hold back | indulge | The doctor told him to *abstain* from alcohol. |
+! **Consent, consensus, assent.** *Consent* = permission. *Consensus* = agreement of the whole group. *Assent* = agreement to a proposal; do not mix it with *ascent* (a climb up).
+
+#CH together | Together or against
+Learn these with their prepositions, because a blank often sits next to one: *contrary to* ⟦2025 Q51⟧, *consistent with*, *compatible with*, *hostile to*.
+discord | noun | lack of agreement between people | disagreement, strife | harmony, unity | Money matters caused *discord* in the family. | 25Q50
+cacophony | noun | a harsh mix of loud sounds | din, noise | harmony, melody | A *cacophony* of horns filled the crowded road. | 25Q50
+contrary | adj | opposite | opposite, conflicting | similar, consistent | *Contrary* to the forecast, it rained all day. | 25Q51
+consistent | adj | always the same; in agreement with | steady, compatible | inconsistent, irregular | Her marks have been *consistent* for three years. | 25Q51
+controversial | adj | causing public disagreement | disputed, debatable | undisputed | The *controversial* bill led to protests in many towns. | 25Q22
+compatible | adj | able to exist or work together | suited, well-matched | incompatible | This charger is not *compatible* with my phone. | SI17
+hostile | adj | unfriendly; like an enemy | unfriendly, antagonistic | friendly, amiable | The speaker faced a *hostile* crowd that would not let him begin. | 15Q79 SI17
+cordial | adj | warm and friendly | friendly, warm | cold, hostile | The two neighbours have *cordial* relations. |
+adversary | noun | an enemy or opponent | opponent, rival | ally, friend | He shook hands with his *adversary* after the match. |
+reconcile | verb | to make friends again; to bring into agreement | reunite, settle | separate, estrange | The elders helped to *reconcile* the two brothers. |
+! **Adversary and adversity.** *Adversary* = a person against you. *Adversity* = hard times (family 12).
+
+#CH amount | Much or little
+Money, amount and size. The 2015 paper asked the opposite of *prodigal*, 2018 asked *hoard*, and 2021 asked the opposite of *adversity* inside a passage.
+scarcity | noun | a shortage | shortage, lack | abundance, plenty | A *scarcity* of water forced the town to use tankers. | 18Q33
+hoard | verb | to collect and store secretly | stockpile, store | share, spend | Traders *hoarded* onions to push up the price. | 18Q96
+prodigal | adj | wasting money | wasteful, extravagant | thrifty | The *prodigal* son spent his father's savings in a year. | 15Q76
+extravagant | adj | spending more than is sensible | wasteful, lavish | thrifty, economical | The *extravagant* wedding left the family in debt. | 15Q76
+thrifty | adj | careful with money | economical, frugal | extravagant, prodigal | The *thrifty* couple bought a house with their savings. | 15Q76
+frugal | adj | living simply and spending little | thrifty, economical | extravagant, lavish | Though he was rich, he lived a *frugal* life. | 21Q11
+adversity | noun | hard times | misfortune, hardship | prosperity | A true friend stands by you in *adversity*. | 21Q94
+prosperity | noun | wealth and success | affluence, success | adversity, poverty | The new port brought *prosperity* to the district. | 21Q94
+destitute | adj | having no money, food or home | penniless, very poor | rich, wealthy | The home gives food and shelter to *destitute* women. | 18Q70
+lucrative | adj | bringing in much money | profitable, gainful | unprofitable | He left teaching for a *lucrative* business. |
+abundant | adj | more than enough | plentiful, ample | scarce | After the good rains, fish was *abundant* and cheap. |
+meagre | adj | very small in amount | scanty, insufficient | ample, abundant | He feeds a family of five on a *meagre* wage. |
+augment | verb | to make bigger by adding | increase, enlarge | reduce, diminish | She teaches in the evening to *augment* her income. | SI20
+diminish | verb | to become or make smaller | decrease, lessen | increase, augment | His interest in cricket *diminished* as he grew older. | SI20
+escalate | verb | to become or make more serious | intensify, increase | ease, reduce | A small quarrel *escalated* into a fight. | 25Q49
+deplete | verb | to use up so that little is left | exhaust, drain | replenish, refill | Too many pumps have *depleted* the ground water. |
+! **Frugal is praise, miserly is blame.** A *frugal* man saves wisely. A *miserly* man hates to spend even when he should. **Hoard and horde.** *Hoard* = a secret store. *Horde* = a large crowd.
+
+#CH time | Time and how often
+Look for a date or a time word in the sentence. In 2025, "in June and in December" gave the answer *biannually* ⟦2025 Q7⟧.
+biannual | adj | happening twice a year | half-yearly, twice-yearly | - | The *biannual* health camp is held every April and October. | 25Q7
+occasional | adj | happening sometimes, not often | infrequent, irregular | frequent, regular | We had *occasional* showers, but no heavy rain. | 15Q83
+inopportune | adj | happening at a bad time | untimely, ill-timed | timely, opportune | The phone rang at a most *inopportune* moment. | 21Q10
+hitherto | adv | until now | till now, so far | henceforth | They found a *hitherto* unknown temple in the forest. | 25Q40
+ephemeral | adj | lasting a very short time | short-lived, fleeting | permanent, lasting | Fame on social media is often *ephemeral*; by next week it is gone. |
+perennial | adj | lasting all year, or for many years | lasting, constant | seasonal, temporary | A *perennial* stream gives the village water even in May. |
+obsolete | adj | no longer used | outdated, old-fashioned | modern, current | Mobile phones have made the telegram *obsolete*. |
+imminent | adj | about to happen very soon | approaching, near | distant, remote | The dark clouds showed that a storm was *imminent*. |
+sporadic | adj | happening now and then, not regularly | occasional, scattered | regular, frequent | There was *sporadic* firing through the night. |
+commence | verb | to begin | begin, start | end, conclude | The examination will *commence* at 10 a.m. |
+! **Biannual and biennial.** *Biannual* = twice a year. *Biennial* = once in two years. Remember the **e** in bi**e**nnial and y**e**ars.
+
+#CH help | Help, harm and danger
+Does the thing make life better or worse? *Ameliorate* and *alleviate* are on the good side. *Aggravate*, *deteriorate* and *jeopardise* are on the bad side.
+hinder | verb | to make something hard to do | obstruct, hamper | help, assist | Fallen trees *hindered* the rescue work. | 15Q98
+jeopardise | verb | to put in danger | endanger, risk | protect, safeguard | One small mistake can *jeopardise* the whole project. | 21Q52
+stifle | verb | to stop something from growing or being said | suppress, smother | encourage, promote | Too many rules *stifle* new ideas. | 25Q86
+hazardous | adj | dangerous | risky, unsafe | safe, harmless | Workers must wear gloves while handling *hazardous* waste. | 25Q6
+indispensable | adj | so important that you cannot do without it | essential, vital | unnecessary, dispensable | Clean water is *indispensable* for good health. | 25P
+debilitate | verb | to make very weak | weaken, enfeeble | strengthen | The long fever *debilitated* him. | 15Q67
+ameliorate | verb | to make something bad better | improve, better | worsen | The new drains *ameliorated* living conditions in the slum. | miss
+alleviate | verb | to make pain or trouble less | relieve, ease | aggravate, worsen | This medicine will *alleviate* the pain. |
+aggravate | verb | to make worse | worsen, intensify | alleviate, ease | Scratching will only *aggravate* the wound. |
+deteriorate | verb | to become worse | worsen, decline | improve | His health *deteriorated* after the operation. |
+detrimental | adj | causing harm | harmful, damaging | beneficial | Smoking is *detrimental* to health. |
+futile | adj | useless; bringing no result | useless, vain | useful, fruitful | All efforts to save the old tree were *futile*; it fell the next day. |
+feasible | adj | able to be done | practicable, possible | impossible, impracticable | The engineers said that a bridge here was *feasible*. |
+fragile | adj | easily broken | delicate, brittle | strong, sturdy | Pack the glasses with care; they are *fragile*. |
+! **Ameliorate and alleviate.** *Ameliorate* = make a situation *better*. *Alleviate* = make pain or a problem *less*. **Hinder** is the verb; the noun is **hindrance**, without the second *e* ⟦2015 Q98⟧.
+
+#CH law | Law and office
+These come naturally in an exam for government officers. The 2015 paper asked *nepotism* and the opposite of *mandatory*, and used *embezzlement* inside a question.
+nepotism | noun | giving jobs or favours to your own relatives | favouritism | fairness | He was accused of *nepotism* after three of his nephews got posts. | 15Q68
+embezzlement | noun | stealing money that was in your charge | misappropriation | - | The cashier was jailed for the *embezzlement* of office funds. | 15Q63
+mandatory | adj | that must be done by rule | compulsory, obligatory | optional, voluntary | A helmet is *mandatory* for every rider. | 15Q82
+statutory | adj | fixed or created by a law | legal, lawful | - | The National Commission for Women is a *statutory* body, set up under an Act. | 15Q82
+stringent | adj | very strict (rules, conditions) | strict, rigid | lenient, lax | *Stringent* rules now control the sale of medicines. | 25Q68
+scrutinise | verb | to examine very carefully | inspect, examine | overlook | The officers *scrutinised* every application for mistakes. | 25Q19
+indiscriminate | adj | done without careful choice | random, careless | selective, careful | *Indiscriminate* cutting of trees has dried up the stream. | 15Q30
+acquit | verb | to declare someone not guilty | clear, absolve | convict | The court *acquitted* him because there was no proof. | SI32
+lenient | adj | not strict in punishing | mild, merciful | strict, severe | The judge was *lenient* because it was the boy's first mistake. |
+repeal | verb | to cancel a law officially | revoke, abolish | enact, pass | Parliament *repealed* the three farm laws in 2021. |
+reprimand | verb, noun | to scold officially; an official scolding | rebuke, censure | praise, commend | The clerk was *reprimanded* for coming late every day. |
+vindicate | verb | to prove that someone was right or not guilty | justify, clear | convict, blame | The enquiry *vindicated* the officer, and he got his post back. |
+! **Say "acquitted of".** The court acquits a person *of* a charge, just as we say accused *of* and convicted *of*. **Statutory and constitutional.** A *statutory* body comes from an Act; a *constitutional* body comes from the Constitution itself. This one helps in GS too.
+
+#CH people | People in one word
+The 2015 paper had ten one-word questions, and the Odisha SI paper of 26 December 2026 had two more. Break the word up and it often explains itself: *philo* = loving, *mis* = hating, *anthrop* = human being, *ortho* = right, *hetero* = other.
+charlatan | noun | a person who falsely claims a special skill | quack, fraud | genuine expert | The *charlatan* sold coloured water as a cure. | 15Q66
+connoisseur | noun | an expert judge of food, art or wine | expert, judge | novice | A *connoisseur* can name the tea from its smell. | 15Q75
+philanthropist | noun | a person who gives money and time to help others | donor, benefactor | misanthrope | The hospital was built by a *philanthropist* who asked for nothing. | 15Q81
+misanthrope | noun | a person who hates other people | hater of mankind | philanthropist | The old *misanthrope* lived alone and spoke to no one. | 15Q81
+cynic | noun | a person who believes that people are always selfish | sceptic, doubter | idealist, optimist | Only a *cynic* would say that all charity is for show. | 18Q94
+fanatic | noun | a person with extreme, unreasonable beliefs | extremist, zealot | moderate | A *fanatic* will not listen to any other view. | 15Q86
+orthodox | adj | following the old, accepted beliefs | traditional, conventional | heterodox, unorthodox | His *orthodox* family keeps every fast. | 15Q84
+heterodox | adj | going against the accepted beliefs | unorthodox, dissenting | orthodox | His *heterodox* ideas angered the priests. | 15Q84
+denizen | noun | a person or animal that lives in a place | inhabitant, resident | outsider | The tiger is a *denizen* of the Similipal forest. | 21Q99
+quixotic | adj | full of fine dreams that cannot work | idealistic, unrealistic | practical, realistic | It was a *quixotic* plan to end all poverty in a week. | 21Q51
+novice | noun | a person who is new to something | beginner, learner | expert, veteran | The *novice* driver stopped the car in the middle of the road. | SI23
+stoic | noun | a person who bears pain without complaint | calm, uncomplaining person | complainer | Like a true *stoic*, he never spoke of his pain. | SI23
+! **Altruist, egoist, hedonist.** An *altruist* lives for others, an *egoist* thinks only of himself or herself, and a *hedonist* lives for pleasure. They were wrong options in the 2015 and SI papers, so they can be right answers next time.
