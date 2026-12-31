@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="or"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>ଶୁଦ୍ଧ-ଅଶୁଦ୍ଧ · Suddhi Asuddhi</title>
+<meta name="description" content="/*N*/ Odia spelling questions (ଶୁଦ୍ଧ-ଅଶୁଦ୍ଧ) with four options each. Nothing is saved.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+Oriya:wght@400;600&display=swap">
+<style>
+:root{--bg:#fbfbfb;--paper:#fff;--fg:#111;--muted:#66666b;--rule:#d7d7da;--blue:#2b4cff;--soft:#e0e6ff;--ok:#12794a;--oks:#dff2e8;--bad:#b4410b;--bads:#fbe6d9;
+--serif:"EB Garamond","Noto Sans Oriya","Oriya Sangam MN",Georgia,serif;--od:"Noto Sans Oriya","Oriya Sangam MN",sans-serif;--mono:"IBM Plex Mono",Menlo,monospace;color-scheme:light}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;overflow:hidden}
+body{display:flex;flex-direction:column;height:100vh;height:100dvh;background:var(--bg);color:var(--fg);font:20px/1.45 var(--serif);-webkit-font-smoothing:antialiased}
+button,select{font:inherit;color:inherit;border-radius:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+:focus{outline:none}:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.in{width:100%;max-width:900px;margin:0 auto;padding:0 20px}
+header{flex:none;border-bottom:1px solid var(--rule)}header .in{display:flex;align-items:center;gap:16px;height:60px}
+select{flex:1;min-width:0;max-width:420px;height:44px;border:1px solid var(--rule);background:var(--paper);padding:0 10px;font-size:18px}
+#n{margin-left:auto;font:14px var(--mono);color:var(--muted);white-space:nowrap}#n b{color:var(--fg);font-weight:500}
+main{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}main .in{padding-top:24px;padding-bottom:28px}
+.check{display:inline-block;border:1px dashed var(--bad);color:var(--bad);font:12px var(--mono);letter-spacing:.06em;padding:2px 8px;margin-bottom:10px}
+.q{font-family:var(--od);font-size:22px;line-height:1.5;white-space:pre-line;overflow-wrap:anywhere}
+.opts{display:grid;gap:10px;margin-top:22px}
+.opt{display:flex;gap:14px;align-items:center;width:100%;text-align:left;border:1px solid var(--rule);background:var(--paper);padding:12px 16px;min-height:60px;cursor:pointer;font-size:25px;line-height:1.5;font-family:var(--od);overflow-wrap:anywhere}
+.opt i{font:500 15px var(--mono);color:var(--blue)}.opt[disabled]{color:inherit;cursor:default}
+.opt:active:not([disabled]){background:var(--soft);border-color:var(--blue)}
+.opt.ok{border-color:var(--ok);background:var(--oks);box-shadow:inset 4px 0 var(--ok)}.opt.no{border-color:var(--bad);background:var(--bads);box-shadow:inset 4px 0 var(--bad)}.opt.ok i{color:var(--ok)}.opt.no i{color:var(--bad)}
+.why{margin:18px 0 0}.why b{font-weight:600}.why .w{font-family:var(--od)}.rule{margin:8px 0 0}.rule b{font-weight:600}.sec{margin:8px 0 0;font-size:16px;color:var(--muted)}.good{color:var(--ok)}.miss{color:var(--bad)}
+footer{flex:none;border-top:1px solid var(--rule);padding-bottom:env(safe-area-inset-bottom)}footer .in{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding-top:10px;padding-bottom:10px}
+.nav{height:64px;border:1px solid var(--fg);background:var(--paper);font:500 17px var(--mono);cursor:pointer}
+#next{background:var(--blue);border-color:var(--blue);color:#fff}.nav:active:not([disabled]){background:var(--soft);border-color:var(--blue);color:var(--blue)}#next:active:not([disabled]){background:#1c36c4;color:#fff}
+.nav[disabled]{opacity:.3;cursor:default}
+@media(max-width:600px){.in{padding:0 14px}main .in{padding-top:16px}.q{font-size:19px}.opts{margin-top:16px}.opt{font-size:22px;min-height:54px;padding:10px 14px}body{font-size:19px}}
+/* short phones (iPhone SE in Safari): the line of why must show above the buttons without scrolling */
+@media(max-width:600px) and (max-height:640px){header .in{height:50px}select{height:38px;font-size:17px}main .in{padding-top:10px;padding-bottom:12px}.q{font-size:17px;line-height:1.4}.opts{gap:6px;margin-top:10px}.opt{min-height:46px;padding:4px 12px;font-size:20px;line-height:1.4}
+.why{margin-top:10px;font-size:17px;line-height:1.32}footer .in{padding-top:7px;padding-bottom:7px}.nav{height:54px}}
+</style></head>
+<body>
+<header><div class="in"><select id="pick" aria-label="Set"></select><span id="n"></span></div></header>
+<main id="main"><div class="in" id="box"></div></main>
+<footer data-pen="off"><div class="in"><button class="nav" id="back" type="button">← Back</button><button class="nav" id="next" type="button">Next →</button></div></footer>
+<script>
+/*BANK*/
+</script>
+<script>
+(function () {
+  /* Nothing is saved: no scores, no place, no review dates. Reloading starts clean. */
+  var $ = function (i) { return document.getElementById(i); }, STEP = 50, got = {}, mix = {}, first, last, i;
+  function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  var h = '<option value="">All ' + WORDS.length + " words</option>";
+  for (var s = 0; s * STEP < WORDS.length; s++) h += '<option value="' + (s + 1) + '">Set ' + (s + 1) + " · " + (s * STEP + 1) + "–" + Math.min(WORDS.length, (s + 1) * STEP) + "</option>";
+  $("pick").innerHTML = h;
+
+  /* o[0] is the right spelling; the four are shuffled once per visit */
+  function order(n) {
+    if (mix[n]) return mix[n];
+    for (var o = [0, 1, 2, 3], k = 3, j, x; k > 0; k--) { j = Math.floor(Math.random() * (k + 1)); x = o[k]; o[k] = o[j]; o[j] = x; }
+    return mix[n] = o;
+  }
+  function draw() {
+    var d = WORDS[i], g = got[i], done = g !== undefined, r = d.r === undefined ? null : RULES[d.r];
+    $("n").innerHTML = "<b>" + (i - first + 1) + "</b> of " + (last - first);
+    $("box").innerHTML = '<div class="q">ଠିକ୍ ଶବ୍ଦ (ଉତ୍ତର) ଚିହ୍ନଟ କର ।</div><div class="opts">' + order(i).map(function (x, k) {
+      return '<button type="button" class="opt' + (done ? x === 0 ? " ok" : x === g ? " no" : "" : "") + '" data-o="' + x + '"' + (done ? " disabled" : "") + "><i>" + "ABCD"[k] + "</i><span>" + esc(d.o[x]) + "</span></button>"; }).join("") + "</div>" +
+      (done ? '<p class="why" role="status"><b class="' + (g === 0 ? 'good">Right.' : 'miss">Wrong.') + '</b> <span class="w">' + esc(d.a || d.o[0]) + "</span></p>" +
+        (r ? '<p class="rule"><b>' + esc(r[0]) + "</b><br>" + esc(r[1]) + "</p>" : "") +
+        '<p class="sec">' + (d.c ? '<span class="check">CHECK</span> This entry was unclear in the book photo.<br>' : "") + "ବିଭାଗ: " + esc(SECS[d.s]) + "</p>" : "");
+    $("back").disabled = i === first; $("next").disabled = i === last - 1;
+  }
+  function step(k) { if (i + k < first || i + k >= last) return; i += k; $("main").scrollTop = 0; draw(); }
+  function open(v) { first = v ? (v - 1) * STEP : 0; last = v ? Math.min(WORDS.length, v * STEP) : WORDS.length; i = first; $("main").scrollTop = 0; draw(); }
+  $("back").onclick = function () { step(-1); }; $("next").onclick = function () { step(1); };
+  $("box").onclick = function (e) { var b = e.target.closest(".opt"); if (!b || b.disabled) return; got[i] = +b.dataset.o; draw(); };
+  $("pick").onchange = function () { open(this.value); };
+  /* suddhi-asuddhi.html#3 opens set 3 */
+  function link() { var p = $("pick"), v = location.hash.slice(1); p.value = v; if (p.value !== v) p.value = ""; open(p.value); }
+  window.addEventListener("hashchange", link); link();
+})();
+</script>
+<!--PEN-->
+</body></html>
